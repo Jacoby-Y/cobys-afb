@@ -36,7 +36,7 @@ Walls snap to a 2-stud grid (lengths 2/4/8/12/16), 10 studs per house storey, 14
 
 ## Checking an asset
 Before an asset counts as done:
-1. Render it from 4 sides (`out/<family>/renders/`; `renders/rows/` has a closer view per row) and look at the render.
+1. Render it from 4 sides (`out/<family>/renders/`; `review/<family>/rows/` has a closer view per row) and look at the render.
 2. No blocky edges, no inside-out faces, no floating parts, nothing sinking into the floor.
 3. Under the tris budget; pivot at the bottom centre; facing −Y.
 4. `_Clean*` meshes present and named for every interactive surface.

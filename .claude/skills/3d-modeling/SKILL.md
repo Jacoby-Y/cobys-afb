@@ -87,6 +87,7 @@ blender --background --factory-startup --python .claude/skills/3d-modeling/scrip
   -- <file.glb> <out_dir> [--only Prop] [--free Role,Role] [--wall] [--front +Y|-Y] [--unit M NAME] [--ref H]
 ```
 
+- In this repo `<out_dir>` is always `review/<family>/inspect` (gitignored; see AGENTS.md "Images: keep or review").
 - It prints `FLOAT` (parts joined to nothing anchored), `GAP` (near-miss joints that almost
   touch), `SMOOTH` (mostly smooth-shaded faces) and triangle counts, and writes
   `<Prop>_sheet.png`: front 3/4, back 3/4, side, top, a close-up of the first gap, and the

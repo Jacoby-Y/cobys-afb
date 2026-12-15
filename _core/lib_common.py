@@ -15,11 +15,12 @@ Usage in a generator (generators/gen_<family>.py):
 
 Run: "C:/Program Files/Blender Foundation/Blender 5.3/blender.exe" --background --factory-startup --python gen_x.py
 Writes out/<generator>/: <gen>.blend, <gen>.glb, <gen>.json (manifest),
-<gen>.install.luau (Studio installer with the manifest embedded), renders/overview_front|back.png and, for
-families laid out in several rows, renders/rows/row_NN.png (gitignored). finish() fails if an asset name is
+<gen>.install.luau (Studio installer with the manifest embedded) and renders/overview_front|back.png
+(committed, compressed by finish()). Review-only images go to review/<generator>/ (gitignored): for families
+laid out in several rows, review/<generator>/rows/row_NN.png. finish() fails if an asset name is
 already used by another family (library or misc). Held items: a.grip((x, y, z)) marks the hand position.
 Then check with the 3d-modeling inspector:
-  blender --background --factory-startup --python ~/.claude/skills/3d-modeling/scripts/inspect_glb.py -- <gen>.glb <out>/inspect --unit 0.28 studs --ref 1.4
+  blender --background --factory-startup --python ~/.claude/skills/3d-modeling/scripts/inspect_glb.py -- <gen>.glb review/<gen>/inspect --unit 0.28 studs --ref 1.4
 
 Rules the helpers enforce:
 - Build each asset at the origin: standing on z = 0, front facing -Y, 1 unit = 1 stud.
@@ -34,6 +35,8 @@ import hashlib
 import json
 import math
 import os
+import shutil
+import subprocess
 import sys
 import tempfile
 import time
@@ -49,6 +52,9 @@ from palette import PALETTE, REFLECTANCE  # noqa: E402
 
 LIB_ROOT = os.path.dirname(CORE)
 MISC_ROOT = os.path.join(LIB_ROOT, "misc")
+# review/: every image that is only for checking (row renders, inspector sheets, test scenes, screenshots).
+# Gitignored as a whole; delete it any time, builds recreate what they need.
+REVIEW_ROOT = os.path.join(LIB_ROOT, "review")
 R = math.radians
 SHARP_ANGLE = 35
 # Manifest format version. 2: grip, libraryRoot, buildHash. Bump when the manifest format changes.
@@ -65,6 +71,18 @@ def write_atomic(path, text):
     with open(tmp, "w", encoding="utf-8") as fh:
         fh.write(text)
     os.replace(tmp, path)
+
+
+def compress_renders(folder):
+    """Shrink the committed renders right after they are written (tools/compress_images.py, needs uv +
+    pillow). Blender's Python has no pillow, so it runs as a subprocess; if uv is missing it only warns."""
+    tool = os.path.join(LIB_ROOT, "tools", "compress_images.py")
+    try:
+        subprocess.run(["uv", "run", "--no-project", "--with", "pillow", "python", tool, "--min-age", "0", folder],
+                       check=True)
+    except (OSError, subprocess.CalledProcessError) as e:
+        print(f"WARNING: renders not compressed ({e}); run: uv run --no-project --with pillow python "
+              f"tools/compress_images.py {folder}")
 
 
 def manifest_paths():
@@ -120,6 +138,7 @@ class Library:
         is_lib = os.path.normcase(os.path.abspath(root)) == os.path.normcase(os.path.abspath(LIB_ROOT))
         self.library_root = "AssetLibrary" if is_lib else "MiscLibrary"
         self.out = os.path.join(root, "out", generator)
+        self.review = os.path.join(REVIEW_ROOT, generator)
         os.makedirs(os.path.join(self.out, "renders"), exist_ok=True)
         bpy.ops.wm.read_factory_settings(use_empty=True)
         self.scene = bpy.context.scene
@@ -271,6 +290,7 @@ class Library:
         if render:
             with render_slot():
                 self.render_overview(rows, lo, hi)
+            compress_renders(os.path.join(self.out, "renders"))
         self.setup_viewport(lo, hi)
         bpy.context.preferences.filepaths.save_version = 0  # no .blend1 backup next to the output
         bpy.ops.wm.save_as_mainfile(filepath=os.path.join(self.out, f"{self.generator}.blend"))
@@ -336,9 +356,9 @@ class Library:
             bpy.ops.render.render(write_still=True)
 
     def render_overview(self, rows, lo, hi):
-        """renders/overview_front|back.png: the whole family. With more than one row, also
-        renders/rows/row_NN.png per row, other rows hidden, so every asset is big enough to check
-        (rows/ is gitignored: review only)."""
+        """renders/overview_front|back.png (committed): the whole family. With more than one row, also
+        review/<generator>/rows/row_NN.png per row, other rows hidden, so every asset is big enough to check
+        (review/ is gitignored)."""
         self._floor_and_light(lo, hi)
         cam = bpy.data.objects.new("ReviewCam", bpy.data.cameras.new("ReviewCam"))
         self.scene.collection.objects.link(cam)
@@ -348,10 +368,9 @@ class Library:
         meshes = [ob for a in self.assets for ob in a["objects"]]
         self._shoot(cam, meshes, (("overview_front", Vector((-0.35, -1.0, 0.45))),
                                   ("overview_back", Vector((0.35, 1.0, 0.5)))), os.path.join(self.out, "renders"))
-        rows_dir = os.path.join(self.out, "renders", "rows")
-        if os.path.isdir(rows_dir):
-            for old in os.listdir(rows_dir):
-                os.remove(os.path.join(rows_dir, old))
+        shutil.rmtree(os.path.join(self.out, "renders", "rows"), ignore_errors=True)  # old location
+        rows_dir = os.path.join(self.review, "rows")
+        shutil.rmtree(rows_dir, ignore_errors=True)
         if len(rows) < 2:
             return
         os.makedirs(rows_dir, exist_ok=True)

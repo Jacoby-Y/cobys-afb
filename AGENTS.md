@@ -55,6 +55,12 @@ Rules for putting pieces together (full numbers in [kit/KIT_SPEC.md](kit/KIT_SPE
 - Wall pieces with an opening pair with a unit: `ExtWallWin6G` + `WindowDH6`, `ExtWallFrontDoorG` + `DoorFront7`, `ExtWallSliderG` + `DoorSlider12`, `IntWallDoorG` + `DoorInteriorShaker`. `Lib.fill` applies the sill and the pivot offsets from KIT_SPEC.
 - `ExtCornerG` on every outside corner (turn 0 / -90 / 180 / 90 going round). Floors are 8 × 8 and 4 × 4 tiles, 0.2 thick. Roofs come in spans of 34 and 56 (wall line to wall line), pivot on the wall top. `examples/starter_house.luau` shows all of these working together.
 
+## Images: keep or review
+
+Two kinds of image, and nothing in between:
+- **Kept** (committed, always compressed): `out/<family>/renders/overview_front|back.png` (linked from CATALOG.md) and images a doc links to (`docs/images/`, README). `lib.finish()` compresses the overviews as it writes them (via `tools/compress_images.py`, needs uv); any other image you commit, run that tool on first.
+- **Review only** (never committed): row renders, inspector contact sheets, test-assembly scenes, comparison shots, screenshots. All of it goes under `review/<family>/` (or `review/<topic>/`), which is gitignored as a whole. Never write review images into `out/`, `docs/` or next to a generator. Clean up by deleting `review/`; builds recreate what they need.
+
 ## Requirements (building assets)
 - **Blender 5.x** (generators are bpy scripts; tested on 5.3)
 - **Python 3** or **uv**, only for `tools/make_catalog.py`
@@ -72,9 +78,9 @@ blender --background --factory-startup --python generators/gen_chairs.py
 ```
 Each run rewrites `out/<family>/` and then `CATALOG.md`; `build_all.ps1` then shrinks the renders with `tools/compress_images.py` (needs uv). After building one family by hand, run `uv run --no-project --with pillow python tools/compress_images.py out`. Scripts find `_core/` and `out/` relative to themselves, so the repo can live anywhere. Set `$env:BLENDER` if Blender isn't in `C:\Program Files\Blender Foundation\`.
 
-The inspection contact sheets mentioned in some docstrings (`inspect/`) come from the `3d-modeling` Claude skill in [.claude/skills/3d-modeling/](.claude/skills/3d-modeling/SKILL.md) (gitignored, they're large). Claude Code picks the skill up automatically in this repo; to run the inspector by hand:
+The inspection contact sheets come from the `3d-modeling` Claude skill in [.claude/skills/3d-modeling/](.claude/skills/3d-modeling/SKILL.md) and go to `review/<family>/inspect/` (see Images below). Claude Code picks the skill up automatically in this repo; to run the inspector by hand:
 ```
-blender --background --factory-startup --python .claude/skills/3d-modeling/scripts/inspect_glb.py -- out/gen_chairs/gen_chairs.glb out/gen_chairs/inspect --unit 0.28 studs --ref 1.4
+blender --background --factory-startup --python .claude/skills/3d-modeling/scripts/inspect_glb.py -- out/gen_chairs/gen_chairs.glb review/gen_chairs/inspect --unit 0.28 studs --ref 1.4
 ```
 
 ## Install from source in Roblox Studio
@@ -99,7 +105,7 @@ Needed after changing or adding assets. Otherwise `dist/AssetLibrary.rbxm` is si
 - Swatches: a shared colour goes in `_core/palette.py`. A generator-local `PALETTE.update()` may repeat a core swatch unchanged but not change it, and must not reuse another family's local name for a different colour (`make_catalog.py` warns: the cinema families already have nine such clashes, e.g. three different `cin_red`).
 - Held items (weapons, tools): pivot at the bottom centre like everything else, plus `a.grip((x, y, z))` for the hand position (studs, after any scaling). The installer adds a `Grip` Attachment there.
 - Separate moving parts (wheels, doors) need `keep=True` and their own role each (`WheelFL`, `WheelFR`): parts sharing a swatch are otherwise merged into one mesh, and two kept parts with one role fail the build.
-- Families with many assets are laid out in rows. Besides `renders/overview_front|back.png`, the build writes `renders/rows/row_NN.png` (one per row, gitignored): check those, the overview is too small to judge single assets.
+- Families with many assets are laid out in rows. Besides `renders/overview_front|back.png`, the build writes `review/<family>/rows/row_NN.png` (one per row): check those, the overview is too small to judge single assets.
 - Keep [README.md](README.md) plain-language for non-technical readers; technical detail belongs here.
 
 ## Modelling many assets at once
