@@ -247,6 +247,28 @@ PALETTE.update({
 })
 REFLECTANCE.update({"gun_blued": 0.06, "germanium": 0.12})
 
+# post office (gen_post_*, kit_post): generic plain blue / red / white, no real postal service colours or logos
+PALETTE.update({
+    "post_blue": ("2B4C7E", 0.45, 0.1, "SmoothPlastic", 0),     # collection boxes, signs, trims, flag canton
+    "post_blue_dk": ("1F3557", 0.45, 0.1, "SmoothPlastic", 0),  # box legs / bases, shadows of blue parts
+    "post_red": ("B8322F", 0.5, 0.0, "SmoothPlastic", 0),       # stripes, flags, accent bands
+    "post_white": ("F2F1EC", 0.4, 0.0, "SmoothPlastic", 0),     # vehicle bodies, flag stripes, signs
+    "paper_w": ("F3F0E8", 0.85, 0.0, "SmoothPlastic", 0),       # same as gen_bath paper towel; envelopes, forms, labels, letters
+    "kraft": ("A88355", 0.9, 0.0, "SmoothPlastic", 0),          # kraft envelopes, brown wrapping paper
+    "manila": ("D9C08A", 0.85, 0.0, "SmoothPlastic", 0),        # large flat envelopes, tags
+    "mailer_y": ("E3CF8E", 0.7, 0.0, "SmoothPlastic", 0),       # padded / bubble mailers
+    "canvas": ("C9BC9E", 0.9, 0.0, "SmoothPlastic", 0),         # mail sacks, hampers
+    "canvas_dk": ("8C7F65", 0.9, 0.0, "SmoothPlastic", 0),      # sack seams, hamper trim, straps
+    "rubber_band": ("B5603E", 0.7, 0.0, "SmoothPlastic", 0),
+    "limestone": ("D4CCBB", 0.7, 0.0, "SmoothPlastic", 0),      # stone base course, sills, surrounds, coping
+    "granite_lt": ("A7A39C", 0.5, 0.0, "SmoothPlastic", 0),     # front steps, cornerstone
+    "terrazzo": ("D9D2C4", 0.3, 0.0, "SmoothPlastic", 0),       # lobby floor field
+    "terrazzo_bd": ("6E5E4F", 0.3, 0.0, "SmoothPlastic", 0),    # lobby floor border / divider strips
+    "lino": ("B9B3A2", 0.5, 0.0, "SmoothPlastic", 0),           # workroom floor
+    "laminate_post": ("C7C2B6", 0.45, 0.0, "SmoothPlastic", 0), # service counter front / tops
+})
+REFLECTANCE.update({"post_blue": 0.04, "terrazzo": 0.05})
+
 _unknown = sorted(set(REFLECTANCE) - set(PALETTE))
 if _unknown:
     raise KeyError(f"REFLECTANCE names unknown swatches: {', '.join(_unknown)}")

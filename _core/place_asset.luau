@@ -20,6 +20,13 @@ local Lib = { grid = nil, parent = nil }
 -- Opening units: pivot offset from the opening's bottom centre, and the sill height above the wall base.
 -- From kit/KIT_SPEC.md, "Placing in Studio". First matching prefix wins.
 local OPENINGS = {
+	-- post office kit (kit_post): PostDoorVestibule needs no entry (no offset, sill 0)
+	{ "PostWindow", Vector3.new(0, 0.62, 0.02), 3.4 },
+	{ "PostDoorEntry", Vector3.new(0, 0, 0.17), 0 },
+	{ "PostDoorStorefront", Vector3.new(0, 0, 0.03), 0 },
+	{ "PostDoorWorkroom", Vector3.new(0, 0, 0.02), 0 },
+	{ "PostCounterGrille", Vector3.new(0, 0, -0.43), 0 },
+	{ "PostLookoutStrip", Vector3.new(0, 0.30, 0.09), 12 },
 	{ "WindowOverCounter", Vector3.new(0, 0.70, 0), 4.4 },
 	{ "WindowFixed5x4", Vector3.new(0, 0.70, 0), 4.4 },
 	{ "Window", Vector3.new(0, 0.70, 0), 3.0 },

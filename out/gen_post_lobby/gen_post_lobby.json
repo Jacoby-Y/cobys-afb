@@ -1,0 +1,4746 @@
+{
+ "generator": "gen_post_lobby",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_post_lobby",
+ "assets": [
+  {
+   "name": "PostCounter8",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    8.0,
+    2.854182243347168,
+    3.708000659942627
+   ],
+   "bottomCenter": [
+    4.0,
+    0.0,
+    0.0
+   ],
+   "tris": 892,
+   "parts": {
+    "PostCounter8_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      0.02709120512008667,
+      1.8500001430511475
+     ],
+     "tris": 588,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounter8_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      -1.1779086589813232,
+      0.2849999964237213
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCounter8_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      -1.168908715248108,
+      2.8899998664855957
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounter8_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      -1.1754087209701538,
+      3.1500000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCounter8_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      -1.165908694267273,
+      1.7049999237060547
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounter8_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      0.03209125995635986,
+      0.20999999344348907
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounter8_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      -1.352908730506897,
+      3.630000352859497
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Service counter straight run 8.0 long x 2.8 deep, top 3.7 high. Laminate front (customer side -Y) with panel reveals, red pinstripe and blue band, stainless kick plate 0.55 tall; laminate top with a dark blue bullnose front edge (top overhangs the skin 0.2). Clerk side (+Y) is open shelving (deck, one shelf, dividers). Runs butt end to end on one line (pivot y = 0); finish the ends with PostCounterEndL / R or PostCounterCorner. PostCounterScreen8 sits on top (pivot at counter top, same x, y = 0)."
+  },
+  {
+   "name": "PostCounter16",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    16.0,
+    2.854182243347168,
+    3.7080013751983643
+   ],
+   "bottomCenter": [
+    18.5,
+    0.0,
+    0.0
+   ],
+   "tris": 1156,
+   "parts": {
+    "PostCounter16_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.5,
+      0.02709120512008667,
+      1.8500001430511475
+     ],
+     "tris": 720,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounter16_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.5,
+      -1.1779086589813232,
+      0.2849999964237213
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCounter16_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.5,
+      -1.168908715248108,
+      2.8899998664855957
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounter16_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.5,
+      -1.1754087209701538,
+      3.1500000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCounter16_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.5,
+      -1.165908694267273,
+      1.7049999237060547
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounter16_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.5,
+      0.03209125995635986,
+      0.20999999344348907
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounter16_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.5,
+      -1.352908730506897,
+      3.630000591278076
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Service counter straight run 16.0 long x 2.8 deep, top 3.7 high. Laminate front (customer side -Y) with panel reveals, red pinstripe and blue band, stainless kick plate 0.55 tall; laminate top with a dark blue bullnose front edge (top overhangs the skin 0.2). Clerk side (+Y) is open shelving (deck, one shelf, dividers). Runs butt end to end on one line (pivot y = 0); finish the ends with PostCounterEndL / R or PostCounterCorner. PostCounterScreen8 sits on top (pivot at counter top, same x, y = 0)."
+  },
+  {
+   "name": "PostCounterEndL",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    2.2579994201660156,
+    2.854182243347168,
+    3.7080001831054688
+   ],
+   "bottomCenter": [
+    30.128999710083008,
+    0.0,
+    0.0
+   ],
+   "tris": 948,
+   "parts": {
+    "PostCounterEndL_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.15799903869629,
+      0.027091145515441895,
+      1.8500001430511475
+     ],
+     "tris": 500,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterEndL_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.237998962402344,
+      0.052091240882873535,
+      0.2849999964237213
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCounterEndL_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.251998901367188,
+      0.0710911750793457,
+      2.8899998664855957
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterEndL_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.245498657226562,
+      0.0645911693572998,
+      3.1500000953674316
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCounterEndL_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.257999420166016,
+      0.03209114074707031,
+      0.20999999344348907
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterEndL_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.128999710083008,
+      0.0,
+      3.630000114440918
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Counter end piece 2.0 long: matching section with a finished end on -X - the laminate front, kick plate and bands wrap round the end, top overhangs the end by 0.2 with the bullnose turning the corner. Butts against the -X end of a run: place its pivot 1.0 from that run's end along the counter line (pivot y = 0). Clerk side open."
+  },
+  {
+   "name": "PostCounterEndR",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    2.2579994201660156,
+    2.854182243347168,
+    3.7080001831054688
+   ],
+   "bottomCenter": [
+    34.88699913024902,
+    0.0,
+    0.0
+   ],
+   "tris": 948,
+   "parts": {
+    "PostCounterEndR_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.858001708984375,
+      0.027091145515441895,
+      1.8500001430511475
+     ],
+     "tris": 500,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterEndR_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.77799987792969,
+      0.052091240882873535,
+      0.2849999964237213
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCounterEndR_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.763999938964844,
+      0.0710911750793457,
+      2.8899998664855957
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterEndR_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.77050018310547,
+      0.0645911693572998,
+      3.1500000953674316
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCounterEndR_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.757999420166016,
+      0.03209114074707031,
+      0.20999999344348907
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterEndR_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.887001037597656,
+      0.0,
+      3.630000114440918
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Counter end piece 2.0 long: matching section with a finished end on +X - the laminate front, kick plate and bands wrap round the end, top overhangs the end by 0.2 with the bullnose turning the corner. Butts against the +X end of a run: place its pivot 1.0 from that run's end along the counter line (pivot y = 0). Clerk side open."
+  },
+  {
+   "name": "PostCounterCorner",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    2.858001708984375,
+    2.854182481765747,
+    3.708000421524048
+   ],
+   "bottomCenter": [
+    39.94499969482422,
+    0.0,
+    0.0
+   ],
+   "tris": 708,
+   "parts": {
+    "PostCounterCorner_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.9739990234375,
+      0.027091264724731445,
+      1.8500001430511475
+     ],
+     "tris": 304,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterCorner_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.05400085449219,
+      0.10709106922149658,
+      0.2849999964237213
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCounterCorner_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.06800079345703,
+      0.12109112739562988,
+      2.8899998664855957
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterCorner_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.061500549316406,
+      0.11459112167358398,
+      3.1500000953674316
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCounterCorner_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.94499969482422,
+      -5.960464477539063e-08,
+      3.630000114440918
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Outside corner block 2.8 x 2.8 for the service counter: customer faces -Y and -X, both with the kick plate, bands and blue bullnose top edge. A straight run along X attaches on its +X face (that run's pivot 1.4 + run length / 2 further along +X, same y); a run turned -90 deg (front facing -X) attaches on its +Y face. Clerk side is the inside corner (+X +Y)."
+  },
+  {
+   "name": "PostCounterGate",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    4.0,
+    2.854182243347168,
+    3.75
+   ],
+   "bottomCenter": [
+    45.874000549316406,
+    0.0,
+    0.0
+   ],
+   "tris": 2168,
+   "parts": {
+    "PostCounterGate_Flap": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      0.027091145515441895,
+      3.630000114440918
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterGate_FlapEdge": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.352908730506897,
+      3.630000114440918
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterGate_Door": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.1229088306427002,
+      1.7899999618530273
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterGate_DoorKick": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.1779086589813232,
+      0.3449999988079071
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCounterGate_DoorBand": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.1754088401794434,
+      3.1500000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCounterGate_DoorPin": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.1689088344573975,
+      2.8899998664855957
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterGate_DoorLatch": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.659000396728516,
+      -1.0179088115692139,
+      2.4000000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostCounterGate_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      0.027091145515441895,
+      1.8500001430511475
+     ],
+     "tris": 1088,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterGate_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.1779086589813232,
+      0.2849999964237213
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCounterGate_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.1689088344573975,
+      2.8899998664855957
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterGate_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.1754088401794434,
+      3.1500000953674316
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCounterGate_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      0.03209114074707031,
+      0.20999999344348907
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterGate_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.874000549316406,
+      -1.352908730506897,
+      3.630000114440918
+     ],
+     "tris": 80,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterGate_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.791500091552734,
+      -0.1104087233543396,
+      2.1760001182556152
+     ],
+     "tris": 344,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Counter section 4.0 long with a staff pass-through 3.0 wide between two 0.5 piers. Moving parts: PostCounterGate_Flap + _FlapEdge (lift-up top, move together): hinge axis along Y at x = -1.5, z = 3.7 (pivot space); lifts up to 180 deg over onto the -X pier. PostCounterGate_Door + _DoorKick + _DoorBand + _DoorPin + _DoorLatch (swing half door, move together): vertical hinge at x = 1.47, y = -1.15; swings toward the clerk side (+Y) up to 90 deg. Butts against runs like a straight piece."
+  },
+  {
+   "name": "PostCounterScreen8",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    8.079999923706055,
+    0.9600000381469727,
+    3.940000057220459
+   ],
+   "bottomCenter": [
+    4.039999961853027,
+    7.632091045379639,
+    0.0
+   ],
+   "tris": 3812,
+   "parts": {
+    "PostCounterScreen8_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      4.039999961853027,
+      7.632091045379639,
+      1.840000033378601
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCounterScreen8_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.039999961853027,
+      7.632091045379639,
+      1.850000023841858
+     ],
+     "tris": 2076,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostCounterScreen8_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.039999961853027,
+      7.632091045379639,
+      0.871999979019165
+     ],
+     "tris": 944,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCounterScreen8_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.039999961853027,
+      7.522090911865234,
+      3.7699999809265137
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCounterScreen8_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.099999904632568,
+      7.487091064453125,
+      3.7699999809265137
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Bandit screen for an 8 counter run: 8.0 x 0.9 x 3.7, sits on the counter top (place the pivot at the counter top, 3.7 above the floor, on the counter line y = 0, same x as PostCounter8). Satin steel posts and rails, three glass windows (PostCounterScreen8_CleanGlass, one mesh) with a round speak-through grille at face height, and a pass-through slot (1.3 wide, 0.38 high) over a stainless deal tray that dips under the glass at the bottom of each window. Window number plates on the top rail."
+  },
+  {
+   "name": "PostClerkStation",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    3.5699996948242188,
+    1.9223518371582031,
+    1.388622522354126
+   ],
+   "bottomCenter": [
+    12.364999771118164,
+    7.632091522216797,
+    0.0
+   ],
+   "tris": 2380,
+   "parts": {
+    "PostClerkStation_CleanScreen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      11.359999656677246,
+      7.791595458984375,
+      0.9309723377227783
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostClerkStation_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.344999313354492,
+      7.716241359710693,
+      0.694311261177063
+     ],
+     "tris": 908,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostClerkStation_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.684999465942383,
+      7.220915794372559,
+      0.4500381052494049
+     ],
+     "tris": 244,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PostClerkStation_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      12.375,
+      7.444638252258301,
+      0.6402015686035156
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostClerkStation_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.359999656677246,
+      8.42542552947998,
+      0.07718217372894287
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostClerkStation_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.756086349487305,
+      7.660394668579102,
+      0.36882373690605164
+     ],
+     "tris": 260,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostClerkStation_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.709999084472656,
+      8.405916213989258,
+      0.5250380635261536
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostClerkStation_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.257499694824219,
+      7.636529922485352,
+      0.3777165412902832
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostClerkStation_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.01490592956543,
+      7.306015968322754,
+      0.6556369662284851
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostClerkStation_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.90999984741211,
+      7.21019172668457,
+      0.8309870362281799
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Counter-top clerk station, 4.2 x 2.2, place on the counter top (pivot at 3.7) with the counter's rotation: customer -Y, clerk +Y. POS monitor (PostClerkStation_CleanScreen faces the clerk, +Y) with keyboard, receipt printer, handheld barcode scanner in its cradle, and a customer card reader on a swivel stand facing -Y. The scale is the separate PostScaleCounter."
+  },
+  {
+   "name": "PostScaleCounter",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    1.480001449584961,
+    1.609999656677246,
+    1.3700000047683716
+   ],
+   "bottomCenter": [
+    17.390000343322754,
+    7.632091045379639,
+    0.0
+   ],
+   "tris": 652,
+   "parts": {
+    "PostScaleCounter_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.389999389648438,
+      7.627091407775879,
+      0.6850000023841858
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostScaleCounter_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.350000381469727,
+      7.620867729187012,
+      0.6399999856948853
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostScaleCounter_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.350000381469727,
+      7.512091159820557,
+      0.24250000715255737
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostScaleCounter_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.350000381469727,
+      8.277091979980469,
+      0.21000000834465027
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostScaleCounter_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.989999771118164,
+      8.277091026306152,
+      0.23499999940395355
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostScaleCounter_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.470001220703125,
+      8.277091026306152,
+      0.23499999940395355
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostScaleCounter_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      17.799999237060547,
+      8.297090530395508,
+      1.2100000381469727
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Digital postal scale built into the counter top: low black body (0.2) with a 1.2 x 1.2 stainless platter, and a post at the back carrying a double-sided display head (weight readout on both faces: customer -Y, clerk +Y). Place on the counter top (pivot at 3.7) with the counter's rotation."
+  },
+  {
+   "name": "PostCashDrawer",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    2.0400009155273438,
+    2.4100003242492676,
+    0.44999998807907104
+   ],
+   "bottomCenter": [
+    21.649999618530273,
+    7.632091283798218,
+    0.0
+   ],
+   "tris": 1344,
+   "parts": {
+    "PostCashDrawer_Drawer": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.649999618530273,
+      8.037090301513672,
+      0.22999998927116394
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCashDrawer_DrawerBills": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.34000015258789,
+      7.7570905685424805,
+      0.15000000596046448
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCashDrawer_DrawerStamps": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.130001068115234,
+      7.7570905685424805,
+      0.15000000596046448
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostCashDrawer_DrawerCoins": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.649999618530273,
+      8.397090911865234,
+      0.12999999523162842
+     ],
+     "tris": 400,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostCashDrawer_DrawerLock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.274999618530273,
+      8.802091598510742,
+      0.25999999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostCashDrawer_DrawerPull": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.649999618530273,
+      8.807090759277344,
+      0.15000000596046448
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PostCashDrawer_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.649999618530273,
+      7.262090682983398,
+      0.22499999403953552
+     ],
+     "tris": 196,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Clerk's stamp / cash drawer that hangs under the counter top: steel housing 1.8 x 1.7 x 0.45 (place its pivot 0.45 under the top's underside, i.e. at 3.11, with the counter's rotation). The drawer opens toward the clerk (+Y) and is shown pulled out 0.7: PostCashDrawer_Drawer (front + till tray) and its contents _DrawerBills, _DrawerStamps, _DrawerCoins, _DrawerLock, _DrawerPull move together along Y (closed = -0.7). Mounting flanges on top."
+  },
+  {
+   "name": "PostStampRack",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    1.2999992370605469,
+    0.7287797927856445,
+    0.5450000166893005
+   ],
+   "bottomCenter": [
+    25.81999969482422,
+    7.632091045379639,
+    0.0
+   ],
+   "tris": 1280,
+   "parts": {
+    "PostStampRack_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.619998931884766,
+      7.617701530456543,
+      0.10000000149011612
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampRack_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.81999969482422,
+      7.572701454162598,
+      0.18000000715255737
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampRack_oak": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.599998474121094,
+      7.577701091766357,
+      0.17750000953674316
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampRack_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.81999969482422,
+      7.647701263427734,
+      0.33500000834465027
+     ],
+     "tris": 400,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampRack_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.270000457763672,
+      7.457701206207275,
+      0.15000000596046448
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStampRack_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.270000457763672,
+      7.822091102600098,
+      0.1638808697462082
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStampRack_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.270000457763672,
+      7.797701358795166,
+      0.04749999940395355
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Counter-top rubber stamp rack 1.3 x 0.75: walnut two-step rack holding five wood-handled rubber stamps, a black self-inking date stamp beside it and an open ink pad tin. Place on the counter top."
+  },
+  {
+   "name": "PostScaleFloor",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    2.0999984741210938,
+    2.2513184547424316,
+    3.6269726753234863
+   ],
+   "bottomCenter": [
+    30.020000457763672,
+    7.632091283798218,
+    0.0
+   ],
+   "tris": 1368,
+   "parts": {
+    "PostScaleFloor_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.020000457763672,
+      7.406431674957275,
+      0.1574999988079071
+     ],
+     "tris": 672,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostScaleFloor_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.020000457763672,
+      7.631431579589844,
+      0.15000000596046448
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostScaleFloor_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.020000457763672,
+      7.581431865692139,
+      1.7641884088516235
+     ],
+     "tris": 284,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostScaleFloor_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.020000457763672,
+      8.501191139221191,
+      3.2978601455688477
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostScaleFloor_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      30.020000457763672,
+      8.41112232208252,
+      3.4832990169525146
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostScaleFloor_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.350000381469727,
+      8.294750213623047,
+      3.239652633666992
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Floor package scale 2.2 x 2.3 x 3.6: low steel platform (0.28) on rubber feet with a ribbed rubber mat, column at the back and a tilted display head with readout and keypad facing -Y."
+  },
+  {
+   "name": "PostStanchion",
+   "category": "PostLobby",
+   "collision": "Hull",
+   "size": [
+    1.027496337890625,
+    1.0274996757507324,
+    3.309999942779541
+   ],
+   "bottomCenter": [
+    34.0837516784668,
+    7.63209080696106,
+    0.0
+   ],
+   "tris": 1048,
+   "parts": {
+    "PostStanchion_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.0837516784668,
+      7.6320905685424805,
+      0.014999999664723873
+     ],
+     "tris": 80,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStanchion_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.0837516784668,
+      7.6320905685424805,
+      0.12062499672174454
+     ],
+     "tris": 520,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PostStanchion_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.0837516784668,
+      7.632091045379639,
+      1.5500000715255737
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStanchion_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.12125015258789,
+      7.632091045379639,
+      3.059999942779541
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStanchion_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.11125183105469,
+      7.632091045379639,
+      3.179999828338623
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStanchion_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.928749084472656,
+      7.632091045379639,
+      3.125
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Queue stanchion 0.95 dia x 3.3: black weighted base, satin steel post, black belt cassette with a blue cap. Belt slot faces +X with a stub of blue belt and the clip; the receiver slot is on -X. Use PostStanchionBelt for the stretched belt: its pivot goes 3.05 above the floor between two posts."
+  },
+  {
+   "name": "PostStanchionBelt",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    6.220001220703125,
+    0.07999992370605469,
+    0.20000000298023224
+   ],
+   "bottomCenter": [
+    40.20750045776367,
+    7.632091045379639,
+    0.0
+   ],
+   "tris": 220,
+   "parts": {
+    "PostStanchionBelt_Belt": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.09749984741211,
+      7.632091045379639,
+      0.10000000149011612
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStanchionBelt_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.08250045776367,
+      7.632091045379639,
+      0.09749999642372131
+     ],
+     "tris": 88,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStanchionBelt_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.17250061035156,
+      7.632091045379639,
+      0.10000000149011612
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStanchionBelt_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.282501220703125,
+      7.632091045379639,
+      0.10000000149011612
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Retractable queue belt, 6.0 span along X (blue webbing 0.16 tall, thin white edge lines) with the black end clip at +X. Place its pivot 3.05 above the floor between two PostStanchion posts 6.4 apart (centre to centre), along the line between them. To span posts D apart: set PostStanchionBelt_Belt.Size.X = D - 0.4 and move the clip so it ends at the far post. Non-colliding."
+  },
+  {
+   "name": "PostSignWaitHere",
+   "category": "PostLobby",
+   "collision": "Hull",
+   "size": [
+    1.8000030517578125,
+    1.0724997520446777,
+    4.603125095367432
+   ],
+   "bottomCenter": [
+    46.717498779296875,
+    7.63209080696106,
+    0.0
+   ],
+   "tris": 1652,
+   "parts": {
+    "PostSignWaitHere_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.717498779296875,
+      7.6320905685424805,
+      0.09281250089406967
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PostSignWaitHere_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.717498779296875,
+      7.632091045379639,
+      2.378124952316284
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostSignWaitHere_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.717498779296875,
+      7.632091522216797,
+      4.028125286102295
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostSignWaitHere_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.717498779296875,
+      7.632091045379639,
+      4.393125057220459
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostSignWaitHere_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.717498779296875,
+      7.632091045379639,
+      3.958125591278076
+     ],
+     "tris": 616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostSignWaitHere_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.717498779296875,
+      7.632091522216797,
+      3.6831250190734863
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Pedestal sign 'please wait here for the next available clerk' (lettering as raised bars): round black base, steel post, 1.7 x 1.1 white sign in a steel frame with a blue header and red underline, both faces. Top 4.6."
+  },
+  {
+   "name": "PostDecalWaitHere",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    3.0,
+    1.4000000953674316,
+    0.03200000151991844
+   ],
+   "bottomCenter": [
+    51.61750030517578,
+    7.632091283798218,
+    0.0
+   ],
+   "tris": 732,
+   "parts": {
+    "PostDecalWaitHere_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.61750030517578,
+      7.632091522216797,
+      0.01600000075995922
+     ],
+     "tris": 688,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostDecalWaitHere_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.61750030517578,
+      7.632091522216797,
+      0.01549999974668026
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.04
+    }
+   },
+   "notes": "Floor decal 'wait here' 3.0 x 1.4 x 0.03: blue rounded plate with a white border, two white footprints and a line of raised lettering bars. Toes point +Y: give it the counter's rotation so customers face the counter. Lies on the floor; non-colliding."
+  },
+  {
+   "name": "PostWritingTable",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    6.0,
+    2.88934326171875,
+    4.25
+   ],
+   "bottomCenter": [
+    3.0,
+    15.281763076782227,
+    0.0
+   ],
+   "tris": 2844,
+   "parts": {
+    "PostWritingTable_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      15.281763076782227,
+      2.0999999046325684
+     ],
+     "tris": 412,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostWritingTable_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      15.281763076782227,
+      1.959999918937683
+     ],
+     "tris": 616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostWritingTable_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      15.281763076782227,
+      3.598724365234375
+     ],
+     "tris": 236,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostWritingTable_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      15.281763076782227,
+      2.299999952316284
+     ],
+     "tris": 1040,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostWritingTable_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      15.281763076782227,
+      3.9609999656677246
+     ],
+     "tris": 124,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostWritingTable_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      15.281763076782227,
+      3.8949999809265137
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostWritingTable_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      15.281763076782227,
+      3.884999990463257
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostWritingTable_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      15.281763076782227,
+      3.843874454498291
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Customer writing table / standing desk 6.0 x 2.8 x 4.35, two-sided island: laminate top with a blue bullnose edge both sides, a raised centre spine with form trays and a pen on a bead chain on each side, laminate end pedestals on stainless kick plates, steel foot rails."
+  },
+  {
+   "name": "PostPenChain",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    0.4531116485595703,
+    1.047677993774414,
+    0.18008404970169067
+   ],
+   "bottomCenter": [
+    8.726555824279785,
+    15.281763076782227,
+    0.0
+   ],
+   "tris": 588,
+   "parts": {
+    "PostPenChain_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.619491577148438,
+      15.557952880859375,
+      0.09004202485084534
+     ],
+     "tris": 416,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostPenChain_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.822851181030273,
+      15.061859130859375,
+      0.06508404016494751
+     ],
+     "tris": 96,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostPenChain_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.851303100585938,
+      14.991092681884766,
+      0.07395872473716736
+     ],
+     "tris": 76,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Ballpoint pen on a bead chain, 0.5 x 1.0 x 0.15: round steel holder plate (stick it to the edge of a counter, back face at the pivot's +Y), chain looping down to the blue pen lying on the surface. Pivot = bottom of the pen (surface level); holder centre 0.08 above it. Non-colliding."
+  },
+  {
+   "name": "PostFormsRack",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    3.6000003814697266,
+    0.3549995422363281,
+    3.9000000953674316
+   ],
+   "bottomCenter": [
+    13.253111839294434,
+    15.281763076782227,
+    0.0
+   ],
+   "tris": 3124,
+   "parts": {
+    "PostFormsRack_CleanPockets": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      13.253111839294434,
+      15.144262313842773,
+      1.53125
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsRack_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.253111839294434,
+      15.379262924194336,
+      1.9500000476837158
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsRack_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.253111839294434,
+      15.299263000488281,
+      1.7000000476837158
+     ],
+     "tris": 1320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostFormsRack_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.253111839294434,
+      15.2417631149292,
+      2.055000066757202
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostFormsRack_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.253111839294434,
+      15.291454315185547,
+      1.7048207521438599
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsRack_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.253111839294434,
+      15.212963104248047,
+      1.674973964691162
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsRack_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.253111839294434,
+      15.291454315185547,
+      1.7048207521438599
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsRack_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.253111839294434,
+      15.212963104248047,
+      1.674973964691162
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Wall-mounted forms rack 3.6 x 0.42 x 3.9 (wall pivot, back centre; hang its bottom ~2.2 above the floor): white board in a steel frame, 3 x 3 clear acrylic pockets (PostFormsRack_CleanPockets, one mesh) of forms (customs, change of address, certified mail... colour-coded header bands), blue header plate.",
+   "pivot": "wall"
+  },
+  {
+   "name": "PostFormsKiosk",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    2.5999984741210938,
+    1.2000007629394531,
+    6.020000457763672
+   ],
+   "bottomCenter": [
+    18.853111267089844,
+    15.281763076782227,
+    0.0
+   ],
+   "tris": 4416,
+   "parts": {
+    "PostFormsKiosk_CleanPockets": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      2.679999828338623
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsKiosk_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      0.09000000357627869
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostFormsKiosk_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      0.42500001192092896
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsKiosk_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      3.0850002765655518
+     ],
+     "tris": 1844,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostFormsKiosk_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      3.1534998416900635
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsKiosk_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      3.430000066757202
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostFormsKiosk_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      2.8900368213653564
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsKiosk_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      2.854929208755493
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsKiosk_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      2.8900368213653564
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFormsKiosk_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.853111267089844,
+      15.281763076782227,
+      2.854929208755493
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Free-standing two-sided forms kiosk 2.6 x 1.2 x 6.0: steel base and posts, white boards, 3 x 2 clear pockets of forms per side (PostFormsKiosk_CleanPockets), blue header plate with lettering bars both sides."
+  },
+  {
+   "name": "PostSelfKiosk",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    3.4000015258789062,
+    2.1181726455688477,
+    6.469999313354492
+   ],
+   "bottomCenter": [
+    24.353111267089844,
+    15.281762599945068,
+    0.0
+   ],
+   "tris": 1796,
+   "parts": {
+    "PostSelfKiosk_ScalePlatter": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.15311050415039,
+      15.240848541259766,
+      3.4700000286102295
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostSelfKiosk_CleanScreen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      23.533111572265625,
+      15.475260734558105,
+      4.451913833618164
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostSelfKiosk_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.353111267089844,
+      15.240848541259766,
+      2.58497953414917
+     ],
+     "tris": 284,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostSelfKiosk_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.353111267089844,
+      15.340848922729492,
+      3.267749786376953
+     ],
+     "tris": 456,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostSelfKiosk_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.34811019897461,
+      15.333349227905273,
+      4.1449995040893555
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostSelfKiosk_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.353111267089844,
+      15.340848922729492,
+      2.5250000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostSelfKiosk_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.353111267089844,
+      14.611825942993164,
+      1.9896160364151
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostSelfKiosk_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.353111267089844,
+      15.340848922729492,
+      3.3499999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostSelfKiosk_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.978111267089844,
+      15.240848541259766,
+      3.559999942779541
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostSelfKiosk_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.15311050415039,
+      14.340848922729492,
+      2.190000057220459
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostSelfKiosk_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.603111267089844,
+      14.290848731994629,
+      2.180000066757202
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Self-service kiosk 'weigh and pay' 3.3 x 1.9 x 6.2: white cabinet with blue bands, a built-in stainless scale platter on the right of the 3.4 counter (PostSelfKiosk_ScalePlatter, kept for weight triggers), a tilted touchscreen tower on the left (PostSelfKiosk_CleanScreen), card reader with keypad, label printer slot with a label sticking out, receipt slot, header plate with lettering bars."
+  },
+  {
+   "name": "PostStampVending",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    3.259998321533203,
+    2.520000457763672,
+    6.5
+   ],
+   "bottomCenter": [
+    30.1831111907959,
+    15.281763076782227,
+    0.0
+   ],
+   "tris": 3912,
+   "parts": {
+    "PostStampVending_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      29.75811004638672,
+      14.066762924194336,
+      3.7249999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_Flap": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      29.75811004638672,
+      14.176763534545898,
+      1.4300000667572021
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_FlapPull": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.75811195373535,
+      14.14676284790039,
+      1.184999942779541
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStampVending_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.1831111907959,
+      15.27176284790039,
+      1.7000000476837158
+     ],
+     "tris": 484,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.1831111907959,
+      15.301762580871582,
+      3.2149999141693115
+     ],
+     "tris": 768,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStampVending_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.1831111907959,
+      15.339262962341309,
+      4.420000076293945
+     ],
+     "tris": 372,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStampVending_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.1831111907959,
+      15.351762771606445,
+      4.295000076293945
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.27811050415039,
+      14.204262733459473,
+      4.559999942779541
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.13311004638672,
+      14.151762962341309,
+      2.9250001907348633
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostStampVending_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.22311019897461,
+      14.21676254272461,
+      3.7249999046325684
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.733112335205078,
+      14.161763191223145,
+      3.5949997901916504
+     ],
+     "tris": 660,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.99311065673828,
+      14.201763153076172,
+      3.6549997329711914
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      31.283111572265625,
+      14.211763381958008,
+      4.800000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampVending_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.283111572265625,
+      14.211763381958008,
+      2.8849997520446777
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostStampVending_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.283111572265625,
+      14.166763305664062,
+      2.744999885559082
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stamp vending machine 3.2 x 2.3 x 6.5: stainless cabinet with a blue header (lettering bars), a glass product window (PostStampVending_CleanGlass) showing three rows of stamp booklets and rolls in numbered slots, control panel with readout, keypad, coin slot, bill acceptor, card reader and a coin return cup. Dispensing bin flap PostStampVending_Flap (moving): hinge along X at z = 1.75, y = -1.18 (pivot space), pushes in up to 60 deg."
+  },
+  {
+   "name": "PostBoxDisplay",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    4.0,
+    2.09999942779541,
+    5.500000476837158
+   ],
+   "bottomCenter": [
+    36.3131103515625,
+    15.281762599945068,
+    0.0
+   ],
+   "tris": 2684,
+   "parts": {
+    "PostBoxDisplay_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.3131103515625,
+      15.281763076782227,
+      2.75
+     ],
+     "tris": 748,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxDisplay_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.3131103515625,
+      15.301762580871582,
+      2.7245001792907715
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDisplay_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.3131103515625,
+      15.2417631149292,
+      2.294999837875366
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBoxDisplay_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.3131103515625,
+      15.293764114379883,
+      3.442000150680542
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostBoxDisplay_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.288108825683594,
+      15.111763000488281,
+      2.5320000648498535
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDisplay_mailer_y": {
+     "swatch": "mailer_y",
+     "color": "E3CF8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.13811111450195,
+      15.1817626953125,
+      2.5749998092651367
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDisplay_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.76311111450195,
+      15.1817626953125,
+      2.575000286102295
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDisplay_kraft": {
+     "swatch": "kraft",
+     "color": "A88355",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.51311111450195,
+      15.1817626953125,
+      2.575000286102295
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDisplay_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.51311111450195,
+      15.831762313842773,
+      3.7749998569488525
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Envelope and box display rack 4.0 x 2.2 x 5.6: steel frame with three stepped shelves of flat-rate style boxes (white, blue band, red stripe) in three sizes on the left, slanted pockets of padded mailers, white envelopes and kraft envelopes on the right, blue header plate with lettering bars."
+  },
+  {
+   "name": "PostRetailRack",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    4.019996643066406,
+    1.619999885559082,
+    6.300000190734863
+   ],
+   "bottomCenter": [
+    42.82311248779297,
+    15.281762599945068,
+    0.0
+   ],
+   "tris": 3940,
+   "parts": {
+    "PostRetailRack_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.82311248779297,
+      15.266762733459473,
+      2.424999952316284
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostRetailRack_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.82311248779297,
+      14.506762504577637,
+      0.21000000834465027
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.82311248779297,
+      15.416762351989746,
+      3.1500000953674316
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostRetailRack_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.82311248779297,
+      15.599262237548828,
+      3.267749786376953
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.82311248779297,
+      15.331762313842773,
+      4.110000133514404
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostRetailRack_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.373111724853516,
+      15.241762161254883,
+      1.315000057220459
+     ],
+     "tris": 372,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.85811233520508,
+      15.025257110595703,
+      2.9497504234313965
+     ],
+     "tris": 660,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.99567413330078,
+      15.484262466430664,
+      2.450000047683716
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_kraft": {
+     "swatch": "kraft",
+     "color": "A88355",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.478111267089844,
+      15.206762313842773,
+      2.865000009536743
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.773109436035156,
+      15.616762161254883,
+      4.570000171661377
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostRetailRack_mailer_y": {
+     "swatch": "mailer_y",
+     "color": "E3CF8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.77311325073242,
+      15.501762390136719,
+      4.649999618530273
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_c_red": {
+     "swatch": "c_red",
+     "color": "B04A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.873111724853516,
+      15.233373641967773,
+      4.099999904632568
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.87311553955078,
+      15.353372573852539,
+      4.049999713897705
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_c_blue": {
+     "swatch": "c_blue",
+     "color": "3E5F8A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.87311553955078,
+      15.293373107910156,
+      4.10009765625
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_hyd_pink": {
+     "swatch": "hyd_pink",
+     "color": "EBA3C4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.873111724853516,
+      15.269262313842773,
+      4.049901962280273
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostRetailRack_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.873111724853516,
+      15.293373107910156,
+      4.10009765625
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Retail gondola 4.0 x 1.7 x 6.3 (stand it against a wall): steel base deck and uprights, white pegboard back, peg hooks with packing tape and bubble mailers, a shelf of collectible stamp set folders and tape rolls, a three-tier greeting card rack with cards and coloured envelopes, blue header plate."
+  },
+  {
+   "name": "PostPackStation",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    6.099998474121094,
+    2.4946718215942383,
+    4.800000190734863
+   ],
+   "bottomCenter": [
+    50.38311004638672,
+    15.281762599945068,
+    0.0
+   ],
+   "tris": 3412,
+   "parts": {
+    "PostPackStation_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.38311004638672,
+      15.379098892211914,
+      1.975000023841858
+     ],
+     "tris": 236,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostPackStation_laminate_post": {
+     "swatch": "laminate_post",
+     "color": "C7C2B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.38311004638672,
+      15.304098129272461,
+      2.4000000953674316
+     ],
+     "tris": 588,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostPackStation_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.38311004638672,
+      15.334098815917969,
+      0.20000000298023224
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostPackStation_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.38311004638672,
+      15.17409896850586,
+      2.750499725341797
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostPackStation_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.38311004638672,
+      14.099098205566406,
+      3.5400002002716064
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostPackStation_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.74742889404297,
+      15.379098892211914,
+      1.1549999713897705
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostPackStation_mailer_y": {
+     "swatch": "mailer_y",
+     "color": "E3CF8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.333106994628906,
+      15.32909870147705,
+      0.5300000309944153
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostPackStation_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.408111572265625,
+      15.47909927368164,
+      1.244999885559082
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostPackStation_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.92857360839844,
+      15.306241035461426,
+      2.3939998149871826
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostPackStation_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.38311004638672,
+      15.323156356811523,
+      3.879999876022339
+     ],
+     "tris": 924,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostPackStation_kraft": {
+     "swatch": "kraft",
+     "color": "A88355",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.25811004638672,
+      15.453668594360352,
+      4.039999961853027
+     ],
+     "tris": 496,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Customer packaging station 6.0 x 2.4 x 5.0: laminate counter (top 3.6) with blue band and kick plate, open shelf below with flat-packed boxes and mailers, back riser with a shelf of tape rolls; a packing tape gun and a pair of scissors lie on the top, each tethered to the riser by a steel cable."
+  },
+  {
+   "name": "PostDropSlots",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    5.199999809265137,
+    0.3600006103515625,
+    3.200000047683716
+   ],
+   "bottomCenter": [
+    2.5999999046325684,
+    23.051433563232422,
+    0.0
+   ],
+   "tris": 1396,
+   "parts": {
+    "PostDropSlots_FlapLocal": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.2999999523162842,
+      23.091434478759766,
+      2.0999999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostDropSlots_FlapOut": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.8999998569488525,
+      23.091434478759766,
+      2.0999999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostDropSlots_Hopper": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5999999046325684,
+      23.016433715820312,
+      0.800000011920929
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostDropSlots_HopperHandle": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5999999046325684,
+      22.94143295288086,
+      1.059999942779541
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostDropSlots_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5999999046325684,
+      23.181434631347656,
+      1.600000023841858
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostDropSlots_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5999999046325684,
+      23.111434936523438,
+      2.2950000762939453
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostDropSlots_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.771580219268799,
+      23.06643295288086,
+      2.156099796295166
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostDropSlots_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5999999046325684,
+      23.091434478759766,
+      1.5499999523162842
+     ],
+     "tris": 452,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostDropSlots_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5999999046325684,
+      23.06643295288086,
+      1.2899998426437378
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Lobby drop slots in the wall, stainless face plate 5.2 x 3.2 x 0.25 (wall pivot, back centre; hang its bottom ~2.0 above the floor). Two letter slots (local / out of town: lettering plates above with one and three word bars) with push-in flaps PostDropSlots_FlapLocal and _FlapOut (hinged along X at the top of each slot, swing inward +Y), and a pull-down package hopper PostDropSlots_Hopper (+ _HopperHandle) hinged along X at its bottom edge, z = 0.4, y = -0.22 (opens toward -Y, 45 deg).",
+   "pivot": "wall"
+  },
+  {
+   "name": "PostLobbyDropBin",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    2.6399998664855957,
+    2.6499996185302734,
+    4.300000190734863
+   ],
+   "bottomCenter": [
+    9.019999265670776,
+    23.05143642425537,
+    0.0
+   ],
+   "tris": 1256,
+   "parts": {
+    "PostLobbyDropBin_Hopper": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.019999504089355,
+      22.41643524169922,
+      3.3499999046325684
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostLobbyDropBin_HopperHandle": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.019999504089355,
+      21.796436309814453,
+      3.4850001335144043
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostLobbyDropBin_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.019999504089355,
+      22.986434936523438,
+      1.0260000228881836
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostLobbyDropBin_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.019999504089355,
+      23.141435623168945,
+      2.2900002002716064
+     ],
+     "tris": 452,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostLobbyDropBin_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.019999504089355,
+      23.121435165405273,
+      2.5999999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostLobbyDropBin_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.964999198913574,
+      23.136436462402344,
+      2.200000047683716
+     ],
+     "tris": 172,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostLobbyDropBin_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.019999504089355,
+      21.926435470581055,
+      1.7999999523162842
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostLobbyDropBin_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.769999504089355,
+      24.351436614990234,
+      1.7000000476837158
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Lobby package drop bin 2.6 x 2.4 x 4.3: blue steel cabinet on a dark plinth with a stainless pull-down hopper drum at the front top (PostLobbyDropBin_Hopper + _HopperHandle, move together: the drum turns about its own axis along X through y = -0.68, z = 3.35 in pivot space, handle rolling out and down toward -Y up to 70 deg), white lettering plate, red stripe, locked collection door at the back."
+  },
+  {
+   "name": "PostNoticeCase",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    5.0,
+    0.4200000762939453,
+    3.9000000953674316
+   ],
+   "bottomCenter": [
+    15.34000015258789,
+    23.05143451690674,
+    0.0
+   ],
+   "tris": 2204,
+   "parts": {
+    "PostNoticeCase_Door": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.34000015258789,
+      22.911434173583984,
+      1.7000000476837158
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostNoticeCase_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      15.34000015258789,
+      22.88143539428711,
+      1.6999999284744263
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.34000015258789,
+      23.111434936523438,
+      1.7000000476837158
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostNoticeCase_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.34000015258789,
+      22.991436004638672,
+      1.6999999284744263
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.124438285827637,
+      22.938934326171875,
+      1.2580621242523193
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.197500228881836,
+      23.08143424987793,
+      2.3948445320129395
+     ],
+     "tris": 236,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostNoticeCase_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.039999961853027,
+      22.918933868408203,
+      1.649999976158142
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.040000915527344,
+      22.918933868408203,
+      1.3650000095367432
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.200000762939453,
+      22.92143440246582,
+      1.597499966621399
+     ],
+     "tris": 836,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_c_red": {
+     "swatch": "c_red",
+     "color": "B04A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.739999771118164,
+      22.92143440246582,
+      1.7200000286102295
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.739999771118164,
+      22.938934326171875,
+      1.9000000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_mailer_y": {
+     "swatch": "mailer_y",
+     "color": "E3CF8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.889999389648438,
+      22.938934326171875,
+      0.7000000476837158
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.714141845703125,
+      23.008934020996094,
+      3.0895135402679443
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostNoticeCase_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.610000610351562,
+      22.861434936523438,
+      1.7000000476837158
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Public notice board / wanted posters case 5.0 x 0.4 x 3.9 (wall pivot, back centre; hang its bottom ~2.6 above the floor): aluminium case, cork back with pinned notices and two 'wanted' posters (photo block + lettering lines), hinged glass door PostNoticeCase_Door (frame) + _CleanGlass move together: vertical hinge at x = -2.5, y = -0.38 (pivot space), opens toward -Y. Blue header plate above.",
+   "pivot": "wall"
+  },
+  {
+   "name": "PostStampDisplayCase",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    4.400001525878906,
+    2.2620010375976562,
+    3.5707473754882812
+   ],
+   "bottomCenter": [
+    22.540000915527344,
+    23.051435470581055,
+    0.0
+   ],
+   "tris": 2396,
+   "parts": {
+    "PostStampDisplayCase_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      22.540000915527344,
+      23.05724334716797,
+      3.3098714351654053
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.540000915527344,
+      23.082435607910156,
+      1.75
+     ],
+     "tris": 504,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.540000915527344,
+      23.006973266601562,
+      2.7853736877441406
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostStampDisplayCase_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.540000915527344,
+      21.931434631347656,
+      2.4499998092651367
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_fab_blue": {
+     "swatch": "fab_blue",
+     "color": "66798C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.540000915527344,
+      23.076255798339844,
+      3.109356641769409
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.540000915527344,
+      22.901885986328125,
+      3.1084141731262207
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.39000129699707,
+      22.90317153930664,
+      3.1265687942504883
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.690000534057617,
+      22.90317153930664,
+      3.1265687942504883
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStampDisplayCase_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.540000915527344,
+      22.90317153930664,
+      3.1265687942504883
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.39000129699707,
+      22.90317153930664,
+      3.1265690326690674
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_fab_terra": {
+     "swatch": "fab_terra",
+     "color": "BF6A4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.690000534057617,
+      22.780853271484375,
+      3.1008176803588867
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStampDisplayCase_post_blue_dk": {
+     "swatch": "post_blue_dk",
+     "color": "1F3557",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.540000915527344,
+      22.90317153930664,
+      3.1265687942504883
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Lobby stamp collection display case 4.4 x 2.2 x 3.6: walnut cabinet on tapered legs with a sloped glass top (PostStampDisplayCase_CleanGlass) over a navy felt bed of framed stamp sheets and single stamps, brass frame and a small brass plaque on the front apron."
+  },
+  {
+   "name": "PostMural",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    12.0,
+    0.3600006103515625,
+    5.5
+   ],
+   "bottomCenter": [
+    33.23999786376953,
+    23.051433563232422,
+    0.0
+   ],
+   "tris": 3280,
+   "parts": {
+    "PostMural_fab_blue_c": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.23999786376953,
+      23.181434631347656,
+      2.75
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_oak": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.23999786376953,
+      23.056434631347656,
+      2.75
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.23999786376953,
+      22.90143394470215,
+      0.30500009655952454
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.03999710083008,
+      23.10143280029297,
+      4.099999904632568
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_leaf_lt": {
+     "swatch": "leaf_lt",
+     "color": "679A42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.23999786376953,
+      23.106433868408203,
+      1.9449374675750732
+     ],
+     "tris": 76,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_leaf": {
+     "swatch": "leaf",
+     "color": "2F6E2C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.26499938964844,
+      23.04143524169922,
+      1.5074940919876099
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_hyd_blue": {
+     "swatch": "hyd_blue",
+     "color": "86A6DE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.889997482299805,
+      23.063934326171875,
+      1.2750000953674316
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_stone_grey": {
+     "swatch": "stone_grey",
+     "color": "A8A59E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.589996337890625,
+      23.021434783935547,
+      0.5250000953674316
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_line_y": {
+     "swatch": "line_y",
+     "color": "F0C02E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.73999786376953,
+      23.001434326171875,
+      0.5300000905990601
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_siding_w": {
+     "swatch": "siding_w",
+     "color": "EDEBE4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.839998245239258,
+      23.021434783935547,
+      1.4000000953674316
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_shingle_br": {
+     "swatch": "shingle_br",
+     "color": "5E4B3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.26499938964844,
+      23.00643539428711,
+      2.015000104904175
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.189998626708984,
+      22.96143341064453,
+      1.4325001239776611
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.44999694824219,
+      22.96143341064453,
+      1.256250023841858
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_brick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.66499710083008,
+      23.011432647705078,
+      1.4750001430511475
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_shingle": {
+     "swatch": "shingle",
+     "color": "4B4E54",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.26499938964844,
+      23.00643539428711,
+      2.2899999618530273
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_paint_cr": {
+     "swatch": "paint_cr",
+     "color": "E4D9C4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.439998626708984,
+      23.021434783935547,
+      1.3750001192092896
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_siding": {
+     "swatch": "siding",
+     "color": "B8C4B0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.63999938964844,
+      23.021434783935547,
+      1.4250000715255737
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.13999938964844,
+      23.02643394470215,
+      2.825000047683716
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_limestone": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.78999710083008,
+      22.986434936523438,
+      1.6500000953674316
+     ],
+     "tris": 228,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.959999084472656,
+      22.951435089111328,
+      2.0
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostMural_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.2599983215332,
+      22.946434020996094,
+      2.75
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.089996337890625,
+      22.951435089111328,
+      1.6200000047683716
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.92499923706055,
+      22.921432495117188,
+      1.7750000953674316
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostMural_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.29999542236328,
+      22.91643524169922,
+      0.7600000500679016
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.01499938964844,
+      22.936433792114258,
+      0.4200001060962677
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_bark": {
+     "swatch": "bark",
+     "color": "4A3326",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.38999938964844,
+      23.016433715820312,
+      1.4799998998641968
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMural_leaf_dk": {
+     "swatch": "leaf_dk",
+     "color": "22522A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.05999755859375,
+      23.006433486938477,
+      1.7850000858306885
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Lobby mural panel 12.0 x 0.35 x 5.5 (wall pivot, back centre; hang its bottom ~6 above the floor, over the counter): oak frame around a low-relief generic small-town scene - sky and sun, layered hills, a river, a road with a little mail truck, houses with pitched roofs, a church steeple, the post office with its flag, trees in front.",
+   "pivot": "wall"
+  },
+  {
+   "name": "PostFlagIndoor",
+   "category": "PostLobby",
+   "collision": "Hull",
+   "size": [
+    2.229999542236328,
+    1.5,
+    8.625
+   ],
+   "bottomCenter": [
+    42.854997634887695,
+    23.051435470581055,
+    0.0
+   ],
+   "tris": 2172,
+   "parts": {
+    "PostFlagIndoor_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.48999786376953,
+      23.051435470581055,
+      4.3125
+     ],
+     "tris": 936,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostFlagIndoor_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.48999786376953,
+      23.051435470581055,
+      0.019999999552965164
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFlagIndoor_oak": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.48999786376953,
+      23.051435470581055,
+      4.28000020980835
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFlagIndoor_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.2449951171875,
+      23.022335052490234,
+      5.259199142456055
+     ],
+     "tris": 464,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFlagIndoor_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.14892578125,
+      23.023372650146484,
+      5.720714569091797
+     ],
+     "tris": 380,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostFlagIndoor_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.89824295043945,
+      23.023693084716797,
+      6.710227966308594
+     ],
+     "tris": 136,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.04
+    }
+   },
+   "notes": "Indoor flag on a pole stand, 2.1 x 1.4 x 8.6: weighted brass and walnut floor stand, two-piece oak pole with a brass joint and ball-and-spear finial, a generic red / white striped flag with a plain blue canton (no stars or emblem) hanging in soft folds from a white hoist sleeve. Non-colliding cloth (_Flag parts)."
+  },
+  {
+   "name": "PostLobbyBench",
+   "category": "PostLobby",
+   "collision": "Box",
+   "size": [
+    6.0,
+    2.2137393951416016,
+    3.2731404304504395
+   ],
+   "bottomCenter": [
+    49.470001220703125,
+    23.05143642425537,
+    0.0
+   ],
+   "tris": 2212,
+   "parts": {
+    "PostLobbyBench_CleanSeat": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.470001220703125,
+      23.014564514160156,
+      1.5099999904632568
+     ],
+     "tris": 540,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostLobbyBench_oak": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.470001220703125,
+      23.051437377929688,
+      1.6665701866149902
+     ],
+     "tris": 1496,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostLobbyBench_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.470001220703125,
+      22.944564819335938,
+      0.03999999910593033
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Lobby bench 6.0 x 2.1 x 3.3, oak: slatted seat (top 1.6) and back, solid end frames with shaped arms, a stretcher under the seat; dark walnut feet. Seat = PostLobbyBench_CleanSeat."
+  }
+ ],
+ "buildHash": "3f8852085ff8"
+}

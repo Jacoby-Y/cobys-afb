@@ -151,3 +151,48 @@ grid as above, so v2 pieces chain with each other at (L1 + L2) / 2.
 - **Stage** `CinemaStage10x8` 8 × 10.5 × 3 (front lip: `CinemaStageLip8` unchanged, pivot 0.2 in front of the stage
   face). Beside the van hole: `CinemaStageBroken` (smashed +X end) and `CinemaStageBrokenMirror` (smashed −X end); they
   include their own torn lip, so their 8 × 10.5 cell centre = pivot + Blender (+0.03 resp. −0.03, +0.20).
+
+## Post office kit (`kit_post.py`, category `KitPost`)
+A generic 1930s brick post office and a plain modern one on one grid. Same conventions as the house kit (2-stud grid,
+wall line y = 0, exterior / lobby side = -Y, pivot = wall line at the base, lengths centre-line to centre-line), but a
+**civic storey 18 tall** (wall base to wall top = roof pivot): tall arched lobby windows and a 12.4 entrance need it, and
+it matches the 18-tall `IntWall4L / 8L / 16L` and `IntWallDoorL`, which serve as the plain post office interior walls.
+Ceiling (pressed tin) at **17.0** above the wall base.
+- **Brick walls** `PostExtWallBrick4/8/16`, 1.0 thick: limestone ashlar base course 0-2.4 (two courses, joints every 4,
+  0.12 proud), 15 brick courses 2.4-17.4 (cinema brick module 2 × 1, running bond anchored at the -X end), limestone band
+  17.4-18. Inside: plaster + dark oak baseboard (0.8). Corner `PostExtCornerBrick` (limestone quoins): corner point =
+  pivot + Blender (+0.4, -0.4), like `CinemaBrickCorner*`; turn -90 for the left-hand corner.
+- **Openings sit on brick course lines** (z = 2.4 + k), so no brick is cut in height; units fill the hole in plan and lap
+  both faces. `Lib.fill(wall, unit)` knows every pair (table `OPENINGS` in `_core/place_asset.luau`):
+
+| Wall | Opening (w × h, from) | Unit(s) | Offset (Roblox local) | Sill |
+|---|---|---|---|---|
+| `PostExtWallWin8` | 6 × 11, sill 3.4, head 14.4 | `PostWindowTall6`, `PostWindowArched6` (springline 11.4, r 3; fills the spandrels) | (0, 0.62, 0.02) | 3.4 |
+| `PostExtWallEntry16` | 8 × 12.4 from the base | `PostDoorEntry` (frontispiece cornice top at 14.0) | (0, 0, 0.17) | 0 |
+| `PostExtWallStorefront16` | 12 × 10.4 from the base | `PostDoorStorefront` (modern) | (0, 0, 0.03) | 0 |
+| `PostIntWallVestibule12` (0.6) | 8 × 10 from the base | `PostDoorVestibule` | (0, 0, 0) | 0 |
+| `PostIntWallCounter16` (0.6) | 12 × 10 from the base | `PostCounterGrilleUp` / `PostCounterGrilleDown` | (0, 0, -0.43) | 0 |
+| `IntWallDoorL` (kit_walls, 0.6) | 4.5 × 9 from the base | `PostDoorWorkroom` | (0, 0, 0.02) | 0 |
+| `PostIntWallLookout16` (0.6) | 12 × 1.2, sill 12 | `PostLookoutStrip12` (workroom -Y, gallery +Y) | (0, 0.30, 0.09) | 12 |
+
+- **Counter grille**: curtain in guides on the workroom face (+Y), 0.41 behind the wall line; `Down` stops at **3.8**
+  (on a 3.6 counter over the 0.2 floor), rolled up its bottom bar sits at 9.62. Up / Down share pivot and offset (swap
+  them), and the Down curtain is kept (`_Curtain`, `_CurtainBar`) for tweening.
+- **PO box wall** `PostIntWallBoxes16`: 16 long, cut-out **12 × 8.2** from the wall base, oak frame lapping both faces
+  (lobby frame face at y -0.42). Banks (4.0 × 1.6 × 8.0, pivot bottom centre, front at bank-local y -0.8) stand on the 0.2
+  floor: bank pivots at wall-local Blender (x -4 / 0 / +4, **y +0.38**, z 0.2) = Roblox local (X +4 / 0 / -4, Y 0.2,
+  Z +0.38), same rotation as the wall. Fronts are then flush with the frame face; banks stick 0.88 out of the workroom face.
+- **Floors** (z 0-0.2): `PostFloorTerrazzo8/4` (brass strips on a 4 grid, on each tile's -X / -Y edges and inside only, so
+  tiles chain), `PostFloorTerrazzoBorder8` (1.6 dark band on -Y; turn it toward the wall), `PostFloorTerrazzoCorner8`
+  (band on -Y and -X), `PostFloorLino8/4` (2 × 2 two-tone checker).
+- **Ceiling / trim** (wall pivot = centre of the back face): `PostCeilingTin8/4` pivot (rib bottoms) at 17.0;
+  `PostCrown8/4` back on the plaster, pivot 16.6; `PostWainscot8/4` back on the plaster, pivot 2.4 (4.8 tall, buries the
+  baseboard; stiles every 2, half stiles at the ends so runs chain).
+- **Raised civic floor**: `PostFoundation8/16` (granite, 1.8 tall, 1.4 thick centred on the wall line) under the walls,
+  `PostFoundationCorner` (pivot = corner point). Walls then stand at grade + 1.8, floor finish at grade + 2.0.
+  `PostEntrySteps` (15 wide, four 0.5 risers, landing at 2.0): pivot = entry wall pivot + Roblox local (0, -1.8, -4.34).
+  `PostEntryPediment` (wall pivot): entry wall pivot + Roblox local (0, 15.82, -0.5), sits on the entrance cornice.
+- **Roofs** for a **48 × 32 footprint** (wall line to wall line; e.g. front 8 + 8 + 16 + 8 + 8, sides 16 + 16), pivot =
+  footprint centre on the wall top (18), front = -Y (48 side): `PostRoofHip48x32` (6:12 slate, eaves 2.0 beyond the
+  wall lines, modillion cornice, ridge 16 long at 10.3, cupola with weathervane), `PostRoofFlat48x32` (brick parapet
+  on the wall lines, limestone coping to 2.48, membrane deck, hatch, vents, scuppers on +Y).

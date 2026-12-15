@@ -1,0 +1,2593 @@
+{
+ "generator": "gen_post_boxes",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_post_boxes",
+ "assets": [
+  {
+   "name": "PostBoxBankSmall8",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.600000023841858,
+    8.0
+   ],
+   "bottomCenter": [
+    2.0,
+    0.0,
+    0.0
+   ],
+   "tris": 2420,
+   "parts": {
+    "PostBoxBankSmall8_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      0.0,
+      4.349999904632568
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxBankSmall8_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      0.010499954223632812,
+      3.9200000762939453
+     ],
+     "tris": 696,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankSmall8_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      -0.7224999666213989,
+      4.339999675750732
+     ],
+     "tris": 576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBoxBankSmall8_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.317500114440918,
+      -0.7569999694824219,
+      4.340000152587891
+     ],
+     "tris": 960,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 32 doors: small doors 0.93 x 0.87, 4 across x 8 high; brushed aluminium doors with a chrome keyed lock and a black number label, in a dark aluminium frame on a black kick base. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankSmall12",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.600000023841858,
+    8.0
+   ],
+   "bottomCenter": [
+    8.5,
+    0.0,
+    0.0
+   ],
+   "tris": 3508,
+   "parts": {
+    "PostBoxBankSmall12_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.5,
+      0.0,
+      4.349999904632568
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxBankSmall12_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.5,
+      0.010499954223632812,
+      3.9200000762939453
+     ],
+     "tris": 1016,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankSmall12_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.5,
+      -0.7224999666213989,
+      4.339999675750732
+     ],
+     "tris": 864,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBoxBankSmall12_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.817500114440918,
+      -0.7569999694824219,
+      4.340000152587891
+     ],
+     "tris": 1440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 48 doors: small doors 0.93 x 0.58, 4 across x 12 high; brushed aluminium doors with a chrome keyed lock and a black number label, in a dark aluminium frame on a black kick base. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankMedium",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.600000023841858,
+    8.0
+   ],
+   "bottomCenter": [
+    15.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1060,
+   "parts": {
+    "PostBoxBankMedium_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      0.0,
+      4.349999904632568
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxBankMedium_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      0.010499954223632812,
+      3.9200000762939453
+     ],
+     "tris": 296,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankMedium_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      -0.7224999666213989,
+      4.339999675750732
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBoxBankMedium_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.782500267028809,
+      -0.7569999694824219,
+      4.440000057220459
+     ],
+     "tris": 360,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 12 doors: medium doors 1.86 x 1.16, 2 across x 6 high; brushed aluminium doors with a chrome keyed lock and a black number label, in a dark aluminium frame on a black kick base. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankLarge",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.600000023841858,
+    8.0
+   ],
+   "bottomCenter": [
+    21.5,
+    0.0,
+    0.0
+   ],
+   "tris": 652,
+   "parts": {
+    "PostBoxBankLarge_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.5,
+      0.0,
+      4.349999904632568
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxBankLarge_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.5,
+      0.010499954223632812,
+      3.9200000762939453
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankLarge_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.5,
+      -0.7224999666213989,
+      4.339999675750732
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBoxBankLarge_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.282501220703125,
+      -0.7569999694824219,
+      4.440000057220459
+     ],
+     "tris": 180,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 6 doors: large doors 1.86 x 2.32, 2 across x 3 high; brushed aluminium doors with a chrome keyed lock and a black number label, in a dark aluminium frame on a black kick base. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankMixed",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.600000023841858,
+    8.0
+   ],
+   "bottomCenter": [
+    28.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1740,
+   "parts": {
+    "PostBoxBankMixed_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.0,
+      0.0,
+      4.349999904632568
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxBankMixed_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.0,
+      0.010499954223632812,
+      3.9200000762939453
+     ],
+     "tris": 496,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankMixed_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.0,
+      -0.7224999666213989,
+      4.339999675750732
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBoxBankMixed_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.317501068115234,
+      -0.7569999694824219,
+      4.824999809265137
+     ],
+     "tris": 660,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 22 doors: mixed sizes: 4 rows of small doors (0.93 x 0.58) over 2 rows of medium (1.86 x 1.16) over 1 row of large (1.86 x 2.32); brushed aluminium doors with a chrome keyed lock and a black number label, in a dark aluminium frame on a black kick base. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankBrassSmall8",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.600000023841858,
+    8.0
+   ],
+   "bottomCenter": [
+    34.5,
+    0.0,
+    0.0
+   ],
+   "tris": 2644,
+   "parts": {
+    "PostBoxBankBrassSmall8_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.5,
+      0.0,
+      4.059999942779541
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassSmall8_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.5,
+      0.019999980926513672,
+      0.4300000071525574
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassSmall8_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.5,
+      0.0065000057220458984,
+      4.340000152587891
+     ],
+     "tris": 332,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassSmall8_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.5,
+      -0.7419999837875366,
+      4.339999675750732
+     ],
+     "tris": 1728,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxBankBrassSmall8_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      34.27625274658203,
+      -0.746999979019165,
+      4.289999961853027
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 32 doors: small doors 0.93 x 0.87, 4 across x 8 high; brass doors with a combination dial, a small dark-glass window and a black number plate, in a walnut frame on a dark wood plinth. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankBrassSmall12",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.6000003814697266,
+    8.0
+   ],
+   "bottomCenter": [
+    2.0,
+    6.962621688842773,
+    0.0
+   ],
+   "tris": 3828,
+   "parts": {
+    "PostBoxBankBrassSmall12_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      6.962621688842773,
+      4.059999942779541
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassSmall12_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      6.982621669769287,
+      0.4300000071525574
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassSmall12_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      6.969121932983398,
+      4.340000152587891
+     ],
+     "tris": 492,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassSmall12_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      6.2206220626831055,
+      4.339999675750732
+     ],
+     "tris": 2592,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxBankBrassSmall12_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      1.7762500047683716,
+      6.215621471405029,
+      4.289999961853027
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 48 doors: small doors 0.93 x 0.58, 4 across x 12 high; brass doors with a combination dial, a small dark-glass window and a black number plate, in a walnut frame on a dark wood plinth. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankBrassMedium",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.6000003814697266,
+    8.0
+   ],
+   "bottomCenter": [
+    8.5,
+    6.962621688842773,
+    0.0
+   ],
+   "tris": 2508,
+   "parts": {
+    "PostBoxBankBrassMedium_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.5,
+      6.962621688842773,
+      4.059999942779541
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassMedium_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.5,
+      6.982621669769287,
+      0.4300000071525574
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassMedium_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.5,
+      6.969121932983398,
+      4.340000152587891
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassMedium_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.5,
+      6.2156219482421875,
+      4.339999675750732
+     ],
+     "tris": 1992,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxBankBrassMedium_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      8.043749809265137,
+      6.215621471405029,
+      4.289999961853027
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 12 doors: medium doors 1.86 x 1.16, 2 across x 6 high; brass doors with a combination dial, a small dark-glass window and a black number plate, in a walnut frame on a dark wood plinth. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankBrassLarge",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.6000003814697266,
+    8.0
+   ],
+   "bottomCenter": [
+    15.0,
+    6.962621688842773,
+    0.0
+   ],
+   "tris": 1392,
+   "parts": {
+    "PostBoxBankBrassLarge_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      6.962621688842773,
+      4.059999942779541
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassLarge_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      6.982621669769287,
+      0.4300000071525574
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassLarge_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      6.969121932983398,
+      4.340000152587891
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassLarge_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      6.2156219482421875,
+      4.339999675750732
+     ],
+     "tris": 996,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxBankBrassLarge_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      14.543750762939453,
+      6.215621471405029,
+      4.289999961853027
+     ],
+     "tris": 60,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 6 doors: large doors 1.86 x 2.32, 2 across x 3 high; brass doors with a combination dial, a small dark-glass window and a black number plate, in a walnut frame on a dark wood plinth. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxBankBrassMixed",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.6000003814697266,
+    8.0
+   ],
+   "bottomCenter": [
+    21.5,
+    6.962621688842773,
+    0.0
+   ],
+   "tris": 2576,
+   "parts": {
+    "PostBoxBankBrassMixed_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.5,
+      6.962621688842773,
+      4.059999942779541
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassMixed_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.5,
+      6.982621669769287,
+      0.4300000071525574
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassMixed_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.5,
+      6.969121932983398,
+      4.340000152587891
+     ],
+     "tris": 232,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxBankBrassMixed_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.5,
+      6.2156219482421875,
+      4.339999675750732
+     ],
+     "tris": 1860,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxBankBrassMixed_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      21.2762508392334,
+      6.215621471405029,
+      4.701999664306641
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "PO box bank 4.0 x 1.6 x 8.0, 22 doors: mixed sizes: 4 rows of small doors (0.93 x 0.58) over 2 rows of medium (1.86 x 1.16) over 1 row of large (1.86 x 2.32); brass doors with a combination dial, a small dark-glass window and a black number plate, in a walnut frame on a dark wood plinth. Pivot bottom centre, front face y = -0.8 (door faces recessed 0.055, hardware flush with the frame face). Banks butt side by side every 4.0 studs; add PostBoxEndTrim at the ends and PostBoxTopCap on top. Doors are fixed (merged); use PostBoxSingle* for an openable box."
+  },
+  {
+   "name": "PostBoxSingle",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    0.9300003051757812,
+    1.6000003814697266,
+    0.8700000047683716
+   ],
+   "bottomCenter": [
+    26.46500015258789,
+    6.962621688842773,
+    0.0
+   ],
+   "tris": 670,
+   "parts": {
+    "PostBoxSingle_Door": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.46500015258789,
+      6.2101216316223145,
+      0.4350000023841858
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBoxSingle_DoorLabel": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.41899871826172,
+      6.185621738433838,
+      0.5715000033378601
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxSingle_DoorLabelNum": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.262001037597656,
+      6.193621635437012,
+      0.6929999589920044
+     ],
+     "tris": 134,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxSingle_DoorLock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.697999954223633,
+      6.189621925354004,
+      0.4350000023841858
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostBoxSingle_DoorCam": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.737998962402344,
+      6.2601213455200195,
+      0.4350000023841858
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxSingle_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.46500015258789,
+      6.962621688842773,
+      0.4350000023841858
+     ],
+     "tris": 248,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxSingle_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.46500015258789,
+      7.742621898651123,
+      0.4350000023841858
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxSingle_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.424999237060547,
+      6.91262149810791,
+      0.04600000008940697
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxSingle_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.524999618530273,
+      7.0826215744018555,
+      0.060499999672174454
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single PO box 0.93 x 0.87 x 1.6 (one PostBoxBankSmall8 cell; stack singles on a 0.93 x 0.87 grid), brushed aluminium door with a chrome keyed lock, a pull lip and number label 214. Door is closed; a letter and an envelope lie inside. Door parts (move together, non-colliding): PostBoxSingle_Door, PostBoxSingle_DoorCam, PostBoxSingle_DoorLabel, PostBoxSingle_DoorLabelNum, PostBoxSingle_DoorLock. Hinge: vertical line at x = -0.395, y = -0.754 from the pivot, z 0.07..0.80. To open, rotate them about that line so the free (right) edge swings out toward the front, up to ~105 deg. Pivot bottom centre, front face y = -0.8."
+  },
+  {
+   "name": "PostBoxSingleOpen",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    1.0927696228027344,
+    2.3252429962158203,
+    0.8700000047683716
+   ],
+   "bottomCenter": [
+    29.97638511657715,
+    6.962621688842773,
+    0.0
+   ],
+   "tris": 670,
+   "parts": {
+    "PostBoxSingleOpen_Door": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.564960479736328,
+      6.183491230010986,
+      0.4350000023841858
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBoxSingleOpen_DoorLabel": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.55022621154785,
+      6.240346908569336,
+      0.5715000033378601
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxSingleOpen_DoorLabelNum": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.598899841308594,
+      6.389357566833496,
+      0.6929999589920044
+     ],
+     "tris": 134,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxSingleOpen_DoorLock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.483043670654297,
+      5.968006610870361,
+      0.4350000023841858
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostBoxSingleOpen_DoorCam": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.539623260498047,
+      5.912675857543945,
+      0.4350000023841858
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxSingleOpen_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.057769775390625,
+      7.32524299621582,
+      0.4350000023841858
+     ],
+     "tris": 248,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxSingleOpen_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.057769775390625,
+      8.105243682861328,
+      0.4350000023841858
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxSingleOpen_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.01776885986328,
+      7.275243282318115,
+      0.04600000008940697
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxSingleOpen_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.117769241333008,
+      7.445243835449219,
+      0.060499999672174454
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single PO box 0.93 x 0.87 x 1.6 (one PostBoxBankSmall8 cell; stack singles on a 0.93 x 0.87 grid), brushed aluminium door with a chrome keyed lock, a pull lip and number label 214. Door is open 105 deg; a letter and an envelope lie inside. Door parts (move together, non-colliding): PostBoxSingleOpen_Door, PostBoxSingleOpen_DoorCam, PostBoxSingleOpen_DoorLabel, PostBoxSingleOpen_DoorLabelNum, PostBoxSingleOpen_DoorLock. Hinge: vertical line at x = -0.314, y = -0.391 from the pivot, z 0.07..0.80. To close, rotate them 105 deg about that line so the free edge swings back to the frame. Pivot bottom centre, front face y = -0.8."
+  },
+  {
+   "name": "PostBoxDoorBrass",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    0.9300003051757812,
+    1.6000003814697266,
+    0.8700000047683716
+   ],
+   "bottomCenter": [
+    33.487770080566406,
+    6.962621688842773,
+    0.0
+   ],
+   "tris": 1080,
+   "parts": {
+    "PostBoxDoorBrass_Door": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.487770080566406,
+      6.2066216468811035,
+      0.4350000023841858
+     ],
+     "tris": 470,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxDoorBrass_DoorGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      33.317771911621094,
+      6.254621505737305,
+      0.39500001072883606
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDoorBrass_DoorNum": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.487770080566406,
+      6.196621894836426,
+      0.7055000066757202
+     ],
+     "tris": 250,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDoorBrass_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.487770080566406,
+      6.962621688842773,
+      0.4350000023841858
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxDoorBrass_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.487770080566406,
+      7.742621898651123,
+      0.4350000023841858
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDoorBrass_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.487770080566406,
+      6.195621490478516,
+      0.4350000023841858
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxDoorBrass_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.44776916503906,
+      6.91262149810791,
+      0.04600000008940697
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDoorBrass_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.547767639160156,
+      7.0826215744018555,
+      0.060499999672174454
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single PO box 0.93 x 0.87 x 1.6 (one PostBoxBankSmall8 cell; stack singles on a 0.93 x 0.87 grid), vintage brass door with a working-look combination dial (12 ticks, index pointer), a glass window showing the mail inside and the number 1024. Door is closed; a letter and an envelope lie inside. Door parts (move together, non-colliding): PostBoxDoorBrass_Door, PostBoxDoorBrass_DoorGlass, PostBoxDoorBrass_DoorNum. Hinge: vertical line at x = -0.395, y = -0.754 from the pivot, z 0.07..0.80. To open, rotate them about that line so the free (right) edge swings out toward the front, up to ~105 deg. Pivot bottom centre, front face y = -0.8."
+  },
+  {
+   "name": "PostBoxDoorBrassOpen",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    1.0673789978027344,
+    2.3252429962158203,
+    0.8700000047683716
+   ],
+   "bottomCenter": [
+    36.986459732055664,
+    6.962621688842773,
+    0.0
+   ],
+   "tris": 1080,
+   "parts": {
+    "PostBoxDoorBrassOpen_Door": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.575035095214844,
+      6.183491230010986,
+      0.4350000023841858
+     ],
+     "tris": 470,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxDoorBrassOpen_DoorGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      36.64634704589844,
+      6.342004776000977,
+      0.39500001072883606
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDoorBrassOpen_DoorNum": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.54673767089844,
+      6.192394256591797,
+      0.7055000066757202
+     ],
+     "tris": 250,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDoorBrassOpen_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.05514907836914,
+      7.32524299621582,
+      0.4350000023841858
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxDoorBrassOpen_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.05514907836914,
+      8.105243682861328,
+      0.4350000023841858
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDoorBrassOpen_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.05514907836914,
+      6.558243274688721,
+      0.4350000023841858
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PostBoxDoorBrassOpen_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.01515197753906,
+      7.275243282318115,
+      0.04600000008940697
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxDoorBrassOpen_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.115150451660156,
+      7.445243835449219,
+      0.060499999672174454
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single PO box 0.93 x 0.87 x 1.6 (one PostBoxBankSmall8 cell; stack singles on a 0.93 x 0.87 grid), vintage brass door with a working-look combination dial (12 ticks, index pointer), a glass window showing the mail inside and the number 1024. Door is open 105 deg; a letter and an envelope lie inside. Door parts (move together, non-colliding): PostBoxDoorBrassOpen_Door, PostBoxDoorBrassOpen_DoorGlass, PostBoxDoorBrassOpen_DoorNum. Hinge: vertical line at x = -0.326, y = -0.391 from the pivot, z 0.07..0.80. To close, rotate them 105 deg about that line so the free edge swings back to the frame. Pivot bottom centre, front face y = -0.8."
+  },
+  {
+   "name": "PostBoxEndTrim",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    0.30000001192092896,
+    1.6700000762939453,
+    8.0
+   ],
+   "bottomCenter": [
+    0.15000000596046448,
+    14.000243186950684,
+    0.0
+   ],
+   "tris": 108,
+   "parts": {
+    "PostBoxEndTrim_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.15000000596046448,
+      14.005243301391602,
+      4.409999847412109
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxEndTrim_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.15000000596046448,
+      14.025243759155273,
+      0.41999998688697815
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxEndTrim_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.15000000596046448,
+      13.175243377685547,
+      4.409999847412109
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "End trim 0.3 wide x 8.0 tall for the open end of a PO box / parcel locker run (dark aluminium channel with a bright reveal line and black kick). Pivot bottom centre: place it at x = +/-2.15 from the end bank's pivot (it runs y -0.86..0.8, front 0.06 proud of the bank face). Symmetric, works on either end."
+  },
+  {
+   "name": "PostBoxEndTrimWood",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    0.3400001525878906,
+    1.6700000762939453,
+    8.0
+   ],
+   "bottomCenter": [
+    2.9700000286102295,
+    14.000243186950684,
+    0.0
+   ],
+   "tris": 352,
+   "parts": {
+    "PostBoxEndTrimWood_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.9700000286102295,
+      14.005243301391602,
+      4.420000076293945
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxEndTrimWood_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.9700000286102295,
+      14.005243301391602,
+      3.5999999046325684
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxEndTrimWood_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.9700000286102295,
+      14.000243186950684,
+      4.25
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "End trim 0.3 wide x 8.0 tall for the open end of a PO box / parcel locker run (walnut pilaster with fluting, dark wood base, brass bands). Pivot bottom centre: place it at x = +/-2.15 from the end bank's pivot (it runs y -0.86..0.8, front 0.06 proud of the bank face). Symmetric, works on either end."
+  },
+  {
+   "name": "PostBoxTopCap",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    3.999999523162842,
+    1.6500005722045898,
+    0.30000001192092896
+   ],
+   "bottomCenter": [
+    7.639999628067017,
+    14.000243663787842,
+    0.0
+   ],
+   "tris": 68,
+   "parts": {
+    "PostBoxTopCap_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.6399993896484375,
+      14.005243301391602,
+      0.15000000596046448
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBoxTopCap_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.6399993896484375,
+      13.1902437210083,
+      0.15000000596046448
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Top cap 4.0 long for one PO box / parcel locker bank (dark aluminium cap with a bright reveal line). Pivot bottom centre = the bank's top centre (bank pivot + 8.0 up); its back is flush with the bank back (y = 0.8), the front overhangs the bank face. Caps butt every 4.0 like the banks."
+  },
+  {
+   "name": "PostBoxTopCapWood",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    3.9999990463256836,
+    1.75,
+    0.5
+   ],
+   "bottomCenter": [
+    14.139999866485596,
+    14.000243186950684,
+    0.0
+   ],
+   "tris": 76,
+   "parts": {
+    "PostBoxTopCapWood_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.139999389648438,
+      14.000243186950684,
+      0.25
+     ],
+     "tris": 32,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxTopCapWood_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.139999389648438,
+      13.237743377685547,
+      0.20500001311302185
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Top cap 4.0 long for one PO box / parcel locker bank (walnut crown cornice with a brass fillet). Pivot bottom centre = the bank's top centre (bank pivot + 8.0 up); its back is flush with the bank back (y = 0.8), the front overhangs the bank face. Caps butt every 4.0 like the banks."
+  },
+  {
+   "name": "PostParcelLocker",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.6000003814697266,
+    8.0
+   ],
+   "bottomCenter": [
+    20.639999389648438,
+    14.000243186950684,
+    0.0
+   ],
+   "tris": 1324,
+   "parts": {
+    "PostParcelLocker_Door01": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.709999084472656,
+      13.252742767333984,
+      7.019999980926514
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLocker_Door01Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.67449951171875,
+      13.236743927001953,
+      7.453749656677246
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLocker_Door01Lock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.4424991607666,
+      13.240743637084961,
+      7.239999771118164
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostParcelLocker_Door02": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.709999084472656,
+      13.252742767333984,
+      5.069999694824219
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLocker_Door02Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.67449951171875,
+      13.236743927001953,
+      5.678750038146973
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLocker_Door02Lock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.4424991607666,
+      13.240743637084961,
+      5.289999961853027
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostParcelLocker_Door03": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.709999084472656,
+      13.252742767333984,
+      2.3899998664855957
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLocker_Door03Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.67449951171875,
+      13.236743927001953,
+      3.768749952316284
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLocker_Door03Lock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.4424991607666,
+      13.240743637084961,
+      3.819999933242798
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostParcelLocker_Door04": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.56999969482422,
+      13.252742767333984,
+      7.239999771118164
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLocker_Door04Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.534500122070312,
+      13.236743927001953,
+      7.563750267028809
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLocker_Door04Lock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.302499771118164,
+      13.240743637084961,
+      7.460000038146973
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostParcelLocker_Door05": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.56999969482422,
+      13.252742767333984,
+      6.079999923706055
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLocker_Door05Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.534500122070312,
+      13.236743927001953,
+      6.403749942779541
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLocker_Door05Lock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.302499771118164,
+      13.240743637084961,
+      6.300000190734863
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostParcelLocker_Door06": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.56999969482422,
+      13.252742767333984,
+      4.340000152587891
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLocker_Door06Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.534500122070312,
+      13.236743927001953,
+      4.953750133514404
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLocker_Door06Lock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.302499771118164,
+      13.240743637084961,
+      4.559999942779541
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostParcelLocker_Door07": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.56999969482422,
+      13.252742767333984,
+      2.0199999809265137
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLocker_Door07Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.534500122070312,
+      13.236743927001953,
+      3.0300002098083496
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLocker_Door07Lock": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.302499771118164,
+      13.240743637084961,
+      3.0824999809265137
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostParcelLocker_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.639999389648438,
+      14.000243186950684,
+      4.349999904632568
+     ],
+     "tris": 260,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostParcelLocker_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.639999389648438,
+      14.030242919921875,
+      3.9200000762939453
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Parcel locker: 7 large aluminium doors with chrome key locks, pull bars and number labels; 4.0 x 1.6 x 8.0 bank (pivot bottom centre, front y = -0.8, butts other banks every 4.0). Each door is separate and openable over a real divided compartment: parts DoorNN* (DoorNN, DoorNNTrim, DoorNNLock/Pull) move together, non-colliding. Hinges are vertical lines on each door's left edge, positions from the pivot: Door01 x -1.84 y -0.72 z 6.24..7.80; Door02 x -1.84 y -0.72 z 3.94..6.20; Door03 x -1.84 y -0.72 z 0.88..3.90; Door04 x +0.02 y -0.72 z 6.68..7.80; Door05 x +0.02 y -0.72 z 5.52..6.64; Door06 x +0.02 y -0.72 z 3.20..5.48; Door07 x +0.02 y -0.72 z 0.88..3.16. To open, rotate the door parts about the hinge so the right edge swings out toward the front, up to ~105 deg."
+  },
+  {
+   "name": "PostParcelLockerSmart",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.6000003814697266,
+    8.0
+   ],
+   "bottomCenter": [
+    27.139999389648438,
+    14.000243186950684,
+    0.0
+   ],
+   "tris": 1452,
+   "parts": {
+    "PostParcelLockerSmart_Door01": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.209999084472656,
+      13.26024341583252,
+      6.494999885559082
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLockerSmart_Door01Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.557498931884766,
+      13.25174331665039,
+      7.122499942779541
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door01Led": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      26.982498168945312,
+      13.24824333190918,
+      7.122499942779541
+     ],
+     "tris": 24,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door02": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.209999084472656,
+      13.26024341583252,
+      4.885000228881836
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLockerSmart_Door02Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.557498931884766,
+      13.25174331665039,
+      5.512499809265137
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door02Led": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      26.982498168945312,
+      13.24824333190918,
+      5.512499809265137
+     ],
+     "tris": 24,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door03": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.209999084472656,
+      13.26024341583252,
+      3.2750000953674316
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLockerSmart_Door03Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.557498931884766,
+      13.25174331665039,
+      3.9025001525878906
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door03Led": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      26.982498168945312,
+      13.24824333190918,
+      3.9024999141693115
+     ],
+     "tris": 24,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door04": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.209999084472656,
+      13.26024341583252,
+      1.665000081062317
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLockerSmart_Door04Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.557498931884766,
+      13.25174331665039,
+      2.2925000190734863
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door04Led": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      26.982498168945312,
+      13.24824333190918,
+      2.2925000190734863
+     ],
+     "tris": 24,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door05": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.06999969482422,
+      13.26024341583252,
+      6.550000190734863
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLockerSmart_Door05Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.417499542236328,
+      13.25174331665039,
+      7.122499942779541
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door05Led": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      28.842498779296875,
+      13.24824333190918,
+      7.122499942779541
+     ],
+     "tris": 24,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door06": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.06999969482422,
+      13.26024341583252,
+      2.690000057220459
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLockerSmart_Door06Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.417499542236328,
+      13.25174331665039,
+      3.122499942779541
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door06Led": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      28.842498779296875,
+      13.24824333190918,
+      3.122499942779541
+     ],
+     "tris": 24,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door07": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.06999969482422,
+      13.26024341583252,
+      1.4700000286102295
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostParcelLockerSmart_Door07Trim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.417499542236328,
+      13.25174331665039,
+      1.9024999141693115
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_Door07Led": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      28.842498779296875,
+      13.24824333190918,
+      1.902500033378601
+     ],
+     "tris": 24,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.139999389648438,
+      14.000243186950684,
+      4.349999904632568
+     ],
+     "tris": 302,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostParcelLockerSmart_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.139999389648438,
+      14.002742767333984,
+      3.9100003242492676
+     ],
+     "tris": 244,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.139999389648438,
+      13.315242767333984,
+      7.5625
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostParcelLockerSmart_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.139999389648438,
+      13.230243682861328,
+      7.400000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      28.06999969482422,
+      13.225242614746094,
+      4.899999618530273
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      27.869998931884766,
+      13.207742691040039,
+      3.765000104904175
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelLockerSmart_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.44999885559082,
+      13.207742691040039,
+      3.759999990463257
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Smart parcel locker: 7 doors with light-blue status LEDs, grip bars and number labels, a touchscreen (lit), card reader, scanner window and speaker in the right column, plain blue header for a custom sign; 4.0 x 1.6 x 8.0 bank (pivot bottom centre, front y = -0.8, butts other banks every 4.0). Each door is separate and openable over a real divided compartment: parts DoorNN* (DoorNN, DoorNNTrim, DoorNNLed/Grip) move together, non-colliding. Hinges are vertical lines on each door's left edge, positions from the pivot: Door01 x -1.84 y -0.72 z 5.71..7.28; Door02 x -1.84 y -0.72 z 4.10..5.67; Door03 x -1.84 y -0.72 z 2.49..4.06; Door04 x -1.84 y -0.72 z 0.88..2.45; Door05 x +0.02 y -0.72 z 5.82..7.28; Door06 x +0.02 y -0.72 z 2.10..3.28; Door07 x +0.02 y -0.72 z 0.88..2.06. To open, rotate the door parts about the hinge so the right edge swings out toward the front, up to ~105 deg."
+  },
+  {
+   "name": "PostBoxKey",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    0.41500091552734375,
+    0.15999984741210938,
+    0.02800000086426735
+   ],
+   "bottomCenter": [
+    31.84749984741211,
+    14.000243186950684,
+    0.0
+   ],
+   "tris": 316,
+   "parts": {
+    "PostBoxKey_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.84749984741211,
+      14.000243186950684,
+      0.014000000432133675
+     ],
+     "tris": 316,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Brass PO box key 0.30 long, lying flat (pivot = bottom centre of the key). Held item: Grip at the bow. Non-colliding.",
+   "grip": [
+    31.719999313354492,
+    14.000243186950684,
+    0.010999999940395355
+   ]
+  },
+  {
+   "name": "PostBoxLobbySign",
+   "category": "PostBoxes",
+   "collision": "Box",
+   "size": [
+    4.0,
+    0.12800025939941406,
+    1.5
+   ],
+   "bottomCenter": [
+    36.55500030517578,
+    14.000243186950684,
+    0.0
+   ],
+   "tris": 1788,
+   "parts": {
+    "PostBoxLobbySign_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.55500030517578,
+      14.014243125915527,
+      0.75
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostBoxLobbySign_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.55500030517578,
+      13.95124340057373,
+      0.75
+     ],
+     "tris": 1584,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBoxLobbySign_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.55500030517578,
+      13.956243515014648,
+      0.75
+     ],
+     "tris": 96,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Wall sign 4.0 x 1.5 'BOX LOBBY / OPEN 24 HOURS': raised white letters and a white rule on a plain blue panel, four chrome screw caps. Studio pivot = centre of the back face (0.75 above the bottom edge). Non-colliding.",
+   "pivot": "wall"
+  }
+ ],
+ "buildHash": "02cbf6c71148"
+}

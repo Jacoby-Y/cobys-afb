@@ -1,0 +1,2914 @@
+{
+ "generator": "gen_post_dock",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_post_dock",
+ "assets": [
+  {
+   "name": "PostDockSmall",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    20.60113525390625,
+    11.949999809265137,
+    19.349998474121094
+   ],
+   "bottomCenter": [
+    10.300567626953125,
+    0.0,
+    0.0
+   ],
+   "tris": 2412,
+   "parts": {
+    "PostDockSmall_Door": {
+     "swatch": "pd_rollup",
+     "color": "A9B0B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.600000381469727,
+      5.235000133514404,
+      9.010000228881836
+     ],
+     "tris": 416,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostDockSmall_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      10.600000381469727,
+      -0.125,
+      2.0
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostDockSmall_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.600000381469727,
+      0.07000017166137695,
+      10.549999237060547
+     ],
+     "tris": 372,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostDockSmall_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.600000381469727,
+      -5.650000095367432,
+      3.134999990463257
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostDockSmall_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.010567665100098,
+      -0.3150002956390381,
+      7.555000305175781
+     ],
+     "tris": 420,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostDockSmall_pd_block": {
+     "swatch": "pd_block",
+     "color": "BDB6A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.600000381469727,
+      5.275000095367432,
+      9.5
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostDockSmall_limestone": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.600000381469727,
+      5.275000095367432,
+      19.174999237060547
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostDockSmall_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.600000381469727,
+      1.700000286102295,
+      16.125
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostDockSmall_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.600000381469727,
+      1.6000001430511475,
+      16.399999618530273
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostDockSmall_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.1000003814697266,
+      3.825000286102295,
+      12.15000057220459
+     ],
+     "tris": 172,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PostDockSmall_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      2.1000003814697266,
+      3.375,
+      12.175000190734863
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Small standalone mail-truck dock. Concrete platform 16 (X) x 10 (Y) x 4 tall (truck bed height; PostTrailerBox floor is 4.0), truck side = front (-Y) with two rubber bumpers. Back wall 16 x 1 x 19 with a 10 x 10 opening; PostDockSmall_Door is the roll-up door (kept, slides up 10 into the wall header to open). Side stair on +X with a handrail, so the pivot sits 2 studs right of the platform centre. Blue canopy over the platform; wall lamp has a PointLight.",
+   "light": {
+    "role": "LampBulb",
+    "kind": "SpotLight",
+    "brightness": 0.5,
+    "range": 16,
+    "color": "FFE2B8",
+    "shadows": false,
+    "part": "PostDockSmall_bulb"
+   }
+  },
+  {
+   "name": "PostDockPlate",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    5.400001525878906,
+    4.262547016143799,
+    0.9010108709335327
+   ],
+   "bottomCenter": [
+    25.801136016845703,
+    0.0,
+    0.0
+   ],
+   "tris": 1032,
+   "parts": {
+    "PostDockPlate_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.801136016845703,
+      0.0,
+      0.23499999940395355
+     ],
+     "tris": 124,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostDockPlate_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.801136016845703,
+      0.0,
+      0.4749999940395355
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostDockPlate_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.801136016845703,
+      -0.550000011920929,
+      0.6632059812545776
+     ],
+     "tris": 512,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    }
+   },
+   "notes": "Portable aluminium dock plate 5.4 (X) x 4.3 (Y): bridges the gap between dock edge and truck bed. Wedge ends (front -Y and back), bent side curbs, tread bars, two lift handles. Lift it by the handles and lay it across the dock edge."
+  },
+  {
+   "name": "PostMailVan",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    8.940000534057617,
+    17.68000030517578,
+    8.300000190734863
+   ],
+   "bottomCenter": [
+    35.4711389541626,
+    0.0,
+    0.0
+   ],
+   "tris": 4500,
+   "parts": {
+    "PostMailVan_DoorDriver": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.941139221191406,
+      -4.159999847412109,
+      4.75
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_DoorDriverGlass": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      31.871137619018555,
+      -4.159999847412109,
+      6.275000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_DoorDriverHandle": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.841136932373047,
+      -3.309999942779541,
+      4.199999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_DoorRear": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      8.079999923706055,
+      4.925000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_DoorRearGlass": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      8.175000190734863,
+      6.574999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_DoorRearHandle": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      8.200000762939453,
+      3.325000047683716
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_WheelFL": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.52113723754883,
+      -5.359999656677246,
+      1.25
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_RimFL": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.5411376953125,
+      -5.359999656677246,
+      1.25
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostMailVan_WheelFR": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.421138763427734,
+      -5.359999656677246,
+      1.25
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_RimFR": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.40113830566406,
+      -5.359999656677246,
+      1.25
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostMailVan_WheelRL": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.52113723754883,
+      4.740000247955322,
+      1.25
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_RimRL": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.5411376953125,
+      4.740000247955322,
+      1.25
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostMailVan_WheelRR": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.421138763427734,
+      4.740000247955322,
+      1.25
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_RimRR": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.40113830566406,
+      4.740000247955322,
+      1.25
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostMailVan_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      -0.1100001335144043,
+      4.800000190734863
+     ],
+     "tris": 468,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      -0.1100001335144043,
+      4.050000190734863
+     ],
+     "tris": 600,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_pd_window": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      35.71113586425781,
+      -4.791800498962402,
+      6.480898857116699
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      0.29000067710876465,
+      3.8499999046325684
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      0.09000015258789062,
+      3.75
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostMailVan_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      -8.389999389648438,
+      3.009999990463257
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      -8.260000228881836,
+      3.0250000953674316
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostMailVan_glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      35.47113800048828,
+      -8.369999885559082,
+      3.0250000953674316
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_pd_amber": {
+     "swatch": "pd_amber",
+     "color": "E89A2C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      -0.09999942779541016,
+      3.549999952316284
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.47113800048828,
+      -8.789999961853027,
+      1.5
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostMailVan_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.1661376953125,
+      1.6500003337860107,
+      4.585000038146973
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Boxy right-hand-drive delivery van (LLV-like), plain white with a blue/red stripe, no markings. Driver sits on the right (-X). Moving parts: _WheelFL/FR/RL/RR (tyres, F = front -Y, L = +X) each with its _Rim (weld to the tyre); _DoorDriver (sliding, slides back +Y ~2.6) with _DoorDriverGlass and _DoorDriverHandle; _DoorRear (lifts up, hinge along its top edge) with _DoorRearGlass and _DoorRearHandle. ~6,000 tris budget (vehicle)."
+  },
+  {
+   "name": "PostStepVan",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    10.300003051757812,
+    25.51999855041504,
+    10.620000839233398
+   ],
+   "bottomCenter": [
+    47.59113693237305,
+    0.0,
+    0.0
+   ],
+   "tris": 5368,
+   "parts": {
+    "PostStepVan_DoorDriver": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.56113815307617,
+      -5.440000534057617,
+      6.025000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_DoorDriverGlass": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      43.49113464355469,
+      -5.440000534057617,
+      7.849999904632568
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_DoorDriverHandle": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.46113586425781,
+      -4.390000343322754,
+      5.300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_DoorPassenger": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.62113571166992,
+      -5.440000534057617,
+      6.025000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_DoorPassengerGlass": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      51.691139221191406,
+      -5.440000534057617,
+      7.849999904632568
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_DoorPassengerHandle": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.72113800048828,
+      -4.390000343322754,
+      5.300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_DoorRear": {
+     "swatch": "pd_rollup",
+     "color": "A9B0B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      11.97499942779541,
+      5.950000286102295
+     ],
+     "tris": 340,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_WheelFL": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.0411376953125,
+      -9.140000343322754,
+      1.4500000476837158
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_RimFL": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.061134338378906,
+      -9.140000343322754,
+      1.4500000476837158
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStepVan_WheelFR": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.141136169433594,
+      -9.140000343322754,
+      1.4500000476837158
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_RimFR": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.12113952636719,
+      -9.140000343322754,
+      1.4500000476837158
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStepVan_WheelRL": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.0411376953125,
+      6.859999656677246,
+      1.4500000476837158
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_RimRL": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.061134338378906,
+      6.859999656677246,
+      1.4500000476837158
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStepVan_WheelRR": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.141136169433594,
+      6.859999656677246,
+      1.4500000476837158
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_RimRR": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.12113952636719,
+      6.859999656677246,
+      1.4500000476837158
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStepVan_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      -0.1400003433227539,
+      6.050000190734863
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      -0.6150007247924805,
+      5.311682224273682
+     ],
+     "tris": 568,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_pd_window": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      -9.114762306213379,
+      7.423713684082031
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      4.269999027252197,
+      3.700000047683716
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      4.059999465942383,
+      4.199999809265137
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStepVan_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      -1.140000343322754,
+      5.625
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostStepVan_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      2.934999465942383,
+      1.475000023841858
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PostStepVan_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      -7.900000095367432,
+      5.175000190734863
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostStepVan_pd_amber": {
+     "swatch": "pd_amber",
+     "color": "E89A2C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      -0.10000085830688477,
+      6.6100006103515625
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      -12.300000190734863,
+      3.380000114440918
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      47.59113693237305,
+      -12.300000190734863,
+      3.5999999046325684
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      -12.710000038146973,
+      1.75
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostStepVan_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.59113693237305,
+      11.88499927520752,
+      6.000000476837158
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Newer tall step van, plain white with a blue/red stripe, no markings. Right-hand drive (-X). Moving parts: _WheelFL/FR/RL/RR + _Rim*; _DoorDriver (-X) and _DoorPassenger (+X) slide back (+Y ~3) with their _*Glass; _DoorRear is a roll-up door (slides up ~7). Floor ~2.2; ~6,000 tris budget (vehicle)."
+  },
+  {
+   "name": "PostTractorDayCab",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    10.5,
+    22.469999313354492,
+    13.600000381469727
+   ],
+   "bottomCenter": [
+    60.49113464355469,
+    0.0,
+    0.0
+   ],
+   "tris": 6308,
+   "parts": {
+    "PostTractorDayCab_DoorDriver": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      64.62113189697266,
+      -1.8349995613098145,
+      7.574999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_DoorDriverGlass": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      64.69113159179688,
+      -1.8849997520446777,
+      9.074999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_DoorDriverHandle": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      64.72113800048828,
+      -0.584999680519104,
+      7.300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_DoorPassenger": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      56.36113357543945,
+      -1.8349995613098145,
+      7.574999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_DoorPassengerGlass": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      56.2911376953125,
+      -1.8849997520446777,
+      9.074999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_DoorPassengerHandle": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      56.26113510131836,
+      -0.584999680519104,
+      7.300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_WheelFL": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      64.0411376953125,
+      -6.934999465942383,
+      1.7999999523162842
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_RimFL": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      64.0611343383789,
+      -6.934999465942383,
+      1.7999999523162842
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTractorDayCab_WheelFR": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      56.94113540649414,
+      -6.934999465942383,
+      1.7999999523162842
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_RimFR": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      56.92113494873047,
+      -6.934999465942383,
+      1.7999999523162842
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTractorDayCab_WheelRL": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      63.84113693237305,
+      6.265000343322754,
+      1.7999999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_RimRL": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      63.86113739013672,
+      6.265000343322754,
+      1.7999999523162842
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTractorDayCab_WheelRR": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      57.141136169433594,
+      6.265000343322754,
+      1.7999999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_RimRR": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      57.121131896972656,
+      6.265000343322754,
+      1.7999999523162842
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTractorDayCab_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      0.5150003433227539,
+      6.125
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PostTractorDayCab_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      0.6500000953674316,
+      3.9750001430511475
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      -1.0199990272521973,
+      5.149999618530273
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      -3.684999704360962,
+      2.434999942779541
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTractorDayCab_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      -4.734999656677246,
+      7.104592323303223
+     ],
+     "tris": 860,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.506134033203125,
+      -4.466117858886719,
+      7.511282444000244
+     ],
+     "tris": 700,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PostTractorDayCab_glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      60.49113464355469,
+      -10.214999198913574,
+      4.175000190734863
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_pd_amber": {
+     "swatch": "pd_amber",
+     "color": "E89A2C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      -10.019999504089355,
+      3.5
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      -7.3349995613098145,
+      5.800000190734863
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostTractorDayCab_pd_window": {
+     "swatch": "pd_window",
+     "color": "26313B",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      -1.6033308506011963,
+      9.625926971435547
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTractorDayCab_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.49113464355469,
+      -0.33499956130981445,
+      1.7999999523162842
+     ],
+     "tris": 196,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Generic day-cab tractor (4x2) for PostTrailerBox: white with a blue/red hood stripe, no markings. Driver on the left (+X), as for highway trucks. Moving parts: _WheelFL/FR (steer), _WheelRL/RR (duals) + _Rim*; _DoorDriver (+X) and _DoorPassenger (-X), hinged on their front (-Y) edge, with _*Glass. Fifth wheel top 4.0 = trailer frame underside. ~6,000 tris budget (vehicle). Coupling: trailer pivot = tractor pivot moved 30.32 studs along the tractor's back (+local Y, i.e. LookVector * -30.32), same height and turn: the kingpin then sits in the fifth wheel."
+  },
+  {
+   "name": "PostTrailerBox",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    9.32000732421875,
+    52.69999694824219,
+    15.079999923706055
+   ],
+   "bottomCenter": [
+    72.90113830566406,
+    0.0,
+    0.0
+   ],
+   "tris": 5840,
+   "parts": {
+    "PostTrailerBox_WheelL1": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      76.25114440917969,
+      18.44999885559082,
+      1.7999999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_RimL1": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      76.27113342285156,
+      18.44999885559082,
+      1.7999999523162842
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTrailerBox_WheelR1": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.55113220214844,
+      18.44999885559082,
+      1.7999999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_RimR1": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.53114318847656,
+      18.44999885559082,
+      1.7999999523162842
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTrailerBox_WheelL2": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      76.25114440917969,
+      21.94999885559082,
+      1.7999999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_RimL2": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      76.27113342285156,
+      21.94999885559082,
+      1.7999999523162842
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTrailerBox_WheelR2": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.55113220214844,
+      21.94999885559082,
+      1.7999999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_RimR2": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.53114318847656,
+      21.94999885559082,
+      1.7999999523162842
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTrailerBox_DoorRearL": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.96614074707031,
+      26.05000114440918,
+      9.5
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_DoorRearLRods": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.56339263916016,
+      26.197616577148438,
+      9.475000381469727
+     ],
+     "tris": 376,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTrailerBox_DoorRearR": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      70.83613586425781,
+      26.05000114440918,
+      9.5
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_DoorRearRRods": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      71.23888397216797,
+      26.197616577148438,
+      9.475000381469727
+     ],
+     "tris": 376,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTrailerBox_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.90113830566406,
+      -0.049999237060546875,
+      9.75
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.90113830566406,
+      0.05000114440917969,
+      8.539999961853027
+     ],
+     "tris": 844,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostTrailerBox_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.90113830566406,
+      0.4500007629394531,
+      9.449999809265137
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.90113830566406,
+      -0.09999847412109375,
+      7.324999809265137
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostTrailerBox_pd_amber": {
+     "swatch": "pd_amber",
+     "color": "E89A2C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.90113830566406,
+      -13.050000190734863,
+      9.739999771118164
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostTrailerBox_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.17613983154297,
+      -20.57499885559082,
+      4.150000095367432
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PostTrailerBox_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.90113830566406,
+      -0.049999237060546875,
+      2.2750000953674316
+     ],
+     "tris": 716,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostTrailerBox_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.90113830566406,
+      24.16499900817871,
+      2.3499999046325684
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Generic 48 ft box trailer for bulk mail: white, blue/red side stripe, no markings. Floor ~4.6 (PostDockSmall is 4.0: bridge the step with PostDockPlate). Rear swing doors _DoorRearL (+X half, hinge on the +X edge) and _DoorRearR (-X half, hinge on -X), each with _DoorRear*Rods (locking bars, weld to the door). Wheels _WheelL1/R1 (front axle) and _WheelL2/R2 + _Rim* (dual tyres). Landing gear down. ~6,000 tris budget (vehicle). Coupling: trailer pivot = tractor pivot moved 30.32 studs along the tractor's back (+local Y, i.e. LookVector * -30.32), same height and turn: the kingpin then sits in the fifth wheel."
+  },
+  {
+   "name": "PostStallLines",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    12.5,
+    30.0,
+    0.019999999552965164
+   ],
+   "bottomCenter": [
+    86.3111343383789,
+    0.0,
+    0.0
+   ],
+   "tris": 36,
+   "parts": {
+    "PostStallLines_line_w": {
+     "swatch": "line_w",
+     "color": "ECECE4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      86.3111343383789,
+      0.0,
+      0.009999999776482582
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Mail-truck parking stall paint: two 0.5 x 30 white lines 12 apart (centres) and a stop bar across the head end (+Y). 0.02 thick: set the pivot on the asphalt top. Entrance = -Y. For a row add PostStallLine every 12. Fits PostMailVan and PostStepVan."
+  },
+  {
+   "name": "PostStallLine",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    12.0,
+    30.0,
+    0.019999999552965164
+   ],
+   "bottomCenter": [
+    6.0,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 24,
+   "parts": {
+    "PostStallLine_line_w": {
+     "swatch": "line_w",
+     "color": "ECECE4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      46.349998474121094,
+      0.009999999776482582
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Extends a row of PostStallLines by one stall: a 0.5 x 30 white line with the stop bar of the new stall running toward -X. Place it 12 past the last line (+X); the pivot is the centre of line + stop bar, 5.75 left of the line."
+  },
+  {
+   "name": "PostStallSign1",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    1.7000007629394531,
+    0.6999969482421875,
+    7.600000381469727
+   ],
+   "bottomCenter": [
+    15.350000381469727,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 448,
+   "parts": {
+    "PostStallSign1_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.350000381469727,
+      46.349998474121094,
+      3.759999990463257
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStallSign1_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.350000381469727,
+      46.269996643066406,
+      6.550000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStallSign1_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.350000381469727,
+      46.224998474121094,
+      6.550000190734863
+     ],
+     "tris": 180,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Numbered stall sign (1) on a steel post, 7.9 tall, blue plate with a white number, faces -Y (into the stall). Stand it at the head end of a PostStallLines stall."
+  },
+  {
+   "name": "PostStallSign2",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    1.7000007629394531,
+    0.6999969482421875,
+    7.600000381469727
+   ],
+   "bottomCenter": [
+    19.549999237060547,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 536,
+   "parts": {
+    "PostStallSign2_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.549999237060547,
+      46.349998474121094,
+      3.759999990463257
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStallSign2_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.549999237060547,
+      46.269996643066406,
+      6.550000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStallSign2_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.549999237060547,
+      46.224998474121094,
+      6.550000190734863
+     ],
+     "tris": 268,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Numbered stall sign (2) on a steel post, 7.9 tall, blue plate with a white number, faces -Y (into the stall). Stand it at the head end of a PostStallLines stall."
+  },
+  {
+   "name": "PostStallSign3",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    1.7000007629394531,
+    0.6999969482421875,
+    7.600000381469727
+   ],
+   "bottomCenter": [
+    23.75,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 536,
+   "parts": {
+    "PostStallSign3_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.75,
+      46.349998474121094,
+      3.759999990463257
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStallSign3_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.75,
+      46.269996643066406,
+      6.550000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStallSign3_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.75,
+      46.224998474121094,
+      6.550000190734863
+     ],
+     "tris": 268,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Numbered stall sign (3) on a steel post, 7.9 tall, blue plate with a white number, faces -Y (into the stall). Stand it at the head end of a PostStallLines stall."
+  },
+  {
+   "name": "PostStallSign4",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    1.7000007629394531,
+    0.6999969482421875,
+    7.600000381469727
+   ],
+   "bottomCenter": [
+    27.950000762939453,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 492,
+   "parts": {
+    "PostStallSign4_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.950000762939453,
+      46.349998474121094,
+      3.759999990463257
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStallSign4_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.950000762939453,
+      46.269996643066406,
+      6.550000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStallSign4_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.950000762939453,
+      46.224998474121094,
+      6.550000190734863
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Numbered stall sign (4) on a steel post, 7.9 tall, blue plate with a white number, faces -Y (into the stall). Stand it at the head end of a PostStallLines stall."
+  },
+  {
+   "name": "PostStallSign5",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    1.6999988555908203,
+    0.6999969482421875,
+    7.600000381469727
+   ],
+   "bottomCenter": [
+    32.15000057220459,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 536,
+   "parts": {
+    "PostStallSign5_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.150001525878906,
+      46.349998474121094,
+      3.759999990463257
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStallSign5_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.150001525878906,
+      46.269996643066406,
+      6.550000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStallSign5_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.150001525878906,
+      46.224998474121094,
+      6.550000190734863
+     ],
+     "tris": 268,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Numbered stall sign (5) on a steel post, 7.9 tall, blue plate with a white number, faces -Y (into the stall). Stand it at the head end of a PostStallLines stall."
+  },
+  {
+   "name": "PostStallSign6",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    1.6999969482421875,
+    0.6999969482421875,
+    7.600000381469727
+   ],
+   "bottomCenter": [
+    36.349998474121094,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 580,
+   "parts": {
+    "PostStallSign6_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.349998474121094,
+      46.349998474121094,
+      3.759999990463257
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostStallSign6_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.349998474121094,
+      46.269996643066406,
+      6.550000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostStallSign6_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.349998474121094,
+      46.224998474121094,
+      6.550000190734863
+     ],
+     "tris": 312,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Numbered stall sign (6) on a steel post, 7.9 tall, blue plate with a white number, faces -Y (into the stall). Stand it at the head end of a PostStallLines stall."
+  },
+  {
+   "name": "PostChargerPost",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    2.8000030517578125,
+    2.0999984741210938,
+    6.0
+   ],
+   "bottomCenter": [
+    41.099998474121094,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 1812,
+   "parts": {
+    "PostChargerPost_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      41.099998474121094,
+      46.349998474121094,
+      0.15000000596046448
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostChargerPost_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.099998474121094,
+      46.39999771118164,
+      3.015000104904175
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostChargerPost_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.099998474121094,
+      46.39999771118164,
+      3.140000104904175
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostChargerPost_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.099998474121094,
+      45.9949951171875,
+      4.099999904632568
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostChargerPost_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      41.099998474121094,
+      45.94499969482422,
+      4.650000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostChargerPost_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      41.099998474121094,
+      45.94499969482422,
+      5.279999732971191
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostChargerPost_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.703914642333984,
+      46.065155029296875,
+      2.9867444038391113
+     ],
+     "tris": 1376,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "EV charging post for electric delivery vans: white pedestal with blue cap on a concrete pad, screen and status strip on the front (-Y), connector parked in its holster with the cable hanging in a loop on the +X side."
+  },
+  {
+   "name": "PostCarrierCart",
+   "category": "PostDock",
+   "collision": "Hull",
+   "size": [
+    2.1999969482421875,
+    2.041645050048828,
+    3.9800002574920654
+   ],
+   "bottomCenter": [
+    46.099998474121094,
+    46.35000038146973,
+    0.0
+   ],
+   "tris": 2696,
+   "parts": {
+    "PostCarrierCart_WheelL": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.099998474121094,
+      46.82917785644531,
+      0.550000011920929
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCarrierCart_WheelR": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.099998474121094,
+      46.82917785644531,
+      0.550000011920929
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCarrierCart_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.099998474121094,
+      46.3048210144043,
+      2.013176202774048
+     ],
+     "tris": 1776,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostCarrierCart_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.099998474121094,
+      46.82917785644531,
+      0.5500000715255737
+     ],
+     "tris": 32,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostCarrierCart_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.099998474121094,
+      46.29222106933594,
+      1.9900001287460327
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCarrierCart_canvas": {
+     "swatch": "canvas",
+     "color": "C9BC9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.099998474121094,
+      46.129180908203125,
+      1.9600000381469727
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostCarrierCart_canvas_dk": {
+     "swatch": "canvas_dk",
+     "color": "8C7F65",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.099998474121094,
+      46.129180908203125,
+      2.859999895095825
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Carrier's two-wheel push cart: steel frame, wire basket with a canvas liner, two rear wheels (_WheelL / _WheelR, kept) and front feet; push from the handle at the back (+Y)."
+  },
+  {
+   "name": "PostBulkContainer",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    4.1999969482421875,
+    3.6399993896484375,
+    6.0
+   ],
+   "bottomCenter": [
+    51.79999923706055,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 2300,
+   "parts": {
+    "PostBulkContainer_Gate": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.79999923706055,
+      44.625,
+      2.135000228881836
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBulkContainer_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.79999923706055,
+      46.41999816894531,
+      2.7899999618530273
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PostBulkContainer_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.79999923706055,
+      46.41999816894531,
+      3.109999895095825
+     ],
+     "tris": 1212,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PostBulkContainer_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.79999923706055,
+      46.41999816894531,
+      0.25
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostBulkContainer_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      53.875,
+      46.41999816894531,
+      4.599999904632568
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Rolling wire bulk mail container 4.2 x 3.5 x 6: steel base on four casters, mesh sides, open upper front and a drop-down lower front gate (_Gate, kept, hinge along its bottom edge at z 0.8, swings out toward -Y)."
+  },
+  {
+   "name": "PostParcelPile",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    8.120536804199219,
+    4.9779052734375,
+    2.876000165939331
+   ],
+   "bottomCenter": [
+    60.460269927978516,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 2048,
+   "parts": {
+    "PostParcelPile_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.47173309326172,
+      46.91014862060547,
+      1.190000057220459
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelPile_kraft": {
+     "swatch": "kraft",
+     "color": "A88355",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.188480377197266,
+      46.79737854003906,
+      1.436000108718872
+     ],
+     "tris": 200,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelPile_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.07328414916992,
+      46.26545715332031,
+      1.4380000829696655
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelPile_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.44188690185547,
+      46.77239227294922,
+      1.4300000667572021
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelPile_mailer_y": {
+     "swatch": "mailer_y",
+     "color": "E3CF8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.27811813354492,
+      46.195213317871094,
+      0.7378708720207214
+     ],
+     "tris": 564,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelPile_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.53478240966797,
+      44.52460479736328,
+      0.014999999664723873
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelPile_canvas": {
+     "swatch": "canvas",
+     "color": "C9BC9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      57.3958625793457,
+      48.02460479736328,
+      1.0092514753341675
+     ],
+     "tris": 340,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostParcelPile_canvas_dk": {
+     "swatch": "canvas_dk",
+     "color": "8C7F65",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      57.27476501464844,
+      48.07460403442383,
+      1.7395846843719482
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Unsorted parcels heaped on the dock floor (~7 x 5.5 x 3): cardboard and white boxes with tape and labels, padded mailers, envelopes and a slumped canvas sack. One prop; pieces rest on each other."
+  },
+  {
+   "name": "PostGaylord",
+   "category": "PostDock",
+   "collision": "Box",
+   "size": [
+    4.3000030517578125,
+    3.5999984741210938,
+    4.935497283935547
+   ],
+   "bottomCenter": [
+    69.1705322265625,
+    46.349998474121094,
+    0.0
+   ],
+   "tris": 1884,
+   "parts": {
+    "PostGaylord_board": {
+     "swatch": "board",
+     "color": "8C6A47",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.1705322265625,
+      46.349998474121094,
+      0.28999996185302734
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostGaylord_board_dk": {
+     "swatch": "board_dk",
+     "color": "6E5236",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.1705322265625,
+      46.349998474121094,
+      0.2549999952316284
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostGaylord_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.1705322265625,
+      46.349998474121094,
+      2.4930055141448975
+     ],
+     "tris": 268,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostGaylord_post_blue": {
+     "swatch": "post_blue",
+     "color": "2B4C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.1705322265625,
+      46.349998474121094,
+      2.2249999046325684
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "PostGaylord_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.30058288574219,
+      46.09146499633789,
+      3.4677486419677734
+     ],
+     "tris": 116,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostGaylord_cardboard_dk": {
+     "swatch": "cardboard_dk",
+     "color": "957048",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.1705322265625,
+      46.349998474121094,
+      1.9749999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostGaylord_kraft": {
+     "swatch": "kraft",
+     "color": "A88355",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.20899963378906,
+      46.4407958984375,
+      4.414045333862305
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostGaylord_post_white": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.71117401123047,
+      46.20151901245117,
+      4.124748229980469
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostGaylord_mailer_y": {
+     "swatch": "mailer_y",
+     "color": "E3CF8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      68.77053833007812,
+      46.150001525878906,
+      3.43265438079834
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PostGaylord_manila": {
+     "swatch": "manila",
+     "color": "D9C08A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      70.47053527832031,
+      45.54999923706055,
+      3.3499999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Gaylord (bulk corrugated bin) on a wood pallet, heaped with parcels. 4.3 x 3.6 x ~4.7. Fork entry from the front and back (-Y / +Y)."
+  }
+ ],
+ "buildHash": "b86983720cef"
+}

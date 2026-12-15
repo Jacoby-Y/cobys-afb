@@ -4,7 +4,7 @@ For AI coding agents and developers working on or with this repo. The plain-lang
 
 ## What this is
 
-A library of furniture, fixtures, yard pieces and modular building kits for Roblox, made in Blender from Python generators. **599 assets in 41 families.** Full list: [CATALOG.md](CATALOG.md).
+A library of furniture, fixtures, yard pieces and modular building kits for Roblox, made in Blender from Python generators. **906 assets in 49 families.** Full list: [CATALOG.md](CATALOG.md).
 
 Every asset follows one style (clean realistic: real proportions, small bevels, real detail) and one shared colour palette, so pieces from different families match. Rules: [CONVENTIONS.md](CONVENTIONS.md).
 
@@ -32,7 +32,8 @@ Families:
 - **Yard and street:** trees, shrubs, landscape, fence, outbuildings, play/patio, street
 - **Office:** partitions, pods, appliances, decor
 - **Cinema:** lobby (deco lining, chandelier, banquette), props (counter, popcorn cart, soda fountain, kiosk, queue posts), facade and entrance, signs and marquee, seats, screen and curtains, crash debris, car park
-- **Shell kits:** walls, openings (windows, doors), roof and trim, stairs/rails/porch/garage, office shell, cinema shell (brick walls, broken wall, stepped floor, stage)
+- **Post office:** lobby and service counter, PO boxes and parcel lockers, mail and packages, sorting room, loading dock and mail trucks, exterior and street (collection boxes, mailboxes, flagpole, signs)
+- **Shell kits:** walls, openings (windows, doors), roof and trim, stairs/rails/porch/garage, office shell, cinema shell (brick walls, broken wall, stepped floor, stage), post office shell (brick walls, arched windows, entrance, roll-down grille, PO box wall, terrazzo, hip and flat roofs)
 
 ## In Studio: the `Place` helper
 
