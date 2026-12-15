@@ -148,6 +148,7 @@ class Library:
         if render:
             self.render_overview(x)
         self.setup_viewport(x)
+        bpy.context.preferences.filepaths.save_version = 0  # no .blend1 backup next to the output
         bpy.ops.wm.save_as_mainfile(filepath=os.path.join(self.out, f"{self.generator}.blend"))
         print("DONE", glb)
 
