@@ -25,5 +25,7 @@ foreach ($g in $gens) {
 $hasPy = $false; try { & python --version *> $null; $hasPy = ($LASTEXITCODE -eq 0) } catch {}
 if ($hasPy) { & python "$root\tools\make_catalog.py" }
 else { & uv run --no-project python "$root\tools\make_catalog.py" }
+# Shrink the new renders to palette PNGs (about 3x smaller) so the repo stays small.
+& uv run --no-project --with pillow python "$root\tools\compress_images.py" "$root\out"
 if ($failed) { Write-Host "FAILED: $($failed -join ', ')"; exit 1 }
 Write-Host "All $($gens.Count) built."

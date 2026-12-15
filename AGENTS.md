@@ -21,7 +21,7 @@ Every asset follows one style (clean realistic: real proportions, small bevels, 
 | `docs/images/` | Screenshots used by the README |
 | `style_test/` | The three-style test that picked the look |
 | `reference/suburban-house/` | The original one-off house scripts the library was rebuilt from. Reference only |
-| `tools/` | `build_all.ps1` (rebuild families), `make_catalog.py` (regenerate CATALOG.md) |
+| `tools/` | `build_all.ps1` (rebuild families), `make_catalog.py` (regenerate CATALOG.md), `compress_images.py` (shrink PNG renders; build_all runs it) |
 
 Families:
 - **Furniture:** cabinets, tables, chairs, upholstery, beds, shelving, soft goods (rugs, runners)
@@ -66,7 +66,7 @@ Or one family by hand:
 ```
 blender --background --factory-startup --python generators/gen_chairs.py
 ```
-Each run rewrites `out/<family>/` and then `CATALOG.md`. Scripts find `_core/` and `out/` relative to themselves, so the repo can live anywhere. Set `$env:BLENDER` if Blender isn't in `C:\Program Files\Blender Foundation\`.
+Each run rewrites `out/<family>/` and then `CATALOG.md`; `build_all.ps1` then shrinks the renders with `tools/compress_images.py` (needs uv). After building one family by hand, run `uv run --no-project --with pillow python tools/compress_images.py out`. Scripts find `_core/` and `out/` relative to themselves, so the repo can live anywhere. Set `$env:BLENDER` if Blender isn't in `C:\Program Files\Blender Foundation\`.
 
 The inspection contact sheets mentioned in some docstrings (`inspect/`) come from the separate `3d-modeling` Claude skill and are not part of this repo (they're gitignored).
 
