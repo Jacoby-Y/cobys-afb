@@ -1,0 +1,309 @@
+{
+ "generator": "gen_beds",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_beds",
+ "assets": [
+  {
+   "name": "BedQueenA",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    7.960000514984131,
+    8.55000114440918,
+    5.010122299194336
+   ],
+   "bottomCenter": [
+    3.9800002574920654,
+    0.0,
+    0.0
+   ],
+   "tris": 2342,
+   "parts": {
+    "BedQueenA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.9800002574920654,
+      0.0,
+      2.505061149597168
+     ],
+     "tris": 1732,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BedQueenA_fab_linen": {
+     "swatch": "fab_linen",
+     "color": "D9CFBE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.9800000190734863,
+      3.7899999618530273,
+      2.9851226806640625
+     ],
+     "tris": 610,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "MattressQueenA",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    7.359999656677246,
+    7.760000228881836,
+    1.1499998569488525
+   ],
+   "bottomCenter": [
+    14.139999866485596,
+    0.0,
+    0.0
+   ],
+   "tris": 596,
+   "parts": {
+    "MattressQueenA_bed_w": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.139999389648438,
+      0.0,
+      0.5749999284744263
+     ],
+     "tris": 596,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Place on BedQueenA: bottom centre at [-0.0, -0.275, 1.46] from the frame pivot (studs, frame facing -Y)."
+  },
+  {
+   "name": "PillowQueenA",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    3.4000015258789062,
+    1.25,
+    0.5732851028442383
+   ],
+   "bottomCenter": [
+    22.020000457763672,
+    0.0,
+    0.0
+   ],
+   "tris": 640,
+   "parts": {
+    "PillowQueenA_CleanPillow": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.020000457763672,
+      0.0,
+      0.28664255142211914
+     ],
+     "tris": 640,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Place on BedQueenA: bottom centre at [-1.75, 2.92, 2.6] from the frame pivot (studs, frame facing -Y)."
+  },
+  {
+   "name": "BlanketQueenA",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    7.933170318603516,
+    5.525530815124512,
+    1.0024973154067993
+   ],
+   "bottomCenter": [
+    30.186586380004883,
+    1.1920928955078125e-07,
+    0.0
+   ],
+   "tris": 1676,
+   "parts": {
+    "BlanketQueenA_CleanBlanket": {
+     "swatch": "blanket_m",
+     "color": "CDBEA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.186586380004883,
+      1.1920928955078125e-07,
+      0.5012486577033997
+     ],
+     "tris": 1676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Place on BedQueenA: bottom centre at [-0.0, -1.595, 1.797] from the frame pivot (studs, frame facing -Y)."
+  },
+  {
+   "name": "BedSingleA",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    5.959999084472656,
+    7.949999809265137,
+    4.6101226806640625
+   ],
+   "bottomCenter": [
+    39.63317108154297,
+    0.0,
+    0.0
+   ],
+   "tris": 2198,
+   "parts": {
+    "BedSingleA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.63317108154297,
+      0.0,
+      2.3050613403320312
+     ],
+     "tris": 1732,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BedSingleA_fab_grey": {
+     "swatch": "fab_grey",
+     "color": "7C8088",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.63317108154297,
+      3.490000009536743,
+      2.785122871398926
+     ],
+     "tris": 466,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "MattressSingleA",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    5.3600006103515625,
+    7.159999847412109,
+    1.1499998569488525
+   ],
+   "bottomCenter": [
+    47.79317092895508,
+    0.0,
+    0.0
+   ],
+   "tris": 596,
+   "parts": {
+    "MattressSingleA_bed_w": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.79317092895508,
+      0.0,
+      0.5749999284744263
+     ],
+     "tris": 596,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Place on BedSingleA: bottom centre at [-0.0, -0.275, 1.46] from the frame pivot (studs, frame facing -Y)."
+  },
+  {
+   "name": "PillowSingleA",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    2.4000015258789062,
+    1.25,
+    0.5732851028442383
+   ],
+   "bottomCenter": [
+    54.17317199707031,
+    0.0,
+    0.0
+   ],
+   "tris": 640,
+   "parts": {
+    "PillowSingleA_CleanPillow": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.17317199707031,
+      0.0,
+      0.28664255142211914
+     ],
+     "tris": 640,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Place on BedSingleA: bottom centre at [-1.25, 2.62, 2.6] from the frame pivot (studs, frame facing -Y)."
+  },
+  {
+   "name": "BlanketSingleA",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    5.933815002441406,
+    5.375530242919922,
+    1.0147417783737183
+   ],
+   "bottomCenter": [
+    60.84008026123047,
+    0.0,
+    0.0
+   ],
+   "tris": 1676,
+   "parts": {
+    "BlanketSingleA_CleanBlanket": {
+     "swatch": "blanket_2",
+     "color": "3F7F86",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.84008026123047,
+      0.0,
+      0.5073708891868591
+     ],
+     "tris": 1676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Place on BedSingleA: bottom centre at [-0.0, -1.37, 1.784] from the frame pivot (studs, frame facing -Y)."
+  }
+ ]
+}

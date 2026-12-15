@@ -1,0 +1,613 @@
+{
+ "generator": "gen_kitchen_appliances",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_kitchen_appliances",
+ "assets": [
+  {
+   "name": "FridgeA",
+   "category": "Kitchen",
+   "collision": "Box",
+   "size": [
+    3.0,
+    3.153620958328247,
+    7.159999370574951
+   ],
+   "bottomCenter": [
+    1.5,
+    0.0,
+    0.0
+   ],
+   "tris": 2564,
+   "parts": {
+    "FridgeA_CleanDoorL": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.7425000071525574,
+      -1.1481894254684448,
+      4.934999942779541
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "FridgeA_CleanDoorR": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.257499933242798,
+      -1.1481894254684448,
+      4.934999942779541
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "FridgeA_CleanDrawer": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      -1.1481894254684448,
+      1.5950000286102295
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "FridgeA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      0.21681058406829834,
+      3.6750001907348633
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "FridgeA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      0.17681050300598145,
+      3.5799996852874756
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FridgeA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      0.1268107295036316,
+      3.5399999618530273
+     ],
+     "tris": 472,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FridgeA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5000001192092896,
+      -1.399999976158142,
+      4.5
+     ],
+     "tris": 852,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "FridgeA_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.5999999642372131,
+      -1.3081895112991333,
+      4.095000267028809
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FridgeA_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      0.6000000238418579,
+      -1.2681894302368164,
+      5.685000419616699
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "French-door fridge. CleanDoorL/R + CleanDrawer are the wipe surfaces (could animate later)."
+  },
+  {
+   "name": "RangeA",
+   "category": "Kitchen",
+   "collision": "Box",
+   "size": [
+    3.0,
+    2.9336209297180176,
+    4.349999904632568
+   ],
+   "bottomCenter": [
+    7.0,
+    0.0,
+    0.0
+   ],
+   "tris": 3924,
+   "parts": {
+    "RangeA_CleanOvenGlass": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      7.0,
+      -1.1631896495819092,
+      1.9700000286102295
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RangeA_CleanCooktop": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.0,
+      0.04181051254272461,
+      3.5399999618530273
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RangeA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.0,
+      0.15681052207946777,
+      2.3249998092651367
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "RangeA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.0,
+      0.08181047439575195,
+      1.71875
+     ],
+     "tris": 524,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RangeA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.0,
+      -1.2649999856948853,
+      2.116499900817871
+     ],
+     "tris": 632,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "RangeA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.0,
+      -0.013189435005187988,
+      2.7749998569488525
+     ],
+     "tris": 260,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RangeA_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      7.0,
+      -1.0881896018981934,
+      3.3000001907348633
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RangeA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.0,
+      0.04181048274040222,
+      3.625
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "RangeA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.0,
+      0.06181049346923828,
+      3.694999933242798
+     ],
+     "tris": 1480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    }
+   },
+   "notes": "Gas range. CleanCooktop (enamel top) and CleanOvenGlass (oven window) are wipe surfaces."
+  },
+  {
+   "name": "RangeHoodA",
+   "category": "Kitchen",
+   "collision": "Box",
+   "size": [
+    3.0,
+    1.75,
+    2.75
+   ],
+   "bottomCenter": [
+    12.5,
+    0.0,
+    0.0
+   ],
+   "tris": 1084,
+   "parts": {
+    "RangeHoodA_CleanFilter": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      0.07499992847442627,
+      0.05499999597668648
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "RangeHoodA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      0.02499997615814209,
+      1.375
+     ],
+     "tris": 544,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "RangeHoodA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      0.4599999785423279,
+      1.0
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "RangeHoodA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      -0.8200000524520874,
+      0.1899999976158142
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RangeHoodA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      -0.8500000238418579,
+      0.1899999976158142
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "RangeHoodA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      12.5,
+      -0.6550000309944153,
+      0.054999999701976776
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Wall-mounted chimney hood, pivot at the back centre: put the pivot on the wall. Chimney top can be extended to the ceiling. CleanFilter = underside grease filter.",
+   "pivot": "wall"
+  },
+  {
+   "name": "DishwasherA",
+   "category": "Kitchen",
+   "collision": "Box",
+   "size": [
+    2.4000015258789062,
+    2.7587461471557617,
+    3.200000047683716
+   ],
+   "bottomCenter": [
+    17.700000762939453,
+    0.0,
+    0.0
+   ],
+   "tris": 972,
+   "parts": {
+    "DishwasherA_CleanDoor": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.700000762939453,
+      -1.0106269121170044,
+      1.7100000381469727
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "DishwasherA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.700000762939453,
+      0.22937312722206116,
+      1.75
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "DishwasherA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.700000762939453,
+      0.254373162984848,
+      0.18000000715255737
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DishwasherA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.700000762939453,
+      -0.9756268262863159,
+      1.7999999523162842
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DishwasherA_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      18.35000228881836,
+      -1.065626859664917,
+      3.0749998092651367
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DishwasherA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.670001983642578,
+      -1.209999918937683,
+      1.864999771118164
+     ],
+     "tris": 468,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Under-counter dishwasher, 3.2 tall: slides under a counter with its underside at 3.2. CleanDoor is the wipe surface."
+  },
+  {
+   "name": "KitchenSinkA",
+   "category": "Kitchen",
+   "collision": "Box",
+   "size": [
+    2.5999984741210938,
+    1.7999999523162842,
+    1.959236741065979
+   ],
+   "bottomCenter": [
+    22.700000762939453,
+    0.0,
+    0.0
+   ],
+   "tris": 2248,
+   "parts": {
+    "KitchenSinkA_CleanBasin": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.700000762939453,
+      0.0,
+      0.4124999940395355
+     ],
+     "tris": 436,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "KitchenSinkA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.879199981689453,
+      -0.12999999523162842,
+      0.35999998450279236
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "KitchenSinkA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.784801483154297,
+      0.32749998569488525,
+      0.9946183562278748
+     ],
+     "tris": 1576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "KitchenSinkA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.77960205078125,
+      -0.030000001192092896,
+      0.06599999964237213
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Drop-in double sink, rim 2.6 x 1.8. Rim underside 0.75 above the pivot (basin bottom): pivot = 3.6 - 0.75 = 2.85 above the floor (countertop surface 3.6). Countertop cut-out about 2.34 x 1.30, centred -0.13 in depth. CleanBasin = whole steel sink."
+  }
+ ]
+}

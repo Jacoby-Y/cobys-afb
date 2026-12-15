@@ -1,0 +1,721 @@
+"""A3 bath fixtures: toilet, pedestal sink, bathtub, tub/shower fittings, shower stall, towel ring (ASSET_LIB.md 4.2).
+
+Sizes copy the old Suburban House (reference/suburban-house/HouseFurniture.py toilet(), pedestal_sink(), bathtub(),
+build_bath2() shower, build_masterbath() stall, towel_ring()). Front = -Y, 1 unit = 1 stud.
+
+Brief
+- Seen from standing height (avatar ~5) while scrubbing: players look down into the bowl, basin and tub.
+- Style A, clean realistic (NightstandA): white porcelain from lofted/lathed profiles with rolled rims, chrome
+  fittings, small bevels, smooth shading with crisp >35 deg edges.
+- ToiletA ~1.8 W x 2.4 D x 3.2 H: seat top ~1.6. Silhouette: oval bowl on a waisted foot, upright tank
+  behind it, lid raised against the tank. Parts: Bowl (foot + outer bowl + rolled rim), CleanBowl (inside,
+  separate), Water, Deck (rear casting under the tank), Tank + TankLid, Seat + Lid (moving: kept), Hinges,
+  flush Lever on a rosette (side of the tank, clear of the raised lid).
+- PedestalSinkA ~2.1 W x 1.6 D x 3.6 H: rim 3.17. Silhouette: oval basin with a flat back on a slim flared
+  column. Parts: Pedestal, Basin (rim + underside, flat back against the wall), CleanBasin, Drain, Faucet
+  (base, body, swept spout, lever) on the back deck.
+- BathtubA 5.2 W x 2.65 D x 2.0 H alcove tub: apron front, rolled rim, wide deck at the -X (drain) end with a
+  deck-mounted filler (spout + two handles), drain and overflow plate. Parts: Shell, CleanTub (inside).
+- ShowerCurtainTypeA: the tub/shower fittings for BathtubA's alcove (walls at x = +-2.6, back y = +1.325):
+  straight curtain rod 5.2 long with wall flanges (r 0.055, so ShowerCurtainA's own 0.05 rod hides inside it),
+  shower arm + head and valve trim + lever on the -X end wall. Non-colliding.
+- ShowerStallA 4.85 x 4.85 x 7.55 corner stall: porcelain tray (CleanTray floor, drain), chrome posts/rails,
+  glass front fixed panel + hinged door + right side panel (all CleanGlass*), door pull, head + valve on the
+  back wall. Walls are the back (+Y) and left (-X).
+- TowelRingA 0.84 W x 0.3 D x 1.0 H: wall rosette, post and sleeve, round ring. <= 600 tris.
+- Budget: <= 4,000 tris each (towel ring <= 600).
+
+Office restroom additions (ASSET_LIB.md 11)
+- UrinalA (wall pivot): wall-hung porcelain urinal 1.4 W x 2.4 H, lofted out from the wall along a slanted rim
+  plane (top near the wall, lip forward and low), CleanBowl inside. Chrome flush valve on a spud above, supply
+  pipe into the wall on a rosette. Mount: porcelain bottom 1.55 above the floor -> lip ~2.0.
+- StallPartitionA: 0.15 x 5 laminate side panel, 1.0 off the floor on two chrome posts with floor shoes and
+  clamp brackets, aluminium top cap (top 6.4), wall angle brackets at the back (+Y) end.
+- StallFrontA: hinge pilaster + strike pilaster (6.4) on floor shoes, headrail on the front face, wrap hinges,
+  StallFrontA_Door (2.4 W, moving) with DoorLatch + DoorHook kept separate so they move with it.
+- SinkCounterDoubleA: 8 x 1.5 solid-surface deck (top 3.0 above the floor) with 2 undermount ovals, apron front
+  and returns, 3 steel wall brackets, 2 chrome faucets.
+- PaperTowelDispenserA, HandDryerA, SoapDispenserA: wall pivot, small steel / white boxes with real detail.
+"""
+
+import math
+import os
+import sys
+
+import bmesh
+import bpy
+from mathutils import Matrix, Vector
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
+from lib_common import Library, R, bbox  # noqa: E402
+from palette import PALETTE  # noqa: E402
+
+# office restroom swatches (A3 office additions)
+PALETTE.update({
+    "laminate_cg": ("B2B9C1", 0.45, 0.0, "SmoothPlastic", 0),   # cool grey stall laminate
+    "paper_w": ("F3F0E8", 0.85, 0.0, "SmoothPlastic", 0),       # paper towel
+})
+
+
+# ------------------------------------------------------------------ loft helpers
+def C(r, z, cx=0.0, cy=0.0, syf=1.0, syb=1.0):
+    """Round section (radius r at height z); syf / syb stretch the front (-y) / back (+y) half."""
+    return (r, r, r, z, cx, cy, syf, syb)
+
+
+def RR(hx, hy, r, z, cx=0.0, cy=0.0):
+    """Rounded-rectangle section."""
+    return (hx, hy, r, z, cx, cy, 1.0, 1.0)
+
+
+def smooth(secs, per=2):
+    """Catmull-Rom through sections (all 8 numbers): soft porcelain curves, end sections kept exactly."""
+    out = []
+    P = [secs[0]] + list(secs) + [secs[-1]]
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        for k in range(per):
+            t = k / per
+            t2, t3 = t * t, t * t * t
+            out.append(tuple(0.5 * (2 * p1[j] + (-p0[j] + p2[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t2
+                                    + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * t3) for j in range(8)))
+    out.append(tuple(secs[-1]))
+    return out
+
+
+def loop_pts(s, k):
+    """Rounded-rectangle loop, CCW from above, 4k points (half-step offset: a circle has no duplicate verts)."""
+    hx, hy, r, z, cx, cy, syf, syb = s
+    r = max(0.0, min(r, hx, hy))
+    pts = []
+    for sx, sy, a0 in ((1, 1, 0), (-1, 1, 90), (-1, -1, 180), (1, -1, 270)):
+        ccx, ccy = sx * (hx - r), sy * (hy - r)
+        for m in range(k):
+            a = R(a0) + (math.pi / 2) * (m + 0.5) / k
+            x, y = ccx + r * math.cos(a), ccy + r * math.sin(a)
+            y *= syf if y < 0 else syb
+            pts.append((cx + x, cy + y, z))
+    return pts
+
+
+def loft(a, role, secs, swatch, k=6, cap0=False, cap1=False, closed=False, M=None, keep=False, sharp=35, wn=False):
+    """Loft rounded-rect / round sections in order. Walk the profile so the visible side is on the right
+    (up the outside, over the rim, down the inside): faces then face the viewer without recalculation.
+    cap0 closes the first section facing -z, cap1 the last facing +z. M (rotation + translation) places it.
+    wn: area-weighted normals, so big flat faces (tub apron, tank sides) shade flat right up to their
+    rounded corners instead of picking up gradients from them."""
+    bm = bmesh.new()
+    loops = []
+    for s in secs:
+        row = []
+        for p in loop_pts(s, k):
+            v = Vector(p)
+            if M is not None:
+                v = M @ v
+            row.append(bm.verts.new(v))
+        loops.append(row)
+    n = len(loops[0])
+    L = len(loops)
+    for j in range(L if closed else L - 1):
+        A, B = loops[j], loops[(j + 1) % L]
+        for i in range(n):
+            i2 = (i + 1) % n
+            bm.faces.new((A[i], A[i2], B[i2], B[i]))
+    if cap0:
+        bm.faces.new(list(reversed(loops[0])))
+    if cap1:
+        bm.faces.new(loops[-1])
+    bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=1e-5)
+    ob = a._finish(role, bm, swatch, keep=keep, recalc=False, sharp=sharp)
+    if wn:
+        m = ob.modifiers.new("WN", "WEIGHTED_NORMAL")
+        m.mode, m.weight, m.keep_sharp = "FACE_AREA", 50, True
+        with bpy.context.temp_override(object=ob, active_object=ob):
+            bpy.ops.object.modifier_apply(modifier="WN")
+    return ob
+
+
+def aim(p, d, spin=0.0):
+    """Matrix putting local +Z along direction d at point p."""
+    q = Vector((0, 0, 1)).rotation_difference(Vector(d).normalized())
+    return Matrix.Translation(Vector(p)) @ q.to_matrix().to_4x4() @ Matrix.Rotation(spin, 4, "Z")
+
+
+def disc(a, role, p, d, prof, swatch, k=4, keep=False):
+    """Round fitting (rosette, flange, trim plate, drain) from a (r, h) profile, standing out along d."""
+    return loft(a, role, [C(r, h) for r, h in prof], swatch, k=k, cap0=True, cap1=True, M=aim(p, d), keep=keep)
+
+
+def no_collide(a, *roles):
+    """Mark parts non-colliding (all parts when no roles given). Merged meshes keep the first part's flag,
+    so use it for every part of a swatch."""
+    for ob in a.parts:
+        if not roles or any(ob.name.endswith("_" + r) for r in roles):
+            ob["collide"] = False
+
+
+def join_parts(a, obs):
+    """Join kept parts into the first one (one mesh for a moving piece made of several shapes)."""
+    gone = {id(o) for o in obs[1:]}
+    a.parts = [p for p in a.parts if id(p) not in gone]
+    with bpy.context.temp_override(active_object=obs[0], selected_editable_objects=obs, selected_objects=obs):
+        bpy.ops.object.join()
+
+
+# ------------------------------------------------------------------ ToiletA
+def toilet(lib, name="ToiletA"):
+    with lib.asset(name, category="Bath", collision="Hull",
+                   notes="Close-coupled toilet. CleanBowl = inside of the bowl (scrub). Seat and Lid are kept "
+                         "separate so they can hinge later (hinge line y = 0.575, z = 1.50 before centring).") as a:
+        yb = -0.25                      # bowl centre (front = -Y)
+        SF, SB = 1.28, 1.12             # bowl stretch front / back: an elongated, slightly egg-shaped bowl
+        bowl = [(0.40, 0.0), (0.43, 0.03), (0.41, 0.10), (0.35, 0.32), (0.34, 0.58), (0.40, 0.84), (0.52, 1.08),
+                (0.62, 1.28), (0.67, 1.40), (0.665, 1.455), (0.62, 1.48), (0.55, 1.48), (0.50, 1.45)]
+        loft(a, "Bowl", smooth([C(r, z, 0, yb, SF, SB) for r, z in bowl], 2), "porcelain", k=7, cap0=True)
+        inside = [(0.50, 1.45), (0.47, 1.36), (0.41, 1.20), (0.32, 1.04), (0.22, 0.94), (0.12, 0.88)]
+        loft(a, "CleanBowl", smooth([C(r, z, 0, yb, SF, SB) for r, z in inside], 2), "porcelain", k=7, cap1=True)
+        # water surface: a flat disc meeting the bowl wall (radius of the inside at z 0.98)
+        loft(a, "Water", [C(0.262, 0.98, 0, yb, SF, SB)], "glass", k=7, cap1=True)
+        # rear casting behind the bowl, flush with the rim, and the neck the tank sits on
+        loft(a, "Deck", smooth([RR(0.34, 0.31, 0.2, 0.0, 0, 0.45), RR(0.36, 0.33, 0.22, 0.04, 0, 0.45),
+                                RR(0.33, 0.30, 0.2, 0.14, 0, 0.45), RR(0.32, 0.30, 0.2, 0.6, 0, 0.47),
+                                RR(0.40, 0.28, 0.2, 1.05, 0, 0.58), RR(0.48, 0.27, 0.22, 1.38, 0, 0.62),
+                                RR(0.46, 0.25, 0.2, 1.45, 0, 0.62)], 2), "porcelain", k=4, cap0=True, cap1=True,
+             wn=True)
+        loft(a, "Neck", [RR(0.40, 0.22, 0.12, 1.40, 0, 0.86), RR(0.44, 0.24, 0.14, 1.72, 0, 0.86)], "porcelain",
+             k=3, cap0=True, cap1=True)
+        # tank (slight taper in at the bottom) and overhanging lid
+        ty, thy = 0.885, 0.265          # tank centre y / half depth -> front face y = 0.62
+        loft(a, "Tank", [RR(0.80, 0.24, 0.08, 1.66, 0, ty), RR(0.85, thy, 0.10, 1.76, 0, ty),
+                         RR(0.85, thy, 0.10, 3.02, 0, ty)], "porcelain", k=4, cap0=True, cap1=True, wn=True)
+        loft(a, "TankLid", [RR(0.88, 0.295, 0.1, 3.0, 0, ty), RR(0.90, 0.31, 0.12, 3.06, 0, ty),
+                            RR(0.90, 0.31, 0.12, 3.12, 0, ty), RR(0.87, 0.28, 0.1, 3.17, 0, ty)], "porcelain",
+             k=4, cap0=True, cap1=True)
+        # seat: closed ring section sitting on the rim
+        seat = [(0.66, 1.475), (0.685, 1.51), (0.675, 1.565), (0.62, 1.595), (0.50, 1.595), (0.445, 1.57),
+                (0.43, 1.52), (0.46, 1.475)]
+        loft(a, "Seat", [C(r, z, 0, yb, SF, SB) for r, z in seat], "appliance", k=7, closed=True, keep=True)
+        # hinges into the deck, against the seat back
+        for sx in (-1, 1):
+            a.tube(f"Hinge{'L' if sx < 0 else 'R'}", (sx * 0.38, 0.575, 1.50), (sx * 0.2, 0.575, 1.50), 0.055,
+                   0.055, "chrome", seg=10, cap_round=0.6)
+        # lid raised, hinge end down at the hinges, leaning back to touch the tank front
+        lid = [C(0.62, 0.0), C(0.675, 0.012), C(0.685, 0.035), C(0.65, 0.065), C(0.55, 0.075)]
+        lid = [(s[0], s[1], s[2], s[3], s[4], s[5], SF, SB) for s in lid]
+        hinge_local = Vector((0, 0.685 * SB, 0.035))
+        best = None
+        for deg in range(-92, -104, -1):    # lean back until the lid face meets the tank front (y = 0.62)
+            Rm = Matrix.Rotation(R(deg), 4, "X")
+            hp = Rm @ hinge_local
+            T = Matrix.Translation(Vector((0, 0.575, 1.52)) - hp)
+            top = T @ Rm @ Vector((0, -0.685 * SF, 0.075))
+            if top.y >= 0.6:
+                best = T @ Rm
+                break
+            best = T @ Rm
+        loft(a, "Lid", lid, "appliance", k=7, cap0=True, cap1=True, M=best, keep=True)
+        # flush lever on the left side of the tank near its front (the raised lid covers the tank front)
+        disc(a, "LeverRose", (-0.85, 0.76, 2.8), (-1, 0, 0), [(0.085, 0), (0.085, 0.035), (0.06, 0.06)], "chrome")
+        a.tube("Lever", (-0.89, 0.76, 2.8), (-0.93, 0.48, 2.76), 0.032, 0.026, "chrome", seg=12, cap_round=0.8)
+
+
+# ------------------------------------------------------------------ PedestalSinkA
+def pedestal_sink(lib, name="PedestalSinkA"):
+    with lib.asset(name, category="Bath", collision="Box",
+                   notes="Pedestal sink, flat back against the wall (+Y). CleanBasin = inside of the basin.") as a:
+        ped = [(0.46, 0.0), (0.47, 0.03), (0.44, 0.10), (0.34, 0.34), (0.27, 0.9), (0.25, 1.6), (0.28, 2.1),
+               (0.33, 2.45), (0.36, 2.56)]
+        loft(a, "Pedestal", smooth([C(r, z, 0, 0.0, 0.85, 0.85) for r, z in ped], 2), "porcelain", k=6,
+             cap0=True, cap1=True)
+        # basin: soft D-shaped rim (straight back against the wall), the bowl inside sits forward
+        cy, cs = -0.08, 0.68            # cavity centre y / stretch
+        basin = [RR(0.30, 0.26, 0.26, 2.48), RR(0.55, 0.45, 0.42, 2.60), RR(0.86, 0.66, 0.5, 2.79),
+                 RR(1.0, 0.76, 0.52, 2.97), RR(1.05, 0.79, 0.54, 3.07), RR(1.045, 0.785, 0.53, 3.135),
+                 RR(1.0, 0.75, 0.5, 3.17), C(0.88, 3.17, 0, -0.06, 0.70, 0.70), C(0.80, 3.14, 0, cy, cs, cs)]
+        loft(a, "Basin", smooth(basin, 2), "porcelain", k=8, cap0=True, wn=True)
+        inside = [C(0.80, 3.14, 0, cy, cs, cs), C(0.75, 3.03, 0, cy, cs, cs), C(0.62, 2.89, 0, cy, cs, cs),
+                  C(0.40, 2.81, 0, cy, cs, cs), C(0.14, 2.78, 0, cy, cs, cs)]
+        loft(a, "CleanBasin", smooth(inside, 2), "porcelain", k=8, cap1=True)
+        disc(a, "Drain", (0, cy, 2.775), (0, 0, 1), [(0.11, 0), (0.11, 0.015), (0.09, 0.025)], "chrome", k=4)
+        # faucet on the back deck: base, body, swept spout, lever
+        fy = 0.62
+        loft(a, "FaucetBody", [C(0.11, 3.15), C(0.11, 3.20), C(0.08, 3.24), C(0.065, 3.30), C(0.06, 3.52),
+                               C(0.065, 3.56), C(0.05, 3.60)], "chrome", k=3, cap0=True, cap1=True,
+             M=Matrix.Translation((0, fy, 0)))
+        a.sweep("Spout", [(0, fy, 3.48), (0, fy - 0.08, 3.56), (0, fy - 0.30, 3.53), (0, fy - 0.42, 3.40)], 0.04,
+                "chrome", res=6)
+        a.tube("FaucetLever", (0, fy, 3.58), (0.25, fy + 0.03, 3.66), 0.028, 0.022, "chrome", seg=12, cap_round=0.8)
+
+
+# ------------------------------------------------------------------ BathtubA
+def bathtub(lib, name="BathtubA", W=5.2, D=2.65, H=2.0):
+    hx, hy = W / 2, D / 2
+    with lib.asset(name, category="Bath", collision="Default",
+                   notes=f"Alcove tub {W} x {D} x {H}: apron front (-Y), back and both ends go against walls. "
+                         "Deck-mounted filler at the -X end. CleanTub = the whole inside (scrub).") as a:
+        # cavity: wider deck at the -X (faucet / drain) end, floor shifted toward the drain (sloped back at +X)
+        chx = (hx - 0.26 - (-hx + 0.5)) / 2                          # x from -hx+0.5 to hx-0.26
+        cx = (-hx + 0.5 + hx - 0.26) / 2
+        chy = (hy - 0.22 - (-hy + 0.30)) / 2                         # y from -hy+0.30 (front rim) to hy-0.22
+        cyy = (-hy + 0.30 + hy - 0.22) / 2
+        shell = [RR(hx - 0.05, hy - 0.05, 0.04, 0.0), RR(hx - 0.05, hy - 0.05, 0.04, 0.10),  # toe kick
+                 RR(hx - 0.0, hy - 0.0, 0.06, 0.16), RR(hx, hy, 0.06, H - 0.10),
+                 RR(hx - 0.01, hy - 0.01, 0.07, H - 0.03), RR(hx - 0.04, hy - 0.04, 0.09, H),
+                 RR(chx + 0.06, chy + 0.06, 0.52, H, cx, cyy), RR(chx + 0.01, chy + 0.01, 0.5, H - 0.03, cx, cyy),
+                 RR(chx - 0.01, chy - 0.01, 0.49, H - 0.10, cx, cyy)]
+        loft(a, "Shell", shell, "porcelain", k=6, cap0=True, wn=True)
+        z0 = 0.42                                                    # tub floor
+        fhx, fcx = chx - 0.55, cx - 0.25
+        inside = [RR(chx - 0.01, chy - 0.01, 0.49, H - 0.10, cx, cyy), RR(chx - 0.05, chy - 0.05, 0.47, H - 0.45, cx - 0.01, cyy),
+                  RR(chx - 0.16, chy - 0.14, 0.44, 1.05, cx - 0.06, cyy), RR(chx - 0.36, chy - 0.25, 0.40, 0.62, fcx + 0.08, cyy),
+                  RR(fhx + 0.04, chy - 0.30, 0.38, z0 + 0.04, fcx, cyy), RR(fhx, chy - 0.32, 0.36, z0, fcx, cyy)]
+        loft(a, "CleanTub", smooth(inside, 2), "porcelain", k=6, cap1=True, wn=True)
+        # drain on the floor near the -X end, overflow plate on the -X end wall
+        dx = fcx - fhx + 0.36
+        disc(a, "Drain", (dx, cyy, z0), (0, 0, 1), [(0.13, -0.01), (0.13, 0.012), (0.105, 0.022)], "chrome")
+        # end wall x at z 1.35 (between the 1.05 and H-0.45 sections, both pulled in from the top)
+        wx = (cx - 0.06 - (chx - 0.16) + cx - 0.01 - (chx - 0.05)) / 2 - 0.02
+        disc(a, "Overflow", (wx - 0.06, cyy, 1.35), (1, 0, 0), [(0.15, 0), (0.15, 0.08), (0.12, 0.1)], "chrome")
+        # deck-mounted filler on the wide -X deck: base, column, arched spout over the tub, two handles
+        px = -hx + 0.25
+        loft(a, "FillerBody", [C(0.12, H - 0.01), C(0.12, H + 0.04), C(0.085, H + 0.09), C(0.07, H + 0.36),
+                               C(0.075, H + 0.42), C(0.06, H + 0.47)], "chrome", k=3, cap0=True, cap1=True,
+             M=Matrix.Translation((px, cyy, 0)))
+        a.sweep("Spout", [(px, cyy, H + 0.36), (px + 0.10, cyy, H + 0.50), (px + 0.38, cyy, H + 0.44),
+                          (px + 0.50, cyy, H + 0.30)], 0.05, "chrome", res=6)
+        for side, sy in (("L", 1), ("R", -1)):
+            hyy = cyy + sy * 0.42
+            disc(a, f"HandleRose{side}", (px, hyy, H - 0.01), (0, 0, 1), [(0.09, 0), (0.09, 0.04), (0.06, 0.07)],
+                 "chrome")
+            a.tube(f"HandleStem{side}", (px, hyy, H + 0.03), (px, hyy, H + 0.18), 0.04, 0.035, "chrome", seg=12)
+            a.tube(f"Handle{side}", (px - 0.01, hyy, H + 0.17), (px + 0.2, hyy, H + 0.2), 0.03, 0.024, "chrome",
+                   seg=12, cap_round=0.8)
+
+
+# ------------------------------------------------------------------ ShowerCurtainTypeA
+ROD_Z = 7.2          # rod centre above the bathroom floor
+ROD_Y = -1.12        # rod line, in BathtubA space (tub front rim at -1.325, inside lip at -1.025)
+
+
+def shower_tub(lib, name="ShowerCurtainTypeA", W=5.2, D=2.65):
+    hx = W / 2
+    with lib.asset(name, category="Bath", collision="Box") as a:
+        # curtain rod between the end walls; r 0.055 so ShowerCurtainA's 0.05 rod hides inside it
+        a.tube("Rod", (-hx + 0.03, ROD_Y, ROD_Z), (hx - 0.03, ROD_Y, ROD_Z), 0.055, 0.055, "chrome", seg=10)
+        for sx in (-1, 1):
+            disc(a, f"RodFlange{'L' if sx < 0 else 'R'}", (sx * hx, ROD_Y, ROD_Z), (-sx, 0, 0),
+                 [(0.13, 0), (0.13, 0.025), (0.10, 0.05), (0.075, 0.09), (0.07, 0.11)], "chrome")
+        # shower arm + head on the -X end wall, over the filler
+        hz, hyy = 6.45, 0.04
+        disc(a, "ArmFlange", (-hx, hyy, hz), (1, 0, 0), [(0.12, 0), (0.12, 0.03), (0.08, 0.06), (0.055, 0.08)],
+             "chrome")
+        arm_end = Vector((-hx + 0.42, hyy, hz - 0.16))
+        a.tube("Arm", (-hx + 0.02, hyy, hz), arm_end, 0.042, 0.042, "chrome", seg=12)
+        d = Vector((0.55, 0, -0.83)).normalized()
+        loft(a, "Head", [C(0.05, -0.05), C(0.065, 0.04), C(0.16, 0.12), C(0.235, 0.18), C(0.255, 0.22),
+                         C(0.25, 0.25), C(0.225, 0.265)], "chrome", k=4, cap0=True, cap1=True, M=aim(arm_end, d))
+        # valve trim + lever on the same wall
+        vz = 3.45
+        disc(a, "Valve", (-hx, hyy, vz), (1, 0, 0),
+             [(0.33, 0), (0.33, 0.025), (0.30, 0.06), (0.16, 0.09), (0.11, 0.11), (0.09, 0.2), (0.07, 0.22)],
+             "chrome", k=5)
+        a.tube("ValveLever", (-hx + 0.19, hyy, vz), (-hx + 0.25, hyy - 0.36, vz - 0.12), 0.035, 0.028, "chrome",
+               seg=12, cap_round=0.8)
+        no_collide(a)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        cy = (lo.y + hi.y) / 2
+        a.rec["notes"] = (
+            f"Tub/shower fittings for BathtubA ({W} x {D}) in an alcove; walls at x = +-{hx}, the head and valve on "
+            f"the -X end wall (the filler end). Non-colliding. Place: same X as the BathtubA pivot, pivot "
+            f"{lo.z:.2f} above the floor and {cy:.3f} along Y from the tub pivot (both facing -Y). Rod centre {ROD_Z} above the floor at tub y {ROD_Y}: hang "
+            f"ShowerCurtainA (1.5 wide, its rod 5.3 above its pivot) with its pivot at floor + {ROD_Z - 5.3:.2f}, "
+            f"tub y {ROD_Y}; use 2-3 copies side by side or one gathered at an end.")
+
+
+# ------------------------------------------------------------------ ShowerStallA
+def shower_stall(lib, name="ShowerStallA", S=4.85, H=7.55):
+    h = S / 2
+    tz = 0.35                               # tray top
+    rail = 7.4                              # top rail bottom
+    fw, ft = 0.12, 0.13                     # frame width / depth
+    with lib.asset(name, category="Bath", collision="Box",
+                   notes="Corner shower stall: walls at the back (+Y) and left (-X). CleanTray = tray floor, "
+                         "CleanGlassFront / CleanGlassSide fixed glass, CleanGlassDoor = hinged door (moving, "
+                         "hinges on the front-right post) with its DoorPull. Chrome frame is non-colliding; "
+                         "glass and tray collide.") as a:
+        # tray: low rounded walls, rolled rim, floor falls to a centre drain
+        outer = [RR(h - 0.03, h - 0.03, 0.04, 0.0), RR(h, h, 0.05, 0.04), RR(h, h, 0.05, tz - 0.04),
+                 RR(h - 0.02, h - 0.02, 0.06, tz), RR(h - 0.20, h - 0.20, 0.12, tz),
+                 RR(h - 0.24, h - 0.24, 0.14, tz - 0.04), RR(h - 0.26, h - 0.26, 0.15, tz - 0.10)]
+        loft(a, "Tray", outer, "porcelain", k=4, cap0=True, wn=True)
+        loft(a, "CleanTray", [RR(h - 0.26, h - 0.26, 0.15, tz - 0.10), RR(h - 0.30, h - 0.30, 0.17, tz - 0.14),
+                              RR(h - 0.36, h - 0.36, 0.2, tz - 0.15), RR(0.6, 0.6, 0.3, tz - 0.17),
+                              RR(0.16, 0.16, 0.16, tz - 0.18)], "porcelain", k=4, cap1=True, wn=True)
+        disc(a, "Drain", (0, 0, tz - 0.185), (0, 0, 1), [(0.17, 0), (0.17, 0.02), (0.14, 0.03)], "chrome")
+        # frame: three posts, two top rails, two sill tracks (all chrome, on the tray rim)
+        fy0, fy1 = -h, -h + ft              # front plane
+        rx0, rx1 = h - ft, h                # right plane
+        bev = 0.03
+        a.rbox("PostFL", (-h, fy0, tz - 0.02), (-h + fw, fy1, rail), "chrome", bev=bev, seg=1)
+        a.rbox("PostFR", (rx0, fy0, tz - 0.02), (rx1, fy1, rail), "chrome", bev=bev, seg=1)
+        a.rbox("PostBR", (rx0, h - fw, tz - 0.02), (rx1, h, rail), "chrome", bev=bev, seg=1)
+        a.rbox("RailF", (-h, fy0, rail - 0.01), (h, fy1, H), "chrome", bev=bev, seg=1)
+        a.rbox("RailR", (rx0, fy0, rail - 0.01), (rx1, h, H), "chrome", bev=bev, seg=1)
+        a.rbox("SillF", (-h + fw - 0.01, fy0 + 0.01, tz - 0.02), (rx0 + 0.01, fy1 - 0.01, tz + 0.07), "chrome",
+               bev=0.02, seg=1)
+        a.rbox("SillR", (rx0 + 0.01, fy1 - 0.01, tz - 0.02), (rx1 - 0.01, h - fw + 0.01, tz + 0.07), "chrome",
+               bev=0.02, seg=1)
+        # glass: fixed front panel, door, side panel; door meets the fixed panel at a chrome stile
+        gy0, gy1 = -h + 0.035, -h + 0.095   # glass plane inside the front frame
+        sx0, sx1 = -0.05, 0.05              # stile
+        a.rbox("Stile", (sx0, fy0 + 0.015, tz + 0.05), (sx1, fy1 - 0.015, rail + 0.01), "chrome", bev=0.02, seg=1)
+        a.rbox("CleanGlassFront", (-h + fw - 0.03, gy0, tz + 0.05), (sx0 + 0.03, gy1, rail + 0.01), "glass",
+               bev=0.02, seg=1)
+        a.rbox("CleanGlassDoor", (sx1 - 0.03, gy0, tz + 0.05), (rx0 + 0.03, gy1, rail + 0.01), "glass", bev=0.02,
+               seg=1)
+        a.rbox("CleanGlassSide", (rx0 + 0.035, fy1 - 0.03, tz + 0.05), (rx0 + 0.095, h - fw + 0.03, rail + 0.01),
+               "glass", bev=0.02, seg=1)
+        # door hinges clamp the door edge to the front-right post
+        for z in (1.5, 6.1):
+            a.rbox(f"Hinge{int(z * 10)}", (rx0 - 0.22, fy0 - 0.03, z), (rx0 + 0.02, fy1 + 0.03, z + 0.32), "chrome",
+                   bev=0.03, seg=1)
+        # door pull: vertical bar on standoffs through the glass, near the stile
+        px = sx1 + 0.28
+        pull = [a.tube("DoorPull", (px, gy0 - 0.17, 3.2), (px, gy0 - 0.17, 4.8), 0.04, 0.04, "chrome", seg=12,
+               cap_round=0.8, keep=True)]
+        for z in (3.35, 4.65):
+            pull.append(a.tube(f"DoorPullPost{int(z * 100)}", (px, gy1 + 0.04, z), (px, gy0 - 0.19, z), 0.03, 0.03, "chrome",
+                   seg=12, keep=True))
+        join_parts(a, pull)   # bar + standoffs = one DoorPull mesh that moves with the door
+        # head + valve on the back wall
+        hz = 6.7
+        disc(a, "ArmFlange", (0, h, hz), (0, -1, 0), [(0.12, 0), (0.12, 0.03), (0.08, 0.06), (0.055, 0.08)],
+             "chrome")
+        arm_end = Vector((0, h - 0.5, hz - 0.18))
+        a.tube("Arm", (0, h - 0.02, hz), arm_end, 0.042, 0.042, "chrome", seg=12)
+        loft(a, "Head", [C(0.05, -0.05), C(0.065, 0.04), C(0.18, 0.13), C(0.28, 0.2), C(0.30, 0.24), C(0.295, 0.27),
+                         C(0.27, 0.285)], "chrome", k=5, cap0=True, cap1=True,
+             M=aim(arm_end, Vector((0, -0.45, -0.89))))
+        disc(a, "Valve", (0, h, 3.9), (0, -1, 0),
+             [(0.33, 0), (0.33, 0.025), (0.30, 0.06), (0.16, 0.09), (0.11, 0.11), (0.09, 0.2), (0.07, 0.22)],
+             "chrome", k=5)
+        a.tube("ValveLever", (0, h - 0.19, 3.9), (0.34, h - 0.26, 3.78), 0.035, 0.028, "chrome", seg=12, cap_round=0.8)
+        no_collide(a, "PostFL", "PostFR", "PostBR", "RailF", "RailR", "SillF", "SillR", "Stile", "Hinge15", "Hinge61",
+                   "ArmFlange", "Arm", "Head", "Valve", "ValveLever", "Drain")
+
+
+# ------------------------------------------------------------------ TowelRingA
+def towel_ring(lib, name="TowelRingA"):
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall",
+                   notes="") as a:
+        Rr, rt = 0.38, 0.038            # ring radius / tube radius
+        ry = -0.2                       # ring plane, out from the wall (wall at y = 0)
+        top = 0.0                       # rosette centre height (mount point)
+        disc(a, "Rose", (0, 0, top), (0, -1, 0), [(0.15, 0), (0.15, 0.03), (0.12, 0.07), (0.07, 0.1)], "chrome",
+             k=5)
+        a.tube("Post", (0, -0.08, top), (0, ry, top - 0.03), 0.045, 0.04, "chrome", seg=12)
+        a.tube("Sleeve", (-0.07, ry, top - 0.07), (0.07, ry, top - 0.07), 0.05, 0.05, "chrome", seg=12)
+        # ring: torus in the wall-parallel (XZ) plane, top passing through the sleeve
+        prof = [C(Rr + rt * math.cos(R(-90 + 72 * i)), rt * math.sin(R(-90 + 72 * i))) for i in range(5)]
+        M = Matrix.Translation((0, ry, top - 0.07 - Rr)) @ Matrix.Rotation(R(90), 4, "X")
+        loft(a, "Ring", prof, "chrome", k=8, closed=True, M=M, sharp=None)
+        no_collide(a)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Wall towel ring, wall pivot (back centre): put the pivot on the wall. The rosette centre "
+                          f"(mount point) is {top - (lo.z + hi.z) / 2:.2f} above the pivot. Old house mount height: "
+                          f"rosette ~5.9 above the floor. Non-colliding.")
+
+
+# ------------------------------------------------------------------ office restroom helpers
+def loft_rows(a, role, rows, swatch, k=6, cap0=False, cap1=False, keep=False, sharp=35, wn=False):
+    """Like loft(), but every section has its own placement matrix: rows = [(section, M), ...]."""
+    bm = bmesh.new()
+    loops = [[bm.verts.new(M @ Vector(p)) for p in loop_pts(s, k)] for s, M in rows]
+    n = len(loops[0])
+    for j in range(len(loops) - 1):
+        A, B = loops[j], loops[j + 1]
+        for i in range(n):
+            i2 = (i + 1) % n
+            bm.faces.new((A[i], A[i2], B[i2], B[i]))
+    if cap0:
+        bm.faces.new(list(reversed(loops[0])))
+    if cap1:
+        bm.faces.new(loops[-1])
+    bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=1e-5)
+    ob = a._finish(role, bm, swatch, keep=keep, recalc=False, sharp=sharp)
+    if wn:
+        m = ob.modifiers.new("WN", "WEIGHTED_NORMAL")
+        m.mode, m.weight, m.keep_sharp = "FACE_AREA", 50, True
+        with bpy.context.temp_override(object=ob, active_object=ob):
+            bpy.ops.object.modifier_apply(modifier="WN")
+    return ob
+
+
+def smooth_n(rows, per=2):
+    """Catmull-Rom through tuples of any length (end rows kept exactly)."""
+    n = len(rows[0])
+    out = []
+    P = [rows[0]] + list(rows) + [rows[-1]]
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1], P[i], P[i + 1], P[i + 2]
+        for kk in range(per):
+            t = kk / per
+            t2, t3 = t * t, t * t * t
+            out.append(tuple(0.5 * (2 * p1[j] + (-p0[j] + p2[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t2
+                                    + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * t3) for j in range(n)))
+    out.append(tuple(rows[-1]))
+    return out
+
+
+def wall_frames(fr):
+    """(hx, hy, r, d, zc, tilt) -> loft_rows rows: a rounded-rect section standing in the wall plane, pushed d
+    out from the wall (-Y), centred at height zc, its top leaning back toward the wall by tilt degrees."""
+    base = Matrix.Rotation(R(90), 4, "X")          # local z -> -Y (out of the wall), local y -> +Z
+    return [(RR(hx, hy, r, 0.0), Matrix.Translation((0, -d, zc)) @ Matrix.Rotation(R(-tl), 4, "X") @ base)
+            for hx, hy, r, d, zc, tl in fr]
+
+
+# ------------------------------------------------------------------ UrinalA
+URINAL_BOTTOM = 1.55     # porcelain bottom above the floor (lip ~2.0)
+
+
+def urinal(lib, name="UrinalA"):
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        # outer shell: from the wall plate out to the slanted rim (hx, hy, r, out, centre z, tilt)
+        outer = [(0.60, 1.20, 0.45, 0.00, 1.20, 0), (0.66, 1.19, 0.50, 0.12, 1.20, 5),
+                 (0.70, 1.12, 0.55, 0.35, 1.20, 14), (0.70, 1.03, 0.56, 0.57, 1.22, 23),
+                 (0.70, 0.97, 0.56, 0.72, 1.25, 29), (0.68, 0.95, 0.55, 0.775, 1.25, 30),
+                 (0.61, 0.885, 0.50, 0.765, 1.25, 30)]
+        loft_rows(a, "Bowl", wall_frames(smooth_n(outer, 2)), "porcelain", k=7, cap0=True, wn=True)
+        inner = [(0.61, 0.885, 0.50, 0.765, 1.25, 30), (0.57, 0.84, 0.48, 0.67, 1.25, 30),
+                 (0.49, 0.75, 0.43, 0.46, 1.22, 24), (0.38, 0.62, 0.34, 0.26, 1.18, 15),
+                 (0.22, 0.44, 0.20, 0.15, 1.10, 8)]
+        loft_rows(a, "CleanBowl", wall_frames(smooth_n(inner, 2)), "porcelain", k=7, cap1=True)
+        # strainer at the low point of the bowl
+        disc(a, "Strainer", (0, -0.58, 0.62), (0, -0.55, 1), [(0.1, -0.06), (0.1, 0.012), (0.08, 0.022)], "chrome",
+             k=4)
+        # flush valve: spud collar on the hood, spud, valve body, handle, supply into the wall
+        vy = -0.24
+        disc(a, "SpudCollar", (0, vy, 2.06), (0, 0, 1), [(0.11, 0), (0.11, 0.07), (0.075, 0.11)], "chrome", k=4)
+        a.tube("Spud", (0, vy, 2.1), (0, vy, 2.74), 0.05, 0.05, "chrome", seg=12)
+        disc(a, "Valve", (0, vy, 2.7), (0, 0, 1),
+             [(0.07, 0), (0.1, 0.05), (0.11, 0.1), (0.11, 0.42), (0.125, 0.46), (0.125, 0.58), (0.095, 0.64),
+              (0.05, 0.665)], "chrome", k=4)
+        disc(a, "HandleHub", (0, vy - 0.1, 2.92), (0, -1, 0), [(0.05, 0), (0.05, 0.06), (0.035, 0.08)], "chrome")
+        a.tube("Handle", (0, vy - 0.16, 2.92), (0, vy - 0.44, 2.86), 0.028, 0.022, "chrome", seg=12, cap_round=0.8)
+        a.tube("Supply", (0, vy + 0.05, 3.18), (0, -0.01, 3.18), 0.045, 0.045, "chrome", seg=12)
+        disc(a, "SupplyRose", (0, 0, 3.18), (0, -1, 0), [(0.12, 0), (0.12, 0.025), (0.08, 0.05), (0.055, 0.07)],
+             "chrome", k=4)
+        disc(a, "StopCap", (0, vy + 0.1, 3.18), (0, 0, 1), [(0.06, -0.08), (0.06, 0.06), (0.04, 0.09)], "chrome")
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Wall-hung urinal, wall pivot (back centre, wall = +Y). Mount the porcelain bottom (= bbox "
+                          f"bottom) {URINAL_BOTTOM} above the floor: pivot at floor + {URINAL_BOTTOM + (hi.z - lo.z) / 2:.2f}, "
+                          f"rim lip then sits ~2.0 above the floor. CleanBowl = inside of the bowl (scrub). Chrome "
+                          f"flush valve + supply on top.")
+
+
+# ------------------------------------------------------------------ StallPartitionA
+def stall_partition(lib, name="StallPartitionA", D=5.0, H=6.4, T=0.15):
+    hy, ht = D / 2, T / 2
+    pz0, pz1 = 1.0, H - 0.08               # laminate panel, under the top cap
+    with lib.asset(name, category="Bath", collision="Box",
+                   notes=f"Toilet stall side panel {T} thick x {D} deep, panel {pz0} off the floor on two chrome posts, "
+                         f"top {H}. Back end (+Y) has the wall angle brackets; front end (-Y) meets StallFrontA's "
+                         f"pilaster. Pivot = bottom centre of the posts (= panel centre).") as a:
+        a.rbox("Panel", (-ht, -hy, pz0), (ht, hy, pz1), "laminate_cg", bev=0.035, seg=2)
+        # aluminium top cap (U channel) over the panel edge
+        a.rbox("TopCap", (-ht - 0.025, -hy - 0.01, pz1 - 0.06), (ht + 0.025, hy + 0.01, H), "steel", bev=0.025, seg=2)
+        for i, y in enumerate((-hy + 0.55, hy - 0.55)):
+            a.lathe(f"Shoe{i}", [(0, 0), (0.15, 0), (0.15, 0.03), (0.12, 0.06), (0.08, 0.08), (0, 0.08)], "chrome",
+                    seg=16, loc=(0, y, 0))
+            a.tube(f"Post{i}", (0, y, 0.06), (0, y, pz0 + 0.05), 0.055, 0.055, "chrome", seg=12)
+            # clamp bracket hugging the panel bottom
+            a.rbox(f"Clamp{i}", (-ht - 0.045, y - 0.14, pz0 - 0.08), (ht + 0.045, y + 0.14, pz0 + 0.22), "chrome",
+                   bev=0.03, seg=2)
+        # wall angle brackets at the back end, both faces
+        for sx in (-1, 1):
+            for z in (2.0, 5.2):
+                a.rbox(f"WallBr{'L' if sx < 0 else 'R'}{int(z)}",
+                       (min(sx * ht, sx * (ht + 0.06)) - 0.002 * sx, hy - 0.42, z),
+                       (max(sx * ht, sx * (ht + 0.06)) - 0.002 * sx, hy, z + 0.45), "chrome", bev=0.02, seg=1)
+                a.rbox(f"WallFl{'L' if sx < 0 else 'R'}{int(z)}",
+                       (min(sx * ht, sx * (ht + 0.24)) - 0.002 * sx, hy - 0.05, z),
+                       (max(sx * ht, sx * (ht + 0.24)) - 0.002 * sx, hy, z + 0.45), "chrome", bev=0.015, seg=1)
+
+
+# ------------------------------------------------------------------ StallFrontA
+def stall_front(lib, name="StallFrontA", H=6.4, DW=2.4):
+    pw, pt = 0.45, 0.18                    # pilaster width / depth
+    gap = 0.03
+    dx0, dx1 = -DW / 2, DW / 2
+    xL0, xL1 = dx0 - gap - pw, dx0 - gap   # hinge pilaster
+    xR0, xR1 = dx1 + gap, dx1 + gap + pw   # strike pilaster
+    dz0, dz1, dt = 1.0, 6.0, 0.1           # door bottom / top / thickness
+    with lib.asset(name, category="Bath", collision="Box") as a:
+        for nm, x0, x1 in (("PilasterL", xL0, xL1), ("PilasterR", xR0, xR1)):
+            a.rbox(nm, (x0, -pt / 2, 0.02), (x1, pt / 2, H), "laminate_cg", bev=0.035, seg=2)
+            a.rbox(nm + "Shoe", (x0 - 0.025, -pt / 2 - 0.025, 0), (x1 + 0.025, pt / 2 + 0.025, 0.4), "chrome",
+                   bev=0.03, seg=2)
+        # anti-grip headrail across the front face, near the top
+        a.rbox("Headrail", (xL0, -pt / 2 - 0.12, H - 0.36), (xR1, -pt / 2 + 0.01, H - 0.1), "steel", bev=0.04,
+               seg=2)
+        a.rbox("HeadrailLip", (xL0 + 0.01, -pt / 2 - 0.135, H - 0.33), (xR1 - 0.01, -pt / 2 - 0.1, H - 0.31),
+               "steel", bev=0.01, seg=1)
+        # door (moving part)
+        a.rbox("Door", (dx0, -dt / 2, dz0), (dx1, dt / 2, dz1), "laminate_cg", bev=0.03, seg=2, keep=True)
+        # wrap-around gravity hinges: clamp the pilaster edge, barrel on the hinge line catches the door edge
+        hx = dx0 - gap / 2
+        for z in (1.5, 5.1):
+            a.rbox(f"HingeLeaf{int(z * 10)}", (xL1 - 0.22, -pt / 2 - 0.02, z), (xL1 + 0.005, pt / 2 + 0.02, z + 0.42),
+                   "chrome", bev=0.02, seg=1)
+            a.tube(f"HingeBarrel{int(z * 10)}", (hx, 0, z - 0.02), (hx, 0, z + 0.44), 0.06, 0.06, "chrome", seg=12,
+                   cap_round=0.4)
+        # latch (inside face, +Y) on the free edge, emergency turn on the outside, keeper on the strike pilaster
+        lz = 3.6
+        latch = [a.rbox("DoorLatch", (dx1 - 0.36, dt / 2 - 0.01, lz - 0.16), (dx1 - 0.08, dt / 2 + 0.03, lz + 0.16),
+                        "chrome", bev=0.015, seg=1, keep=True)]
+        latch.append(a.tube("LatchBolt", (dx1 - 0.3, dt / 2 + 0.06, lz), (dx1 + 0.12, dt / 2 + 0.06, lz), 0.035,
+                            0.035, "chrome", seg=10, cap_round=0.5, keep=True))
+        latch.append(a.tube("LatchKnob", (dx1 - 0.2, dt / 2 + 0.06, lz), (dx1 - 0.2, dt / 2 + 0.2, lz + 0.04), 0.025,
+                            0.03, "chrome", seg=10, cap_round=0.8, keep=True))
+        latch.append(disc(a, "LatchTurn", (dx1 - 0.2, -dt / 2 + 0.005, lz), (0, -1, 0),
+                          [(0.1, 0), (0.1, 0.02), (0.08, 0.035), (0.03, 0.04), (0.03, 0.09), (0.0, 0.1)], "chrome",
+                          keep=True))
+        join_parts(a, latch)
+        a.rbox("Keeper", (xR0 - 0.005, pt / 2 - 0.01, lz - 0.1), (xR0 + 0.16, pt / 2 + 0.11, lz + 0.1), "chrome",
+               bev=0.02, seg=1)
+        # coat hook on the inside face, top centre
+        hk = [disc(a, "DoorHook", (0, dt / 2 - 0.005, 5.35), (0, 1, 0), [(0.09, 0), (0.09, 0.02), (0.06, 0.04)],
+                   "chrome", keep=True)]
+        hk.append(a.sweep("HookArm", [(0, dt / 2 + 0.02, 5.36), (0, dt / 2 + 0.2, 5.3), (0, dt / 2 + 0.3, 5.38),
+                                      (0, dt / 2 + 0.3, 5.48)], 0.025, "chrome", res=3, keep=True))
+        join_parts(a, hk)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Toilet stall front: hinge pilaster (-X) + strike pilaster (+X) {H} tall, headrail on the "
+                          f"front (-Y) face. StallFrontA_Door ({DW} W, {dz0}-{dz1} high) is a moving part: hinge axis "
+                          f"x = {hx - (lo.x + hi.x) / 2:.3f}, y = {-(lo.y + hi.y) / 2:.3f} from the pivot, swings in (+Y). "
+                          f"DoorLatch and DoorHook move with the door. Side partitions butt the pilasters' back (+Y) "
+                          f"face; place fronts {xR1 - xL0:.2f} apart for a row.")
+
+
+# ------------------------------------------------------------------ SinkCounterDoubleA
+def sink_counter(lib, name="SinkCounterDoubleA", W=8.0, D=1.5, TOP=3.0):
+    hx, hy = W / 2, D / 2
+    dz = TOP - 0.15                        # deck underside
+    by, sy = -0.1, 0.62                    # basin centre y / oval stretch
+    rh = 0.72                              # hole radius in x
+    with lib.asset(name, category="Bath", collision="Box") as a:
+        deck = a.rbox("Deck", (-hx, -hy, dz), (hx, hy, TOP), "quartz", bev=0.04, seg=2)
+        bpy.context.view_layer.update()
+        for bx in (-2.0, 2.0):
+            cut = loft(a, "Cut", [C(rh, dz - 0.2, bx, by, sy, sy), C(rh, TOP - 0.03, bx, by, sy, sy),
+                                  C(rh + 0.035, TOP, bx, by, sy, sy), C(rh + 0.1, TOP + 0.2, bx, by, sy, sy)],
+                       "quartz", k=6, cap0=True, cap1=True)
+            a.parts.remove(cut)
+            m = deck.modifiers.new("B", "BOOLEAN")
+            m.operation, m.object = "DIFFERENCE", cut
+            with bpy.context.temp_override(object=deck, active_object=deck):
+                bpy.ops.object.modifier_apply(modifier="B")
+            bpy.data.objects.remove(cut)
+        deck.data.set_sharp_from_angle(angle=R(35))
+        # apron front and short returns (solid surface, hairline seam under the deck edge)
+        a.rbox("Apron", (-hx, -hy + 0.003, TOP - 0.6), (hx, -hy + 0.13, dz + 0.02), "quartz", bev=0.035, seg=2)
+        for sx in (-1, 1):
+            a.rbox(f"Return{'L' if sx < 0 else 'R'}", (min(sx * hx, sx * (hx - 0.13)), -hy + 0.1, TOP - 0.6),
+                   (max(sx * hx, sx * (hx - 0.13)), hy, dz + 0.02), "quartz", bev=0.035, seg=2)
+        # basins (undermount): outside shell up to the deck underside, CleanBasin inside
+        for side, bx in (("L", -2.0), ("R", 2.0)):
+            out = [(0.12, 2.33), (0.35, 2.36), (0.58, 2.45), (0.74, 2.62), (0.80, 2.76), (0.84, dz + 0.002),
+                   (rh - 0.02, dz + 0.002)]
+            loft(a, f"Basin{side}", [C(r, z, bx, by, sy, sy) for r, z in out], "porcelain", k=6, cap0=True)
+            ins = [(rh - 0.02, dz + 0.002), (0.68, dz - 0.1), (0.6, dz - 0.27), (0.45, dz - 0.38), (0.25, dz - 0.43),
+                   (0.1, dz - 0.44)]
+            loft(a, f"CleanBasin{side}", smooth([C(r, z, bx, by, sy, sy) for r, z in ins], 2), "porcelain", k=6,
+                 cap1=True)
+            disc(a, f"Drain{side}", (bx, by, dz - 0.445), (0, 0, 1), [(0.09, 0), (0.09, 0.012), (0.07, 0.02)],
+                 "chrome", k=4)
+            # faucet on the back deck
+            fy = 0.5
+            loft(a, f"FaucetBody{side}", [C(0.11, TOP - 0.01), C(0.11, TOP + 0.05), C(0.08, TOP + 0.09),
+                                         C(0.065, TOP + 0.15), C(0.06, TOP + 0.37), C(0.065, TOP + 0.41),
+                                         C(0.05, TOP + 0.45)], "chrome", k=3, cap0=True, cap1=True,
+                 M=Matrix.Translation((bx, fy, 0)))
+            a.sweep(f"Spout{side}", [(bx, fy, TOP + 0.33), (bx, fy - 0.08, TOP + 0.41), (bx, fy - 0.30, TOP + 0.38),
+                                     (bx, fy - 0.42, TOP + 0.25)], 0.04, "chrome", res=3)
+            a.tube(f"FaucetLever{side}", (bx, fy, TOP + 0.43), (bx + 0.25, fy + 0.03, TOP + 0.51), 0.028, 0.022,
+                   "chrome", seg=12, cap_round=0.8)
+        # steel wall brackets under the deck
+        for i, x in enumerate((-3.55, 0.0, 3.55)):
+            a.rbox(f"BrLeg{i}", (x - 0.06, hy - 0.12, 1.75), (x + 0.06, hy, dz + 0.01), "steel_dk", bev=0.02, seg=1)
+            a.rbox(f"BrArm{i}", (x - 0.06, -hy + 0.12, dz - 0.1), (x + 0.06, hy - 0.01, dz + 0.01), "steel_dk",
+                   bev=0.02, seg=1)
+            a.tube(f"BrBrace{i}", (x, hy - 0.08, 1.9), (x, -hy + 0.3, dz - 0.06), 0.04, 0.04, "steel_dk", seg=8)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Wall-hung double vanity, back (+Y) on the wall, no cabinet. Counter top {TOP} above the "
+                          f"floor: put the pivot (bbox bottom centre = bracket feet) {lo.z:.2f} above the floor. "
+                          f"CleanBasinL / CleanBasinR = basin insides (scrub). Mirror: use gen_frames.")
+
+
+# ------------------------------------------------------------------ wall dispensers
+def paper_towel(lib, name="PaperTowelDispenserA"):
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        a.rbox("Body", (-0.55, -0.32, 0.0), (0.55, 0.0, 1.4), "steel", bev=0.07, seg=2)
+        a.rbox("Cover", (-0.5, -0.36, 0.22), (0.5, -0.28, 1.34), "appliance", bev=0.04, seg=2)
+        a.rbox("Window", (-0.13, -0.375, 0.8), (0.13, -0.34, 1.2), "panel_dk", bev=0.02, seg=2)
+        disc(a, "Lock", (0.36, -0.355, 1.22), (0, -1, 0), [(0.045, 0), (0.045, 0.02), (0.03, 0.03)], "chrome")
+        # dispensing throat, tear bar, towel tail
+        a.rbox("Throat", (-0.38, -0.27, -0.03), (0.38, -0.12, 0.08), "panel_dk", bev=0.02, seg=1)
+        a.tube("TearBar", (-0.4, -0.29, 0.0), (0.4, -0.29, 0.0), 0.022, 0.022, "chrome", seg=8, cap_round=0.5)
+        a.rbox("Towel", (-0.31, -0.205, -0.36), (0.31, -0.19, 0.04), "paper_w", bev=0.006, seg=1, rot=(R(10), 0, 0))
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Paper towel dispenser, wall pivot (back centre). Box bottom is {0 - lo.z:.2f} above the "
+                          f"bbox bottom (towel tail hangs below). Mount the box bottom ~3.4 above the floor.")
+
+
+def hand_dryer(lib, name="HandDryerA"):
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        sec = [(0.30, 0.18, 0.16, 0.0), (0.40, 0.25, 0.22, 0.04), (0.44, 0.29, 0.25, 0.18), (0.45, 0.30, 0.26, 0.6),
+               (0.44, 0.29, 0.25, 0.85), (0.39, 0.25, 0.22, 0.96), (0.25, 0.16, 0.14, 1.0)]
+        loft(a, "Body", smooth([RR(x, y, r, z, 0, -y) for x, y, r, z in sec], 2), "steel", k=6, cap0=True,
+             cap1=True, wn=True)
+        # nozzle under the front, pointing down and slightly out
+        nd = Vector((0, -0.3, -1)).normalized()
+        disc(a, "Nozzle", (0, -0.36, 0.1), nd,
+             [(0.12, 0), (0.115, 0.1), (0.1, 0.16), (0.105, 0.19), (0.09, 0.21)], "chrome", k=4)
+        disc(a, "Outlet", Vector((0, -0.36, 0.1)) + nd * 0.2, nd, [(0.07, 0), (0.07, 0.012)], "panel_dk", k=4)
+        disc(a, "Sensor", (0, -0.585, 0.32), (0, -1, 0), [(0.06, 0), (0.06, 0.02), (0.045, 0.03)], "panel_dk", k=3)
+        a.rbox("WallPlate", (-0.47, -0.05, 0.02), (0.47, 0.0, 0.98), "panel_dk", bev=0.02, seg=1)
+        a.rec["notes"] = "Hand dryer, wall pivot (back centre). Mount the nozzle ~3.4 above the floor."
+
+
+def soap_dispenser(lib, name="SoapDispenserA"):
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        a.rbox("Body", (-0.22, -0.28, 0.06), (0.22, 0.0, 0.72), "appliance", bev=0.06, seg=3)
+        a.rbox("Window", (-0.12, -0.295, 0.38), (0.12, -0.26, 0.62), "panel_dk", bev=0.02, seg=2)
+        a.rbox("Push", (-0.16, -0.32, 0.1), (0.16, -0.22, 0.32), "steel", bev=0.04, seg=2)
+        a.tube("Nozzle", (0, -0.17, 0.1), (0, -0.17, -0.0), 0.03, 0.022, "steel", seg=10, cap_round=0.4)
+        a.rec["notes"] = "Soap dispenser, wall pivot (back centre). Mount beside each faucet, box bottom ~3.8 above the floor."
+
+
+if __name__ == "__main__":
+    lib = Library("gen_bath")
+    toilet(lib)
+    pedestal_sink(lib)
+    bathtub(lib)
+    shower_tub(lib)
+    shower_stall(lib)
+    towel_ring(lib)
+    urinal(lib)
+    stall_partition(lib)
+    stall_front(lib)
+    sink_counter(lib)
+    paper_towel(lib)
+    hand_dryer(lib)
+    soap_dispenser(lib)
+    lib.finish()

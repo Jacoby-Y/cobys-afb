@@ -1,0 +1,541 @@
+{
+ "generator": "gen_upholstery",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_upholstery",
+ "assets": [
+  {
+   "name": "SofaA",
+   "category": "Seating",
+   "collision": "Hull",
+   "size": [
+    11.327104568481445,
+    3.5805046558380127,
+    3.0652475357055664
+   ],
+   "bottomCenter": [
+    5.663552284240723,
+    0.0,
+    0.0
+   ],
+   "tris": 5732,
+   "parts": {
+    "SofaA_CleanSeat1": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.86355209350586,
+      -0.30259013175964355,
+      1.3968360424041748
+     ],
+     "tris": 676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SofaA_CleanBack1": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.86355209350586,
+      0.717064380645752,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SofaA_CleanSeat2": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.663552284240723,
+      -0.30259013175964355,
+      1.3968360424041748
+     ],
+     "tris": 676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SofaA_CleanBack2": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.663552284240723,
+      0.717064380645752,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SofaA_CleanSeat3": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.463552236557007,
+      -0.30259013175964355,
+      1.3968360424041748
+     ],
+     "tris": 676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SofaA_CleanBack3": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.4635519981384277,
+      0.717064380645752,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SofaA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.6635518074035645,
+      0.037409961223602295,
+      0.22796979546546936
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SofaA_fab_blue": {
+     "swatch": "fab_blue",
+     "color": "66798C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.663552284240723,
+      0.02767425775527954,
+      1.6049189567565918
+     ],
+     "tris": 1576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Old Living_Sofa. Clean parts = CA_Steam_LivingSofaSeat1-3 / Back1-3."
+  },
+  {
+   "name": "SectionalA",
+   "category": "Seating",
+   "collision": "Default",
+   "size": [
+    11.327103614807129,
+    6.380504131317139,
+    3.0652475357055664
+   ],
+   "bottomCenter": [
+    19.490657329559326,
+    0.0,
+    0.0
+   ],
+   "tris": 5940,
+   "parts": {
+    "SectionalA_CleanSeat1": {
+     "swatch": "fab_oat_c",
+     "color": "D8CDB9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.690658569335938,
+      -0.3025902509689331,
+      1.3976449966430664
+     ],
+     "tris": 744,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SectionalA_CleanBack1": {
+     "swatch": "fab_oat_c",
+     "color": "D8CDB9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.690658569335938,
+      2.1170639991760254,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SectionalA_CleanSeat2": {
+     "swatch": "fab_oat_c",
+     "color": "D8CDB9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.490657806396484,
+      1.0974096059799194,
+      1.3968360424041748
+     ],
+     "tris": 676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SectionalA_CleanBack2": {
+     "swatch": "fab_oat_c",
+     "color": "D8CDB9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.490657806396484,
+      2.1170639991760254,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SectionalA_CleanSeat3": {
+     "swatch": "fab_oat_c",
+     "color": "D8CDB9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.29065704345703,
+      1.0974096059799194,
+      1.3968360424041748
+     ],
+     "tris": 676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SectionalA_CleanBack3": {
+     "swatch": "fab_oat_c",
+     "color": "D8CDB9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.29065704345703,
+      2.1170639991760254,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SectionalA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.490657806396484,
+      0.03740990161895752,
+      0.22796973586082458
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SectionalA_fab_oat": {
+     "swatch": "fab_oat",
+     "color": "BFB29B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.490657806396484,
+      0.027673959732055664,
+      1.6049189567565918
+     ],
+     "tris": 1684,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Old Family_Sectional (chaise on Seat1, +X). Clean parts = CA_Steam_FamilySofaSeat1-3 / Back1-3."
+  },
+  {
+   "name": "LoveseatA",
+   "category": "Seating",
+   "collision": "Hull",
+   "size": [
+    7.527107238769531,
+    3.580535411834717,
+    3.06528639793396
+   ],
+   "bottomCenter": [
+    31.417762756347656,
+    0.0,
+    0.0
+   ],
+   "tris": 4368,
+   "parts": {
+    "LoveseatA_CleanSeat1": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.867759704589844,
+      -0.30258309841156006,
+      1.3968923091888428
+     ],
+     "tris": 676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "LoveseatA_CleanBack1": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.86776351928711,
+      0.716907262802124,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "LoveseatA_CleanSeat2": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.967761993408203,
+      -0.30258309841156006,
+      1.3968923091888428
+     ],
+     "tris": 676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "LoveseatA_CleanBack2": {
+     "swatch": "fab_blue_c",
+     "color": "8196A8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.967761993408203,
+      0.716907262802124,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "LoveseatA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.417762756347656,
+      0.037416934967041016,
+      0.22796976566314697
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "LoveseatA_fab_blue": {
+     "swatch": "fab_blue",
+     "color": "66798C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.417762756347656,
+      0.02768540382385254,
+      1.6049697399139404
+     ],
+     "tris": 1576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Old Master_Loveseat. Clean parts = CA_Steam_MasterLoveseatSeat1-2 / Back1-2."
+  },
+  {
+   "name": "ArmchairA",
+   "category": "Seating",
+   "collision": "Hull",
+   "size": [
+    4.227104187011719,
+    3.4805750846862793,
+    3.065316677093506
+   ],
+   "bottomCenter": [
+    39.79486846923828,
+    0.0,
+    0.0
+   ],
+   "tris": 3036,
+   "parts": {
+    "ArmchairA_CleanSeat": {
+     "swatch": "fab_mustard_c",
+     "color": "D9B566",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.79486846923828,
+      -0.3025854825973511,
+      1.3969507217407227
+     ],
+     "tris": 676,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ArmchairA_CleanBack": {
+     "swatch": "fab_mustard_c",
+     "color": "D9B566",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.79486846923828,
+      0.6667772531509399,
+      2.3700499534606934
+     ],
+     "tris": 656,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ArmchairA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.79486846923828,
+      0.037414491176605225,
+      0.22796975076198578
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ArmchairA_fab_mustard": {
+     "swatch": "fab_mustard",
+     "color": "C79B3B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.79486846923828,
+      0.0267106294631958,
+      1.6048076152801514
+     ],
+     "tris": 1576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Old Living_Armchair1/2, Living_ReadingChair (green), Master_Armchair (green, arm 0.6), Office_Armchair (leather): recolour in Studio. Clean parts = CA_Steam_*Seat / *Back."
+  },
+  {
+   "name": "BeanBagA",
+   "category": "Seating",
+   "collision": "Hull",
+   "size": [
+    2.5548171997070312,
+    2.652379035949707,
+    1.84303617477417
+   ],
+   "bottomCenter": [
+    45.68582534790039,
+    0.0,
+    0.0
+   ],
+   "tris": 880,
+   "parts": {
+    "BeanBagA_fab_terra": {
+     "swatch": "fab_terra",
+     "color": "BF6A4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.68582534790039,
+      0.0,
+      0.921518087387085
+     ],
+     "tris": 880,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Not steam-cleaned in the old house; one fabric mesh."
+  },
+  {
+   "name": "ThrowPillowA",
+   "category": "Seating",
+   "collision": "Box",
+   "size": [
+    1.342071533203125,
+    0.46878111362457275,
+    1.1320637464523315
+   ],
+   "bottomCenter": [
+    50.134273529052734,
+    0.0,
+    0.0
+   ],
+   "tris": 1008,
+   "parts": {
+    "ThrowPillowA_CleanPillow": {
+     "swatch": "fab_mustard",
+     "color": "C79B3B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.134273529052734,
+      0.0,
+      0.5660318732261658
+     ],
+     "tris": 1008,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Decor pillow for sofas; the whole pillow is the cleaning surface."
+  }
+ ]
+}

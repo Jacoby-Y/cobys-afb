@@ -1,0 +1,852 @@
+{
+ "generator": "gen_landscape",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_landscape",
+ "assets": [
+  {
+   "name": "MulchBedS",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    6.0,
+    3.0,
+    0.3208853304386139
+   ],
+   "bottomCenter": [
+    3.0,
+    0.0,
+    0.0
+   ],
+   "tris": 178,
+   "parts": {
+    "MulchBedS_mulch": {
+     "swatch": "mulch",
+     "color": "5A3B26",
+     "material": "Ground",
+     "transparency": 0,
+     "center": [
+      3.0,
+      0.0,
+      0.16044266521930695
+     ],
+     "tris": 178,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Mulch bed 6 x 3, rim 0.22, mounded to ~0.34 (old house mulch top 0.35). Bare mulch (no edging): pair with EdgingRun / EdgingScallop pieces around it, or plant shrubs in it."
+  },
+  {
+   "name": "MulchBedM",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    10.0,
+    5.0,
+    0.3472738265991211
+   ],
+   "bottomCenter": [
+    13.5,
+    0.0,
+    0.0
+   ],
+   "tris": 232,
+   "parts": {
+    "MulchBedM_mulch": {
+     "swatch": "mulch",
+     "color": "5A3B26",
+     "material": "Ground",
+     "transparency": 0,
+     "center": [
+      13.5,
+      0.0,
+      0.17363691329956055
+     ],
+     "tris": 232,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Mulch bed 10 x 5, rim 0.22, mounded to ~0.34 (old house mulch top 0.35). Bare mulch (no edging): pair with EdgingRun / EdgingScallop pieces around it, or plant shrubs in it."
+  },
+  {
+   "name": "MulchBedL",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    16.0,
+    6.0,
+    0.3522505462169647
+   ],
+   "bottomCenter": [
+    29.0,
+    0.0,
+    0.0
+   ],
+   "tris": 360,
+   "parts": {
+    "MulchBedL_mulch": {
+     "swatch": "mulch",
+     "color": "5A3B26",
+     "material": "Ground",
+     "transparency": 0,
+     "center": [
+      29.0,
+      0.0,
+      0.17612527310848236
+     ],
+     "tris": 360,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Mulch bed 16 x 6, rim 0.22, mounded to ~0.34 (old house mulch top 0.35). Bare mulch (no edging): pair with EdgingRun / EdgingScallop pieces around it, or plant shrubs in it."
+  },
+  {
+   "name": "EdgingCurbA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    2.0,
+    0.5,
+    0.550000011920929
+   ],
+   "bottomCenter": [
+    40.5,
+    0.0,
+    0.0
+   ],
+   "tris": 188,
+   "parts": {
+    "EdgingCurbA_edging_stone": {
+     "swatch": "edging_stone",
+     "color": "A39A8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.5,
+      0.0,
+      0.2750000059604645
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single curb-style edging block 2 x 0.5 x 0.55 (old edging 0.5 x 0.5). Chain along a bed edge."
+  },
+  {
+   "name": "EdgingRunA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    8.0,
+    0.5,
+    0.550000011920929
+   ],
+   "bottomCenter": [
+    48.0,
+    0.0,
+    0.0
+   ],
+   "tris": 432,
+   "parts": {
+    "EdgingRunA_edging_stone": {
+     "swatch": "edging_stone",
+     "color": "A39A8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.0,
+      0.0,
+      0.2750000059604645
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Straight edging run 8 long x 0.5 x 0.55, built of 4 curb blocks with small joints. Rotate 90 deg for the short ends; lay with the bed side against its inner face."
+  },
+  {
+   "name": "EdgingRunB",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    16.0,
+    0.5,
+    0.550000011920929
+   ],
+   "bottomCenter": [
+    62.5,
+    0.0,
+    0.0
+   ],
+   "tris": 864,
+   "parts": {
+    "EdgingRunB_edging_stone": {
+     "swatch": "edging_stone",
+     "color": "A39A8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.5,
+      0.0,
+      0.2750000059604645
+     ],
+     "tris": 864,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Straight edging run 16 long x 0.5 x 0.55, built of 8 curb blocks with small joints. Rotate 90 deg for the short ends; lay with the bed side against its inner face."
+  },
+  {
+   "name": "EdgingScallopA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    4.0,
+    0.6000000238418579,
+    0.550000011920929
+   ],
+   "bottomCenter": [
+    75.0,
+    0.0,
+    0.0
+   ],
+   "tris": 860,
+   "parts": {
+    "EdgingScallopA_edging_stone": {
+     "swatch": "edging_stone",
+     "color": "A39A8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      75.0,
+      0.0,
+      0.2750000059604645
+     ],
+     "tris": 860,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Scalloped edging, 4 rounded humps, 4.0 long x 0.6 x 0.55. Chain along a bed edge."
+  },
+  {
+   "name": "RaisedBedA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    10.0,
+    4.800000190734863,
+    1.7507480382919312
+   ],
+   "bottomCenter": [
+    84.5,
+    0.0,
+    0.0
+   ],
+   "tris": 2122,
+   "parts": {
+    "RaisedBedA_board": {
+     "swatch": "board",
+     "color": "8C6A47",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.5,
+      0.0,
+      0.3700000047683716
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RaisedBedA_board_dk": {
+     "swatch": "board_dk",
+     "color": "6E5236",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.5,
+      0.0,
+      0.8100000023841858
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RaisedBedA_soil": {
+     "swatch": "soil",
+     "color": "4A3A2C",
+     "material": "Ground",
+     "transparency": 0,
+     "center": [
+      84.5,
+      0.0,
+      0.8322117328643799
+     ],
+     "tris": 250,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RaisedBedA_leaf_dk": {
+     "swatch": "leaf_dk",
+     "color": "22522A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.49408721923828,
+      0.00013068318367004395,
+      1.4601078033447266
+     ],
+     "tris": 192,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RaisedBedA_leaf": {
+     "swatch": "leaf",
+     "color": "2F6E2C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.49688720703125,
+      -0.012293636798858643,
+      1.6403502225875854
+     ],
+     "tris": 576,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RaisedBedA_leaf_lt": {
+     "swatch": "leaf_lt",
+     "color": "679A42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.43611907958984,
+      -0.044452011585235596,
+      1.6403502225875854
+     ],
+     "tris": 576,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Raised garden bed 10 x 4.8 x 1.62 (posts), boards 0.35 thick, soil top ~1.3 (old: 1.5 boards, soil 1.25). With 8 small seedlings (non-colliding). Sits on z = 0."
+  },
+  {
+   "name": "RaisedBedB",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    4.8000030517578125,
+    4.800000190734863,
+    1.6200000047683716
+   ],
+   "bottomCenter": [
+    94.4000015258789,
+    0.0,
+    0.0
+   ],
+   "tris": 688,
+   "parts": {
+    "RaisedBedB_board": {
+     "swatch": "board",
+     "color": "8C6A47",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      94.4000015258789,
+      0.0,
+      0.3700000047683716
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RaisedBedB_board_dk": {
+     "swatch": "board_dk",
+     "color": "6E5236",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      94.4000015258789,
+      0.0,
+      0.8100000023841858
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RaisedBedB_soil": {
+     "swatch": "soil",
+     "color": "4A3A2C",
+     "material": "Ground",
+     "transparency": 0,
+     "center": [
+      94.4000015258789,
+      0.0,
+      0.8306920528411865
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Raised garden bed 4.8 x 4.8 x 1.62 (posts), boards 0.35 thick, soil top ~1.3 (old: 1.5 boards, soil 1.25). Soil only. Sits on z = 0."
+  },
+  {
+   "name": "StepStoneA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    2.0259475708007812,
+    2.0870423316955566,
+    0.2150000035762787
+   ],
+   "bottomCenter": [
+    100.3129768371582,
+    0.0,
+    0.0
+   ],
+   "tris": 52,
+   "parts": {
+    "StepStoneA_stone_grey": {
+     "swatch": "stone_grey",
+     "color": "A8A59E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      100.31297302246094,
+      0.0,
+      0.10750000178813934
+     ],
+     "tris": 52,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single stepping stone ~2.3 x 2.3 x 0.2, irregular outline. Rotate freely; sink 0.05 into soil."
+  },
+  {
+   "name": "StepStoneB",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    2.082855224609375,
+    1.568387508392334,
+    0.2150000035762787
+   ],
+   "bottomCenter": [
+    104.86737823486328,
+    0.0,
+    0.0
+   ],
+   "tris": 52,
+   "parts": {
+    "StepStoneB_stone_grey": {
+     "swatch": "stone_grey",
+     "color": "A8A59E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      104.86737823486328,
+      0.0,
+      0.10750000178813934
+     ],
+     "tris": 52,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single stepping stone ~2.3 x 1.8 x 0.2, irregular outline. Rotate freely; sink 0.05 into soil."
+  },
+  {
+   "name": "StepStoneC",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    2.0917739868164062,
+    2.296570062637329,
+    0.2150000035762787
+   ],
+   "bottomCenter": [
+    109.45469284057617,
+    0.0,
+    0.0
+   ],
+   "tris": 52,
+   "parts": {
+    "StepStoneC_stone_grey": {
+     "swatch": "stone_grey",
+     "color": "A8A59E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      109.45469665527344,
+      0.0,
+      0.10750000178813934
+     ],
+     "tris": 52,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single stepping stone ~2.2 x 2.6 x 0.2, irregular outline. Rotate freely; sink 0.05 into soil."
+  },
+  {
+   "name": "SteppingPathA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    3.231597900390625,
+    17.891197204589844,
+    0.2150000035762787
+   ],
+   "bottomCenter": [
+    114.61637878417969,
+    0.0,
+    0.0
+   ],
+   "tris": 276,
+   "parts": {
+    "SteppingPathA_stone_grey": {
+     "swatch": "stone_grey",
+     "color": "A8A59E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      114.61637878417969,
+      0.0,
+      0.10750000178813934
+     ],
+     "tris": 276,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "6 staggered stepping stones along Y, pitch 3.2, matching the old side-yard path. The stones are separate on purpose (gaps between them)."
+  },
+  {
+   "name": "GravelStripA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    10.0,
+    3.0,
+    0.3400000035762787
+   ],
+   "bottomCenter": [
+    123.732177734375,
+    0.0,
+    0.0
+   ],
+   "tris": 652,
+   "parts": {
+    "GravelStripA_edging_stone": {
+     "swatch": "edging_stone",
+     "color": "A39A8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      123.732177734375,
+      0.0,
+      0.17000000178813934
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GravelStripA_gravel": {
+     "swatch": "gravel",
+     "color": "9C968C",
+     "material": "Pebble",
+     "transparency": 0,
+     "center": [
+      123.732177734375,
+      0.0,
+      0.10573634505271912
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Gravel strip 10 x 3, fill top ~0.2 (old 0.18) inside a 0.3 wide border at 0.34. Border runs up the fill so the two never share a surface."
+  },
+  {
+   "name": "GravelStripB",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    5.0,
+    5.0,
+    0.3400000035762787
+   ],
+   "bottomCenter": [
+    133.732177734375,
+    0.0,
+    0.0
+   ],
+   "tris": 632,
+   "parts": {
+    "GravelStripB_edging_stone": {
+     "swatch": "edging_stone",
+     "color": "A39A8E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      133.732177734375,
+      0.0,
+      0.17000000178813934
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GravelStripB_gravel": {
+     "swatch": "gravel",
+     "color": "9C968C",
+     "material": "Pebble",
+     "transparency": 0,
+     "center": [
+      133.732177734375,
+      0.0,
+      0.10611788928508759
+     ],
+     "tris": 200,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Gravel strip 5 x 5, fill top ~0.2 (old 0.18) inside a 0.3 wide border at 0.34. Border runs up the fill so the two never share a surface."
+  },
+  {
+   "name": "TurfSlabA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    10.0,
+    10.0,
+    0.20000000298023224
+   ],
+   "bottomCenter": [
+    143.732177734375,
+    0.0,
+    0.0
+   ],
+   "tris": 108,
+   "parts": {
+    "TurfSlabA_turf": {
+     "swatch": "turf",
+     "color": "5E8A3A",
+     "material": "Grass",
+     "transparency": 0,
+     "center": [
+      143.732177734375,
+      0.0,
+      0.10000000149011612
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Lawn patch / turf slab 10 x 10 x 0.2 (old lawns 0.2). Tile edge to edge; overlap 0.05 to hide seams."
+  },
+  {
+   "name": "TurfSlabB",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    20.0,
+    10.0,
+    0.20000000298023224
+   ],
+   "bottomCenter": [
+    161.232177734375,
+    0.0,
+    0.0
+   ],
+   "tris": 108,
+   "parts": {
+    "TurfSlabB_turf": {
+     "swatch": "turf",
+     "color": "5E8A3A",
+     "material": "Grass",
+     "transparency": 0,
+     "center": [
+      161.232177734375,
+      0.0,
+      0.10000000149011612
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Lawn patch / turf slab 20 x 10 x 0.2 (old lawns 0.2). Tile edge to edge; overlap 0.05 to hide seams."
+  },
+  {
+   "name": "PathSlabA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    12.0,
+    4.0,
+    0.30000001192092896
+   ],
+   "bottomCenter": [
+    179.732177734375,
+    0.0,
+    0.0
+   ],
+   "tris": 368,
+   "parts": {
+    "PathSlabA_concrete_dk": {
+     "swatch": "concrete_dk",
+     "color": "8E8A83",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      179.732177734375,
+      0.0,
+      0.10000000149011612
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PathSlabA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      179.732177734375,
+      0.0,
+      0.20000000298023224
+     ],
+     "tris": 324,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Concrete walkway 12.0 x 4.0 x 0.3 in 3 panels with expansion joints (dark base shows through the 0.12 joints). Old walkway top 0.3."
+  },
+  {
+   "name": "PatioSlabA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    10.600006103515625,
+    8.600000381469727,
+    0.30000001192092896
+   ],
+   "bottomCenter": [
+    193.5321807861328,
+    0.0,
+    0.0
+   ],
+   "tris": 944,
+   "parts": {
+    "PatioSlabA_concrete_dk": {
+     "swatch": "concrete_dk",
+     "color": "8E8A83",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      193.5321807861328,
+      0.0,
+      0.14000000059604645
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PatioSlabA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      193.5321807861328,
+      1.1920928955078125e-07,
+      0.25
+     ],
+     "tris": 792,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Patio slab 10.6 x 8.6 x 0.3: dark soldier border with 4 x 4 staggered 2.5 x 2 pavers (old patio 50 x 18, pavers 2.5 x 2 at 0.3). Tile several for a full patio."
+  },
+  {
+   "name": "ThresholdStoneA",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    5.0,
+    0.5,
+    0.25
+   ],
+   "bottomCenter": [
+    203.83216857910156,
+    0.0,
+    0.0
+   ],
+   "tris": 108,
+   "parts": {
+    "ThresholdStoneA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      203.83216857910156,
+      0.0,
+      0.125
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Gate threshold stone 5 x 0.5 x 0.25 (old Fence_GateStone), sits under the side gate."
+  }
+ ]
+}

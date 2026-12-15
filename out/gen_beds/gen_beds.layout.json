@@ -1,0 +1,92 @@
+[
+ {
+  "asset": "BedQueenA",
+  "frame": "BedQueenA",
+  "bottomCenter": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "asset": "MattressQueenA",
+  "frame": "BedQueenA",
+  "bottomCenter": [
+   -0.0,
+   -0.275,
+   1.46
+  ]
+ },
+ {
+  "asset": "PillowQueenA",
+  "frame": "BedQueenA",
+  "bottomCenter": [
+   -1.75,
+   2.92,
+   2.6
+  ]
+ },
+ {
+  "asset": "PillowQueenA",
+  "frame": "BedQueenA",
+  "bottomCenter": [
+   1.75,
+   2.92,
+   2.6
+  ]
+ },
+ {
+  "asset": "BlanketQueenA",
+  "frame": "BedQueenA",
+  "bottomCenter": [
+   -0.0,
+   -1.595,
+   1.797
+  ]
+ },
+ {
+  "asset": "BedSingleA",
+  "frame": "BedSingleA",
+  "bottomCenter": [
+   0,
+   0,
+   0
+  ]
+ },
+ {
+  "asset": "MattressSingleA",
+  "frame": "BedSingleA",
+  "bottomCenter": [
+   -0.0,
+   -0.275,
+   1.46
+  ]
+ },
+ {
+  "asset": "PillowSingleA",
+  "frame": "BedSingleA",
+  "bottomCenter": [
+   -1.25,
+   2.62,
+   2.6
+  ]
+ },
+ {
+  "asset": "PillowSingleA",
+  "frame": "BedSingleA",
+  "bottomCenter": [
+   1.25,
+   2.62,
+   2.6
+  ]
+ },
+ {
+  "asset": "BlanketSingleA",
+  "frame": "BedSingleA",
+  "bottomCenter": [
+   -0.0,
+   -1.37,
+   1.784
+  ]
+ }
+]

@@ -1,0 +1,211 @@
+"""F7 soft goods: rugs, runners, towel stool, shower curtain (ASSET_LIB.md 4.3).
+
+Brief
+- RugRect<W>x<D> / RunnerRect<W>x<D>: one asset per distinct size in the Suburban House (W along X, D along Y,
+  studs, "p" for the decimal point). Flat (0.16 body, 0.19 with border), bottom on z = 0, softly rolled edge.
+  Looks: bordered (outer border + thin inner line inset from it), bound (plain field, bound edge), striped
+  runner (end stripes + bound edge + fringe). Seen from above at 5-15 studs while vacuuming.
+  The body is its own mesh <Asset>_CleanRug (keep) and covers the full footprint; border/stripes/fringe are
+  merged by swatch on top. Budget <= 300 tris each.
+- TowelStool A: 1.2 x 1.2 x 1.8. Silhouette: round wood seat on four splayed legs with a ring stretcher, two
+  folded towels stacked on the seat. Budget <= 600.
+- ShowerCurtainA: 1.6 wide x 5.4 tall x ~0.3. Silhouette: pleated curtain hanging from rings on a chrome rod.
+  Pleats = sine cross-section, deeper toward the hem, gathered at the rings. Budget <= 1500.
+"""
+
+import math
+import os
+import sys
+
+import bmesh
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
+from lib_common import Library  # noqa: E402
+
+BODY_H = 0.16     # rug body thickness (old house: 0.15)
+TOP_H = 0.19      # top of border / stripes
+
+
+def fmt(v):
+    s = f"{v:g}"
+    return s.replace(".", "p")
+
+
+def frame(a, role, x0, y0, x1, y1, w, zb, zt, c, swatch):
+    """Rectangular ring (mitred corners), width w, bottom zb, top zt with chamfer c on both top edges."""
+    prof = [(0, zb), (0, zt - c), (c, zt), (w - c, zt), (w, zt - c), (w, zb)]
+    bm = bmesh.new()
+    rows = []
+    for d, z in prof:
+        pts = [(x0 + d, y0 + d), (x1 - d, y0 + d), (x1 - d, y1 - d), (x0 + d, y1 - d)]
+        rows.append([bm.verts.new((px, py, z)) for px, py in pts])
+    n = len(prof)
+    for k in range(n):
+        r0, r1 = rows[k], rows[(k + 1) % n]
+        for i in range(4):
+            j = (i + 1) % 4
+            bm.faces.new((r0[i], r0[j], r1[j], r1[i]))
+    return a._finish(role, bm, swatch)
+
+
+def fringe(a, role, x_edge, side, hy, swatch, teeth):
+    """Flat sawtooth tassel strip poking out of one short end (side = +1 / -1)."""
+    xs = x_edge - side * 0.2        # tucked under the body
+    x_base = x_edge + side * 0.12
+    x_tip = x_edge + side * 0.42
+    ys = [-hy + 0.12 + (2 * hy - 0.24) * k / teeth for k in range(teeth + 1)]
+    bm = bmesh.new()
+    pts = [(xs, ys[0])]
+    for k in range(teeth):
+        pts.append((x_base, ys[k]))
+        pts.append((x_tip, (ys[k] + ys[k + 1]) / 2))
+    pts += [(x_base, ys[-1]), (xs, ys[-1])]
+    if side < 0:
+        pts.reverse()
+    vs = [bm.verts.new((px, py, 0.0)) for px, py in pts]
+    f = bm.faces.new(vs)
+    res = bmesh.ops.extrude_face_region(bm, geom=[f])
+    top = [e for e in res["geom"] if isinstance(e, bmesh.types.BMVert)]
+    bmesh.ops.translate(bm, verts=top, vec=(0, 0, 0.045))
+    return a._finish(role, bm, swatch, smooth=False)
+
+
+def rug(lib, kind, W, D, field, border, look, line=None, teeth=0, stripes=0, name=None):
+    prefix = "Runner" if kind == "runner" else "Rug"
+    name = name or f"{prefix}Rect{fmt(W)}x{fmt(D)}"
+    hx, hy = W / 2, D / 2
+    with lib.asset(name, category="Soft", collision="Box") as a:
+        a.rbox("CleanRug", (-hx, -hy, 0), (hx, hy, BODY_H), field, bev=0.07, seg=2, keep=True)
+        m = 0.06                                   # border sits just inside the rolled edge
+        bw = min(0.5, max(0.22, 0.045 * min(W, D) + 0.12))
+        if look == "bordered":
+            frame(a, "Border", -hx + m, -hy + m, hx - m, hy - m, bw, 0.1, TOP_H, 0.03, border)
+            g = bw + 0.22
+            frame(a, "Line", -hx + m + g, -hy + m + g, hx - m - g, hy - m - g, 0.1, 0.1, BODY_H + 0.025, 0.02,
+                  line or border)
+        elif look == "bound":
+            frame(a, "Binding", -hx + m, -hy + m, hx - m, hy - m, 0.2, 0.1, TOP_H, 0.03, border)
+        elif look == "striped":
+            frame(a, "Binding", -hx + m, -hy + m, hx - m, hy - m, 0.2, 0.1, TOP_H, 0.03, border)
+            span = W - 2 * (m + 0.2) - 0.6
+            for i in range(stripes):
+                x = -span / 2 + span * i / max(1, stripes - 1)
+                a.rbox(f"Stripe{i}", (x - 0.14, -hy + m + 0.3, 0.12), (x + 0.14, hy - m - 0.3, BODY_H + 0.02),
+                       line or border, bev=0)
+        if teeth:
+            fringe(a, "FringeL", -hx, -1, hy, border, teeth)
+            fringe(a, "FringeR", hx, 1, hy, border, teeth)
+
+
+def towel(a, role, L, w, h, z0, swatch, rot=0.0, flip=1):
+    """Towel folded in thirds: half-round roll on one long side, three stacked layer edges (hem grooves between)
+    on the other, softly crowned top. Centred on x = y = 0, bottom at z0."""
+    r = h / 2
+    cy = -w / 2 + r
+    pr = []                                        # section (y, z): roll, crowned top, layer edges
+    for k in range(7):
+        ang = -math.pi / 2 - math.pi * k / 6
+        pr.append((cy + r * math.cos(ang), r + r * math.sin(ang)))
+    pr += [(0.0, h + 0.012)]
+    for i in range(3):
+        zt, zb = h - i * h / 3, h - (i + 1) * h / 3
+        pr += [(w / 2 - 0.03, zt), (w / 2, zt - 0.045), (w / 2, zb + 0.045)]
+    pr.append((w / 2 - 0.03, 0.0))
+    bm = bmesh.new()
+    rings = [[bm.verts.new((x, flip * y, z)) for y, z in pr] for x in (-L / 2, L / 2)]
+    n = len(pr)
+    for i in range(n):
+        j = (i + 1) % n
+        bm.faces.new((rings[0][i], rings[0][j], rings[1][j], rings[1][i]))
+    bm.faces.new(rings[0])
+    bm.faces.new(rings[1][::-1])
+    return a._finish(role, bm, swatch, loc=(0, 0, z0), rot=(0, 0, rot))
+
+
+def towel_stool(lib):
+    with lib.asset("TowelStoolA", category="Soft", collision="Hull") as a:
+        R = 0.6
+        # round seat with rolled rim
+        a.lathe("Seat", [(0, 1.2), (R - 0.07, 1.2), (R - 0.02, 1.215), (R, 1.25), (R, 1.3), (R - 0.03, 1.345),
+                         (R - 0.1, 1.36), (0, 1.36)], "walnut", seg=20)
+        # four splayed legs, sunk into the seat; ring stretcher through the legs
+        for i in range(4):
+            ang = math.radians(45 + 90 * i)
+            top = (0.4 * math.cos(ang), 0.4 * math.sin(ang), 1.26)
+            bot = (0.5 * math.cos(ang), 0.5 * math.sin(ang), 0.0)
+            a.tube(f"Leg{i}", bot, top, 0.055, 0.075, "walnut", seg=6)
+        rr = 0.455
+        ring = a.lathe("Ring", [(rr - 0.04, 0.4), (rr, 0.37), (rr + 0.04, 0.4), (rr, 0.43)], "walnut", seg=20,
+                closed=True)
+        # folded towels: wide cream one under a smaller blue one, rounded folds, slightly offset
+        ring.data.set_sharp_from_angle(angle=math.pi)   # fully smooth: reads as a round hoop
+        towel(a, "TowelA", 1.0, 0.76, 0.27, 1.33, "bed_w", rot=0.05)
+        towel(a, "TowelB", 0.78, 0.58, 0.23, 1.57, "fab_blue_c", rot=0.2, flip=-1)
+
+
+def curtain(lib):
+    with lib.asset("ShowerCurtainA", category="Soft", collision="Box") as a:
+        import bmesh as bm_
+        P, per = 6, 5                   # pleats, samples per pleat
+        N = P * per
+        x0, x1 = -0.75, 0.75
+        rod_z = 5.3
+        ring_r, ring_t = 0.1, 0.028
+        ring_cz = rod_z - 0.03
+        top_z = ring_cz - 0.09
+        zs = [0.0, 0.9, 2.2, 3.7, top_z]
+        amp = [0.125, 0.115, 0.1, 0.075, 0.045]
+        t = 0.025
+        bm = bm_.new()
+        front, back = [], []
+        for j, z in enumerate(zs):
+            fr, bk = [], []
+            for i in range(N + 1):
+                x = x0 + (x1 - x0) * i / N
+                y = amp[j] * math.sin(math.tau * i / per)
+                # hem sways slightly
+                if j == 0:
+                    y += 0.02 * math.sin(math.tau * i / N * 1.5)
+                fr.append(bm.verts.new((x, y - t, z)))
+                bk.append(bm.verts.new((x, y + t, z)))
+            front.append(fr)
+            back.append(bk)
+        for j in range(len(zs) - 1):
+            for i in range(N):
+                bm.faces.new((front[j][i], front[j][i + 1], front[j + 1][i + 1], front[j + 1][i]))
+                bm.faces.new((back[j][i + 1], back[j][i], back[j + 1][i], back[j + 1][i + 1]))
+        for i in range(N):
+            bm.faces.new((front[-1][i], front[-1][i + 1], back[-1][i + 1], back[-1][i]))
+            bm.faces.new((front[0][i + 1], front[0][i], back[0][i], back[0][i + 1]))
+        for j in range(len(zs) - 1):
+            bm.faces.new((front[j][0], front[j + 1][0], back[j + 1][0], back[j][0]))
+            bm.faces.new((front[j + 1][N], front[j][N], back[j][N], back[j + 1][N]))
+        a._finish("Curtain", bm, "fab_blue_c", sharp=60, double_sided=False)
+        # rod + rings
+        a.tube("Rod", (-0.78, 0, rod_z), (0.78, 0, rod_z), 0.05, 0.05, "chrome", seg=8, cap_round=0.7)
+        for k in range(P + 1):
+            x = x0 + (x1 - x0) * k / P
+            prof = [(ring_r - ring_t, 0), (ring_r, -ring_t), (ring_r + ring_t, 0), (ring_r, ring_t)]
+            a.lathe(f"Ring{k}", prof, "chrome", seg=10, loc=(x, 0, ring_cz), rot=(0, math.pi / 2, 0), closed=True)
+
+
+if __name__ == "__main__":
+    lib = Library("gen_soft")
+    # bordered: border + thin inset line (field, border, line)
+    rug(lib, "rug", 18, 12, "rug_cream", "rug_bord_dk", "bordered", line="rug_rust")           # Master
+    rug(lib, "rug", 16, 12, "rug_rust", "rug_bord", "bordered", line="rug_bord_dk")            # Living
+    rug(lib, "rug", 14, 11, "rug_navy", "rug_bord", "bordered", line="rug_rust")               # Family, Dining
+    rug(lib, "rug", 14, 10, "fab_blue_c", "rug_bord", "bound")                                 # Bedroom2, Bedroom3
+    rug(lib, "rug", 10, 6.6, "rug_navy", "rug_bord", "bound")                                  # Office
+    rug(lib, "rug", 9, 7, "fab_oat", "rug_bord_dk", "bordered", line="rug_bord")               # Foyer
+    rug(lib, "rug", 8, 5, "rug_cream", "fab_grey", "bound")                                    # MasterBath
+    rug(lib, "rug", 7, 4, "fab_grey", "rug_bord", "bound")                                     # Laundry
+    rug(lib, "rug", 5, 4, "fab_blue_c", "rug_bord", "bound")                                   # Bath2
+    rug(lib, "rug", 4.5, 7, "rug_rust", "rug_bord_dk", "bordered", line="rug_bord")            # Hall
+    rug(lib, "rug", 3.5, 5, "rug_cream", "fab_grey", "bound")                                  # HalfBath
+    rug(lib, "runner", 12, 3.5, "rug_olive", "rug_bord", "striped", line="rug_bord_dk", teeth=4, stripes=4)   # Kitchen
+    rug(lib, "runner", 20, 3.2, "rug_rust", "rug_bord_dk", "striped", line="rug_bord", teeth=4, stripes=5)   # StairHall
+    rug(lib, "runner", 36, 4, "fab_green", "rug_bord", "striped", line="rug_bord_dk", teeth=4, stripes=5)   # UpperHall
+    towel_stool(lib)
+    curtain(lib)
+    lib.finish()

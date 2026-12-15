@@ -1,0 +1,6234 @@
+{
+ "_palette": {
+  "oak": {
+   "hex": "#C49A6C",
+   "material": "Wood"
+  },
+  "walnut": {
+   "hex": "#7A5235",
+   "material": "Wood"
+  },
+  "birch": {
+   "hex": "#DDBF94",
+   "material": "Wood"
+  },
+  "wood_dk": {
+   "hex": "#4B3527",
+   "material": "Wood"
+  },
+  "paint_w": {
+   "hex": "#F1EEE7",
+   "material": "SmoothPlastic"
+  },
+  "paint_cr": {
+   "hex": "#E4D9C4",
+   "material": "SmoothPlastic"
+  },
+  "cab_sage": {
+   "hex": "#8DA28A",
+   "material": "SmoothPlastic"
+  },
+  "cab_navy": {
+   "hex": "#2F4058",
+   "material": "SmoothPlastic"
+  },
+  "quartz": {
+   "hex": "#ECE8E0",
+   "material": "Marble"
+  },
+  "steel": {
+   "hex": "#C3C8CD",
+   "material": "Metal"
+  },
+  "steel_dk": {
+   "hex": "#7E848B",
+   "material": "Metal"
+  },
+  "black": {
+   "hex": "#1E1F22",
+   "material": "SmoothPlastic"
+  },
+  "blk_metal": {
+   "hex": "#2C2D31",
+   "material": "Metal"
+  },
+  "chrome": {
+   "hex": "#DCE1E6",
+   "material": "Metal"
+  },
+  "brass": {
+   "hex": "#B8954E",
+   "material": "Metal"
+  },
+  "porcelain": {
+   "hex": "#F7F6F2",
+   "material": "SmoothPlastic"
+  },
+  "screen": {
+   "hex": "#101215",
+   "material": "Glass"
+  },
+  "glass_dk": {
+   "hex": "#3B4A55",
+   "material": "Glass"
+  },
+  "mirror": {
+   "hex": "#BFD3DC",
+   "material": "Glass"
+  },
+  "shower_gl": {
+   "hex": "#CFE3EA",
+   "material": "Glass"
+  },
+  "fab_blue": {
+   "hex": "#71879A",
+   "material": "Fabric"
+  },
+  "fab_blue_c": {
+   "hex": "#8EA3B4",
+   "material": "Fabric"
+  },
+  "fab_mustard": {
+   "hex": "#C79B3B",
+   "material": "Fabric"
+  },
+  "fab_oat": {
+   "hex": "#BFB29B",
+   "material": "Fabric"
+  },
+  "fab_oat_c": {
+   "hex": "#D8CDB9",
+   "material": "Fabric"
+  },
+  "fab_terra": {
+   "hex": "#BF6A4C",
+   "material": "Fabric"
+  },
+  "fab_linen": {
+   "hex": "#D9CFBE",
+   "material": "Fabric"
+  },
+  "fab_grey": {
+   "hex": "#7C8088",
+   "material": "Fabric"
+  },
+  "fab_green": {
+   "hex": "#6F8A6A",
+   "material": "Fabric"
+  },
+  "leather": {
+   "hex": "#5B3A29",
+   "material": "Leather"
+  },
+  "bed_w": {
+   "hex": "#F4F1EA",
+   "material": "Fabric"
+  },
+  "blanket_m": {
+   "hex": "#CDBEA5",
+   "material": "Fabric"
+  },
+  "blanket_2": {
+   "hex": "#3F7F86",
+   "material": "Fabric"
+  },
+  "blanket_3": {
+   "hex": "#D9826E",
+   "material": "Fabric"
+  },
+  "rug_rust": {
+   "hex": "#A65A45",
+   "material": "Fabric"
+  },
+  "rug_navy": {
+   "hex": "#3D5873",
+   "material": "Fabric"
+  },
+  "rug_olive": {
+   "hex": "#7D8C66",
+   "material": "Fabric"
+  },
+  "rug_coir": {
+   "hex": "#9C8763",
+   "material": "Fabric"
+  },
+  "rug_red": {
+   "hex": "#8E3E3A",
+   "material": "Fabric"
+  },
+  "rug_sand": {
+   "hex": "#CDBB9C",
+   "material": "Fabric"
+  },
+  "rug_lav": {
+   "hex": "#A995C0",
+   "material": "Fabric"
+  },
+  "rug_sky": {
+   "hex": "#A9C9DA",
+   "material": "Fabric"
+  },
+  "rug_grey": {
+   "hex": "#9AA3AD",
+   "material": "Fabric"
+  },
+  "rug_cream": {
+   "hex": "#E7E1D4",
+   "material": "Fabric"
+  },
+  "rug_sage": {
+   "hex": "#5E7055",
+   "material": "Fabric"
+  },
+  "rug_bord": {
+   "hex": "#EBE3D1",
+   "material": "Fabric"
+  },
+  "rug_bord_dk": {
+   "hex": "#4A3B32",
+   "material": "Fabric"
+  },
+  "leaf": {
+   "hex": "#4F7D3F",
+   "material": "SmoothPlastic"
+  },
+  "leaf_dk": {
+   "hex": "#36602F",
+   "material": "SmoothPlastic"
+  },
+  "pot": {
+   "hex": "#B4643F",
+   "material": "SmoothPlastic"
+  },
+  "soil": {
+   "hex": "#4A3A2C",
+   "material": "SmoothPlastic"
+  },
+  "shade": {
+   "hex": "#F2E8D2",
+   "material": "Fabric"
+  },
+  "c_red": {
+   "hex": "#B04A3E",
+   "material": "SmoothPlastic"
+  },
+  "c_blue": {
+   "hex": "#3E5F8A",
+   "material": "SmoothPlastic"
+  },
+  "c_green": {
+   "hex": "#5B7A4D",
+   "material": "SmoothPlastic"
+  },
+  "c_yellow": {
+   "hex": "#D9AE48",
+   "material": "SmoothPlastic"
+  },
+  "c_cream": {
+   "hex": "#E6DCC2",
+   "material": "SmoothPlastic"
+  },
+  "art_a": {
+   "hex": "#D98F5B",
+   "material": "SmoothPlastic"
+  },
+  "art_b": {
+   "hex": "#4F7C8F",
+   "material": "SmoothPlastic"
+  },
+  "appliance": {
+   "hex": "#F0F0ED",
+   "material": "SmoothPlastic"
+  },
+  "cardboard": {
+   "hex": "#B58B5A",
+   "material": "Cardboard"
+  },
+  "tub_blue": {
+   "hex": "#3E6FA6",
+   "material": "SmoothPlastic"
+  },
+  "plastic_g": {
+   "hex": "#9A9FA5",
+   "material": "SmoothPlastic"
+  },
+  "peg": {
+   "hex": "#B38D60",
+   "material": "Wood"
+  }
+ },
+ "Office_Desk": {
+  "room": "Office",
+  "tris": 316,
+  "min": [
+   -26.0,
+   -1.0,
+   1.2
+  ],
+  "max": [
+   -20.0,
+   2.03,
+   4.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Office_Chair": {
+  "room": "Office",
+  "tris": 620,
+  "min": [
+   -24.17,
+   2.23,
+   1.2
+  ],
+  "max": [
+   -21.83,
+   4.45,
+   5.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "blk_metal"
+ },
+ "CA_Steam_OfficeChairSeat": {
+  "room": "Office",
+  "tris": 44,
+  "min": [
+   -23.95,
+   2.4,
+   3.0
+  ],
+  "max": [
+   -22.05,
+   4.2,
+   3.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_grey"
+ },
+ "Office_Monitor": {
+  "room": "Office",
+  "tris": 320,
+  "min": [
+   -25.5,
+   -0.75,
+   4.6
+  ],
+  "max": [
+   -21.28,
+   1.15,
+   7.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "black"
+ },
+ "Office_Bookshelf": {
+  "room": "Office",
+  "tris": 204,
+  "min": [
+   -26.0,
+   10.25,
+   1.2
+  ],
+  "max": [
+   -20.0,
+   11.65,
+   8.7
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Office_BookshelfBooks": {
+  "room": "Office",
+  "tris": 3916,
+  "min": [
+   -25.718,
+   10.35,
+   1.55
+  ],
+  "max": [
+   -20.23,
+   11.53,
+   8.233
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Office_FilingCabinet": {
+  "room": "Office",
+  "tris": 292,
+  "min": [
+   -35.35,
+   9.25,
+   1.2
+  ],
+  "max": [
+   -33.55,
+   11.65,
+   5.7
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "steel_dk"
+ },
+ "CA_Vacuum_OfficeRug": {
+  "room": "Office",
+  "tris": 20,
+  "min": [
+   -33.0,
+   2.43,
+   1.2
+  ],
+  "max": [
+   -23.0,
+   9.0,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "Office_Plant": {
+  "room": "Office",
+  "tris": 216,
+  "min": [
+   -10.129,
+   -9.178,
+   1.2
+  ],
+  "max": [
+   -8.602,
+   -7.874,
+   6.078
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "leaf"
+ },
+ "Bin_Office": {
+  "room": "Office",
+  "tris": 252,
+  "min": [
+   -19.8,
+   0.52,
+   1.2
+  ],
+  "max": [
+   -18.1,
+   2.1,
+   3.52
+  ],
+  "origin": [
+   -18.95,
+   1.2,
+   1.2
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bin_Office_Lid": {
+  "room": "Office",
+  "tris": 248,
+  "min": [
+   -19.81,
+   0.54,
+   3.52
+  ],
+  "max": [
+   -18.09,
+   1.86,
+   3.7
+  ],
+  "origin": [
+   -18.95,
+   0.54,
+   3.52
+  ],
+  "material": "Metal",
+  "main_role": "steel",
+  "hinge_point": [
+   -18.95,
+   0.54,
+   3.52
+  ],
+  "hinge_axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "open_note": "rotate about hinge_axis so the front edge lifts (about 70 deg)"
+ },
+ "Office_Art": {
+  "room": "Office",
+  "tris": 80,
+  "min": [
+   -8.54,
+   7.0,
+   7.0
+  ],
+  "max": [
+   -8.35,
+   10.0,
+   9.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Office_FloorLamp": {
+  "room": "Office",
+  "tris": 148,
+  "min": [
+   -35.3,
+   6.318,
+   1.2
+  ],
+  "max": [
+   -33.9,
+   7.682,
+   6.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "shade"
+ },
+ "Office_Armchair_Frame": {
+  "room": "Office",
+  "tris": 236,
+  "min": [
+   -31.65,
+   -0.05,
+   1.2
+  ],
+  "max": [
+   -28.35,
+   4.05,
+   4.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Leather",
+  "main_role": "leather"
+ },
+ "CA_Steam_OfficeArmchairSeat": {
+  "room": "Office",
+  "tris": 44,
+  "min": [
+   -30.83,
+   0.73,
+   2.52
+  ],
+  "max": [
+   -28.33,
+   3.27,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Leather",
+  "main_role": "leather"
+ },
+ "CA_Steam_OfficeArmchairBack": {
+  "room": "Office",
+  "tris": 44,
+  "min": [
+   -30.83,
+   0.73,
+   3.42
+  ],
+  "max": [
+   -30.0,
+   3.27,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Leather",
+  "main_role": "leather"
+ },
+ "CA_Vacuum_FoyerRug": {
+  "room": "Foyer",
+  "tris": 20,
+  "min": [
+   -2.5,
+   -6.5,
+   1.2
+  ],
+  "max": [
+   6.5,
+   0.5,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord_dk"
+ },
+ "Foyer_Console": {
+  "room": "Foyer",
+  "tris": 408,
+  "min": [
+   10.23,
+   5.6,
+   1.2
+  ],
+  "max": [
+   11.65,
+   9.6,
+   5.64
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Foyer_MirrorFrame": {
+  "room": "Foyer",
+  "tris": 188,
+  "min": [
+   11.47,
+   5.88,
+   5.78
+  ],
+  "max": [
+   11.65,
+   9.32,
+   9.82
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Foyer_MirrorGlass": {
+  "room": "Foyer",
+  "tris": 12,
+  "min": [
+   11.53,
+   6.1,
+   6.0
+  ],
+  "max": [
+   11.63,
+   9.1,
+   9.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Glass",
+  "main_role": "mirror"
+ },
+ "Foyer_Bench": {
+  "room": "Foyer",
+  "tris": 320,
+  "min": [
+   -7.65,
+   5.4,
+   1.2
+  ],
+  "max": [
+   -6.15,
+   8.8,
+   3.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Foyer_CoatRack": {
+  "room": "Foyer",
+  "tris": 264,
+  "min": [
+   -7.134,
+   -9.041,
+   1.192
+  ],
+  "max": [
+   -5.76,
+   -7.559,
+   7.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Foyer_Plant": {
+  "room": "Foyer",
+  "tris": 200,
+  "min": [
+   -7.472,
+   9.992,
+   1.2
+  ],
+  "max": [
+   -6.083,
+   11.215,
+   4.064
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "pot"
+ },
+ "Living_Sofa_Frame": {
+  "room": "Living",
+  "tris": 236,
+  "min": [
+   29.55,
+   0.0,
+   1.2
+  ],
+  "max": [
+   40.85,
+   3.5,
+   4.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue"
+ },
+ "CA_Steam_LivingSofaSeat1": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   30.43,
+   0.82,
+   2.52
+  ],
+  "max": [
+   33.57,
+   3.52,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "CA_Steam_LivingSofaBack1": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   30.43,
+   0.82,
+   3.42
+  ],
+  "max": [
+   33.57,
+   1.65,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "CA_Steam_LivingSofaSeat2": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   33.63,
+   0.82,
+   2.52
+  ],
+  "max": [
+   36.77,
+   3.52,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "CA_Steam_LivingSofaBack2": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   33.63,
+   0.82,
+   3.42
+  ],
+  "max": [
+   36.77,
+   1.65,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "CA_Steam_LivingSofaSeat3": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   36.83,
+   0.82,
+   2.52
+  ],
+  "max": [
+   39.97,
+   3.52,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "CA_Steam_LivingSofaBack3": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   36.83,
+   0.82,
+   3.42
+  ],
+  "max": [
+   39.97,
+   1.65,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "Living_Sofa_ThrowPillow": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   38.45,
+   1.7,
+   3.4
+  ],
+  "max": [
+   39.75,
+   2.1,
+   4.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_mustard"
+ },
+ "Living_Armchair1_Frame": {
+  "room": "Living",
+  "tris": 236,
+  "min": [
+   25.6,
+   3.65,
+   1.2
+  ],
+  "max": [
+   29.0,
+   8.05,
+   4.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_mustard"
+ },
+ "CA_Steam_ArmchairSeat1": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   26.42,
+   4.48,
+   2.52
+  ],
+  "max": [
+   29.02,
+   7.22,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_mustard"
+ },
+ "CA_Steam_ArmchairBack1": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   26.42,
+   4.48,
+   3.42
+  ],
+  "max": [
+   27.25,
+   7.22,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_mustard"
+ },
+ "Living_Armchair2_Frame": {
+  "room": "Living",
+  "tris": 236,
+  "min": [
+   39.4,
+   7.2,
+   1.2
+  ],
+  "max": [
+   42.8,
+   11.6,
+   4.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_mustard"
+ },
+ "CA_Steam_ArmchairSeat2": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   39.38,
+   8.03,
+   2.52
+  ],
+  "max": [
+   41.98,
+   10.77,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_mustard"
+ },
+ "CA_Steam_ArmchairBack2": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   41.15,
+   8.03,
+   3.42
+  ],
+  "max": [
+   41.98,
+   10.77,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_mustard"
+ },
+ "Living_CoffeeTable": {
+  "room": "Living",
+  "tris": 268,
+  "min": [
+   32.2,
+   5.6,
+   1.2
+  ],
+  "max": [
+   38.2,
+   8.0,
+   3.16
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Living_TVConsole": {
+  "room": "Living",
+  "tris": 236,
+  "min": [
+   32.1,
+   9.98,
+   1.2
+  ],
+  "max": [
+   38.3,
+   11.65,
+   3.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Living_TV": {
+  "room": "Living",
+  "tris": 112,
+  "min": [
+   32.4,
+   10.6,
+   3.2
+  ],
+  "max": [
+   38.0,
+   11.3,
+   6.75
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "black"
+ },
+ "Living_SideTable": {
+  "room": "Living",
+  "tris": 296,
+  "min": [
+   27.8,
+   0.8,
+   1.2
+  ],
+  "max": [
+   29.4,
+   2.4,
+   5.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Living_SofaTable": {
+  "room": "Living",
+  "tris": 244,
+  "min": [
+   32.0,
+   -1.52,
+   1.2
+  ],
+  "max": [
+   38.4,
+   -0.2,
+   4.12
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Living_ReadingChair_Frame": {
+  "room": "Living",
+  "tris": 236,
+  "min": [
+   23.7,
+   -7.2,
+   1.2
+  ],
+  "max": [
+   27.1,
+   -2.8,
+   4.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_green"
+ },
+ "CA_Steam_ReadingChairSeat": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   23.68,
+   -6.37,
+   2.52
+  ],
+  "max": [
+   26.28,
+   -3.63,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_green"
+ },
+ "CA_Steam_ReadingChairBack": {
+  "room": "Living",
+  "tris": 44,
+  "min": [
+   25.45,
+   -6.37,
+   3.42
+  ],
+  "max": [
+   26.28,
+   -3.63,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_green"
+ },
+ "Living_Bookshelf": {
+  "room": "Living",
+  "tris": 204,
+  "min": [
+   12.4,
+   5.6,
+   1.2
+  ],
+  "max": [
+   13.8,
+   11.6,
+   8.7
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Living_BookshelfBooks": {
+  "room": "Living",
+  "tris": 3564,
+  "min": [
+   12.52,
+   5.883,
+   1.55
+  ],
+  "max": [
+   13.687,
+   11.37,
+   8.268
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "c_cream"
+ },
+ "CA_Vacuum_LivingRug": {
+  "room": "Living",
+  "tris": 20,
+  "min": [
+   25.0,
+   -3.83,
+   1.2
+  ],
+  "max": [
+   41.0,
+   8.17,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "Living_FloorLamp": {
+  "room": "Living",
+  "tris": 148,
+  "min": [
+   12.6,
+   -9.282,
+   1.2
+  ],
+  "max": [
+   14.0,
+   -7.918,
+   6.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "shade"
+ },
+ "Living_FloorLamp2": {
+  "room": "Living",
+  "tris": 148,
+  "min": [
+   41.9,
+   9.918,
+   1.2
+  ],
+  "max": [
+   43.3,
+   11.282,
+   6.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "shade"
+ },
+ "Living_Plant1": {
+  "room": "Living",
+  "tris": 216,
+  "min": [
+   41.679,
+   -9.353,
+   1.2
+  ],
+  "max": [
+   43.376,
+   -7.905,
+   6.62
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "leaf"
+ },
+ "Living_Plant2": {
+  "room": "Living",
+  "tris": 200,
+  "min": [
+   17.29,
+   10.058,
+   1.2
+  ],
+  "max": [
+   18.757,
+   11.349,
+   4.223
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "pot"
+ },
+ "Living_Art": {
+  "room": "Living",
+  "tris": 80,
+  "min": [
+   32.7,
+   11.46,
+   9.1
+  ],
+  "max": [
+   37.7,
+   11.65,
+   11.9
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Kitchen_BaseCabinetsBack": {
+  "room": "Kitchen",
+  "tris": 532,
+  "min": [
+   -35.4,
+   42.91,
+   1.2
+  ],
+  "max": [
+   -21.05,
+   45.4,
+   4.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "cab_sage"
+ },
+ "Kitchen_BaseCabinetsLeft": {
+  "room": "Kitchen",
+  "tris": 708,
+  "min": [
+   -35.4,
+   29.4,
+   1.2
+  ],
+  "max": [
+   -32.91,
+   43.05,
+   4.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "cab_sage"
+ },
+ "Kitchen_SinkCabinet": {
+  "room": "Kitchen",
+  "tris": 260,
+  "min": [
+   -21.0,
+   42.91,
+   1.2
+  ],
+  "max": [
+   -17.05,
+   45.4,
+   4.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "cab_sage"
+ },
+ "Kitchen_CounterCorner": {
+  "room": "Kitchen",
+  "tris": 68,
+  "min": [
+   -35.42,
+   29.3,
+   4.4
+  ],
+  "max": [
+   -30.55,
+   45.42,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Marble",
+  "main_role": "quartz"
+ },
+ "Kitchen_CounterBack": {
+  "room": "Kitchen",
+  "tris": 44,
+  "min": [
+   -27.45,
+   42.95,
+   4.4
+  ],
+  "max": [
+   -21.0,
+   45.42,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Marble",
+  "main_role": "quartz"
+ },
+ "Kitchen_CounterSink": {
+  "room": "Kitchen",
+  "tris": 224,
+  "min": [
+   -21.0,
+   42.95,
+   3.5
+  ],
+  "max": [
+   -17.05,
+   45.42,
+   5.897
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Marble",
+  "main_role": "quartz"
+ },
+ "Kitchen_Dishwasher": {
+  "room": "Kitchen",
+  "tris": 132,
+  "min": [
+   -17.05,
+   42.94,
+   1.2
+  ],
+  "max": [
+   -14.05,
+   45.42,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "steel_dk"
+ },
+ "Kitchen_Range": {
+  "room": "Kitchen",
+  "tris": 528,
+  "min": [
+   -30.45,
+   42.59,
+   1.2
+  ],
+  "max": [
+   -27.55,
+   45.4,
+   5.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Kitchen_Hood": {
+  "room": "Kitchen",
+  "tris": 156,
+  "min": [
+   -30.6,
+   43.7,
+   7.56
+  ],
+  "max": [
+   -27.4,
+   45.4,
+   15.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Kitchen_UpperCabinetsL": {
+  "room": "Kitchen",
+  "tris": 168,
+  "min": [
+   -35.4,
+   43.96,
+   7.0
+  ],
+  "max": [
+   -30.75,
+   45.4,
+   11.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "cab_sage"
+ },
+ "Kitchen_UpperCabinetsR": {
+  "room": "Kitchen",
+  "tris": 112,
+  "min": [
+   -27.25,
+   43.96,
+   7.0
+  ],
+  "max": [
+   -24.1,
+   45.4,
+   11.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "cab_sage"
+ },
+ "Kitchen_UpperCabinetFridge": {
+  "room": "Kitchen",
+  "tris": 100,
+  "min": [
+   -13.75,
+   42.61,
+   8.5
+  ],
+  "max": [
+   -10.75,
+   45.4,
+   10.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "cab_sage"
+ },
+ "Kitchen_Fridge": {
+  "room": "Kitchen",
+  "tris": 296,
+  "min": [
+   -13.75,
+   42.5,
+   1.2
+  ],
+  "max": [
+   -10.75,
+   45.4,
+   8.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Kitchen_Island": {
+  "room": "Kitchen",
+  "tris": 544,
+  "min": [
+   -24.2,
+   32.0,
+   1.2
+  ],
+  "max": [
+   -15.8,
+   36.5,
+   5.42
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "cab_navy"
+ },
+ "Kitchen_Stool1": {
+  "room": "Kitchen",
+  "tris": 228,
+  "min": [
+   -23.25,
+   30.219,
+   1.197
+  ],
+  "max": [
+   -21.75,
+   31.681,
+   4.12
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "blk_metal"
+ },
+ "Kitchen_Stool2": {
+  "room": "Kitchen",
+  "tris": 228,
+  "min": [
+   -20.75,
+   30.219,
+   1.197
+  ],
+  "max": [
+   -19.25,
+   31.681,
+   4.12
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "blk_metal"
+ },
+ "Kitchen_Stool3": {
+  "room": "Kitchen",
+  "tris": 228,
+  "min": [
+   -18.25,
+   30.219,
+   1.197
+  ],
+  "max": [
+   -16.75,
+   31.681,
+   4.12
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "blk_metal"
+ },
+ "Kitchen_Pendants": {
+  "room": "Kitchen",
+  "tris": 272,
+  "min": [
+   -22.75,
+   33.519,
+   8.8
+  ],
+  "max": [
+   -17.25,
+   34.981,
+   15.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "blk_metal"
+ },
+ "Kitchen_CounterDecor": {
+  "room": "Kitchen",
+  "tris": 284,
+  "min": [
+   -34.9,
+   29.634,
+   4.8
+  ],
+  "max": [
+   -33.45,
+   45.3,
+   5.9
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "blk_metal"
+ },
+ "CA_Vacuum_KitchenRug": {
+  "room": "Kitchen",
+  "tris": 20,
+  "min": [
+   -28.0,
+   37.8,
+   1.2
+  ],
+  "max": [
+   -16.0,
+   41.3,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "Bin_Kitchen": {
+  "room": "Kitchen",
+  "tris": 252,
+  "min": [
+   -35.43,
+   26.05,
+   1.2
+  ],
+  "max": [
+   -33.85,
+   27.75,
+   3.52
+  ],
+  "origin": [
+   -34.75,
+   26.9,
+   1.2
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bin_Kitchen_Lid": {
+  "room": "Kitchen",
+  "tris": 248,
+  "min": [
+   -35.41,
+   26.04,
+   3.52
+  ],
+  "max": [
+   -34.09,
+   27.76,
+   3.7
+  ],
+  "origin": [
+   -35.41,
+   26.9,
+   3.52
+  ],
+  "material": "Metal",
+  "main_role": "steel",
+  "hinge_point": [
+   -35.41,
+   26.9,
+   3.52
+  ],
+  "hinge_axis": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "open_note": "rotate about hinge_axis so the front edge lifts (about 70 deg)"
+ },
+ "Dining_Table": {
+  "room": "Dining",
+  "tris": 436,
+  "min": [
+   5.0,
+   32.0,
+   1.2
+  ],
+  "max": [
+   13.0,
+   36.4,
+   5.7
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Vacuum_DiningRug": {
+  "room": "Dining",
+  "tris": 20,
+  "min": [
+   1.5,
+   28.7,
+   1.2
+  ],
+  "max": [
+   15.5,
+   39.7,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "Dining_Chair1": {
+  "room": "Dining",
+  "tris": 272,
+  "min": [
+   6.05,
+   29.65,
+   1.2
+  ],
+  "max": [
+   7.95,
+   31.55,
+   5.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Steam_DiningSeat1": {
+  "room": "Dining",
+  "tris": 44,
+  "min": [
+   6.11,
+   29.85,
+   2.95
+  ],
+  "max": [
+   7.89,
+   31.51,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_linen"
+ },
+ "Dining_Chair2": {
+  "room": "Dining",
+  "tris": 272,
+  "min": [
+   10.05,
+   29.65,
+   1.2
+  ],
+  "max": [
+   11.95,
+   31.55,
+   5.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Steam_DiningSeat2": {
+  "room": "Dining",
+  "tris": 44,
+  "min": [
+   10.11,
+   29.85,
+   2.95
+  ],
+  "max": [
+   11.89,
+   31.51,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_linen"
+ },
+ "Dining_Chair3": {
+  "room": "Dining",
+  "tris": 272,
+  "min": [
+   6.05,
+   36.85,
+   1.2
+  ],
+  "max": [
+   7.95,
+   38.75,
+   5.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Steam_DiningSeat3": {
+  "room": "Dining",
+  "tris": 44,
+  "min": [
+   6.11,
+   36.89,
+   2.95
+  ],
+  "max": [
+   7.89,
+   38.55,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_linen"
+ },
+ "Dining_Chair4": {
+  "room": "Dining",
+  "tris": 272,
+  "min": [
+   10.05,
+   36.85,
+   1.2
+  ],
+  "max": [
+   11.95,
+   38.75,
+   5.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Steam_DiningSeat4": {
+  "room": "Dining",
+  "tris": 44,
+  "min": [
+   10.11,
+   36.89,
+   2.95
+  ],
+  "max": [
+   11.89,
+   38.55,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_linen"
+ },
+ "Dining_Chair5": {
+  "room": "Dining",
+  "tris": 272,
+  "min": [
+   2.75,
+   33.25,
+   1.2
+  ],
+  "max": [
+   4.65,
+   35.15,
+   5.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Steam_DiningSeat5": {
+  "room": "Dining",
+  "tris": 44,
+  "min": [
+   2.95,
+   33.31,
+   2.95
+  ],
+  "max": [
+   4.61,
+   35.09,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_linen"
+ },
+ "Dining_Chair6": {
+  "room": "Dining",
+  "tris": 272,
+  "min": [
+   13.35,
+   33.25,
+   1.2
+  ],
+  "max": [
+   15.25,
+   35.15,
+   5.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Steam_DiningSeat6": {
+  "room": "Dining",
+  "tris": 44,
+  "min": [
+   13.39,
+   33.31,
+   2.95
+  ],
+  "max": [
+   15.05,
+   35.09,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_linen"
+ },
+ "Dining_Sideboard": {
+  "room": "Dining",
+  "tris": 732,
+  "min": [
+   15.15,
+   43.77,
+   1.2
+  ],
+  "max": [
+   21.25,
+   45.45,
+   5.84
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Dining_Pendant": {
+  "room": "Dining",
+  "tris": 372,
+  "min": [
+   5.6,
+   33.615,
+   9.3
+  ],
+  "max": [
+   12.4,
+   34.785,
+   15.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "brass"
+ },
+ "Dining_Plant": {
+  "room": "Dining",
+  "tris": 216,
+  "min": [
+   -1.521,
+   43.847,
+   1.2
+  ],
+  "max": [
+   0.176,
+   45.295,
+   6.62
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "leaf"
+ },
+ "Dining_Art": {
+  "room": "Dining",
+  "tris": 80,
+  "min": [
+   14.25,
+   24.35,
+   7.95
+  ],
+  "max": [
+   15.75,
+   24.54,
+   9.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Family_Sectional_Frame": {
+  "room": "Family",
+  "tris": 280,
+  "min": [
+   30.55,
+   31.1,
+   1.2
+  ],
+  "max": [
+   41.85,
+   37.4,
+   4.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_oat"
+ },
+ "CA_Steam_FamilySofaSeat1": {
+  "room": "Family",
+  "tris": 44,
+  "min": [
+   37.83,
+   31.08,
+   2.52
+  ],
+  "max": [
+   40.97,
+   36.58,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_oat_c"
+ },
+ "CA_Steam_FamilySofaBack1": {
+  "room": "Family",
+  "tris": 44,
+  "min": [
+   37.83,
+   35.75,
+   3.42
+  ],
+  "max": [
+   40.97,
+   36.58,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_oat_c"
+ },
+ "CA_Steam_FamilySofaSeat2": {
+  "room": "Family",
+  "tris": 44,
+  "min": [
+   34.63,
+   33.88,
+   2.52
+  ],
+  "max": [
+   37.77,
+   36.58,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_oat_c"
+ },
+ "CA_Steam_FamilySofaBack2": {
+  "room": "Family",
+  "tris": 44,
+  "min": [
+   34.63,
+   35.75,
+   3.42
+  ],
+  "max": [
+   37.77,
+   36.58,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_oat_c"
+ },
+ "CA_Steam_FamilySofaSeat3": {
+  "room": "Family",
+  "tris": 44,
+  "min": [
+   31.43,
+   33.88,
+   2.52
+  ],
+  "max": [
+   34.57,
+   36.58,
+   3.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_oat_c"
+ },
+ "CA_Steam_FamilySofaBack3": {
+  "room": "Family",
+  "tris": 44,
+  "min": [
+   31.43,
+   35.75,
+   3.42
+  ],
+  "max": [
+   34.57,
+   36.58,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_oat_c"
+ },
+ "Family_Sectional_ThrowPillow": {
+  "room": "Family",
+  "tris": 44,
+  "min": [
+   31.65,
+   35.3,
+   3.4
+  ],
+  "max": [
+   32.95,
+   35.7,
+   4.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_terra"
+ },
+ "Family_TVUnit": {
+  "room": "Family",
+  "tris": 468,
+  "min": [
+   35.4,
+   24.35,
+   1.2
+  ],
+  "max": [
+   42.0,
+   26.01,
+   10.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Family_TV": {
+  "room": "Family",
+  "tris": 112,
+  "min": [
+   35.7,
+   24.85,
+   3.4
+  ],
+  "max": [
+   41.7,
+   25.55,
+   7.175
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "black"
+ },
+ "Family_CoffeeTable": {
+  "room": "Family",
+  "tris": 268,
+  "min": [
+   31.5,
+   28.6,
+   1.2
+  ],
+  "max": [
+   36.5,
+   31.0,
+   3.16
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Family_SideTable1": {
+  "room": "Family",
+  "tris": 296,
+  "min": [
+   28.8,
+   34.8,
+   1.2
+  ],
+  "max": [
+   30.4,
+   36.4,
+   5.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Family_SideTable2": {
+  "room": "Family",
+  "tris": 132,
+  "min": [
+   41.85,
+   37.85,
+   1.2
+  ],
+  "max": [
+   43.35,
+   39.35,
+   3.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Vacuum_FamilyRug": {
+  "room": "Family",
+  "tris": 20,
+  "min": [
+   27.0,
+   27.0,
+   1.2
+  ],
+  "max": [
+   41.0,
+   38.0,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord_dk"
+ },
+ "Family_Plant": {
+  "room": "Family",
+  "tris": 216,
+  "min": [
+   41.679,
+   43.747,
+   1.2
+  ],
+  "max": [
+   43.376,
+   45.195,
+   6.62
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "leaf"
+ },
+ "Family_FloorLamp": {
+  "room": "Family",
+  "tris": 148,
+  "min": [
+   18.8,
+   24.918,
+   1.2
+  ],
+  "max": [
+   20.2,
+   26.282,
+   6.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "shade"
+ },
+ "Family_Art": {
+  "room": "Family",
+  "tris": 80,
+  "min": [
+   22.0,
+   24.35,
+   6.7
+  ],
+  "max": [
+   26.0,
+   24.54,
+   9.7
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Laundry_Washer": {
+  "room": "Laundry",
+  "tris": 292,
+  "min": [
+   -32.0,
+   12.4,
+   1.2
+  ],
+  "max": [
+   -29.0,
+   15.53,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "appliance"
+ },
+ "Laundry_Dryer": {
+  "room": "Laundry",
+  "tris": 292,
+  "min": [
+   -28.9,
+   12.4,
+   1.2
+  ],
+  "max": [
+   -25.9,
+   15.53,
+   4.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "appliance"
+ },
+ "Laundry_Shelf": {
+  "room": "Laundry",
+  "tris": 288,
+  "min": [
+   -32.0,
+   12.35,
+   7.6
+  ],
+  "max": [
+   -25.9,
+   13.6,
+   9.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Laundry_Bench": {
+  "room": "Laundry",
+  "tris": 320,
+  "min": [
+   -25.7,
+   12.35,
+   1.2
+  ],
+  "max": [
+   -22.4,
+   13.95,
+   3.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "birch"
+ },
+ "Laundry_CoatHooks": {
+  "room": "Laundry",
+  "tris": 136,
+  "min": [
+   -25.5,
+   12.35,
+   5.2
+  ],
+  "max": [
+   -22.6,
+   12.95,
+   7.336
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "c_blue"
+ },
+ "Laundry_UtilitySink": {
+  "room": "Laundry",
+  "tris": 160,
+  "min": [
+   -35.35,
+   21.45,
+   1.2
+  ],
+  "max": [
+   -33.05,
+   23.65,
+   5.651
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "porcelain"
+ },
+ "CA_Vacuum_LaundryRug": {
+  "room": "Laundry",
+  "tris": 20,
+  "min": [
+   -32.5,
+   16.2,
+   1.2
+  ],
+  "max": [
+   -25.5,
+   20.2,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "Bin_Laundry": {
+  "room": "Laundry",
+  "tris": 252,
+  "min": [
+   -24.85,
+   22.1,
+   1.2
+  ],
+  "max": [
+   -23.15,
+   23.68,
+   3.52
+  ],
+  "origin": [
+   -24.0,
+   23.0,
+   1.2
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bin_Laundry_Lid": {
+  "room": "Laundry",
+  "tris": 248,
+  "min": [
+   -24.86,
+   22.34,
+   3.52
+  ],
+  "max": [
+   -23.14,
+   23.66,
+   3.7
+  ],
+  "origin": [
+   -24.0,
+   23.66,
+   3.52
+  ],
+  "material": "Metal",
+  "main_role": "steel",
+  "hinge_point": [
+   -24.0,
+   23.66,
+   3.52
+  ],
+  "hinge_axis": [
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "open_note": "rotate about hinge_axis so the front edge lifts (about 70 deg)"
+ },
+ "HalfBath_Sink": {
+  "room": "HalfBath",
+  "tris": 308,
+  "min": [
+   -17.52,
+   12.35,
+   1.2
+  ],
+  "max": [
+   -15.48,
+   14.42,
+   4.802
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "porcelain"
+ },
+ "CA_Vacuum_HalfBathRug": {
+  "room": "HalfBath",
+  "tris": 20,
+  "min": [
+   -19.16,
+   15.81,
+   1.2
+  ],
+  "max": [
+   -15.66,
+   20.81,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_grey"
+ },
+ "HalfBath_MirrorFrame": {
+  "room": "HalfBath",
+  "tris": 188,
+  "min": [
+   -17.82,
+   12.35,
+   6.18
+  ],
+  "max": [
+   -15.18,
+   12.53,
+   9.62
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Glass_HalfBathMirror": {
+  "room": "HalfBath",
+  "tris": 12,
+  "min": [
+   -17.6,
+   12.37,
+   6.4
+  ],
+  "max": [
+   -15.4,
+   12.47,
+   9.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Glass",
+  "main_role": "mirror"
+ },
+ "HalfBath_Toilet": {
+  "room": "HalfBath",
+  "tris": 440,
+  "min": [
+   -14.623,
+   16.1,
+   1.2
+  ],
+  "max": [
+   -12.32,
+   17.9,
+   4.38
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "porcelain"
+ },
+ "HalfBath_TowelRing": {
+  "room": "HalfBath",
+  "tris": 228,
+  "min": [
+   -12.65,
+   19.557,
+   5.2
+  ],
+  "max": [
+   -12.35,
+   20.443,
+   7.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_sky"
+ },
+ "Bin_HalfBath": {
+  "room": "HalfBath",
+  "tris": 252,
+  "min": [
+   -14.85,
+   12.32,
+   1.2
+  ],
+  "max": [
+   -13.15,
+   13.9,
+   3.52
+  ],
+  "origin": [
+   -14.0,
+   13.0,
+   1.2
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bin_HalfBath_Lid": {
+  "room": "HalfBath",
+  "tris": 248,
+  "min": [
+   -14.86,
+   12.34,
+   3.52
+  ],
+  "max": [
+   -13.14,
+   13.66,
+   3.7
+  ],
+  "origin": [
+   -14.0,
+   12.34,
+   3.52
+  ],
+  "material": "Metal",
+  "main_role": "steel",
+  "hinge_point": [
+   -14.0,
+   12.34,
+   3.52
+  ],
+  "hinge_axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "open_note": "rotate about hinge_axis so the front edge lifts (about 70 deg)"
+ },
+ "HalfBath_Plant": {
+  "room": "HalfBath",
+  "tris": 200,
+  "min": [
+   -21.323,
+   12.727,
+   1.2
+  ],
+  "max": [
+   -20.242,
+   13.678,
+   3.428
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "pot"
+ },
+ "Pantry_ShelvesLeft": {
+  "room": "Pantry",
+  "tris": 3484,
+  "min": [
+   -11.65,
+   12.4,
+   1.2
+  ],
+  "max": [
+   -10.15,
+   20.4,
+   9.202
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "birch"
+ },
+ "Pantry_ShelvesFront": {
+  "room": "Pantry",
+  "tris": 2504,
+  "min": [
+   -10.05,
+   12.35,
+   1.2
+  ],
+  "max": [
+   -4.45,
+   13.85,
+   9.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "birch"
+ },
+ "Hall_Console": {
+  "room": "Hall",
+  "tris": 408,
+  "min": [
+   -3.5,
+   22.23,
+   1.2
+  ],
+  "max": [
+   0.5,
+   23.65,
+   5.64
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Hall_Art1": {
+  "room": "Hall",
+  "tris": 80,
+  "min": [
+   -3.0,
+   23.46,
+   7.1
+  ],
+  "max": [
+   0.0,
+   23.65,
+   9.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Hall_Art2": {
+  "room": "Hall",
+  "tris": 80,
+  "min": [
+   8.7,
+   12.35,
+   6.7
+  ],
+  "max": [
+   10.9,
+   12.54,
+   9.7
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "CA_Vacuum_HallRug": {
+  "room": "Hall",
+  "tris": 20,
+  "min": [
+   2.25,
+   14.5,
+   1.2
+  ],
+  "max": [
+   6.75,
+   21.5,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord_dk"
+ },
+ "StairHall_Console": {
+  "room": "StairHall",
+  "tris": 336,
+  "min": [
+   37.5,
+   22.23,
+   1.2
+  ],
+  "max": [
+   41.5,
+   23.65,
+   5.64
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Vacuum_StairHallRug": {
+  "room": "StairHall",
+  "tris": 20,
+  "min": [
+   20.75,
+   18.61,
+   1.2
+  ],
+  "max": [
+   40.75,
+   21.81,
+   1.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord_dk"
+ },
+ "StairHall_Art": {
+  "room": "StairHall",
+  "tris": 80,
+  "min": [
+   37.7,
+   23.46,
+   7.1
+  ],
+  "max": [
+   41.3,
+   23.65,
+   9.7
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Garage_Workbench": {
+  "room": "Garage",
+  "tris": 280,
+  "min": [
+   -62.0,
+   27.05,
+   0.6
+  ],
+  "max": [
+   -54.0,
+   29.45,
+   4.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "birch"
+ },
+ "Garage_Pegboard": {
+  "room": "Garage",
+  "tris": 380,
+  "min": [
+   -61.9,
+   28.777,
+   4.7
+  ],
+  "max": [
+   -54.1,
+   29.45,
+   9.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "peg"
+ },
+ "Garage_ShelvingBack": {
+  "room": "Garage",
+  "tris": 580,
+  "min": [
+   -51.0,
+   27.45,
+   0.6
+  ],
+  "max": [
+   -45.0,
+   29.45,
+   8.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Garage_ShelvingSide": {
+  "room": "Garage",
+  "tris": 492,
+  "min": [
+   -38.55,
+   22.5,
+   0.6
+  ],
+  "max": [
+   -36.55,
+   28.5,
+   8.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Garage_StorageTubs": {
+  "room": "Garage",
+  "tris": 648,
+  "min": [
+   -38.75,
+   1.45,
+   0.6
+  ],
+  "max": [
+   -36.55,
+   8.25,
+   4.47
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "plastic_g"
+ },
+ "Garage_Misc": {
+  "room": "Garage",
+  "tris": 168,
+  "min": [
+   -68.0,
+   27.9,
+   0.6
+  ],
+  "max": [
+   -62.8,
+   29.45,
+   9.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bedroom2_BedFrame": {
+  "room": "Bedroom2",
+  "tris": 180,
+  "min": [
+   -32.75,
+   3.75,
+   16.4
+  ],
+  "max": [
+   -26.85,
+   11.65,
+   21.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "birch"
+ },
+ "Bedroom2_Mattress": {
+  "room": "Bedroom2",
+  "tris": 44,
+  "min": [
+   -32.48,
+   3.85,
+   17.85
+  ],
+  "max": [
+   -27.12,
+   11.01,
+   19.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "CA_Steam_Bedroom2Blanket": {
+  "room": "Bedroom2",
+  "tris": 88,
+  "min": [
+   -32.56,
+   3.77,
+   18.4
+  ],
+  "max": [
+   -27.04,
+   8.96,
+   19.24
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "blanket_2"
+ },
+ "CA_Steam_Bedroom2Pillow1": {
+  "room": "Bedroom2",
+  "tris": 44,
+  "min": [
+   -29.75,
+   9.7,
+   19.0
+  ],
+  "max": [
+   -27.35,
+   10.95,
+   19.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "CA_Steam_Bedroom2Pillow2": {
+  "room": "Bedroom2",
+  "tris": 44,
+  "min": [
+   -32.25,
+   9.7,
+   19.0
+  ],
+  "max": [
+   -29.85,
+   10.95,
+   19.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "Bedroom2_Nightstand1": {
+  "room": "Bedroom2",
+  "tris": 368,
+  "min": [
+   -34.6,
+   9.98,
+   16.4
+  ],
+  "max": [
+   -32.9,
+   11.65,
+   20.06
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Bedroom2_Nightstand2": {
+  "room": "Bedroom2",
+  "tris": 368,
+  "min": [
+   -26.7,
+   9.98,
+   16.4
+  ],
+  "max": [
+   -25.0,
+   11.65,
+   20.06
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Bedroom2_Dresser": {
+  "room": "Bedroom2",
+  "tris": 732,
+  "min": [
+   -6.03,
+   5.85,
+   16.4
+  ],
+  "max": [
+   -4.35,
+   10.95,
+   21.44
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "birch"
+ },
+ "Bedroom2_Desk": {
+  "room": "Bedroom2",
+  "tris": 608,
+  "min": [
+   -6.45,
+   -7.5,
+   16.4
+  ],
+  "max": [
+   -4.35,
+   -3.5,
+   21.72
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "paint_w"
+ },
+ "Bedroom2_DeskChair": {
+  "room": "Bedroom2",
+  "tris": 204,
+  "min": [
+   -8.5,
+   -6.4,
+   16.4
+  ],
+  "max": [
+   -6.7,
+   -4.6,
+   20.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "birch"
+ },
+ "CA_Vacuum_Bedroom2Rug": {
+  "room": "Bedroom2",
+  "tris": 20,
+  "min": [
+   -31.36,
+   -1.0,
+   16.4
+  ],
+  "max": [
+   -17.36,
+   9.0,
+   16.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "Bin_Bedroom2": {
+  "room": "Bedroom2",
+  "tris": 252,
+  "min": [
+   -6.05,
+   -9.48,
+   16.4
+  ],
+  "max": [
+   -4.35,
+   -7.9,
+   18.72
+  ],
+  "origin": [
+   -5.2,
+   -8.8,
+   16.4
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bin_Bedroom2_Lid": {
+  "room": "Bedroom2",
+  "tris": 248,
+  "min": [
+   -6.06,
+   -9.46,
+   18.72
+  ],
+  "max": [
+   -4.34,
+   -8.14,
+   18.9
+  ],
+  "origin": [
+   -5.2,
+   -9.46,
+   18.72
+  ],
+  "material": "Metal",
+  "main_role": "steel",
+  "hinge_point": [
+   -5.2,
+   -9.46,
+   18.72
+  ],
+  "hinge_axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "open_note": "rotate about hinge_axis so the front edge lifts (about 70 deg)"
+ },
+ "Bedroom2_Art": {
+  "room": "Bedroom2",
+  "tris": 80,
+  "min": [
+   -31.8,
+   11.46,
+   21.9
+  ],
+  "max": [
+   -27.8,
+   11.65,
+   24.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Bedroom2_Plant": {
+  "room": "Bedroom2",
+  "tris": 200,
+  "min": [
+   -15.235,
+   10.326,
+   16.4
+  ],
+  "max": [
+   -13.922,
+   11.48,
+   19.105
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "pot"
+ },
+ "Bedroom2_Bookshelf": {
+  "room": "Bedroom2",
+  "tris": 192,
+  "min": [
+   -35.45,
+   -9.4,
+   16.4
+  ],
+  "max": [
+   -34.05,
+   -5.4,
+   22.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "paint_w"
+ },
+ "Bedroom2_BookshelfBooks": {
+  "room": "Bedroom2",
+  "tris": 2024,
+  "min": [
+   -35.33,
+   -9.145,
+   16.75
+  ],
+  "max": [
+   -34.156,
+   -5.63,
+   21.965
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_navy"
+ },
+ "Bedroom2_BeanBag": {
+  "room": "Bedroom2",
+  "tris": 100,
+  "min": [
+   -34.236,
+   -2.5,
+   16.4
+  ],
+  "max": [
+   -31.764,
+   0.1,
+   18.288
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "c_yellow"
+ },
+ "Bedroom3_BedFrame": {
+  "room": "Bedroom3",
+  "tris": 180,
+  "min": [
+   17.05,
+   3.75,
+   16.4
+  ],
+  "max": [
+   22.95,
+   11.65,
+   21.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Bedroom3_Mattress": {
+  "room": "Bedroom3",
+  "tris": 44,
+  "min": [
+   17.32,
+   3.85,
+   17.85
+  ],
+  "max": [
+   22.68,
+   11.01,
+   19.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "CA_Steam_Bedroom3Blanket": {
+  "room": "Bedroom3",
+  "tris": 88,
+  "min": [
+   17.24,
+   3.77,
+   18.4
+  ],
+  "max": [
+   22.76,
+   8.96,
+   19.24
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "blanket_3"
+ },
+ "CA_Steam_Bedroom3Pillow1": {
+  "room": "Bedroom3",
+  "tris": 44,
+  "min": [
+   20.05,
+   9.7,
+   19.0
+  ],
+  "max": [
+   22.45,
+   10.95,
+   19.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "CA_Steam_Bedroom3Pillow2": {
+  "room": "Bedroom3",
+  "tris": 44,
+  "min": [
+   17.55,
+   9.7,
+   19.0
+  ],
+  "max": [
+   19.95,
+   10.95,
+   19.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "Bedroom3_Nightstand1": {
+  "room": "Bedroom3",
+  "tris": 368,
+  "min": [
+   15.4,
+   9.98,
+   16.4
+  ],
+  "max": [
+   17.1,
+   11.65,
+   20.06
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Bedroom3_Nightstand2": {
+  "room": "Bedroom3",
+  "tris": 368,
+  "min": [
+   22.9,
+   9.98,
+   16.4
+  ],
+  "max": [
+   24.6,
+   11.65,
+   20.06
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Bedroom3_Dresser": {
+  "room": "Bedroom3",
+  "tris": 732,
+  "min": [
+   12.35,
+   5.85,
+   16.4
+  ],
+  "max": [
+   14.03,
+   10.95,
+   21.44
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Bedroom3_Desk": {
+  "room": "Bedroom3",
+  "tris": 784,
+  "min": [
+   41.35,
+   -8.5,
+   16.4
+  ],
+  "max": [
+   43.45,
+   -4.5,
+   21.72
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "paint_w"
+ },
+ "Bedroom3_DeskChair": {
+  "room": "Bedroom3",
+  "tris": 204,
+  "min": [
+   39.3,
+   -7.4,
+   16.4
+  ],
+  "max": [
+   41.1,
+   -5.6,
+   20.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Vacuum_Bedroom3Rug": {
+  "room": "Bedroom3",
+  "tris": 20,
+  "min": [
+   15.0,
+   -2.2,
+   16.4
+  ],
+  "max": [
+   29.0,
+   7.8,
+   16.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "Bin_Bedroom3": {
+  "room": "Bedroom3",
+  "tris": 252,
+  "min": [
+   41.9,
+   -4.15,
+   16.4
+  ],
+  "max": [
+   43.48,
+   -2.45,
+   18.72
+  ],
+  "origin": [
+   42.8,
+   -3.3,
+   16.4
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bin_Bedroom3_Lid": {
+  "room": "Bedroom3",
+  "tris": 248,
+  "min": [
+   42.14,
+   -4.16,
+   18.72
+  ],
+  "max": [
+   43.46,
+   -2.44,
+   18.9
+  ],
+  "origin": [
+   43.46,
+   -3.3,
+   18.72
+  ],
+  "material": "Metal",
+  "main_role": "steel",
+  "hinge_point": [
+   43.46,
+   -3.3,
+   18.72
+  ],
+  "hinge_axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "open_note": "rotate about hinge_axis so the front edge lifts (about 70 deg)"
+ },
+ "Bedroom3_Art": {
+  "room": "Bedroom3",
+  "tris": 80,
+  "min": [
+   18.0,
+   11.46,
+   21.9
+  ],
+  "max": [
+   22.0,
+   11.65,
+   24.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Bedroom3_Plant": {
+  "room": "Bedroom3",
+  "tris": 216,
+  "min": [
+   12.417,
+   -9.24,
+   16.4
+  ],
+  "max": [
+   13.86,
+   -8.009,
+   21.007
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "leaf"
+ },
+ "Bedroom3_Bookshelf": {
+  "room": "Bedroom3",
+  "tris": 192,
+  "min": [
+   42.55,
+   6.55,
+   16.4
+  ],
+  "max": [
+   43.45,
+   10.55,
+   22.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Bedroom3_BookshelfBooks": {
+  "room": "Bedroom3",
+  "tris": 1320,
+  "min": [
+   42.658,
+   6.78,
+   16.75
+  ],
+  "max": [
+   43.33,
+   10.246,
+   21.896
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_terra"
+ },
+ "Bedroom3_BeanBag": {
+  "room": "Bedroom3",
+  "tris": 100,
+  "min": [
+   27.264,
+   8.2,
+   16.4
+  ],
+  "max": [
+   29.736,
+   10.8,
+   18.288
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_terra"
+ },
+ "Bath2_Tub": {
+  "room": "Bath2",
+  "tris": 80,
+  "min": [
+   9.0,
+   -9.45,
+   16.4
+  ],
+  "max": [
+   11.65,
+   -4.25,
+   18.76
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "porcelain"
+ },
+ "Bath2_Shower": {
+  "room": "Bath2",
+  "tris": 156,
+  "min": [
+   9.05,
+   -9.45,
+   19.0
+  ],
+  "max": [
+   11.65,
+   -4.05,
+   24.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "chrome"
+ },
+ "Bath2_ShowerCurtain": {
+  "room": "Bath2",
+  "tris": 60,
+  "min": [
+   9.0,
+   -5.75,
+   18.7
+  ],
+  "max": [
+   9.26,
+   -4.13,
+   24.15
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_sky"
+ },
+ "Bath2_Vanity": {
+  "room": "Bath2",
+  "tris": 908,
+  "min": [
+   -3.65,
+   5.55,
+   16.4
+  ],
+  "max": [
+   -1.37,
+   11.65,
+   20.643
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "cab_sage"
+ },
+ "Bath2_MirrorFrame": {
+  "room": "Bath2",
+  "tris": 188,
+  "min": [
+   -3.65,
+   5.68,
+   20.48
+  ],
+  "max": [
+   -3.47,
+   11.52,
+   24.12
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Glass_Bath2Mirror": {
+  "room": "Bath2",
+  "tris": 12,
+  "min": [
+   -3.63,
+   5.9,
+   20.7
+  ],
+  "max": [
+   -3.53,
+   11.3,
+   23.9
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Glass",
+  "main_role": "mirror"
+ },
+ "Bath2_Toilet": {
+  "room": "Bath2",
+  "tris": 440,
+  "min": [
+   -3.68,
+   -7.6,
+   16.4
+  ],
+  "max": [
+   -1.377,
+   -5.8,
+   19.58
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "porcelain"
+ },
+ "CA_Vacuum_Bath2Rug": {
+  "room": "Bath2",
+  "tris": 20,
+  "min": [
+   3.55,
+   -7.5,
+   16.4
+  ],
+  "max": [
+   8.55,
+   -3.5,
+   16.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "Bin_Bath2": {
+  "room": "Bath2",
+  "tris": 252,
+  "min": [
+   -3.68,
+   -9.45,
+   16.4
+  ],
+  "max": [
+   -2.1,
+   -7.75,
+   18.72
+  ],
+  "origin": [
+   -3.0,
+   -8.6,
+   16.4
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bin_Bath2_Lid": {
+  "room": "Bath2",
+  "tris": 248,
+  "min": [
+   -3.66,
+   -9.46,
+   18.72
+  ],
+  "max": [
+   -2.34,
+   -7.74,
+   18.9
+  ],
+  "origin": [
+   -3.66,
+   -8.6,
+   18.72
+  ],
+  "material": "Metal",
+  "main_role": "steel",
+  "hinge_point": [
+   -3.66,
+   -8.6,
+   18.72
+  ],
+  "hinge_axis": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "open_note": "rotate about hinge_axis so the front edge lifts (about 70 deg)"
+ },
+ "Bath2_TowelRing": {
+  "room": "Bath2",
+  "tris": 228,
+  "min": [
+   11.35,
+   10.157,
+   20.4
+  ],
+  "max": [
+   11.65,
+   11.043,
+   22.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_sky"
+ },
+ "Bath2_LinenCabinet": {
+  "room": "Bath2",
+  "tris": 332,
+  "min": [
+   9.97,
+   5.5,
+   16.4
+  ],
+  "max": [
+   11.65,
+   8.5,
+   23.9
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "paint_w"
+ },
+ "CA_Vacuum_UpperHallRug": {
+  "room": "UpperHall",
+  "tris": 20,
+  "min": [
+   -29.0,
+   16.0,
+   16.4
+  ],
+  "max": [
+   7.0,
+   20.0,
+   16.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord"
+ },
+ "UpperHall_SideTable": {
+  "room": "UpperHall",
+  "tris": 408,
+  "min": [
+   37.0,
+   22.33,
+   16.4
+  ],
+  "max": [
+   41.0,
+   23.65,
+   20.84
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "UpperHall_Art1": {
+  "room": "UpperHall",
+  "tris": 80,
+  "min": [
+   37.5,
+   23.46,
+   22.1
+  ],
+  "max": [
+   40.5,
+   23.65,
+   24.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "UpperHall_Art2": {
+  "room": "UpperHall",
+  "tris": 80,
+  "min": [
+   -11.8,
+   12.35,
+   21.7
+  ],
+  "max": [
+   -8.2,
+   12.54,
+   24.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "UpperHall_Art3": {
+  "room": "UpperHall",
+  "tris": 80,
+  "min": [
+   -34.0,
+   23.46,
+   21.6
+  ],
+  "max": [
+   -32.0,
+   23.65,
+   24.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "UpperHall_Plant": {
+  "room": "UpperHall",
+  "tris": 200,
+  "min": [
+   34.928,
+   22.242,
+   16.4
+  ],
+  "max": [
+   36.317,
+   23.465,
+   19.264
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "pot"
+ },
+ "MasterBath_ShowerStall": {
+  "room": "MasterBath",
+  "tris": 288,
+  "min": [
+   -35.45,
+   40.6,
+   16.4
+  ],
+  "max": [
+   -30.6,
+   45.45,
+   23.95
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "porcelain"
+ },
+ "MasterBath_ShowerGlass": {
+  "room": "MasterBath",
+  "tris": 36,
+  "min": [
+   -35.3,
+   40.5,
+   16.75
+  ],
+  "max": [
+   -30.63,
+   45.3,
+   23.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Glass",
+  "main_role": "shower_gl"
+ },
+ "MasterBath_Tub": {
+  "room": "MasterBath",
+  "tris": 148,
+  "min": [
+   -19.92,
+   42.3,
+   16.4
+  ],
+  "max": [
+   -14.8,
+   44.9,
+   19.648
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "porcelain"
+ },
+ "MasterBath_Vanity": {
+  "room": "MasterBath",
+  "tris": 908,
+  "min": [
+   -20.55,
+   24.35,
+   16.4
+  ],
+  "max": [
+   -14.45,
+   26.63,
+   20.643
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "MasterBath_MirrorFrame": {
+  "room": "MasterBath",
+  "tris": 188,
+  "min": [
+   -20.42,
+   24.35,
+   20.48
+  ],
+  "max": [
+   -14.58,
+   24.53,
+   24.12
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Glass_MasterBathMirror": {
+  "room": "MasterBath",
+  "tris": 12,
+  "min": [
+   -20.2,
+   24.37,
+   20.7
+  ],
+  "max": [
+   -14.8,
+   24.47,
+   23.9
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Glass",
+  "main_role": "mirror"
+ },
+ "MasterBath_Toilet": {
+  "room": "MasterBath",
+  "tris": 440,
+  "min": [
+   -35.48,
+   25.6,
+   16.4
+  ],
+  "max": [
+   -33.177,
+   27.4,
+   19.58
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "porcelain"
+ },
+ "CA_Vacuum_MasterBathRug": {
+  "room": "MasterBath",
+  "tris": 20,
+  "min": [
+   -24.5,
+   27.03,
+   16.4
+  ],
+  "max": [
+   -16.5,
+   32.03,
+   16.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_grey"
+ },
+ "Bin_MasterBath": {
+  "room": "MasterBath",
+  "tris": 252,
+  "min": [
+   -35.48,
+   28.05,
+   16.4
+  ],
+  "max": [
+   -33.9,
+   29.75,
+   18.72
+  ],
+  "origin": [
+   -34.8,
+   28.9,
+   16.4
+  ],
+  "material": "Metal",
+  "main_role": "steel"
+ },
+ "Bin_MasterBath_Lid": {
+  "room": "MasterBath",
+  "tris": 248,
+  "min": [
+   -35.46,
+   28.04,
+   18.72
+  ],
+  "max": [
+   -34.14,
+   29.76,
+   18.9
+  ],
+  "origin": [
+   -35.46,
+   28.9,
+   18.72
+  ],
+  "material": "Metal",
+  "main_role": "steel",
+  "hinge_point": [
+   -35.46,
+   28.9,
+   18.72
+  ],
+  "hinge_axis": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "open_note": "rotate about hinge_axis so the front edge lifts (about 70 deg)"
+ },
+ "MasterBath_TowelRing": {
+  "room": "MasterBath",
+  "tris": 228,
+  "min": [
+   -14.65,
+   39.557,
+   20.4
+  ],
+  "max": [
+   -14.35,
+   40.443,
+   22.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_sky"
+ },
+ "MasterBath_Plant": {
+  "room": "MasterBath",
+  "tris": 216,
+  "min": [
+   -30.029,
+   38.622,
+   16.4
+  ],
+  "max": [
+   -28.502,
+   39.926,
+   21.278
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "leaf"
+ },
+ "MasterBath_TowelStool": {
+  "room": "MasterBath",
+  "tris": 136,
+  "min": [
+   -22.8,
+   43.0,
+   16.4
+  ],
+  "max": [
+   -21.6,
+   44.2,
+   18.22
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Closet_RailUnitL1": {
+  "room": "Closet",
+  "tris": 2104,
+  "min": [
+   -13.65,
+   27.5,
+   16.4
+  ],
+  "max": [
+   -11.75,
+   30.9,
+   25.532
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "paint_w"
+ },
+ "Closet_RailUnitL2": {
+  "room": "Closet",
+  "tris": 2928,
+  "min": [
+   -13.65,
+   39.1,
+   16.4
+  ],
+  "max": [
+   -11.75,
+   43.8,
+   25.616
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "paint_w"
+ },
+ "Closet_RailUnitR1": {
+  "room": "Closet",
+  "tris": 2032,
+  "min": [
+   -4.25,
+   27.5,
+   16.4
+  ],
+  "max": [
+   -2.35,
+   30.9,
+   25.442
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "paint_w"
+ },
+ "Closet_RailUnitR2": {
+  "room": "Closet",
+  "tris": 2928,
+  "min": [
+   -4.25,
+   39.1,
+   16.4
+  ],
+  "max": [
+   -2.35,
+   43.8,
+   25.618
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "paint_w"
+ },
+ "Closet_ShoeRack": {
+  "room": "Closet",
+  "tris": 2684,
+  "min": [
+   -11.0,
+   44.25,
+   16.4
+  ],
+  "max": [
+   -5.0,
+   45.45,
+   18.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "oak"
+ },
+ "Master_BedFrame": {
+  "room": "Master",
+  "tris": 180,
+  "min": [
+   28.05,
+   24.35,
+   16.4
+  ],
+  "max": [
+   35.95,
+   32.85,
+   21.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Master_Mattress": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   28.32,
+   24.99,
+   17.85
+  ],
+  "max": [
+   35.68,
+   32.75,
+   19.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "CA_Steam_MasterBlanket": {
+  "room": "Master",
+  "tris": 88,
+  "min": [
+   28.24,
+   27.49,
+   18.4
+  ],
+  "max": [
+   35.76,
+   32.83,
+   19.24
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "blanket_m"
+ },
+ "CA_Steam_MasterPillow1": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   28.55,
+   25.05,
+   19.0
+  ],
+  "max": [
+   31.95,
+   26.3,
+   19.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "CA_Steam_MasterPillow2": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   32.05,
+   25.05,
+   19.0
+  ],
+  "max": [
+   35.45,
+   26.3,
+   19.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "bed_w"
+ },
+ "CA_Steam_MasterPillow3": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   28.55,
+   26.35,
+   19.0
+  ],
+  "max": [
+   31.95,
+   27.35,
+   19.43
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "blanket_m"
+ },
+ "CA_Steam_MasterPillow4": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   32.05,
+   26.35,
+   19.0
+  ],
+  "max": [
+   35.45,
+   27.35,
+   19.43
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "blanket_m"
+ },
+ "Master_Nightstand1": {
+  "room": "Master",
+  "tris": 392,
+  "min": [
+   26.0,
+   24.35,
+   16.4
+  ],
+  "max": [
+   27.9,
+   26.03,
+   20.16
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Master_Nightstand2": {
+  "room": "Master",
+  "tris": 392,
+  "min": [
+   36.1,
+   24.35,
+   16.4
+  ],
+  "max": [
+   38.0,
+   26.03,
+   20.16
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Master_Dresser": {
+  "room": "Master",
+  "tris": 936,
+  "min": [
+   2.95,
+   24.35,
+   16.4
+  ],
+  "max": [
+   9.05,
+   26.03,
+   21.44
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "MasterDresser_MirrorFrame": {
+  "room": "Master",
+  "tris": 188,
+  "min": [
+   3.98,
+   24.35,
+   21.28
+  ],
+  "max": [
+   8.02,
+   24.53,
+   24.32
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Master_DresserMirrorGlass": {
+  "room": "Master",
+  "tris": 12,
+  "min": [
+   4.2,
+   24.37,
+   21.5
+  ],
+  "max": [
+   7.8,
+   24.47,
+   24.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Glass",
+  "main_role": "mirror"
+ },
+ "Master_Armchair_Frame": {
+  "room": "Master",
+  "tris": 236,
+  "min": [
+   40.05,
+   41.1,
+   16.4
+  ],
+  "max": [
+   43.45,
+   44.9,
+   19.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_green"
+ },
+ "CA_Steam_MasterChairSeat": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   40.03,
+   41.73,
+   17.72
+  ],
+  "max": [
+   42.63,
+   44.27,
+   18.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_green"
+ },
+ "CA_Steam_MasterChairBack": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   41.8,
+   41.73,
+   18.62
+  ],
+  "max": [
+   42.63,
+   44.27,
+   20.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_green"
+ },
+ "Master_ReadingTable": {
+  "room": "Master",
+  "tris": 132,
+  "min": [
+   41.95,
+   38.95,
+   16.4
+  ],
+  "max": [
+   43.25,
+   40.25,
+   18.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "CA_Vacuum_MasterRug": {
+  "room": "Master",
+  "tris": 20,
+  "min": [
+   23.0,
+   27.0,
+   16.4
+  ],
+  "max": [
+   41.0,
+   39.0,
+   16.55
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "rug_bord_dk"
+ },
+ "Master_TVConsole": {
+  "room": "Master",
+  "tris": 236,
+  "min": [
+   11.0,
+   24.35,
+   16.4
+  ],
+  "max": [
+   16.6,
+   26.02,
+   18.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "Master_TV": {
+  "room": "Master",
+  "tris": 112,
+  "min": [
+   11.3,
+   24.65,
+   18.4
+  ],
+  "max": [
+   16.3,
+   25.35,
+   21.612
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "black"
+ },
+ "Master_Loveseat_Frame": {
+  "room": "Master",
+  "tris": 236,
+  "min": [
+   10.05,
+   31.75,
+   16.4
+  ],
+  "max": [
+   17.55,
+   35.25,
+   19.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue"
+ },
+ "CA_Steam_MasterLoveseatSeat1": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   13.83,
+   31.73,
+   17.72
+  ],
+  "max": [
+   16.67,
+   34.43,
+   18.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "CA_Steam_MasterLoveseatBack1": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   13.83,
+   33.6,
+   18.62
+  ],
+  "max": [
+   16.67,
+   34.43,
+   20.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "CA_Steam_MasterLoveseatSeat2": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   10.93,
+   31.73,
+   17.72
+  ],
+  "max": [
+   13.77,
+   34.43,
+   18.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "CA_Steam_MasterLoveseatBack2": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   10.93,
+   33.6,
+   18.62
+  ],
+  "max": [
+   13.77,
+   34.43,
+   20.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_blue_c"
+ },
+ "Master_Loveseat_ThrowPillow": {
+  "room": "Master",
+  "tris": 44,
+  "min": [
+   11.15,
+   33.15,
+   18.6
+  ],
+  "max": [
+   12.45,
+   33.55,
+   19.7
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "fab_mustard"
+ },
+ "Master_Plant": {
+  "room": "Master",
+  "tris": 216,
+  "min": [
+   -1.475,
+   43.885,
+   16.4
+  ],
+  "max": [
+   0.137,
+   45.261,
+   21.549
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "leaf"
+ },
+ "Master_Art": {
+  "room": "Master",
+  "tris": 80,
+  "min": [
+   29.0,
+   24.35,
+   22.6
+  ],
+  "max": [
+   35.0,
+   24.54,
+   25.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "wood_dk"
+ },
+ "Master_WindowBench": {
+  "room": "Master",
+  "tris": 320,
+  "min": [
+   3.0,
+   44.05,
+   16.4
+  ],
+  "max": [
+   9.0,
+   45.45,
+   18.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "walnut"
+ },
+ "_checks": {
+  "issues": [],
+  "paths": {
+   "Office": [
+    {
+     "door": "Office/Foyer",
+     "at": [
+      -9.0,
+      1
+     ],
+     "ok": true
+    }
+   ],
+   "Foyer": [
+    {
+     "door": "Foyer",
+     "at": [
+      2,
+      -9.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Office/Foyer",
+     "at": [
+      -7.0,
+      1
+     ],
+     "ok": true
+    },
+    {
+     "door": "Foyer/Living",
+     "at": [
+      11.0,
+      1
+     ],
+     "ok": true
+    },
+    {
+     "door": "Foyer/Hall",
+     "at": [
+      4,
+      11.0
+     ],
+     "ok": true
+    }
+   ],
+   "Living": [
+    {
+     "door": "Foyer/Living",
+     "at": [
+      13.0,
+      1
+     ],
+     "ok": true
+    }
+   ],
+   "Laundry": [
+    {
+     "door": "Garage/Laundry",
+     "at": [
+      -35.0,
+      17
+     ],
+     "ok": true
+    },
+    {
+     "door": "Laundry/Kitchen",
+     "at": [
+      -29,
+      23.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "HalfBath/Laundry",
+     "at": [
+      -23.0,
+      18
+     ],
+     "ok": true
+    }
+   ],
+   "HalfBath": [
+    {
+     "door": "HalfBath/Laundry",
+     "at": [
+      -21.0,
+      18
+     ],
+     "ok": true
+    },
+    {
+     "door": "HalfBath/Kitchen",
+     "at": [
+      -17,
+      23.0
+     ],
+     "ok": true
+    }
+   ],
+   "Pantry": [
+    {
+     "door": "Pantry/Kitchen",
+     "at": [
+      -8,
+      23.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Pantry/Hall",
+     "at": [
+      -5.0,
+      18
+     ],
+     "ok": true
+    }
+   ],
+   "Hall": [
+    {
+     "door": "Foyer/Hall",
+     "at": [
+      4,
+      13.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Hall/Dining",
+     "at": [
+      5,
+      23.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Hall/StairHall",
+     "at": [
+      11.0,
+      19
+     ],
+     "ok": true
+    },
+    {
+     "door": "Pantry/Hall",
+     "at": [
+      -3.0,
+      18
+     ],
+     "ok": true
+    }
+   ],
+   "StairHall": [
+    {
+     "door": "Hall/StairHall",
+     "at": [
+      13.0,
+      19
+     ],
+     "ok": true
+    },
+    {
+     "door": "StairHall/Family",
+     "at": [
+      31,
+      23.0
+     ],
+     "ok": true
+    }
+   ],
+   "Garage": [
+    {
+     "door": "Garage/Laundry",
+     "at": [
+      -37.0,
+      17
+     ],
+     "ok": true
+    },
+    {
+     "door": "Garage",
+     "at": [
+      -53,
+      -9.0
+     ],
+     "ok": true
+    }
+   ],
+   "Bedroom2": [
+    {
+     "door": "Bedroom2/UpperHall",
+     "at": [
+      -20,
+      11.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Bedroom2/Bath2",
+     "at": [
+      -5.0,
+      1
+     ],
+     "ok": true
+    }
+   ],
+   "Bath2": [
+    {
+     "door": "Bath2/UpperHall",
+     "at": [
+      4,
+      11.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Bedroom2/Bath2",
+     "at": [
+      -3.0,
+      1
+     ],
+     "ok": true
+    },
+    {
+     "door": "Bath2/Bedroom3",
+     "at": [
+      11.0,
+      1
+     ],
+     "ok": true
+    }
+   ],
+   "Bedroom3": [
+    {
+     "door": "Bedroom3/UpperHall",
+     "at": [
+      38.5,
+      11.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Bath2/Bedroom3",
+     "at": [
+      13.0,
+      1
+     ],
+     "ok": true
+    }
+   ],
+   "UpperHall": [
+    {
+     "door": "Bedroom2/UpperHall",
+     "at": [
+      -20,
+      13.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Bath2/UpperHall",
+     "at": [
+      4,
+      13.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Bedroom3/UpperHall",
+     "at": [
+      38.5,
+      13.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "MasterBath/UpperHall",
+     "at": [
+      -25,
+      23.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Closet/UpperHall",
+     "at": [
+      -8,
+      23.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Master/UpperHall",
+     "at": [
+      21,
+      23.0
+     ],
+     "ok": true
+    }
+   ],
+   "MasterBath": [
+    {
+     "door": "MasterBath/UpperHall",
+     "at": [
+      -25,
+      25.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "MasterBath/Closet",
+     "at": [
+      -15.0,
+      35
+     ],
+     "ok": true
+    }
+   ],
+   "Closet": [
+    {
+     "door": "Closet/UpperHall",
+     "at": [
+      -8,
+      25.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Master/Closet",
+     "at": [
+      -3.0,
+      35
+     ],
+     "ok": true
+    },
+    {
+     "door": "MasterBath/Closet",
+     "at": [
+      -13.0,
+      35
+     ],
+     "ok": true
+    }
+   ],
+   "Master": [
+    {
+     "door": "Master/UpperHall",
+     "at": [
+      21,
+      25.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Master/Closet",
+     "at": [
+      -1.0,
+      35
+     ],
+     "ok": true
+    },
+    {
+     "door": "Master",
+     "at": [
+      20,
+      45.0
+     ],
+     "ok": true
+    }
+   ],
+   "Kitchen+Dining+Family": [
+    {
+     "door": "Hall/Dining",
+     "at": [
+      5,
+      25.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "StairHall/Family",
+     "at": [
+      31,
+      25.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Laundry/Kitchen",
+     "at": [
+      -29,
+      25.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "HalfBath/Kitchen",
+     "at": [
+      -17,
+      25.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Pantry/Kitchen",
+     "at": [
+      -8,
+      25.0
+     ],
+     "ok": true
+    },
+    {
+     "door": "Dining",
+     "at": [
+      8,
+      45.0
+     ],
+     "ok": true
+    }
+   ]
+  },
+  "total_tris": 75812,
+  "objects": 243
+ },
+ "_notes": {
+  "units": "1 unit = 1 stud, Z up (Blender), front of house -Y, world coordinates (not recentred)",
+  "assumed_doors": [
+   {
+    "rooms": [
+     "Foyer"
+    ],
+    "wall": "y=-10",
+    "centre": 2,
+    "width": 7
+   },
+   {
+    "rooms": [
+     "Office",
+     "Foyer"
+    ],
+    "wall": "x=-8",
+    "centre": 1,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Foyer",
+     "Living"
+    ],
+    "wall": "x=12",
+    "centre": 1,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Foyer",
+     "Hall"
+    ],
+    "wall": "y=12",
+    "centre": 4,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Hall",
+     "Dining"
+    ],
+    "wall": "y=24",
+    "centre": 5,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Hall",
+     "StairHall"
+    ],
+    "wall": "x=12",
+    "centre": 19,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "StairHall",
+     "Family"
+    ],
+    "wall": "y=24",
+    "centre": 31,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Garage",
+     "Laundry"
+    ],
+    "wall": "x=-36",
+    "centre": 17,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Laundry",
+     "Kitchen"
+    ],
+    "wall": "y=24",
+    "centre": -29,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "HalfBath",
+     "Laundry"
+    ],
+    "wall": "x=-22",
+    "centre": 18,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "HalfBath",
+     "Kitchen"
+    ],
+    "wall": "y=24",
+    "centre": -17,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Pantry",
+     "Kitchen"
+    ],
+    "wall": "y=24",
+    "centre": -8,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Pantry",
+     "Hall"
+    ],
+    "wall": "x=-4",
+    "centre": 18,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Dining"
+    ],
+    "wall": "y=46",
+    "centre": 8,
+    "width": 12
+   },
+   {
+    "rooms": [
+     "Garage"
+    ],
+    "wall": "y=-10",
+    "centre": -53,
+    "width": 26
+   },
+   {
+    "rooms": [
+     "Bedroom2",
+     "UpperHall"
+    ],
+    "wall": "y=12",
+    "centre": -20,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Bath2",
+     "UpperHall"
+    ],
+    "wall": "y=12",
+    "centre": 4,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Bedroom3",
+     "UpperHall"
+    ],
+    "wall": "y=12",
+    "centre": 38.5,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "MasterBath",
+     "UpperHall"
+    ],
+    "wall": "y=24",
+    "centre": -25,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Closet",
+     "UpperHall"
+    ],
+    "wall": "y=24",
+    "centre": -8,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Master",
+     "UpperHall"
+    ],
+    "wall": "y=24",
+    "centre": 21,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Master",
+     "Closet"
+    ],
+    "wall": "x=-2",
+    "centre": 35,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "MasterBath",
+     "Closet"
+    ],
+    "wall": "x=-14",
+    "centre": 35,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Bedroom2",
+     "Bath2"
+    ],
+    "wall": "x=-4",
+    "centre": 1,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Bath2",
+     "Bedroom3"
+    ],
+    "wall": "x=12",
+    "centre": 1,
+    "width": 6
+   },
+   {
+    "rooms": [
+     "Master"
+    ],
+    "wall": "y=46",
+    "centre": 20,
+    "width": 12
+   }
+  ],
+  "assumed_windows": [
+   {
+    "room": "Office",
+    "wall": "y=-10",
+    "centre": -22
+   },
+   {
+    "room": "Office",
+    "wall": "x=-36",
+    "centre": 1
+   },
+   {
+    "room": "Living",
+    "wall": "y=-10",
+    "centre": 28
+   },
+   {
+    "room": "Living",
+    "wall": "x=44",
+    "centre": 2
+   },
+   {
+    "room": "StairHall",
+    "wall": "x=44",
+    "centre": 19
+   },
+   {
+    "room": "Kitchen",
+    "wall": "y=46",
+    "centre": -19
+   },
+   {
+    "room": "Kitchen",
+    "wall": "x=-36",
+    "centre": 38
+   },
+   {
+    "room": "Family",
+    "wall": "y=46",
+    "centre": 31
+   },
+   {
+    "room": "Family",
+    "wall": "x=44",
+    "centre": 35
+   },
+   {
+    "room": "Bedroom2",
+    "wall": "y=-10",
+    "centre": -28
+   },
+   {
+    "room": "Bedroom2",
+    "wall": "y=-10",
+    "centre": -12
+   },
+   {
+    "room": "Bedroom2",
+    "wall": "x=-36",
+    "centre": 1
+   },
+   {
+    "room": "Bath2",
+    "wall": "y=-10",
+    "centre": 4
+   },
+   {
+    "room": "Bedroom3",
+    "wall": "y=-10",
+    "centre": 20
+   },
+   {
+    "room": "Bedroom3",
+    "wall": "y=-10",
+    "centre": 36
+   },
+   {
+    "room": "Bedroom3",
+    "wall": "x=44",
+    "centre": 1
+   },
+   {
+    "room": "UpperHall",
+    "wall": "x=-36",
+    "centre": 18
+   },
+   {
+    "room": "UpperHall",
+    "wall": "x=44",
+    "centre": 18
+   },
+   {
+    "room": "MasterBath",
+    "wall": "y=46",
+    "centre": -25
+   },
+   {
+    "room": "MasterBath",
+    "wall": "x=-36",
+    "centre": 35
+   },
+   {
+    "room": "Closet",
+    "wall": "y=46",
+    "centre": -8
+   },
+   {
+    "room": "Master",
+    "wall": "y=46",
+    "centre": 6
+   },
+   {
+    "room": "Master",
+    "wall": "y=46",
+    "centre": 35
+   },
+   {
+    "room": "Master",
+    "wall": "x=44",
+    "centre": 35
+   }
+  ],
+  "bins": "Bin_<Room> origin = bottom centre; Bin_<Room>_Lid origin = rear hinge, rotate about hinge_axis"
+ }
+}

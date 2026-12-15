@@ -1,0 +1,548 @@
+{
+ "generator": "gen_play_patio",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_play_patio",
+ "assets": [
+  {
+   "name": "SwingSetA",
+   "category": "Yard",
+   "collision": "Default",
+   "size": [
+    15.579999923706055,
+    6.8525919914245605,
+    9.386838912963867
+   ],
+   "bottomCenter": [
+    7.789999961853027,
+    0.0,
+    0.0
+   ],
+   "tris": 4592,
+   "parts": {
+    "SwingSetA_Swing1Chain": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.7900004386901855,
+      0.0,
+      5.850757598876953
+     ],
+     "tris": 1384,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "SwingSetA_Swing1Seat": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.7900004386901855,
+      0.0,
+      3.7993381023406982
+     ],
+     "tris": 316,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SwingSetA_Swing2Chain": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.790000915527344,
+      0.0,
+      5.850757598876953
+     ],
+     "tris": 1384,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "SwingSetA_Swing2Seat": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.789999961853027,
+      0.0,
+      3.7993381023406982
+     ],
+     "tris": 316,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SwingSetA_swing_blue": {
+     "swatch": "swing_blue",
+     "color": "3F7DB8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.790000915527344,
+      0.0,
+      4.633419513702393
+     ],
+     "tris": 280,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SwingSetA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.789999961853027,
+      0.0,
+      4.706838607788086
+     ],
+     "tris": 696,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SwingSetA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.790000915527344,
+      1.4901161193847656e-08,
+      8.601838111877441
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Two-swing A-frame swing set (old SwingSet_Frame + SwingSet_Swings). Swing1/Swing2 Chain + Seat are kept separate so the swings can rock about the beam axis (y 0, z 9 before centring). Chains are non-colliding."
+  },
+  {
+   "name": "PatioUmbrellaA",
+   "category": "Yard",
+   "collision": "Hull",
+   "size": [
+    8.85262680053711,
+    8.852625846862793,
+    9.559999465942383
+   ],
+   "bottomCenter": [
+    22.50631332397461,
+    0.0,
+    0.0
+   ],
+   "tris": 2800,
+   "parts": {
+    "PatioUmbrellaA_canopy_teal": {
+     "swatch": "canopy_teal",
+     "color": "2E9C94",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.50631332397461,
+      0.0,
+      8.118829727172852
+     ],
+     "tris": 1424,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PatioUmbrellaA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.50631332397461,
+      0.0,
+      5.179999828338623
+     ],
+     "tris": 560,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PatioUmbrellaA_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.50631332397461,
+      -0.09000001847743988,
+      6.979999542236328
+     ],
+     "tris": 412,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PatioUmbrellaA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.50631332397461,
+      -0.5180000066757202,
+      2.880000114440918
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PatioUmbrellaA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.50631332397461,
+      0.0,
+      0.4749999940395355
+     ],
+     "tris": 252,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PatioUmbrellaA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.50631332397461,
+      -0.2900000214576721,
+      0.75
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Market umbrella with a weighted base; stands on the ground through PatioTableA's centre (the table slats hide the pole crossing). 9.55 tall: keep it out of the balcony zone."
+  },
+  {
+   "name": "GrillGasA",
+   "category": "Yard",
+   "collision": "Hull",
+   "size": [
+    6.440000534057617,
+    2.6007022857666016,
+    4.420100212097168
+   ],
+   "bottomCenter": [
+    32.65262699127197,
+    0.0,
+    0.0
+   ],
+   "tris": 2824,
+   "parts": {
+    "GrillGasA_CleanGrate": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.652626037597656,
+      0.08035123348236084,
+      3.3600001335144043
+     ],
+     "tris": 252,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "GrillGasA_Lid": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.652626037597656,
+      -0.12355220317840576,
+      3.9600000381469727
+     ],
+     "tris": 312,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "GrillGasA_LidTrim": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.652626037597656,
+      -0.08082932233810425,
+      3.9750499725341797
+     ],
+     "tris": 292,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GrillGasA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.652626037597656,
+      -0.1418972611427307,
+      1.9234671592712402
+     ],
+     "tris": 300,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GrillGasA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.652626037597656,
+      0.08035123348236084,
+      1.8249999284744263
+     ],
+     "tris": 488,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "GrillGasA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.56012725830078,
+      0.10035139322280884,
+      0.32499998807907104
+     ],
+     "tris": 312,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GrillGasA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.652626037597656,
+      0.054086923599243164,
+      1.8928786516189575
+     ],
+     "tris": 340,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "GrillGasA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.867626190185547,
+      -0.9245520830154419,
+      2.269965887069702
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "GrillGasA_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.89262580871582,
+      0.10035115480422974,
+      0.32499998807907104
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Gas cart grill (old Patio_Grill). Lid + LidTrim are kept so the lid can hinge open about the back edge (y +0.98, z 3.53 before centring). CleanGrate = the cooking grate."
+  },
+  {
+   "name": "GrillKettleA",
+   "category": "Yard",
+   "collision": "Hull",
+   "size": [
+    2.5198974609375,
+    2.305000066757202,
+    3.748000144958496
+   ],
+   "bottomCenter": [
+    39.632572174072266,
+    0.0,
+    0.0
+   ],
+   "tris": 2988,
+   "parts": {
+    "GrillKettleA_CleanGrate": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.632572174072266,
+      0.07750001549720764,
+      2.4240002632141113
+     ],
+     "tris": 304,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "GrillKettleA_Lid": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.632572174072266,
+      0.07749998569488525,
+      3.072999954223633
+     ],
+     "tris": 520,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GrillKettleA_LidTrim": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.632572174072266,
+      0.38749998807907104,
+      3.5413060188293457
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "GrillKettleA_LidHandle": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.632572174072266,
+      0.07749998569488525,
+      3.6730000972747803
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GrillKettleA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.722572326660156,
+      -0.007500052452087402,
+      1.3330000638961792
+     ],
+     "tris": 1020,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GrillKettleA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.632572174072266,
+      -0.2016892433166504,
+      1.2589141130447388
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "GrillKettleA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.632572174072266,
+      0.07749998569488525,
+      1.6629999876022339
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "GrillKettleA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.632572174072266,
+      0.637499988079071,
+      0.3050000071525574
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GrillKettleA_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.632572174072266,
+      0.637499988079071,
+      0.3050000071525574
+     ],
+     "tris": 80,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Charcoal kettle grill. Lid / LidTrim / LidHandle are the lift-off lid (kept together logically). CleanGrate = round cooking grate inside the bowl."
+  }
+ ]
+}

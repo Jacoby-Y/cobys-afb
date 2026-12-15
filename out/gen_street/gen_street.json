@@ -1,0 +1,504 @@
+{
+ "generator": "gen_street",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_street",
+ "assets": [
+  {
+   "name": "RoadA",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    40.0,
+    22.0,
+    0.18000000715255737
+   ],
+   "bottomCenter": [
+    20.0,
+    0.0,
+    0.0
+   ],
+   "tris": 276,
+   "parts": {
+    "RoadA_asphalt": {
+     "swatch": "asphalt",
+     "color": "3A3B3D",
+     "material": "Asphalt",
+     "transparency": 0,
+     "center": [
+      20.0,
+      0.0,
+      0.07500000298023224
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RoadA_line_w": {
+     "swatch": "line_w",
+     "color": "ECECE4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.0,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RoadA_line_y": {
+     "swatch": "line_y",
+     "color": "F0C02E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.0,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Tiles along X every 40 (centre dashes are 5 on / 5 off centred in each tile, edge lines run to the ends). Top z 0.15, lines 0.03 raised. Front (-Y) = the house-side lane; curb it with CurbA at y = -11."
+  },
+  {
+   "name": "CurbA",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    20.0,
+    1.8000000715255737,
+    0.44999998807907104
+   ],
+   "bottomCenter": [
+    52.5,
+    0.0,
+    0.0
+   ],
+   "tris": 244,
+   "parts": {
+    "CurbA_concrete_dk": {
+     "swatch": "concrete_dk",
+     "color": "8E8A83",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      52.5,
+      5.960464477539063e-08,
+      0.05000000074505806
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurbA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      52.5,
+      0.0,
+      0.22499999403953552
+     ],
+     "tris": 200,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Curb + gutter run, tiles along X every 20 (2 panels, joint grooves). Street/gutter side = -Y (gutter lip z 0.15, meets the road top), curb top z 0.45, back (+Y) meets the sidewalk (top 0.3). Old house curb was 2 wide, top 0.45."
+  },
+  {
+   "name": "SidewalkA",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    11.960006713867188,
+    6.0,
+    0.3199999928474426
+   ],
+   "bottomCenter": [
+    70.9800033569336,
+    0.0,
+    0.0
+   ],
+   "tris": 220,
+   "parts": {
+    "SidewalkA_CleanSurface": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      70.9800033569336,
+      0.0,
+      0.30000001192092896
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SidewalkA_concrete_dk": {
+     "swatch": "concrete_dk",
+     "color": "8E8A83",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      70.9800033569336,
+      0.0,
+      0.10000000149011612
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SidewalkA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      70.9800033569336,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Sidewalk section, tiles along X every 12 (joint every 6, seam joint included). 6 wide, top z 0.3. CleanSurface = pressure-wash tops (0.02 proud)."
+  },
+  {
+   "name": "DrivewaySlabA",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    30.0,
+    9.960000038146973,
+    0.3199999928474426
+   ],
+   "bottomCenter": [
+    94.45999908447266,
+    0.0,
+    0.0
+   ],
+   "tris": 220,
+   "parts": {
+    "DrivewaySlabA_CleanSurface": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      94.45999908447266,
+      0.0,
+      0.30000001192092896
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DrivewaySlabA_concrete_dk": {
+     "swatch": "concrete_dk",
+     "color": "8E8A83",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      94.45999908447266,
+      0.0,
+      0.10000000149011612
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DrivewaySlabA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      94.45999908447266,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Driveway slab 30 wide x 10 long, 2 panels across (centre joint), top z 0.3. Tiles along Y every 10 (old driveway = 5 tiles, Y -62..-12). CleanSurface = pressure-wash tops. Garage is +Y."
+  },
+  {
+   "name": "DrivewayRampA",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    29.99999237060547,
+    2.0,
+    0.6110166311264038
+   ],
+   "bottomCenter": [
+    126.95999526977539,
+    0.0,
+    0.0
+   ],
+   "tris": 88,
+   "parts": {
+    "DrivewayRampA_CleanSurface": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      126.95999145507812,
+      0.0,
+      0.45000001788139343
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DrivewayRampA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      126.95999145507812,
+      0.0,
+      0.29777491092681885
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Wedge from the driveway (top z 0.3) up to the garage floor (z 0.6) over 2 studs. Rises toward +Y. Place it directly after the last DrivewaySlabA tile."
+  },
+  {
+   "name": "DrivewayApronA",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    30.0,
+    1.8000000715255737,
+    0.44999998807907104
+   ],
+   "bottomCenter": [
+    159.4600067138672,
+    0.0,
+    0.0
+   ],
+   "tris": 112,
+   "parts": {
+    "DrivewayApronA_CleanSurface": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      159.4600067138672,
+      2.9802322387695312e-08,
+      0.23500001430511475
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DrivewayApronA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      159.4600067138672,
+      0.0,
+      0.22499999403953552
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Dipped curb cut: 26 wide ramp (street side z 0.17 -> sidewalk side z 0.3) with a 2 flared wing each side (curb top 0.45 -> blends in). 30 wide total, 1.8 deep: replaces the CurbA run over the driveway. Street = -Y. CleanSurface = pressure-wash top of the ramp."
+  },
+  {
+   "name": "MailboxA",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    1.44000244140625,
+    2.437999963760376,
+    5.25
+   ],
+   "bottomCenter": [
+    177.6800079345703,
+    0.0,
+    0.0
+   ],
+   "tris": 985,
+   "parts": {
+    "MailboxA_Door": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      177.60000610351562,
+      -1.0699999332427979,
+      4.275000095367432
+     ],
+     "tris": 256,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "MailboxA_Flag": {
+     "swatch": "mail_flag",
+     "color": "D23A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      178.33999633789062,
+      0.8689999580383301,
+      4.614999771118164
+     ],
+     "tris": 88,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MailboxA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      177.58001708984375,
+      0.0989999771118164,
+      4.275000095367432
+     ],
+     "tris": 169,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "MailboxA_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      177.60000610351562,
+      0.14899992942810059,
+      1.8599998950958252
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MailboxA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      178.27500915527344,
+      0.5989999771118164,
+      4.099999904632568
+     ],
+     "tris": 40,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Rural mailbox on a post. Pivot = bbox centre, so the post sits -0.08 in X from the pivot (flag side). Front (-Y) = street. MailboxA_Door (moving, non-colliding): hinge line along X at y = -1.05, z = 3.70 above the pivot (bottom edge); rotate about X so the top swings toward -Y, up to ~100 deg. MailboxA_Flag (moving): pivot along X at x = +0.66, y = +0.60, z = 4.10; rotating ~ -90 deg about X drops it flat toward +Y. Old house mailbox at (10, -64), door toward the street. Box top 5.25."
+  },
+  {
+   "name": "HydrantA",
+   "category": "Street",
+   "collision": "Hull",
+   "size": [
+    2.0,
+    1.8799998760223389,
+    3.299999952316284
+   ],
+   "bottomCenter": [
+    181.89999389648438,
+    0.0,
+    0.0
+   ],
+   "tris": 2468,
+   "parts": {
+    "HydrantA_hydrant": {
+     "swatch": "hydrant",
+     "color": "D6352D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      181.89999389648438,
+      0.15999996662139893,
+      1.5099999904632568
+     ],
+     "tris": 1000,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HydrantA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      181.89999389648438,
+      -0.1146281361579895,
+      1.6949999332427979
+     ],
+     "tris": 868,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "HydrantA_hydrant_cap": {
+     "swatch": "hydrant_cap",
+     "color": "E9E3D6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      181.89999389648438,
+      -0.19124996662139893,
+      1.5
+     ],
+     "tris": 600,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Dry-barrel fire hydrant, red. Hose nozzles +-X, pumper nozzle faces -Y (street). Chain is non-colliding. Old house hydrant at (26, -66.6) on the sidewalk, ~3.15 tall (this one 3.3). Place on the sidewalk 1.5 back from the curb face."
+  }
+ ]
+}

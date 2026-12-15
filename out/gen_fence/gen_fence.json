@@ -1,0 +1,557 @@
+{
+ "generator": "gen_fence",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_fence",
+ "assets": [
+  {
+   "name": "FenceRun8",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    8.625800132751465,
+    0.652899980545044,
+    6.5
+   ],
+   "bottomCenter": [
+    4.312900066375732,
+    0.0,
+    0.0
+   ],
+   "tris": 660,
+   "parts": {
+    "FenceRun8_fence_b": {
+     "swatch": "fence_b",
+     "color": "9A6C44",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.312900543212891,
+      -0.09645000845193863,
+      3.1500000953674316
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceRun8_fence_a": {
+     "swatch": "fence_a",
+     "color": "A8774C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.812900543212891,
+      -0.20645001530647278,
+      3.1500000953674316
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceRun8_fence_post": {
+     "swatch": "fence_post",
+     "color": "8A6140",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.312900066375732,
+      0.0,
+      3.25
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Privacy fence run, 8 boards, posts at both ends and every 8. SNAP LENGTH = 8 (post centre to post centre): chain runs by placing the next pivot 8 further along X (end posts coincide, identical). Post centreline is +0.014 from the pivot in Y (pivot is the bbox centre; boards stick out the -Y/street side). Height 6 (cap board), posts 6.3 + cap. Old house: Fence_Back/Left/Right/ReturnLeft/ReturnRight (boards 0.95, gap 0.07, 0.15 thick)."
+  },
+  {
+   "name": "FenceRun12",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    12.625801086425781,
+    0.652899980545044,
+    6.5
+   ],
+   "bottomCenter": [
+    17.43869972229004,
+    0.0,
+    0.0
+   ],
+   "tris": 924,
+   "parts": {
+    "FenceRun12_fence_b": {
+     "swatch": "fence_b",
+     "color": "9A6C44",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.43869972229004,
+      -0.09645000845193863,
+      3.1500000953674316
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceRun12_fence_a": {
+     "swatch": "fence_a",
+     "color": "A8774C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.93869972229004,
+      -0.20645001530647278,
+      3.1500000953674316
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceRun12_fence_post": {
+     "swatch": "fence_post",
+     "color": "8A6140",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.43869972229004,
+      0.0,
+      3.25
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Privacy fence run, 12 boards, posts at both ends and every 6. SNAP LENGTH = 12 (post centre to post centre): chain runs by placing the next pivot 12 further along X (end posts coincide, identical). Post centreline is +0.014 from the pivot in Y (pivot is the bbox centre; boards stick out the -Y/street side). Height 6 (cap board), posts 6.3 + cap. Old house: Fence_Back/Left/Right/ReturnLeft/ReturnRight (boards 0.95, gap 0.07, 0.15 thick)."
+  },
+  {
+   "name": "FenceRun16",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    16.62580108642578,
+    0.652899980545044,
+    6.5
+   ],
+   "bottomCenter": [
+    34.56449890136719,
+    0.0,
+    0.0
+   ],
+   "tris": 1100,
+   "parts": {
+    "FenceRun16_fence_b": {
+     "swatch": "fence_b",
+     "color": "9A6C44",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.56449890136719,
+      -0.09645000845193863,
+      3.1500000953674316
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceRun16_fence_a": {
+     "swatch": "fence_a",
+     "color": "A8774C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.56449890136719,
+      -0.20645001530647278,
+      3.1500000953674316
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceRun16_fence_post": {
+     "swatch": "fence_post",
+     "color": "8A6140",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.56449890136719,
+      0.0,
+      3.25
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Privacy fence run, 16 boards, posts at both ends and every 8. SNAP LENGTH = 16 (post centre to post centre): chain runs by placing the next pivot 16 further along X (end posts coincide, identical). Post centreline is +0.014 from the pivot in Y (pivot is the bbox centre; boards stick out the -Y/street side). Height 6 (cap board), posts 6.3 + cap. Old house: Fence_Back/Left/Right/ReturnLeft/ReturnRight (boards 0.95, gap 0.07, 0.15 thick)."
+  },
+  {
+   "name": "FenceEndPost",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    0.6258010864257812,
+    0.6258000135421753,
+    6.5
+   ],
+   "bottomCenter": [
+    45.69029998779297,
+    0.0,
+    0.0
+   ],
+   "tris": 88,
+   "parts": {
+    "FenceEndPost_fence_post": {
+     "swatch": "fence_post",
+     "color": "8A6140",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      45.69029998779297,
+      0.0,
+      3.25
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single privacy post 0.5 x 0.5, 6.3 + cap (6.5). Use at the end of a run that stops without a gate, or alone as a free-standing end. Centre of the post = pivot."
+  },
+  {
+   "name": "FenceCornerPost",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    0.8343963623046875,
+    0.834399938583374,
+    6.5
+   ],
+   "bottomCenter": [
+    48.9203987121582,
+    0.0,
+    0.0
+   ],
+   "tris": 132,
+   "parts": {
+    "FenceCornerPost_fence_post": {
+     "swatch": "fence_post",
+     "color": "8A6140",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.9203987121582,
+      0.0,
+      3.25
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Corner post for two privacy runs meeting at 90 degrees: 0.72 square so it stands proud of the 0.3 board faces on both sides and hides the board junction. Put the pivot on the corner, run ends (post centre) on the pivot, one run along X and one along Y (rotate the run -90/90)."
+  },
+  {
+   "name": "FenceGate",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    5.815437316894531,
+    0.8277181386947632,
+    6.59999942779541
+   ],
+   "bottomCenter": [
+    54.74531936645508,
+    0.0,
+    0.0
+   ],
+   "tris": 920,
+   "parts": {
+    "FenceGate_Leaf": {
+     "swatch": "fence_a",
+     "color": "A8774C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.725318908691406,
+      -0.21385908126831055,
+      3.1500000953674316
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceGate_LeafRails": {
+     "swatch": "fence_b",
+     "color": "9A6C44",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.725318908691406,
+      0.021140918135643005,
+      3.2750000953674316
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceGate_LeafHw": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.65281677246094,
+      -0.27635908126831055,
+      3.25
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceGate_fence_post": {
+     "swatch": "fence_post",
+     "color": "8A6140",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.74531936645508,
+      0.006140917539596558,
+      3.299999713897705
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FenceGate_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.80031967163086,
+      -0.25385910272598267,
+      3.25
+     ],
+     "tris": 196,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Privacy gate between two gate posts, SNAP LENGTH = 5 post centre to post centre, joins FenceRun posts. Leaf = parts FenceGate_Leaf + FenceGate_LeafRails + FenceGate_LeafHw (animate them together). HINGE LINE: vertical axis at x = -2.12, y = -0.20 from the pivot (hinge on the -X post, pintles on the post), leaf swings open toward +Y (backyard), about 100 degrees. Latch (thumb latch + keeper) on the +X side. Leaf is 6 high, bottom 0.3 off the ground, width 4.20. Old house: Fence_Gate (4.8 wide)."
+  },
+  {
+   "name": "FencePicketRun8",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    8.53097915649414,
+    0.5309818387031555,
+    3.700000286102295
+   ],
+   "bottomCenter": [
+    64.41852378845215,
+    0.0,
+    0.0
+   ],
+   "tris": 880,
+   "parts": {
+    "FencePicketRun8_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      64.41852569580078,
+      0.0,
+      1.8500001430511475
+     ],
+     "tris": 880,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "White picket fence run, 11 pointed pickets, posts at both ends and every 8. SNAP LENGTH = 8 (post centre to post centre): chain by placing the next pivot 8 further along X. Post centreline is -0.000 from the pivot in Y (pickets stick out the -Y side). Height 3.2 (pickets), posts 3.5 + cap. Front-yard style; the old house has no picket fence."
+  },
+  {
+   "name": "FencePicketRun16",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    16.530975341796875,
+    0.5309818387031555,
+    3.700000286102295
+   ],
+   "bottomCenter": [
+    79.44950866699219,
+    0.0,
+    0.0
+   ],
+   "tris": 1584,
+   "parts": {
+    "FencePicketRun16_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.44950866699219,
+      0.0,
+      1.8500001430511475
+     ],
+     "tris": 1584,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "White picket fence run, 22 pointed pickets, posts at both ends and every 8. SNAP LENGTH = 16 (post centre to post centre): chain by placing the next pivot 16 further along X. Post centreline is -0.000 from the pivot in Y (pickets stick out the -Y side). Height 3.2 (pickets), posts 3.5 + cap. Front-yard style; the old house has no picket fence."
+  },
+  {
+   "name": "FencePicketEndPost",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    0.530975341796875,
+    0.5309818387031555,
+    3.700000286102295
+   ],
+   "bottomCenter": [
+    90.4804916381836,
+    0.0,
+    0.0
+   ],
+   "tris": 88,
+   "parts": {
+    "FencePicketEndPost_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      90.4804916381836,
+      0.0,
+      1.8500001430511475
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Single white picket-fence post 0.4 x 0.4, 3.5 + cap. Pivot at the post centre."
+  },
+  {
+   "name": "FencePicketGate",
+   "category": "Fence",
+   "collision": "Box",
+   "size": [
+    4.62579345703125,
+    0.6328999996185303,
+    3.799999952316284
+   ],
+   "bottomCenter": [
+    95.55888366699219,
+    0.0,
+    0.0
+   ],
+   "tris": 1024,
+   "parts": {
+    "FencePicketGate_Leaf": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.54888153076172,
+      -0.07645000517368317,
+      1.7140839099884033
+     ],
+     "tris": 368,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FencePicketGate_LeafBrace": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.54888916015625,
+      0.11354999244213104,
+      1.600000023841858
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FencePicketGate_LeafHw": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.4788818359375,
+      -0.20145000517368317,
+      1.649999976158142
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FencePicketGate_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.55888366699219,
+      0.0035499930381774902,
+      1.899999976158142
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FencePicketGate_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.6038818359375,
+      -0.19145001471042633,
+      1.649999976158142
+     ],
+     "tris": 196,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "White picket gate between two posts, SNAP LENGTH = 4 post centre to post centre. Leaf = FencePicketGate_Leaf (white pickets + rails) + FencePicketGate_LeafBrace + FencePicketGate_LeafHw (animate together). HINGE LINE: vertical axis at x = -1.72, y = -0.15 from the pivot (-X post), swings open toward +Y. Latch on the +X side."
+  }
+ ]
+}

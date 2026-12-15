@@ -1,0 +1,2089 @@
+{
+ "_palette": {
+  "grass": {
+   "hex": "#7CBF50",
+   "material": "Grass"
+  },
+  "grass2": {
+   "hex": "#72B548",
+   "material": "Grass"
+  },
+  "soil": {
+   "hex": "#6B5138",
+   "material": "Ground"
+  },
+  "concrete": {
+   "hex": "#DAD5CC",
+   "material": "Concrete"
+  },
+  "joint": {
+   "hex": "#B9B2A6",
+   "material": "Concrete"
+  },
+  "concrete_side": {
+   "hex": "#C6BFB3",
+   "material": "Concrete"
+  },
+  "curb": {
+   "hex": "#CEC8BD",
+   "material": "Concrete"
+  },
+  "asphalt": {
+   "hex": "#3D4045",
+   "material": "Asphalt"
+  },
+  "asphalt_side": {
+   "hex": "#303236",
+   "material": "Asphalt"
+  },
+  "line_y": {
+   "hex": "#F0C02E",
+   "material": "SmoothPlastic"
+  },
+  "line_w": {
+   "hex": "#ECECE4",
+   "material": "SmoothPlastic"
+  },
+  "mulch": {
+   "hex": "#5B3A24",
+   "material": "Ground"
+  },
+  "mulch2": {
+   "hex": "#4B301E",
+   "material": "Ground"
+  },
+  "edging": {
+   "hex": "#A39A8E",
+   "material": "Slate"
+  },
+  "gravel": {
+   "hex": "#ABA498",
+   "material": "Pebble"
+  },
+  "gravel2": {
+   "hex": "#A0998C",
+   "material": "Pebble"
+  },
+  "stone": {
+   "hex": "#B3AC9F",
+   "material": "Slate"
+  },
+  "paver1": {
+   "hex": "#CDBBA2",
+   "material": "Pavement"
+  },
+  "paver2": {
+   "hex": "#BCA88D",
+   "material": "Pavement"
+  },
+  "paver_edge": {
+   "hex": "#A08F79",
+   "material": "Pavement"
+  },
+  "fence": {
+   "hex": "#A8774C",
+   "material": "WoodPlanks"
+  },
+  "fence2": {
+   "hex": "#9A6C44",
+   "material": "WoodPlanks"
+  },
+  "post": {
+   "hex": "#8A6140",
+   "material": "Wood"
+  },
+  "bark": {
+   "hex": "#6E4C34",
+   "material": "Wood"
+  },
+  "bark2": {
+   "hex": "#5E402C",
+   "material": "Wood"
+  },
+  "leaf1": {
+   "hex": "#4F9B3D",
+   "material": "LeafyGrass"
+  },
+  "leaf2": {
+   "hex": "#62B046",
+   "material": "LeafyGrass"
+  },
+  "leaf3": {
+   "hex": "#3F8634",
+   "material": "LeafyGrass"
+  },
+  "leaf4": {
+   "hex": "#78BE4E",
+   "material": "LeafyGrass"
+  },
+  "blossom1": {
+   "hex": "#F3A9C4",
+   "material": "LeafyGrass"
+  },
+  "blossom2": {
+   "hex": "#E68AAE",
+   "material": "LeafyGrass"
+  },
+  "shrub1": {
+   "hex": "#3E7E36",
+   "material": "LeafyGrass"
+  },
+  "shrub2": {
+   "hex": "#4F9342",
+   "material": "LeafyGrass"
+  },
+  "fl_red": {
+   "hex": "#E2474F",
+   "material": "SmoothPlastic"
+  },
+  "fl_yel": {
+   "hex": "#F6D03C",
+   "material": "SmoothPlastic"
+  },
+  "fl_pur": {
+   "hex": "#9C6BD8",
+   "material": "SmoothPlastic"
+  },
+  "fl_wht": {
+   "hex": "#F7F3EA",
+   "material": "SmoothPlastic"
+  },
+  "fl_org": {
+   "hex": "#F28D3A",
+   "material": "SmoothPlastic"
+  },
+  "bin_trash": {
+   "hex": "#3B4046",
+   "material": "Plastic"
+  },
+  "bin_trash_lid": {
+   "hex": "#2C3035",
+   "material": "Plastic"
+  },
+  "bin_rec": {
+   "hex": "#2F70C6",
+   "material": "Plastic"
+  },
+  "bin_rec_lid": {
+   "hex": "#F2C230",
+   "material": "Plastic"
+  },
+  "rubber": {
+   "hex": "#222326",
+   "material": "Rubber"
+  },
+  "metal": {
+   "hex": "#8E949B",
+   "material": "Metal"
+  },
+  "dark": {
+   "hex": "#26282B",
+   "material": "Metal"
+  },
+  "lamp": {
+   "hex": "#FFF1C8",
+   "material": "Neon"
+  },
+  "hydrant": {
+   "hex": "#D6352D",
+   "material": "Metal"
+  },
+  "hydrant_cap": {
+   "hex": "#E9E3D6",
+   "material": "Metal"
+  },
+  "mailbox": {
+   "hex": "#2B2E33",
+   "material": "Metal"
+  },
+  "flag": {
+   "hex": "#D23A2E",
+   "material": "Metal"
+  },
+  "umbrella": {
+   "hex": "#2E9C94",
+   "material": "Fabric"
+  },
+  "umbrella2": {
+   "hex": "#F3EEE1",
+   "material": "Fabric"
+  },
+  "furn": {
+   "hex": "#F1EFE9",
+   "material": "Metal"
+  },
+  "furn_dk": {
+   "hex": "#4B5864",
+   "material": "Metal"
+  },
+  "steel": {
+   "hex": "#B5BCC4",
+   "material": "Metal"
+  },
+  "pot": {
+   "hex": "#C46C43",
+   "material": "Plastic"
+  },
+  "pot2": {
+   "hex": "#A85A37",
+   "material": "Plastic"
+  },
+  "shed": {
+   "hex": "#94A8B8",
+   "material": "WoodPlanks"
+  },
+  "shed_roof": {
+   "hex": "#4B4E54",
+   "material": "Slate"
+  },
+  "trim": {
+   "hex": "#F3F1EA",
+   "material": "SmoothPlastic"
+  },
+  "glass": {
+   "hex": "#9CC8DE",
+   "material": "Glass"
+  },
+  "plank": {
+   "hex": "#C99E66",
+   "material": "Wood"
+  },
+  "swing": {
+   "hex": "#3F7DB8",
+   "material": "Metal"
+  },
+  "tomato": {
+   "hex": "#D7402F",
+   "material": "SmoothPlastic"
+  },
+  "cabbage": {
+   "hex": "#A6CF6C",
+   "material": "LeafyGrass"
+  }
+ },
+ "Street": {
+  "tris": 564,
+  "min": [
+   -110.0,
+   -92.0,
+   0.0
+  ],
+  "max": [
+   90.0,
+   -70.0,
+   0.15
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Asphalt",
+  "main_role": "asphalt_side",
+  "roles": [
+   "asphalt",
+   "asphalt_side",
+   "line_w",
+   "line_y"
+  ],
+  "note": "asphalt top Z 0.15, centre dashes + edge lines are faces of the flat top"
+ },
+ "Curb": {
+  "tris": 44,
+  "min": [
+   -110.0,
+   -70.0,
+   0.0
+  ],
+  "max": [
+   90.0,
+   -68.0,
+   0.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Concrete",
+  "main_role": "curb",
+  "roles": [
+   "curb"
+  ]
+ },
+ "Driveway_Apron": {
+  "tris": 12,
+  "min": [
+   -68.0,
+   -70.0,
+   0.0
+  ],
+  "max": [
+   -38.0,
+   -68.0,
+   0.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Concrete",
+  "main_role": "concrete_side",
+  "roles": [
+   "concrete",
+   "concrete_side"
+  ],
+  "note": "sloped apron in the curb cut, street 0.17 -> sidewalk 0.3"
+ },
+ "CA_PressureWash_Sidewalk": {
+  "tris": 276,
+  "min": [
+   -110.0,
+   -68.0,
+   0.0
+  ],
+  "max": [
+   90.0,
+   -62.0,
+   0.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Concrete",
+  "main_role": "concrete_side",
+  "roles": [
+   "concrete",
+   "concrete_side",
+   "joint"
+  ]
+ },
+ "CA_PressureWash_Driveway": {
+  "tris": 84,
+  "min": [
+   -68.0,
+   -62.0,
+   0.0
+  ],
+  "max": [
+   -38.0,
+   -12.0,
+   0.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Concrete",
+  "main_role": "concrete_side",
+  "roles": [
+   "concrete",
+   "concrete_side",
+   "joint"
+  ]
+ },
+ "Driveway_Ramp": {
+  "tris": 12,
+  "min": [
+   -68.0,
+   -12.0,
+   0.0
+  ],
+  "max": [
+   -38.0,
+   -10.0,
+   0.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Concrete",
+  "main_role": "concrete_side",
+  "roles": [
+   "concrete",
+   "concrete_side"
+  ],
+  "note": "ramp driveway 0.3 -> garage floor 0.6 over the last 2 studs"
+ },
+ "CA_PressureWash_Walkway": {
+  "tris": 60,
+  "min": [
+   0.0,
+   -62.0,
+   0.0
+  ],
+  "max": [
+   6.0,
+   -20.0,
+   0.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Concrete",
+  "main_role": "concrete_side",
+  "roles": [
+   "concrete",
+   "concrete_side",
+   "joint"
+  ]
+ },
+ "CA_PressureWash_WalkwayBranch": {
+  "tris": 60,
+  "min": [
+   -38.0,
+   -32.0,
+   0.0
+  ],
+  "max": [
+   0.0,
+   -28.0,
+   0.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Concrete",
+  "main_role": "concrete_side",
+  "roles": [
+   "concrete",
+   "concrete_side",
+   "joint"
+  ]
+ },
+ "CA_PressureWash_Patio": {
+  "tris": 556,
+  "min": [
+   -20.0,
+   46.0,
+   0.0
+  ],
+  "max": [
+   30.0,
+   64.0,
+   0.3
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Pavement",
+  "main_role": "paver_edge",
+  "roles": [
+   "paver1",
+   "paver2",
+   "paver_edge"
+  ]
+ },
+ "CA_Leaves_FrontLawnL": {
+  "tris": 48,
+  "min": [
+   -38.0,
+   -62.0,
+   0.0
+  ],
+  "max": [
+   0.0,
+   -32.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_FrontLawnL2": {
+  "tris": 48,
+  "min": [
+   -38.0,
+   -28.0,
+   0.0
+  ],
+  "max": [
+   0.0,
+   -20.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_FrontLawnR": {
+  "tris": 64,
+  "min": [
+   6.0,
+   -62.0,
+   0.0
+  ],
+  "max": [
+   60.0,
+   -20.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_SideYard": {
+  "tris": 64,
+  "min": [
+   44.0,
+   -10.0,
+   0.0
+  ],
+  "max": [
+   60.0,
+   45.5,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_Backyard1": {
+  "tris": 60,
+  "min": [
+   -70.0,
+   46.0,
+   0.0
+  ],
+  "max": [
+   -20.0,
+   64.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_Backyard2": {
+  "tris": 52,
+  "min": [
+   -61.0,
+   64.0,
+   0.0
+  ],
+  "max": [
+   -20.0,
+   80.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_Backyard3": {
+  "tris": 20,
+  "min": [
+   -70.0,
+   72.0,
+   0.0
+  ],
+  "max": [
+   -61.0,
+   80.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_Backyard4": {
+  "tris": 60,
+  "min": [
+   -20.0,
+   64.0,
+   0.0
+  ],
+  "max": [
+   30.0,
+   72.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_Backyard5": {
+  "tris": 44,
+  "min": [
+   30.0,
+   46.0,
+   0.0
+  ],
+  "max": [
+   60.0,
+   80.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "CA_Leaves_BehindGarage": {
+  "tris": 44,
+  "min": [
+   -70.0,
+   30.0,
+   0.0
+  ],
+  "max": [
+   -36.0,
+   46.0,
+   0.2
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "grass",
+   "grass2",
+   "soil"
+  ]
+ },
+ "Gravel_LeftStrip": {
+  "tris": 2056,
+  "min": [
+   -80.0,
+   -62.0,
+   0.0
+  ],
+  "max": [
+   -70.0,
+   80.0,
+   0.18
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Pebble",
+  "main_role": "gravel2",
+  "roles": [
+   "gravel",
+   "gravel2"
+  ]
+ },
+ "Gravel_DrivewayEdge": {
+  "tris": 256,
+  "min": [
+   -70.0,
+   -62.0,
+   0.0
+  ],
+  "max": [
+   -68.0,
+   -10.0,
+   0.18
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Pebble",
+  "main_role": "gravel2",
+  "roles": [
+   "gravel",
+   "gravel2"
+  ]
+ },
+ "Fence_GateStone": {
+  "tris": 12,
+  "min": [
+   50.0,
+   45.5,
+   0.0
+  ],
+  "max": [
+   55.0,
+   46.0,
+   0.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Slate",
+  "main_role": "stone",
+  "roles": [
+   "stone"
+  ]
+ },
+ "Tree_Shade_Trunk": {
+  "tris": 120,
+  "min": [
+   30.0107,
+   -41.9846,
+   0.1
+  ],
+  "max": [
+   37.8699,
+   -36.1,
+   13.2801
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "bark",
+  "roles": [
+   "bark",
+   "bark2"
+  ]
+ },
+ "Tree_Shade_Canopy": {
+  "tris": 480,
+  "min": [
+   24.2206,
+   -48.785,
+   10.4608
+  ],
+  "max": [
+   43.8314,
+   -30.7344,
+   24.452
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "leaf1",
+  "roles": [
+   "leaf1",
+   "leaf2",
+   "leaf3",
+   "leaf4"
+  ]
+ },
+ "Tree_Ornamental_Trunk": {
+  "tris": 120,
+  "min": [
+   -21.8363,
+   -46.8306,
+   0.1
+  ],
+  "max": [
+   -18.2985,
+   -44.1429,
+   6.9387
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "bark",
+  "roles": [
+   "bark",
+   "bark2"
+  ]
+ },
+ "Tree_Ornamental_Canopy": {
+  "tris": 400,
+  "min": [
+   -24.7833,
+   -49.6478,
+   5.2571
+  ],
+  "max": [
+   -15.3762,
+   -41.4084,
+   12.022
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "blossom1",
+  "roles": [
+   "blossom1",
+   "blossom2"
+  ]
+ },
+ "Tree_BackLeft_Trunk": {
+  "tris": 120,
+  "min": [
+   -44.7933,
+   68.6769,
+   0.1
+  ],
+  "max": [
+   -39.3326,
+   72.5458,
+   9.899
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "bark",
+  "roles": [
+   "bark",
+   "bark2"
+  ]
+ },
+ "Tree_BackLeft_Canopy": {
+  "tris": 400,
+  "min": [
+   -48.8141,
+   64.5885,
+   7.8825
+  ],
+  "max": [
+   -35.359,
+   76.144,
+   17.9782
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "leaf3",
+  "roles": [
+   "leaf1",
+   "leaf2",
+   "leaf3",
+   "leaf4"
+  ]
+ },
+ "Tree_BackRight_Trunk": {
+  "tris": 120,
+  "min": [
+   46.4223,
+   53.7431,
+   0.1
+  ],
+  "max": [
+   51.5138,
+   57.3879,
+   9.5366
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "bark",
+  "roles": [
+   "bark",
+   "bark2"
+  ]
+ },
+ "Tree_BackRight_Canopy": {
+  "tris": 400,
+  "min": [
+   42.6391,
+   49.8147,
+   7.5238
+  ],
+  "max": [
+   55.0768,
+   60.784,
+   17.1024
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "leaf1",
+  "roles": [
+   "leaf1",
+   "leaf2",
+   "leaf3",
+   "leaf4"
+  ]
+ },
+ "Bed_FrontL_Mulch": {
+  "tris": 124,
+  "min": [
+   -37.5,
+   -19.5,
+   0.0
+  ],
+  "max": [
+   -10.0,
+   -10.0,
+   0.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "mulch2",
+  "roles": [
+   "mulch",
+   "mulch2"
+  ]
+ },
+ "Bed_FrontL_Edging": {
+  "tris": 24,
+  "min": [
+   -38.0,
+   -20.0,
+   0.0
+  ],
+  "max": [
+   -10.0,
+   -10.0,
+   0.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Slate",
+  "main_role": "edging",
+  "roles": [
+   "edging"
+  ]
+ },
+ "Bed_FrontL_Shrubs": {
+  "tris": 240,
+  "min": [
+   -36.2476,
+   -14.0743,
+   0.3844
+  ],
+  "max": [
+   -13.7593,
+   -11.1603,
+   3.2693
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "shrub1",
+  "roles": [
+   "shrub1",
+   "shrub2"
+  ]
+ },
+ "Bed_FrontL_Flowers": {
+  "tris": 900,
+  "min": [
+   -36.2653,
+   -17.8859,
+   0.1524
+  ],
+  "max": [
+   -10.7576,
+   -15.6841,
+   1.5854
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "shrub2",
+  "roles": [
+   "fl_org",
+   "fl_pur",
+   "fl_red",
+   "fl_wht",
+   "fl_yel",
+   "shrub2"
+  ]
+ },
+ "Bed_FrontR_Mulch": {
+  "tris": 180,
+  "min": [
+   18.0,
+   -19.5,
+   0.0
+  ],
+  "max": [
+   59.5,
+   -10.0,
+   0.35
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "mulch2",
+  "roles": [
+   "mulch",
+   "mulch2"
+  ]
+ },
+ "Bed_FrontR_Edging": {
+  "tris": 36,
+  "min": [
+   18.0,
+   -20.0,
+   0.0
+  ],
+  "max": [
+   60.0,
+   -10.0,
+   0.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Slate",
+  "main_role": "edging",
+  "roles": [
+   "edging"
+  ]
+ },
+ "Bed_FrontR_Shrubs": {
+  "tris": 360,
+  "min": [
+   19.5022,
+   -14.087,
+   0.2579
+  ],
+  "max": [
+   58.2147,
+   -11.1116,
+   3.1698
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "shrub1",
+  "roles": [
+   "shrub1",
+   "shrub2"
+  ]
+ },
+ "Bed_FrontR_Flowers": {
+  "tris": 1200,
+  "min": [
+   19.7317,
+   -17.9263,
+   0.1526
+  ],
+  "max": [
+   57.2363,
+   -15.702,
+   1.5755
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "shrub2",
+  "roles": [
+   "fl_org",
+   "fl_pur",
+   "fl_red",
+   "fl_wht",
+   "fl_yel",
+   "shrub2"
+  ]
+ },
+ "Backyard_Bushes": {
+  "tris": 400,
+  "min": [
+   -67.7085,
+   31.8347,
+   0.1278
+  ],
+  "max": [
+   59.1054,
+   78.947,
+   2.971
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "shrub2",
+  "roles": [
+   "shrub1",
+   "shrub2"
+  ]
+ },
+ "SideYard_SteppingStones": {
+  "tris": 480,
+  "min": [
+   50.7694,
+   -18.9428,
+   0.12
+  ],
+  "max": [
+   54.1838,
+   45.0413,
+   0.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Slate",
+  "main_role": "stone",
+  "roles": [
+   "stone"
+  ]
+ },
+ "StreetLamp": {
+  "tris": 84,
+  "min": [
+   -24.8,
+   -71.6,
+   0.3
+  ],
+  "max": [
+   -23.2,
+   -66.1,
+   16.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "dark",
+  "roles": [
+   "dark",
+   "lamp"
+  ]
+ },
+ "FireHydrant": {
+  "tris": 326,
+  "min": [
+   25.15,
+   -67.45,
+   0.3
+  ],
+  "max": [
+   26.85,
+   -66.0769,
+   3.15
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "hydrant",
+  "roles": [
+   "hydrant",
+   "hydrant_cap"
+  ]
+ },
+ "Mailbox": {
+  "tris": 92,
+  "min": [
+   9.4,
+   -65.18,
+   0.3
+  ],
+  "max": [
+   10.7,
+   -63.0,
+   5.4
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Wood",
+  "main_role": "post",
+  "roles": [
+   "flag",
+   "mailbox",
+   "metal",
+   "post"
+  ]
+ },
+ "Bin_OutdoorTrash": {
+  "tris": 184,
+  "min": [
+   -76.23,
+   8.52,
+   0.0
+  ],
+  "max": [
+   -73.43,
+   11.48,
+   3.6
+  ],
+  "origin": [
+   -75.0,
+   10.0,
+   0.0
+  ],
+  "material": "Plastic",
+  "main_role": "bin_trash",
+  "roles": [
+   "bin_trash",
+   "metal",
+   "rubber"
+  ],
+  "pivot": "bottom centre",
+  "front": "-X (lid opens from the -X side)"
+ },
+ "Bin_OutdoorTrash_Lid": {
+  "tris": 36,
+  "min": [
+   -76.45,
+   8.45,
+   3.35
+  ],
+  "max": [
+   -73.75,
+   11.55,
+   3.82
+  ],
+  "origin": [
+   -73.8,
+   10.0,
+   3.65
+  ],
+  "material": "Plastic",
+  "main_role": "bin_trash_lid",
+  "roles": [
+   "bin_trash_lid"
+  ],
+  "pivot": "hinge axis (back top edge, +X side)",
+  "hinge_axis": [
+   0,
+   1,
+   0
+  ],
+  "open": "rotate about the Y axis through the origin so the -X front edge lifts (about +110 deg)"
+ },
+ "Bin_OutdoorRecycle": {
+  "tris": 184,
+  "min": [
+   -76.23,
+   14.52,
+   0.0
+  ],
+  "max": [
+   -73.43,
+   17.48,
+   3.6
+  ],
+  "origin": [
+   -75.0,
+   16.0,
+   0.0
+  ],
+  "material": "Plastic",
+  "main_role": "bin_rec",
+  "roles": [
+   "bin_rec",
+   "metal",
+   "rubber"
+  ],
+  "pivot": "bottom centre",
+  "front": "-X (lid opens from the -X side)"
+ },
+ "Bin_OutdoorRecycle_Lid": {
+  "tris": 36,
+  "min": [
+   -76.45,
+   14.45,
+   3.35
+  ],
+  "max": [
+   -73.75,
+   17.55,
+   3.82
+  ],
+  "origin": [
+   -73.8,
+   16.0,
+   3.65
+  ],
+  "material": "Plastic",
+  "main_role": "bin_rec_lid",
+  "roles": [
+   "bin_rec_lid"
+  ],
+  "pivot": "hinge axis (back top edge, +X side)",
+  "hinge_axis": [
+   0,
+   1,
+   0
+  ],
+  "open": "rotate about the Y axis through the origin so the -X front edge lifts (about +110 deg)"
+ },
+ "Fence_Back": {
+  "tris": 2160,
+  "min": [
+   -80.5,
+   79.95,
+   0.0
+  ],
+  "max": [
+   60.5,
+   80.55,
+   6.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "WoodPlanks",
+  "main_role": "fence",
+  "roles": [
+   "fence",
+   "fence2",
+   "post"
+  ]
+ },
+ "Fence_Left": {
+  "tris": 816,
+  "min": [
+   -80.55,
+   30.0,
+   0.0
+  ],
+  "max": [
+   -79.95,
+   80.0,
+   6.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "WoodPlanks",
+  "main_role": "fence",
+  "roles": [
+   "fence",
+   "fence2",
+   "post"
+  ]
+ },
+ "Fence_Right": {
+  "tris": 588,
+  "min": [
+   59.95,
+   45.5,
+   0.0
+  ],
+  "max": [
+   60.55,
+   80.0,
+   6.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "WoodPlanks",
+  "main_role": "fence",
+  "roles": [
+   "fence",
+   "fence2",
+   "post"
+  ]
+ },
+ "Fence_ReturnLeft": {
+  "tris": 228,
+  "min": [
+   -80.0,
+   29.95,
+   0.0
+  ],
+  "max": [
+   -70.0,
+   30.55,
+   6.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "WoodPlanks",
+  "main_role": "fence2",
+  "roles": [
+   "fence",
+   "fence2",
+   "post"
+  ],
+  "note": "left side strip, from the fence to the garage back corner"
+ },
+ "Fence_ReturnRight": {
+  "tris": 300,
+  "min": [
+   44.0,
+   45.45,
+   0.0
+  ],
+  "max": [
+   60.0,
+   46.05,
+   6.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "WoodPlanks",
+  "main_role": "fence",
+  "roles": [
+   "fence",
+   "fence2",
+   "post"
+  ],
+  "note": "right side yard, house corner to the side fence, gate gap X 50 -> 55"
+ },
+ "Fence_Gate": {
+  "tris": 132,
+  "min": [
+   50.0,
+   45.3,
+   0.4
+  ],
+  "max": [
+   54.9,
+   45.9,
+   5.9
+  ],
+  "origin": [
+   50.0,
+   45.75,
+   0.0
+  ],
+  "material": "WoodPlanks",
+  "main_role": "fence2",
+  "roles": [
+   "dark",
+   "fence",
+   "fence2"
+  ],
+  "pivot": "hinge axis at X 50 (vertical)",
+  "hinge_axis": [
+   0,
+   0,
+   1
+  ],
+  "open": "swing into the backyard (+Y)"
+ },
+ "Patio_Table": {
+  "tris": 134,
+  "min": [
+   -10.4,
+   53.6,
+   0.3
+  ],
+  "max": [
+   -5.6,
+   58.4,
+   3.15
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "furn",
+  "roles": [
+   "furn",
+   "furn_dk"
+  ]
+ },
+ "Patio_Chair1": {
+  "tris": 132,
+  "min": [
+   -5.6,
+   54.97,
+   0.3
+  ],
+  "max": [
+   -3.55,
+   57.03,
+   4.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "furn_dk",
+  "roles": [
+   "furn_dk",
+   "umbrella2"
+  ]
+ },
+ "Patio_Chair2": {
+  "tris": 132,
+  "min": [
+   -9.03,
+   58.4,
+   0.3
+  ],
+  "max": [
+   -6.97,
+   60.45,
+   4.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "furn_dk",
+  "roles": [
+   "furn_dk",
+   "umbrella2"
+  ]
+ },
+ "Patio_Chair3": {
+  "tris": 132,
+  "min": [
+   -12.45,
+   54.97,
+   0.3
+  ],
+  "max": [
+   -10.4,
+   57.03,
+   4.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "furn_dk",
+  "roles": [
+   "furn_dk",
+   "umbrella2"
+  ]
+ },
+ "Patio_Chair4": {
+  "tris": 132,
+  "min": [
+   -9.03,
+   51.55,
+   0.3
+  ],
+  "max": [
+   -6.97,
+   53.6,
+   4.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "furn_dk",
+  "roles": [
+   "furn_dk",
+   "umbrella2"
+  ]
+ },
+ "Patio_Umbrella": {
+  "tris": 200,
+  "min": [
+   -12.0651,
+   51.9349,
+   3.15
+  ],
+  "max": [
+   -3.9349,
+   60.0651,
+   9.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Fabric",
+  "main_role": "umbrella",
+  "roles": [
+   "furn",
+   "umbrella"
+  ],
+  "note": "9.5 tall, outside the balcony zone"
+ },
+ "Patio_Grill": {
+  "tris": 310,
+  "min": [
+   20.7,
+   58.5894,
+   0.3
+  ],
+  "max": [
+   27.3,
+   61.0,
+   4.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "dark",
+  "roles": [
+   "dark",
+   "rubber",
+   "steel"
+  ]
+ },
+ "Patio_Pots": {
+  "tris": 860,
+  "min": [
+   -19.452,
+   46.5058,
+   0.3
+  ],
+  "max": [
+   29.45,
+   63.3092,
+   4.5861
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Plastic",
+  "main_role": "pot",
+  "roles": [
+   "leaf2",
+   "leaf4",
+   "pot",
+   "shrub2",
+   "soil"
+  ]
+ },
+ "Shed_Base": {
+  "tris": 12,
+  "min": [
+   -71.0,
+   64.0,
+   0.0
+  ],
+  "max": [
+   -61.0,
+   72.0,
+   0.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Concrete",
+  "main_role": "concrete_side",
+  "roles": [
+   "concrete",
+   "concrete_side"
+  ]
+ },
+ "Shed_Walls": {
+  "tris": 122,
+  "min": [
+   -71.0,
+   64.0,
+   0.6
+  ],
+  "max": [
+   -61.0,
+   72.0,
+   10.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "WoodPlanks",
+  "main_role": "shed",
+  "roles": [
+   "shed"
+  ]
+ },
+ "Shed_Roof": {
+  "tris": 34,
+  "min": [
+   -71.6,
+   63.35,
+   7.19
+  ],
+  "max": [
+   -60.4,
+   72.65,
+   11.1
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Slate",
+  "main_role": "shed_roof",
+  "roles": [
+   "shed_roof"
+  ]
+ },
+ "Shed_Trim": {
+  "tris": 212,
+  "min": [
+   -71.1,
+   63.88,
+   0.6
+  ],
+  "max": [
+   -60.65,
+   72.12,
+   10.45
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ]
+ },
+ "Shed_Door": {
+  "tris": 60,
+  "min": [
+   -67.45,
+   63.85,
+   0.65
+  ],
+  "max": [
+   -64.55,
+   64.3,
+   7.05
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "WoodPlanks",
+  "main_role": "shed",
+  "roles": [
+   "dark",
+   "shed",
+   "trim"
+  ],
+  "note": "closed, faces the house (-Y)"
+ },
+ "Shed_Glass": {
+  "tris": 12,
+  "min": [
+   -61.28,
+   66.5,
+   3.5
+  ],
+  "max": [
+   -61.12,
+   69.5,
+   6.0
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ]
+ },
+ "Garden_BedStrip": {
+  "tris": 130,
+  "min": [
+   -20.0,
+   72.0,
+   0.0
+  ],
+  "max": [
+   30.0,
+   80.0,
+   0.25
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "mulch2",
+  "roles": [
+   "mulch",
+   "mulch2"
+  ],
+  "note": "mulch strip behind the patio lawn, holds the raised vegetable beds"
+ },
+ "Garden_RaisedBeds": {
+  "tris": 240,
+  "min": [
+   -18.0,
+   73.6,
+   0.25
+  ],
+  "max": [
+   28.0,
+   78.4,
+   1.5
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Ground",
+  "main_role": "soil",
+  "roles": [
+   "plank",
+   "soil"
+  ]
+ },
+ "Garden_Plants": {
+  "tris": 1440,
+  "min": [
+   -17.3236,
+   74.3921,
+   1.1123
+  ],
+  "max": [
+   27.2932,
+   77.6087,
+   3.6
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "LeafyGrass",
+  "main_role": "leaf1",
+  "roles": [
+   "cabbage",
+   "leaf1",
+   "leaf2",
+   "leaf4",
+   "post",
+   "tomato"
+  ]
+ },
+ "SwingSet_Frame": {
+  "tris": 180,
+  "min": [
+   42.1,
+   68.593,
+   0.0256
+  ],
+  "max": [
+   56.9,
+   75.407,
+   9.26
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Metal",
+  "main_role": "swing",
+  "roles": [
+   "swing"
+  ],
+  "note": "back-right corner of the backyard lawn"
+ },
+ "SwingSet_Swings": {
+  "tris": 72,
+  "min": [
+   45.55,
+   71.55,
+   2.0
+  ],
+  "max": [
+   53.45,
+   72.45,
+   8.8
+  ],
+  "origin": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "material": "Rubber",
+  "main_role": "rubber",
+  "roles": [
+   "metal",
+   "rubber"
+  ]
+ },
+ "_points": {
+  "total_tris": 20312,
+  "objects": 72,
+  "footprints_not_built": {
+   "MainHouse": [
+    -36,
+    44,
+    -10,
+    46
+   ],
+   "Garage": [
+    -70,
+    -36,
+    -10,
+    30
+   ],
+   "Porch": [
+    -10,
+    18,
+    -20,
+    -10
+   ]
+  },
+  "_note": "Blender coords: 1 unit = 1 stud, front/street -Y, Z up, Z 0 = baseplate top. Modelled in place (world coordinates). CA_* = cleaning areas (flat boxes, bottom Z 0, top Z per HOUSE_SPEC)."
+ }
+}

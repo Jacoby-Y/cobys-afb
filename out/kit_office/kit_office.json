@@ -1,0 +1,1139 @@
+{
+ "generator": "kit_office",
+ "libraryVersion": 1,
+ "importName": "_LibImport_kit_office",
+ "assets": [
+  {
+   "name": "CurtainWallBayA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    4.0,
+    0.6000000238418579,
+    14.0
+   ],
+   "bottomCenter": [
+    2.0,
+    0.0,
+    0.0
+   ],
+   "tris": 660,
+   "parts": {
+    "CurtainWallBayA_CleanGlass": {
+     "swatch": "cw_glass",
+     "color": "B4C8D2",
+     "material": "Glass",
+     "transparency": 0.4,
+     "center": [
+      2.1100001335144043,
+      -1.4901161193847656e-08,
+      6.349999904632568
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallBayA_alu": {
+     "swatch": "alu",
+     "color": "B9BEC3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      0.0,
+      7.0
+     ],
+     "tris": 500,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "CurtainWallBayA_spandrel": {
+     "swatch": "spandrel",
+     "color": "3C4752",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.1399998664855957,
+      -1.4901161193847656e-08,
+      13.350000381469727
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallBayA_gasket": {
+     "swatch": "gasket",
+     "color": "1F2124",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.1399998664855957,
+      -1.4901161193847656e-08,
+      6.350000381469727
+     ],
+     "tris": 72,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Curtain wall bay, 4 wide (pivot = bay centre on the wall line, base = floor), 14 tall, 0.6 deep (y -0.3 .. 0.3), exterior = -Y. Mullion only on the -X edge: chain bays every 4 studs along +X; the next bay's mullion closes the +X edge, and a run ends in CurtainWallBayCornerA or CurtainWallGateA. Sill transom 0 .. 0.6, vision glass 0.6 .. 12.1 (CurtainWallBayA_CleanGlass, colliding, wiped from both sides), head transom 12.1 .. 12.9, dark spandrel 12.9 .. 13.8, top rail to 14 (ceiling tiles sit on top). Gaskets non-colliding."
+  },
+  {
+   "name": "CurtainWallBayCornerA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    0.6999998092651367,
+    0.699999988079071,
+    14.0
+   ],
+   "bottomCenter": [
+    6.849999904632568,
+    0.0,
+    0.0
+   ],
+   "tris": 416,
+   "parts": {
+    "CurtainWallBayCornerA_alu": {
+     "swatch": "alu",
+     "color": "B9BEC3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.849999904632568,
+      0.0,
+      7.0
+     ],
+     "tris": 368,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "CurtainWallBayCornerA_gasket": {
+     "swatch": "gasket",
+     "color": "1F2124",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.849999904632568,
+      0.0,
+      7.199999809265137
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Curtain wall corner post 0.7 x 0.7 x 14, pivot = the corner point (where the two curtain wall lines cross). Covers the glass and mullion ends of both runs (they run to the corner point). As built: outside corner with the exterior on -Y and +X; rotate for the other corners. Dark reveal lines on the outer faces line up with the sill, head and top transoms."
+  },
+  {
+   "name": "CurtainWallGateA",
+   "category": "OfficeKit",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    12.000000953674316,
+    0.6000000238418579,
+    14.0
+   ],
+   "bottomCenter": [
+    15.700000286102295,
+    0.0,
+    0.0
+   ],
+   "tris": 2040,
+   "parts": {
+    "CurtainWallGateA_CleanGlass": {
+     "swatch": "cw_glass",
+     "color": "B4C8D2",
+     "material": "Glass",
+     "transparency": 0.4,
+     "center": [
+      15.699999809265137,
+      0.0,
+      11.699999809265137
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallGateA_alu": {
+     "swatch": "alu",
+     "color": "B9BEC3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.700000762939453,
+      0.0,
+      7.0
+     ],
+     "tris": 1456,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "CurtainWallGateA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.699999809265137,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CurtainWallGateA_gasket": {
+     "swatch": "gasket",
+     "color": "1F2124",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.700000762939453,
+      0.0,
+      11.335000038146973
+     ],
+     "tris": 188,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallGateA_spandrel": {
+     "swatch": "spandrel",
+     "color": "3C4752",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.700000762939453,
+      0.0,
+      13.350000381469727
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Curtain wall gate frame around the van opening: replaces 3 bays (12 wide, pivot = centre on the wall line, exterior -Y). Opening 10.5 wide x 10.6 tall (posts 0.4 wide at x +-5.25 .. 5.65, head beam 10.6 .. 11.3), no glass or sill in the opening (steel edge plate 0.05 on the floor). Above the beam: short glass 11.3 .. 12.1 in three panes (CurtainWallGateA_CleanGlass), head transom, spandrel and top rail like the bays. Has the bay-line mullion on its -X edge, so it chains in a bay run at the 4-stud pitch (next bay pivot = gate pivot + 8). PreciseConvexDecomposition so the opening stays open."
+  },
+  {
+   "name": "CurtainWallPanelLooseA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    4.0,
+    0.36255282163619995,
+    11.5
+   ],
+   "bottomCenter": [
+    26.200000762939453,
+    0.0,
+    0.0
+   ],
+   "tris": 708,
+   "parts": {
+    "CurtainWallPanelLooseA_CleanGlass": {
+     "swatch": "cw_glass",
+     "color": "B4C8D2",
+     "material": "Glass",
+     "transparency": 0.4,
+     "center": [
+      26.200000762939453,
+      0.10627642273902893,
+      5.75
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallPanelLooseA_alu": {
+     "swatch": "alu",
+     "color": "B9BEC3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.200000762939453,
+      0.10627642273902893,
+      5.75
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "CurtainWallPanelLooseA_gasket": {
+     "swatch": "gasket",
+     "color": "1F2124",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.200000762939453,
+      0.10627641528844833,
+      5.75
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallPanelLooseA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.200000762939453,
+      -0.008723568171262741,
+      6.0
+     ],
+     "tris": 256,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallPanelLooseA_orange": {
+     "swatch": "orange",
+     "color": "E08A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.200000762939453,
+      -0.1224999949336052,
+      6.0
+     ],
+     "tris": 184,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Removed curtain wall glass panel 4 x 11.5 in its aluminium frame, with a glazier's suction lifter on the -Y face. Pivot bottom centre. Lean it against the bay glass with the +Y face toward the glass: tilt it about its bottom edge by ~6 deg (top toward the glass). CurtainWallPanelLooseA_CleanGlass = the pane."
+  },
+  {
+   "name": "PartitionWallA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.159999966621399,
+    14.0
+   ],
+   "bottomCenter": [
+    32.70000076293945,
+    0.0,
+    0.0
+   ],
+   "tris": 84,
+   "parts": {
+    "PartitionWallA_PaintFront": {
+     "swatch": "office_wall",
+     "color": "EDE7DB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.70000076293945,
+      -0.48000001907348633,
+      7.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PartitionWallA_PaintBack": {
+     "swatch": "office_wall",
+     "color": "EDE7DB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.70000076293945,
+      0.48000001907348633,
+      7.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PartitionWallA_office_wall": {
+     "swatch": "office_wall",
+     "color": "EDE7DB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.70000076293945,
+      0.0,
+      7.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PartitionWallA_cove_base": {
+     "swatch": "cove_base",
+     "color": "34322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.70000076293945,
+      0.0,
+      0.25
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Interior drywall partition 4 long (centre-line to centre-line on the 4-stud grid), 1.0 thick, 14 tall (floor to the ceiling tile bottom). Pivot = wall line at the base. Paint on both faces as separate meshes PartitionWallA_PaintFront (-Y) / _PaintBack (+Y) so each room side can be recoloured; dark rubber cove base 0.5 tall both sides (non-colliding). Ends unbevelled so pieces chain: next pivot = previous + 4."
+  },
+  {
+   "name": "PartitionDoorwayA",
+   "category": "OfficeKit",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    6.0,
+    1.159999966621399,
+    14.0
+   ],
+   "bottomCenter": [
+    40.20000076293945,
+    0.0,
+    0.0
+   ],
+   "tris": 932,
+   "parts": {
+    "PartitionDoorwayA_PaintFront": {
+     "swatch": "office_wall",
+     "color": "EDE7DB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.20000076293945,
+      -0.48000001907348633,
+      7.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PartitionDoorwayA_PaintBack": {
+     "swatch": "office_wall",
+     "color": "EDE7DB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.20000076293945,
+      0.48000001907348633,
+      7.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PartitionDoorwayA_office_wall": {
+     "swatch": "office_wall",
+     "color": "EDE7DB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.20000076293945,
+      0.0,
+      7.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PartitionDoorwayA_cove_base": {
+     "swatch": "cove_base",
+     "color": "34322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.20000076293945,
+      0.0,
+      0.25
+     ],
+     "tris": 96,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PartitionDoorwayA_hm_frame": {
+     "swatch": "hm_frame",
+     "color": "50555C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.20000076293945,
+      0.0,
+      4.650000095367432
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "PartitionDoorwayA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.176002502441406,
+      -0.35877642035484314,
+      4.625
+     ],
+     "tris": 200,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Partition wall 6 long, 1.0 thick, 14 tall with a centred 4 x 9 door opening and a painted hollow-metal frame (0.1 soffits: clear opening 3.8 x 8.9; casings 0.3 wide on both faces; door stop at y -0.2; three hinges on the -X jamb). Pivot = wall line at the base, centre of the opening. Fill with OfficeDoorA or StairDoorA: put the leaf pivot at doorway-local Blender (0, -0.325, 0) = Roblox model-local (0, 0, -0.325) (toward the -Y / LookVector side); hinge line x = -1.9, y = -0.45 (leaf swings to -Y). Paint _PaintFront / _PaintBack as separate meshes; cove base stops at the casings. Chain with PartitionWallA: neighbour pivot = this pivot +- 5."
+  },
+  {
+   "name": "OfficeDoorA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    3.8000030517578125,
+    0.8472614884376526,
+    8.899999618530273
+   ],
+   "bottomCenter": [
+    47.60000228881836,
+    0.0,
+    0.0
+   ],
+   "tris": 1064,
+   "parts": {
+    "OfficeDoorA_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      48.72500228881836,
+      -2.9802322387695312e-08,
+      6.100000381469727
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "OfficeDoorA_veneer": {
+     "swatch": "veneer",
+     "color": "B0804F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.60000228881836,
+      -2.9802322387695312e-08,
+      4.449999809265137
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "OfficeDoorA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.98500061035156,
+      0.0,
+      5.125
+     ],
+     "tris": 924,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Office door leaf 3.8 x 8.9 x 0.25, wood veneer, lever handles both faces on the +X (latch) side, narrow vision slit (OfficeDoorA_CleanGlass) with a steel frame. Hinge on the left (-X edge, seen from -Y). Pivot bottom centre; slab centre = pivot + Blender (0, +0.000, 0). Closed in PartitionDoorwayA: pivot at doorway-local (0, -0.325, 0). DoorService: tag `Door`, hinge line = leaf -X edge, -Y face. Only the slab collides."
+  },
+  {
+   "name": "GlassPartitionA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    4.0,
+    0.30000001192092896,
+    14.0
+   ],
+   "bottomCenter": [
+    54.0,
+    0.0,
+    0.0
+   ],
+   "tris": 204,
+   "parts": {
+    "GlassPartitionA_CleanGlass": {
+     "swatch": "cw_glass",
+     "color": "B4C8D2",
+     "material": "Glass",
+     "transparency": 0.4,
+     "center": [
+      54.0,
+      0.0,
+      7.0
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GlassPartitionA_alu": {
+     "swatch": "alu",
+     "color": "B9BEC3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.0,
+      0.0,
+      7.0
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "GlassPartitionA_gasket": {
+     "swatch": "gasket",
+     "color": "1F2124",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.0,
+      0.0,
+      7.0
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GlassPartitionA_frost_band": {
+     "swatch": "frost_band",
+     "color": "E9EFF2",
+     "material": "Glass",
+     "transparency": 0.15,
+     "center": [
+      54.0,
+      -0.04699999839067459,
+      4.175000190734863
+     ],
+     "tris": 24,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Conference room glass wall 4 long x 14 tall: aluminium floor and ceiling channels (0.3 tall), butt-glazed glass (GlassPartitionA_CleanGlass, colliding, wiped both sides) running the full 4 so panels chain on the grid (next pivot = previous + 4), frosted film band at eye height 3.5 .. 4.6 plus a pinstripe on the -Y face (GlassPartitionA_frost_band, non-colliding). Pivot = wall line at the base. For the door: leave a 4-wide gap and put GlassDoorA in it."
+  },
+  {
+   "name": "GlassDoorA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    3.8000030517578125,
+    0.7800000309944153,
+    9.0
+   ],
+   "bottomCenter": [
+    60.400001525878906,
+    0.0,
+    0.0
+   ],
+   "tris": 968,
+   "parts": {
+    "GlassDoorA_CleanGlass": {
+     "swatch": "cw_glass",
+     "color": "B4C8D2",
+     "material": "Glass",
+     "transparency": 0.4,
+     "center": [
+      60.400001525878906,
+      0.0,
+      4.50499963760376
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GlassDoorA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.400001525878906,
+      0.0,
+      4.5
+     ],
+     "tris": 884,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "GlassDoorA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.0,
+      -0.11500000953674316,
+      0.20999999344348907
+     ],
+     "tris": 40,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Frameless glass door 3.8 x 9 (pivot bottom centre, glass centred on y = 0): patch fittings top and bottom on the -X (pivot / hinge) side, lock patch bottom right, long vertical bar pulls on both faces at x +1.45. GlassDoorA_CleanGlass = the pane. Put it in a 4-wide gap of a GlassPartitionA run (0.1 clearance each side); pivot axis = x -1.55 (centre of the patch fittings)."
+  },
+  {
+   "name": "CeilingGridTileA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    4.0,
+    4.0,
+    0.30000001192092896
+   ],
+   "bottomCenter": [
+    66.80000305175781,
+    0.0,
+    0.0
+   ],
+   "tris": 188,
+   "parts": {
+    "CeilingGridTileA_ceiling_tile": {
+     "swatch": "ceiling_tile",
+     "color": "ECEBE6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.80000305175781,
+      0.0,
+      0.08250000327825546
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CeilingGridTileA_tbar": {
+     "swatch": "tbar",
+     "color": "F6F6F3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.80000305175781,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.02
+    }
+   },
+   "notes": "Suspended ceiling tile 4 x 4 x 0.3 with half a T-bar on each edge (neighbours complete the grid). Pivot bottom centre: place the pivot at the ceiling height (14 above the floor), tiles every 4 studs. The visible underside is the white T-bar flange (0.12 wide when two tiles meet) around the acoustic panel recessed 0.025. Walls and the curtain wall top out at 14, so the tile rests on them."
+  },
+  {
+   "name": "ElevatorDoorsA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    9.0,
+    0.6200000047683716,
+    12.0
+   ],
+   "bottomCenter": [
+    75.80000305175781,
+    0.0,
+    0.0
+   ],
+   "tris": 944,
+   "parts": {
+    "ElevatorDoorsA_DoorLeft": {
+     "swatch": "steel_br",
+     "color": "A9AEB3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.29400634765625,
+      0.13499999046325684,
+      4.53000020980835
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ElevatorDoorsA_DoorRight": {
+     "swatch": "steel_br",
+     "color": "A9AEB3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      77.30599975585938,
+      0.13499999046325684,
+      4.53000020980835
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ElevatorDoorsA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      75.80000305175781,
+      0.07999999821186066,
+      6.0
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElevatorDoorsA_stone_lobby": {
+     "swatch": "stone_lobby",
+     "color": "B5ADA2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      75.80000305175781,
+      0.05999999865889549,
+      5.989999771118164
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElevatorDoorsA_steel_br": {
+     "swatch": "steel_br",
+     "color": "A9AEB3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      75.80000305175781,
+      0.03999999165534973,
+      5.404999732971191
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ElevatorDoorsA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      75.80000305175781,
+      0.0924999862909317,
+      4.515000343322754
+     ],
+     "tris": 36,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElevatorDoorsA_alu": {
+     "swatch": "alu",
+     "color": "B9BEC3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      75.80000305175781,
+      -0.050000011920928955,
+      0.02500000037252903
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "ElevatorDoorsA_lcd_glow": {
+     "swatch": "lcd_glow",
+     "color": "FF9A3C",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      75.59500122070312,
+      -0.1550000160932541,
+      10.399999618530273
+     ],
+     "tris": 160,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Closed elevator: brushed steel double doors 6 x 9 (ElevatorDoorsA_DoorLeft / _DoorRight, kept for a later open animation) in a stone surround 9 wide x 12 tall with steel jambs, an aluminium sill and a floor indicator strip (lit arrows and '60', Neon) above. Front -Y. Pivot bottom centre; the back face is Blender y +0.310 from the pivot, so place the pivot 0.310 in front of the core wall face. Pair with ElevatorCallPanelA beside it (centre ~3.6 above the floor, 0.6 out from the surround edge)."
+  },
+  {
+   "name": "ElevatorCallPanelA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    0.600006103515625,
+    0.14000000059604645,
+    1.100000023841858
+   ],
+   "bottomCenter": [
+    83.0999984741211,
+    0.0,
+    0.0
+   ],
+   "tris": 540,
+   "parts": {
+    "ElevatorCallPanelA_steel_br": {
+     "swatch": "steel_br",
+     "color": "A9AEB3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      83.0999984741211,
+      0.03999999910593033,
+      0.550000011920929
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ElevatorCallPanelA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      83.0999984741211,
+      -0.009999997913837433,
+      0.5499999523162842
+     ],
+     "tris": 272,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ElevatorCallPanelA_btn_glow": {
+     "swatch": "btn_glow",
+     "color": "F2F4F0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      83.0999984741211,
+      -0.024999994784593582,
+      0.550000011920929
+     ],
+     "tris": 144,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElevatorCallPanelA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      83.0999984741211,
+      -0.05999999865889549,
+      0.550000011920929
+     ],
+     "tris": 16,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Elevator call panel 0.6 x 1.1 (wall pivot: centre of the back face). Brushed steel plate with up and down buttons (lit white, Neon) with black arrows. Mount with the plate centre ~3.6 above the floor beside ElevatorDoorsA. Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "StairDoorA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    3.8040008544921875,
+    0.838630735874176,
+    8.899999618530273
+   ],
+   "bottomCenter": [
+    87.802001953125,
+    0.0,
+    0.0
+   ],
+   "tris": 1480,
+   "parts": {
+    "StairDoorA_fire_door": {
+     "swatch": "fire_door",
+     "color": "6E747C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      87.80400085449219,
+      0.005684643983840942,
+      4.449999809265137
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairDoorA_glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      88.65399932861328,
+      0.005684643983840942,
+      5.900000095367432
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairDoorA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      87.65399932861328,
+      0.03568464517593384,
+      6.0099992752075195
+     ],
+     "tris": 404,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "StairDoorA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      87.80400085449219,
+      0.0,
+      1.9500000476837158
+     ],
+     "tris": 572,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "StairDoorA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      85.90450286865234,
+      0.005684643983840942,
+      6.125
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Steel fire door leaf for the 4 x 9 stair doorway (3.8 x 8.9 x 0.25, fits the PartitionDoorwayA frame like OfficeDoorA: hinge on the -X edge). Push bar on the -Y face (office side, egress toward the stair), lever trim + door closer on the +Y face, kick plate, small wired-glass window 0.8 x 1.0 near the latch side. Pivot bottom centre; slab centre = pivot + Blender (0, +0.006, 0), so in PartitionDoorwayA place the pivot at doorway-local (0, -0.331, 0). Only the slab collides."
+  },
+  {
+   "name": "ExitSignA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    1.6999969482421875,
+    0.2680000066757202,
+    0.6600000262260437
+   ],
+   "bottomCenter": [
+    93.05400085449219,
+    0.0,
+    0.0
+   ],
+   "tris": 276,
+   "parts": {
+    "ExitSignA_appliance": {
+     "swatch": "appliance",
+     "color": "F0F0ED",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      93.05400085449219,
+      0.0,
+      0.33000001311302185
+     ],
+     "tris": 232,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "ExitSignA_exit_glow": {
+     "swatch": "exit_glow",
+     "color": "2FD36E",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      93.05400085449219,
+      -0.10349999368190765,
+      0.32999998331069946
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Illuminated EXIT sign 1.7 x 0.66 x 0.24 (wall pivot: centre of the back face): white housing, green lit face (Neon, ExitSignA_exit_glow) with raised white EXIT letters and chevrons, soft green PointLight 0.15. Mount above the stair door (bottom ~9.6 above the floor). Non-colliding.",
+   "pivot": "wall",
+   "light": {
+    "role": "Face",
+    "kind": "PointLight",
+    "brightness": 0.15,
+    "range": 6,
+    "color": "7CF0A8",
+    "shadows": false,
+    "part": "ExitSignA_exit_glow"
+   }
+  }
+ ]
+}

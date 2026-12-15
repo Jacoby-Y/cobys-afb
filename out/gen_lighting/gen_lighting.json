@@ -1,0 +1,1355 @@
+{
+ "generator": "gen_lighting",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_lighting",
+ "assets": [
+  {
+   "name": "TableLampA",
+   "category": "Lighting",
+   "collision": "Hull",
+   "size": [
+    1.0,
+    1.0,
+    1.5099999904632568
+   ],
+   "bottomCenter": [
+    0.5,
+    0.0,
+    0.0
+   ],
+   "tris": 1664,
+   "parts": {
+    "TableLampA_ceramic_sage": {
+     "swatch": "ceramic_sage",
+     "color": "A7B8A0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.5,
+      0.0,
+      0.3700000047683716
+     ],
+     "tris": 960,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TableLampA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.5429325103759766,
+      -0.0572175532579422,
+      1.1050000190734863
+     ],
+     "tris": 304,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "TableLampA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      0.5,
+      -7.450580596923828e-09,
+      0.9750000238418579
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TableLampA_shade": {
+     "swatch": "shade",
+     "color": "F2E8D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.5,
+      0.0,
+      1.1299999952316284
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.24,
+    "range": 10,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "TableLampA_bulb"
+   }
+  },
+  {
+   "name": "TableLampB",
+   "category": "Lighting",
+   "collision": "Hull",
+   "size": [
+    1.0,
+    1.0,
+    1.5099999904632568
+   ],
+   "bottomCenter": [
+    4.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1664,
+   "parts": {
+    "TableLampB_porcelain": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      0.0,
+      0.3700000047683716
+     ],
+     "tris": 960,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "TableLampB_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.042932510375977,
+      -0.0572175532579422,
+      1.1050000190734863
+     ],
+     "tris": 304,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "TableLampB_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      4.0,
+      -7.450580596923828e-09,
+      0.9750000238418579
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TableLampB_shade": {
+     "swatch": "shade",
+     "color": "F2E8D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.0,
+      0.0,
+      1.1299999952316284
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Table lamp, same as TableLampA with a white porcelain base. Scale the model (0.85-1.0) for nightstands and consoles.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.24,
+    "range": 10,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "TableLampB_bulb"
+   }
+  },
+  {
+   "name": "TableLampC",
+   "category": "Lighting",
+   "collision": "Hull",
+   "size": [
+    1.0,
+    1.0,
+    1.5099999904632568
+   ],
+   "bottomCenter": [
+    7.5,
+    0.0,
+    0.0
+   ],
+   "tris": 1664,
+   "parts": {
+    "TableLampC_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.531378746032715,
+      -0.03497511148452759,
+      0.7549999952316284
+     ],
+     "tris": 1264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "TableLampC_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      7.5,
+      -7.450580596923828e-09,
+      0.9750000238418579
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TableLampC_shade": {
+     "swatch": "shade",
+     "color": "F2E8D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      0.0,
+      1.1299999952316284
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Table lamp, same as TableLampA with a brass base. Scale the model (0.85-1.0) for nightstands and consoles.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.24,
+    "range": 10,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "TableLampC_bulb"
+   }
+  },
+  {
+   "name": "FloorLampA",
+   "category": "Lighting",
+   "collision": "Hull",
+   "size": [
+    1.3999996185302734,
+    1.399999976158142,
+    5.7099995613098145
+   ],
+   "bottomCenter": [
+    11.199999809265137,
+    0.0,
+    0.0
+   ],
+   "tris": 1600,
+   "parts": {
+    "FloorLampA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.199999809265137,
+      0.0,
+      2.375
+     ],
+     "tris": 600,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "FloorLampA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.260296821594238,
+      -0.0803600400686264,
+      2.93999981880188
+     ],
+     "tris": 488,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "FloorLampA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      11.199999809265137,
+      0.0,
+      5.089999675750732
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FloorLampA_shade": {
+     "swatch": "shade",
+     "color": "F2E8D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.199999809265137,
+      0.0,
+      5.074999809265137
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Floor lamp, 1.4 dia shade, 5.7 tall, bottom-centre pivot on the floor. Replaces Office_FloorLamp, Living_FloorLamp, Living_FloorLamp2, Family_FloorLamp.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.27,
+    "range": 14,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "FloorLampA_bulb"
+   }
+  },
+  {
+   "name": "DeskLampA",
+   "category": "Lighting",
+   "collision": "Hull",
+   "size": [
+    0.6399993896484375,
+    1.137328863143921,
+    1.4248583316802979
+   ],
+   "bottomCenter": [
+    14.720000267028809,
+    0.0,
+    0.0
+   ],
+   "tris": 1352,
+   "parts": {
+    "DeskLampA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.720000267028809,
+      0.0,
+      0.7124291658401489
+     ],
+     "tris": 1048,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "DeskLampA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.720000267028809,
+      0.2086644172668457,
+      0.7350000143051147
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "DeskLampA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      14.720000267028809,
+      -0.14228354394435883,
+      1.2002763748168945
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Articulated desk lamp, head aimed down at the desk in front (-Y). Bottom-centre pivot on the desk top. Replaces the desk lamp inside the old office desk model.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.21,
+    "range": 8,
+    "color": "FFE6C4",
+    "shadows": false,
+    "part": "DeskLampA_bulb"
+   }
+  },
+  {
+   "name": "CeilingLightA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    2.3499984741210938,
+    2.3499999046325684,
+    0.7450000047683716
+   ],
+   "bottomCenter": [
+    18.71500015258789,
+    0.0,
+    0.0
+   ],
+   "tris": 1268,
+   "parts": {
+    "CeilingLightA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.71500015258789,
+      0.0,
+      0.6599999666213989
+     ],
+     "tris": 256,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CeilingLightA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.71500015258789,
+      0.0,
+      0.3075000047683716
+     ],
+     "tris": 340,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CeilingLightA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      18.71500015258789,
+      0.0,
+      0.29500001668930054
+     ],
+     "tris": 672,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Flush dome ceiling light, 2.35 dia. Ceiling fixture, bottom-centre pivot: its top (0.75 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 0.75. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces Light_Ceiling_<room> + _Glow for Office, Foyer, Laundry, HalfBath, Pantry, Hall, StairHall, Bedroom2, Bathroom2, Bedroom3, UpperHall_W, UpperHall_E, Stairwell, MasterBath, WalkInCloset.",
+   "light": {
+    "role": "Diffuser",
+    "kind": "PointLight",
+    "brightness": 0.3,
+    "range": 18,
+    "color": "FFE6C4",
+    "shadows": false,
+    "part": "CeilingLightA_bulb"
+   }
+  },
+  {
+   "name": "CeilingLightB",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    3.0079994201660156,
+    3.007999897003174,
+    0.7799999713897705
+   ],
+   "bottomCenter": [
+    23.893999099731445,
+    0.0,
+    0.0
+   ],
+   "tris": 1268,
+   "parts": {
+    "CeilingLightB_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.893999099731445,
+      0.0,
+      0.6949999332427979
+     ],
+     "tris": 256,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CeilingLightB_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.893999099731445,
+      0.0,
+      0.32499998807907104
+     ],
+     "tris": 340,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CeilingLightB_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      23.893999099731445,
+      0.0,
+      0.32999998331069946
+     ],
+     "tris": 672,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Flush dome ceiling light, 3.01 dia. Ceiling fixture, bottom-centre pivot: its top (0.78 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 0.78. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces Light_Ceiling_<room> + _Glow for Living, Family, MasterBedroom, Garage.",
+   "light": {
+    "role": "Diffuser",
+    "kind": "PointLight",
+    "brightness": 0.36,
+    "range": 22,
+    "color": "FFE6C4",
+    "shadows": false,
+    "part": "CeilingLightB_bulb"
+   }
+  },
+  {
+   "name": "PendantA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    1.5,
+    1.5,
+    6.400000095367432
+   ],
+   "bottomCenter": [
+    28.647998809814453,
+    0.0,
+    0.0
+   ],
+   "tris": 2300,
+   "parts": {
+    "PendantA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.647998809814453,
+      0.0,
+      3.200000047683716
+     ],
+     "tris": 1628,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PendantA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.647998809814453,
+      0.0,
+      0.49000000953674316
+     ],
+     "tris": 480,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PendantA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      28.647998809814453,
+      0.0,
+      0.6399999856948853
+     ],
+     "tris": 192,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Kitchen island pendant (black dome shade 1.5 dia, drop 6.4). Old island: two of them 4.0 apart. Ceiling fixture, bottom-centre pivot: its top (6.40 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 6.40. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces Kitchen_Pendants (one per shade).",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.27,
+    "range": 14,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "PendantA_bulb"
+   }
+  },
+  {
+   "name": "ChandelierLinearA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    6.80000114440918,
+    1.1817693710327148,
+    5.900000095367432
+   ],
+   "bottomCenter": [
+    35.298001289367676,
+    0.0,
+    0.0
+   ],
+   "tris": 3876,
+   "parts": {
+    "ChandelierLinearA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.29800033569336,
+      0.0,
+      2.950000047683716
+     ],
+     "tris": 2156,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "ChandelierLinearA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.29800033569336,
+      0.0,
+      0.41499999165534973
+     ],
+     "tris": 864,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ChandelierLinearA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.29800033569336,
+      0.0,
+      3.2099997997283936
+     ],
+     "tris": 280,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "ChandelierLinearA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      35.29800033569336,
+      0.0,
+      0.4599999785423279
+     ],
+     "tris": 576,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Dining linear chandelier, 6.8 long, three bell shades (shade bottoms 8.1 above the floor under a 14 ceiling). The light sits on the merged bulbs (centre bulb). Ceiling fixture, bottom-centre pivot: its top (5.90 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 5.90. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces Dining_Pendant.",
+   "light": {
+    "role": "Bulb0",
+    "kind": "PointLight",
+    "brightness": 0.33,
+    "range": 18,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "ChandelierLinearA_bulb"
+   }
+  },
+  {
+   "name": "PorchPendantA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    1.23272705078125,
+    1.232724666595459,
+    2.4000000953674316
+   ],
+   "bottomCenter": [
+    41.814361572265625,
+    0.0,
+    0.0
+   ],
+   "tris": 2072,
+   "parts": {
+    "PorchPendantA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.814361572265625,
+      0.0,
+      1.2000000476837158
+     ],
+     "tris": 1728,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PorchPendantA_glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      41.814361572265625,
+      0.0,
+      0.7300000190734863
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PorchPendantA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.814361572265625,
+      0.0,
+      0.4300000071525574
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PorchPendantA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      41.814361572265625,
+      -7.450580596923828e-09,
+      0.8299999833106995
+     ],
+     "tris": 252,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Hanging porch lantern (old porch ceiling is sloped; the canopy top is level). Ceiling fixture, bottom-centre pivot: its top (2.40 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 2.40. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces Light_PorchCeiling.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.27,
+    "range": 14,
+    "color": "FFD9A0",
+    "shadows": false,
+    "part": "PorchPendantA_bulb"
+   }
+  },
+  {
+   "name": "GarageLightA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    4.599998474121094,
+    1.559999942779541,
+    0.5199999809265137
+   ],
+   "bottomCenter": [
+    47.2307243347168,
+    0.0,
+    0.0
+   ],
+   "tris": 600,
+   "parts": {
+    "GarageLightA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.2307243347168,
+      0.0,
+      0.39000001549720764
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GarageLightA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      47.2307243347168,
+      0.0,
+      0.1900000125169754
+     ],
+     "tris": 188,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GarageLightA_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.2307243347168,
+      0.0,
+      0.20000000298023224
+     ],
+     "tris": 216,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GarageLightA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.2307243347168,
+      0.0,
+      0.49000000953674316
+     ],
+     "tris": 88,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "LED wraparound garage shop light, 4.6 x 1.5. Ceiling fixture, bottom-centre pivot: its top (0.52 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 0.52. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces Light_GarageCeiling.",
+   "light": {
+    "role": "Lens",
+    "kind": "PointLight",
+    "brightness": 0.42,
+    "range": 22,
+    "color": "F2F5FF",
+    "shadows": false,
+    "part": "GarageLightA_bulb"
+   }
+  },
+  {
+   "name": "WallLanternA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    1.0824813842773438,
+    1.3412415981292725,
+    2.140000104904175
+   ],
+   "bottomCenter": [
+    52.571964263916016,
+    0.0,
+    0.0
+   ],
+   "tris": 1968,
+   "parts": {
+    "WallLanternA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      52.571964263916016,
+      0.0,
+      1.0700000524520874
+     ],
+     "tris": 1624,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "WallLanternA_glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      52.571964263916016,
+      -0.12937921285629272,
+      0.9800000190734863
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WallLanternA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      52.571964263916016,
+      -0.12937921285629272,
+      0.6510000228881836
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WallLanternA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      52.571964263916016,
+      -0.1293792426586151,
+      1.0720000267028809
+     ],
+     "tris": 252,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Porch / garage coach lantern. Wall pivot (centre of the back face, back = +Y): put the pivot on the wall face. The fixture is 2.14 tall, so its bottom is 1.07 below the pivot. Old mount heights (pivot above the ground): porch 7.6, garage 8.6. Replaces Light_Porch_L, Light_Porch_R, Light_Garage_L, Light_Garage_R.",
+   "pivot": "wall",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.24,
+    "range": 12,
+    "color": "FFD9A0",
+    "shadows": false,
+    "part": "WallLanternA_bulb"
+   }
+  },
+  {
+   "name": "VanityLightA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    3.5999984741210938,
+    0.7100000381469727,
+    0.9300000071525574
+   ],
+   "bottomCenter": [
+    57.4132080078125,
+    0.0,
+    0.0
+   ],
+   "tris": 2324,
+   "parts": {
+    "VanityLightA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      57.4132080078125,
+      0.034999996423721313,
+      0.23999999463558197
+     ],
+     "tris": 1556,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "VanityLightA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      57.4132080078125,
+      -0.10500000417232513,
+      0.6800000071525574
+     ],
+     "tris": 768,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "3-light bath vanity bar (brushed nickel, frosted globes), 3.6 wide. Wall pivot (centre of the back face, back = +Y): put the pivot on the wall face. The fixture is 0.93 tall, so its bottom is 0.47 below the pivot. Mount over the mirror: old mirrors top out 7.5 above the floor, so pivot ~8.0 above the floor. Replaces nothing (new: the old bathrooms had only ceiling lights).",
+   "pivot": "wall",
+   "light": {
+    "role": "Bulb1",
+    "kind": "PointLight",
+    "brightness": 0.3,
+    "range": 14,
+    "color": "FFF0DC",
+    "shadows": false,
+    "part": "VanityLightA_bulb"
+   }
+  },
+  {
+   "name": "StreetLampA",
+   "category": "Lighting",
+   "collision": "Default",
+   "size": [
+    1.5999984741210938,
+    5.850000381469727,
+    16.39999771118164
+   ],
+   "bottomCenter": [
+    62.513206481933594,
+    -1.1920928955078125e-07,
+    0.0
+   ],
+   "tris": 1812,
+   "parts": {
+    "StreetLampA_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      62.513206481933594,
+      2.125,
+      0.15000000596046448
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StreetLampA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.513206481933594,
+      -0.09000015258789062,
+      8.283079147338867
+     ],
+     "tris": 1380,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "StreetLampA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.513206481933594,
+      2.125,
+      0.4399999976158142
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "StreetLampA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      62.513206481933594,
+      -1.9749999046325684,
+      15.819999694824219
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StreetLampA_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.513206481933594,
+      -1.5250000953674316,
+      16.27499771118164
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Cobra-head street lamp, 16.4 tall, head over the street on the -Y side (front). The pivot is the bounding-box bottom centre, so the pole stands 2.13 behind the pivot (toward the back / +Y). Collision Default (pole and arm only matter). Replaces StreetLamp.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.6,
+    "range": 40,
+    "color": "FFE2B8",
+    "shadows": true,
+    "part": "StreetLampA_bulb"
+   }
+  },
+  {
+   "name": "TrofferA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    4.0,
+    2.0,
+    0.3500000238418579
+   ],
+   "bottomCenter": [
+    67.8132095336914,
+    0.0,
+    0.0
+   ],
+   "tris": 760,
+   "parts": {
+    "TrofferA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      67.8132095336914,
+      0.0,
+      0.17500001192092896
+     ],
+     "tris": 716,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TrofferA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      67.8132095336914,
+      0.0,
+      0.12999999523162842
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Recessed office troffer 4 x 2, white steel frame, glowing diffuser, 2 thin baffles. Light is a PointLight on the diffuser (range 24 for a 14 ceiling). Ceiling fixture, bottom-centre pivot: its top (0.35 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 0.35. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces nothing (new, office).",
+   "light": {
+    "role": "Glow",
+    "kind": "PointLight",
+    "brightness": 0.3,
+    "range": 24,
+    "color": "F2F5FF",
+    "shadows": false,
+    "part": "TrofferA_bulb"
+   }
+  },
+  {
+   "name": "TrofferSquareA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    2.0,
+    2.0,
+    0.3500000238418579
+   ],
+   "bottomCenter": [
+    73.3132095336914,
+    0.0,
+    0.0
+   ],
+   "tris": 760,
+   "parts": {
+    "TrofferSquareA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      73.3132095336914,
+      0.0,
+      0.17500001192092896
+     ],
+     "tris": 716,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TrofferSquareA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      73.3132095336914,
+      0.0,
+      0.12999999523162842
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Recessed office troffer 2 x 2, white steel frame, glowing diffuser, 2 thin baffles. Light is a PointLight on the diffuser (range 24 for a 14 ceiling). Ceiling fixture, bottom-centre pivot: its top (0.35 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 0.35. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces nothing (new, office).",
+   "light": {
+    "role": "Glow",
+    "kind": "PointLight",
+    "brightness": 0.3,
+    "range": 24,
+    "color": "F2F5FF",
+    "shadows": false,
+    "part": "TrofferSquareA_bulb"
+   }
+  },
+  {
+   "name": "LinearPendantA",
+   "category": "Lighting",
+   "collision": "Box",
+   "size": [
+    6.0,
+    0.4399999976158142,
+    1.7999999523162842
+   ],
+   "bottomCenter": [
+    79.8132095336914,
+    0.0,
+    0.0
+   ],
+   "tris": 1160,
+   "parts": {
+    "LinearPendantA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.8132095336914,
+      0.0,
+      0.1899999976158142
+     ],
+     "tris": 188,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "LinearPendantA_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      79.8132095336914,
+      0.0,
+      0.07000000029802322
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "LinearPendantA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.8132095336914,
+      0.0,
+      0.9199999570846558
+     ],
+     "tris": 816,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "LinearPendantA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.8132095336914,
+      0.0,
+      1.024999976158142
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Slim suspended linear LED bar, 6 long, 2 cables, 1.5 drop from the bar top to the ceiling. For the conference room. Ceiling fixture, bottom-centre pivot: its top (1.80 above the pivot) is the ceiling contact, so place it with pivot y = ceiling - 1.80. Old-house ceilings: 14.0 above the ground-floor floor, 13.0 upstairs and in the garage. Non-colliding. Replaces nothing (new, office).",
+   "light": {
+    "role": "Glow",
+    "kind": "PointLight",
+    "brightness": 0.3,
+    "range": 24,
+    "color": "F2F5FF",
+    "shadows": false,
+    "part": "LinearPendantA_bulb"
+   }
+  }
+ ]
+}

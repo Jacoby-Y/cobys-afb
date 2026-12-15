@@ -1,0 +1,635 @@
+{
+ "generator": "gen_shelving",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_shelving",
+ "assets": [
+  {
+   "name": "BookshelfA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    6.0,
+    1.399999976158142,
+    7.5
+   ],
+   "bottomCenter": [
+    3.0,
+    0.0,
+    0.0
+   ],
+   "tris": 820,
+   "parts": {
+    "BookshelfA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      0.0,
+      3.75
+     ],
+     "tris": 808,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BookshelfA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      0.64000004529953,
+      3.695000171661377
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "BookFillA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    5.464374542236328,
+    0.9297347068786621,
+    1.1543251276016235
+   ],
+   "bottomCenter": [
+    11.232187271118164,
+    0.0,
+    0.0
+   ],
+   "tris": 644,
+   "parts": {
+    "BookFillA_cab_navy": {
+     "swatch": "cab_navy",
+     "color": "2F4058",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.232187271118164,
+      0.0,
+      0.5006512999534607
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BookFillA_leather": {
+     "swatch": "leather",
+     "color": "5B3A29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.541267395019531,
+      0.0314166396856308,
+      0.5745828747749329
+     ],
+     "tris": 196,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BookFillA_fab_green": {
+     "swatch": "fab_green",
+     "color": "6F8A6A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.980680465698242,
+      0.0681951642036438,
+      0.5771625638008118
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BookFillA_fab_yellow": {
+     "swatch": "fab_yellow",
+     "color": "E0C04A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.975638389587402,
+      -0.005495235323905945,
+      0.5084871053695679
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BookFillA_fab_oat": {
+     "swatch": "fab_oat",
+     "color": "BFB29B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.685544967651367,
+      0.014641955494880676,
+      0.5362592935562134
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BookFillA_fab_mustard": {
+     "swatch": "fab_mustard",
+     "color": "C79B3B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.075857162475586,
+      0.021866142749786377,
+      0.5731821656227112
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BookFillA_cab_sage": {
+     "swatch": "cab_sage",
+     "color": "8DA28A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.3007230758667,
+      -0.01146802306175232,
+      0.5538809299468994
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BookFillA_fab_blue": {
+     "swatch": "fab_blue",
+     "color": "66798C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.592168807983398,
+      -0.011314839124679565,
+      0.4236307144165039
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "One shelf of books. Pivot on a shelf top; shift y by (shelf back - 0.45). Stack per shelf."
+  },
+  {
+   "name": "PantryShelfA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    6.0,
+    1.5,
+    8.0
+   ],
+   "bottomCenter": [
+    19.464374542236328,
+    0.0,
+    0.0
+   ],
+   "tris": 748,
+   "parts": {
+    "PantryShelfA_birch": {
+     "swatch": "birch",
+     "color": "DDBF94",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.464374542236328,
+      0.0,
+      4.0
+     ],
+     "tris": 748,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "LaundryShelfA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    6.099998474121094,
+    1.25,
+    1.4500000476837158
+   ],
+   "bottomCenter": [
+    28.014373779296875,
+    0.0,
+    0.0
+   ],
+   "tris": 392,
+   "parts": {
+    "LaundryShelfA_oak": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.014373779296875,
+      0.0,
+      1.1749999523162842
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "LaundryShelfA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.014373779296875,
+      0.09999996423721313,
+      0.5
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    }
+   },
+   "notes": "wall shelf",
+   "pivot": "wall"
+  },
+  {
+   "name": "GarageShelvingA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    6.05999755859375,
+    2.0850000381469727,
+    7.5
+   ],
+   "bottomCenter": [
+    36.59437561035156,
+    0.0,
+    0.0
+   ],
+   "tris": 1296,
+   "parts": {
+    "GarageShelvingA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.59437561035156,
+      0.014999985694885254,
+      3.7850000858306885
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "GarageShelvingA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.59437561035156,
+      -0.01250004768371582,
+      0.05999999865889549
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GarageShelvingA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.59437561035156,
+      -0.01250004768371582,
+      3.7199997901916504
+     ],
+     "tris": 880,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "ClosetRailA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.9200000762939453,
+    8.600000381469727
+   ],
+   "bottomCenter": [
+    44.12437438964844,
+    0.0,
+    0.0
+   ],
+   "tris": 564,
+   "parts": {
+    "ClosetRailA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.12437438964844,
+      0.0,
+      4.300000190734863
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetRailA_paint_cr": {
+     "swatch": "paint_cr",
+     "color": "E4D9C4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.12437438964844,
+      0.9249999523162842,
+      4.275000095367432
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetRailA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.12437438964844,
+      0.009999994188547134,
+      4.549999713897705
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "ShoeRackA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    6.040000915527344,
+    1.2400000095367432,
+    2.200000047683716
+   ],
+   "bottomCenter": [
+    51.64437484741211,
+    0.0,
+    0.0
+   ],
+   "tris": 724,
+   "parts": {
+    "ShoeRackA_oak": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.64437484741211,
+      0.0,
+      1.100000023841858
+     ],
+     "tris": 724,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "PegboardA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    7.679996490478516,
+    1.2000000476837158,
+    4.479999542236328
+   ],
+   "bottomCenter": [
+    61.00436973571777,
+    0.0,
+    0.0
+   ],
+   "tris": 2196,
+   "parts": {
+    "PegboardA_birch": {
+     "swatch": "birch",
+     "color": "DDBF94",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.004371643066406,
+      0.30000001192092896,
+      2.240000009536743
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.004371643066406,
+      0.3700000047683716,
+      2.239999771118164
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.004371643066406,
+      0.19900000095367432,
+      2.1399998664855957
+     ],
+     "tris": 540,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.20437240600586,
+      -0.1550000011920929,
+      2.8924999237060547
+     ],
+     "tris": 1152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "PegboardA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      58.704368591308594,
+      -0.13999998569488525,
+      1.0850000381469727
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "wall item",
+   "pivot": "wall"
+  },
+  {
+   "name": "CoatRackA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    1.53118896484375,
+    1.3584836721420288,
+    6.687678813934326
+   ],
+   "bottomCenter": [
+    68.10997009277344,
+    0.0,
+    0.0
+   ],
+   "tris": 1508,
+   "parts": {
+    "CoatRackA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      68.10997009277344,
+      0.004442363977432251,
+      3.343839406967163
+     ],
+     "tris": 932,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CoatRackA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      68.10997009277344,
+      -0.19736513495445251,
+      5.1999101638793945
+     ],
+     "tris": 576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CoatHooksA",
+   "category": "Storage",
+   "collision": "Box",
+   "size": [
+    2.899993896484375,
+    0.5499999523162842,
+    0.5299999713897705
+   ],
+   "bottomCenter": [
+    72.82556915283203,
+    0.0,
+    0.0
+   ],
+   "tris": 1068,
+   "parts": {
+    "CoatHooksA_oak": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.82556915283203,
+      0.18999996781349182,
+      0.20000000298023224
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CoatHooksA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.82556915283203,
+      -0.06750000268220901,
+      0.3100000023841858
+     ],
+     "tris": 960,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "wall item",
+   "pivot": "wall"
+  }
+ ]
+}

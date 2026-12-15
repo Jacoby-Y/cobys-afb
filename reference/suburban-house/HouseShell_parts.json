@@ -1,0 +1,8883 @@
+{
+ "_palette": {
+  "siding": {
+   "hex": "#B8C4B0",
+   "material": "WoodPlanks"
+  },
+  "siding_sh": {
+   "hex": "#7F8C79",
+   "material": "WoodPlanks"
+  },
+  "wall_ext": {
+   "hex": "#9AA694",
+   "material": "SmoothPlastic"
+  },
+  "wall": {
+   "hex": "#F1ECE2",
+   "material": "SmoothPlastic"
+  },
+  "drywall": {
+   "hex": "#E6E2DA",
+   "material": "SmoothPlastic"
+  },
+  "ceiling": {
+   "hex": "#FAFAF7",
+   "material": "SmoothPlastic"
+  },
+  "trim": {
+   "hex": "#F7F7F4",
+   "material": "SmoothPlastic"
+  },
+  "brick": {
+   "hex": "#8E4B3A",
+   "material": "Brick"
+  },
+  "concrete": {
+   "hex": "#A6A5A0",
+   "material": "Concrete"
+  },
+  "porch": {
+   "hex": "#B9B6AE",
+   "material": "Concrete"
+  },
+  "garage_floor": {
+   "hex": "#9C9B96",
+   "material": "Concrete"
+  },
+  "wood": {
+   "hex": "#A8743F",
+   "material": "WoodPlanks"
+  },
+  "tile": {
+   "hex": "#D8D9D4",
+   "material": "Marble"
+  },
+  "tile_bath": {
+   "hex": "#E3E7EA",
+   "material": "Marble"
+  },
+  "slate": {
+   "hex": "#59606B",
+   "material": "Slate"
+  },
+  "carpet": {
+   "hex": "#CBBFAD",
+   "material": "Fabric"
+  },
+  "stair_tread": {
+   "hex": "#8A6A4E",
+   "material": "WoodPlanks"
+  },
+  "roof": {
+   "hex": "#4B4E54",
+   "material": "Slate"
+  },
+  "ridge": {
+   "hex": "#393C41",
+   "material": "Slate"
+  },
+  "soffit": {
+   "hex": "#EEEEEA",
+   "material": "SmoothPlastic"
+  },
+  "glass": {
+   "hex": "#A9D3E8",
+   "material": "Glass"
+  },
+  "frosted": {
+   "hex": "#E2ECF1",
+   "material": "Glass"
+  },
+  "shutter": {
+   "hex": "#1E2023",
+   "material": "SmoothPlastic"
+  },
+  "door_navy": {
+   "hex": "#1D2C4C",
+   "material": "SmoothPlastic"
+  },
+  "door_int": {
+   "hex": "#F3F2EE",
+   "material": "SmoothPlastic"
+  },
+  "brass": {
+   "hex": "#C9A45C",
+   "material": "Metal"
+  },
+  "metal": {
+   "hex": "#6C7075",
+   "material": "Metal"
+  },
+  "lamp": {
+   "hex": "#232528",
+   "material": "Metal"
+  },
+  "light": {
+   "hex": "#FFF1C9",
+   "material": "Neon"
+  },
+  "gutter": {
+   "hex": "#F2F2EF",
+   "material": "SmoothPlastic"
+  },
+  "gutter_in": {
+   "hex": "#9A9C9E",
+   "material": "SmoothPlastic"
+  },
+  "deck": {
+   "hex": "#8A6B52",
+   "material": "WoodPlanks"
+  },
+  "garage_door": {
+   "hex": "#EFEFEA",
+   "material": "SmoothPlastic"
+  },
+  "garage_seam": {
+   "hex": "#BDBDB7",
+   "material": "SmoothPlastic"
+  },
+  "rail": {
+   "hex": "#6B4A33",
+   "material": "Wood"
+  }
+ },
+ "Wall_G_Front_01": {
+  "tris": 84,
+  "min": [
+   -36.5,
+   -10.5,
+   1.0
+  ],
+  "max": [
+   -31.0,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_02_Sill": {
+  "tris": 20,
+  "min": [
+   -31.0,
+   -10.5,
+   1.0
+  ],
+  "max": [
+   -25.0,
+   -9.5,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_03_Head": {
+  "tris": 32,
+  "min": [
+   -31.0,
+   -10.5,
+   11.0
+  ],
+  "max": [
+   -25.0,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_04": {
+  "tris": 84,
+  "min": [
+   -25.0,
+   -10.5,
+   1.0
+  ],
+  "max": [
+   -18.0,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_05_Sill": {
+  "tris": 44,
+  "min": [
+   -18.0,
+   -10.5,
+   1.0
+  ],
+  "max": [
+   -12.0,
+   -9.5,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_06_Head": {
+  "tris": 64,
+  "min": [
+   -18.0,
+   -10.5,
+   11.0
+  ],
+  "max": [
+   -12.0,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_07": {
+  "tris": 64,
+  "min": [
+   -12.0,
+   -10.5,
+   1.0
+  ],
+  "max": [
+   -4.6,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_08_Head": {
+  "tris": 96,
+  "min": [
+   -4.6,
+   -10.5,
+   11.4
+  ],
+  "max": [
+   8.6,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_09": {
+  "tris": 104,
+  "min": [
+   8.6,
+   -10.5,
+   1.0
+  ],
+  "max": [
+   20.0,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_10_Sill": {
+  "tris": 44,
+  "min": [
+   20.0,
+   -10.5,
+   1.0
+  ],
+  "max": [
+   37.0,
+   -9.5,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_11_Head": {
+  "tris": 64,
+  "min": [
+   20.0,
+   -10.5,
+   11.0
+  ],
+  "max": [
+   37.0,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Front_12": {
+  "tris": 84,
+  "min": [
+   37.0,
+   -10.5,
+   1.0
+  ],
+  "max": [
+   44.5,
+   -9.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Front_P": {
+  "tris": 24,
+  "min": [
+   -35.5,
+   -9.5,
+   1.2
+  ],
+  "max": [
+   43.5,
+   -9.4,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_Back_01": {
+  "tris": 104,
+  "min": [
+   -36.5,
+   45.5,
+   1.0
+  ],
+  "max": [
+   -22.0,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_02_Sill": {
+  "tris": 32,
+  "min": [
+   -22.0,
+   45.5,
+   1.0
+  ],
+  "max": [
+   -14.0,
+   46.5,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_03_Head": {
+  "tris": 48,
+  "min": [
+   -22.0,
+   45.5,
+   11.0
+  ],
+  "max": [
+   -14.0,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_04": {
+  "tris": 144,
+  "min": [
+   -14.0,
+   45.5,
+   1.0
+  ],
+  "max": [
+   2.0,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_05_Head": {
+  "tris": 64,
+  "min": [
+   2.0,
+   45.5,
+   10.5
+  ],
+  "max": [
+   14.0,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_06": {
+  "tris": 84,
+  "min": [
+   14.0,
+   45.5,
+   1.0
+  ],
+  "max": [
+   24.0,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_07_Sill": {
+  "tris": 20,
+  "min": [
+   24.0,
+   45.5,
+   1.0
+  ],
+  "max": [
+   31.0,
+   46.5,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_08_Head": {
+  "tris": 32,
+  "min": [
+   24.0,
+   45.5,
+   11.0
+  ],
+  "max": [
+   31.0,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_09": {
+  "tris": 64,
+  "min": [
+   31.0,
+   45.5,
+   1.0
+  ],
+  "max": [
+   35.0,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_10_Sill": {
+  "tris": 32,
+  "min": [
+   35.0,
+   45.5,
+   1.0
+  ],
+  "max": [
+   42.0,
+   46.5,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_11_Head": {
+  "tris": 48,
+  "min": [
+   35.0,
+   45.5,
+   11.0
+  ],
+  "max": [
+   42.0,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Back_12": {
+  "tris": 64,
+  "min": [
+   42.0,
+   45.5,
+   1.0
+  ],
+  "max": [
+   44.5,
+   46.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Back_N": {
+  "tris": 24,
+  "min": [
+   -35.5,
+   45.4,
+   1.2
+  ],
+  "max": [
+   43.5,
+   45.5,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_LeftGarage_01": {
+  "tris": 124,
+  "min": [
+   -36.5,
+   -9.5,
+   1.0
+  ],
+  "max": [
+   -35.5,
+   13.85,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_LeftGarage_02_Head": {
+  "tris": 48,
+  "min": [
+   -36.5,
+   13.85,
+   10.35
+  ],
+  "max": [
+   -35.5,
+   20.15,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_LeftGarage_03": {
+  "tris": 64,
+  "min": [
+   -36.5,
+   20.15,
+   1.0
+  ],
+  "max": [
+   -35.5,
+   30.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_LeftGarage_P": {
+  "tris": 24,
+  "min": [
+   -35.5,
+   -9.5,
+   1.2
+  ],
+  "max": [
+   -35.4,
+   30.5,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_LeftRear_01": {
+  "tris": 64,
+  "min": [
+   -36.5,
+   30.5,
+   1.0
+  ],
+  "max": [
+   -35.5,
+   35.0,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_LeftRear_02_Sill": {
+  "tris": 32,
+  "min": [
+   -36.5,
+   35.0,
+   1.0
+  ],
+  "max": [
+   -35.5,
+   42.0,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_LeftRear_03_Head": {
+  "tris": 48,
+  "min": [
+   -36.5,
+   35.0,
+   11.0
+  ],
+  "max": [
+   -35.5,
+   42.0,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_LeftRear_04": {
+  "tris": 44,
+  "min": [
+   -36.5,
+   42.0,
+   1.0
+  ],
+  "max": [
+   -35.5,
+   45.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_LeftRear_P": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   30.5,
+   1.2
+  ],
+  "max": [
+   -35.4,
+   45.5,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_Right_01": {
+  "tris": 64,
+  "min": [
+   43.5,
+   -9.5,
+   1.0
+  ],
+  "max": [
+   44.5,
+   -3.0,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_02_Sill": {
+  "tris": 32,
+  "min": [
+   43.5,
+   -3.0,
+   1.0
+  ],
+  "max": [
+   44.5,
+   4.0,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_03_Head": {
+  "tris": 48,
+  "min": [
+   43.5,
+   -3.0,
+   11.0
+  ],
+  "max": [
+   44.5,
+   4.0,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_04": {
+  "tris": 84,
+  "min": [
+   43.5,
+   4.0,
+   1.0
+  ],
+  "max": [
+   44.5,
+   16.0,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_05_Sill": {
+  "tris": 20,
+  "min": [
+   43.5,
+   16.0,
+   1.0
+  ],
+  "max": [
+   44.5,
+   22.0,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_06_Head": {
+  "tris": 32,
+  "min": [
+   43.5,
+   16.0,
+   11.0
+  ],
+  "max": [
+   44.5,
+   22.0,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_07": {
+  "tris": 64,
+  "min": [
+   43.5,
+   22.0,
+   1.0
+  ],
+  "max": [
+   44.5,
+   31.0,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_08_Sill": {
+  "tris": 32,
+  "min": [
+   43.5,
+   31.0,
+   1.0
+  ],
+  "max": [
+   44.5,
+   38.0,
+   4.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_09_Head": {
+  "tris": 48,
+  "min": [
+   43.5,
+   31.0,
+   11.0
+  ],
+  "max": [
+   44.5,
+   38.0,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Right_10": {
+  "tris": 64,
+  "min": [
+   43.5,
+   38.0,
+   1.0
+  ],
+  "max": [
+   44.5,
+   45.5,
+   16.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Right_N": {
+  "tris": 12,
+  "min": [
+   43.4,
+   -9.5,
+   1.2
+  ],
+  "max": [
+   43.5,
+   45.5,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Front_01": {
+  "tris": 64,
+  "min": [
+   -36.5,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   -31.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_02_Sill": {
+  "tris": 20,
+  "min": [
+   -31.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   -25.0,
+   -9.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_03_Head": {
+  "tris": 20,
+  "min": [
+   -31.0,
+   -10.5,
+   26.0
+  ],
+  "max": [
+   -25.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_04": {
+  "tris": 64,
+  "min": [
+   -25.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   -18.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_05_Sill": {
+  "tris": 44,
+  "min": [
+   -18.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   -12.0,
+   -9.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_06_Head": {
+  "tris": 44,
+  "min": [
+   -18.0,
+   -10.5,
+   26.0
+  ],
+  "max": [
+   -12.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_07": {
+  "tris": 80,
+  "min": [
+   -12.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   -1.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_08_Sill": {
+  "tris": 32,
+  "min": [
+   -1.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   5.0,
+   -9.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_09_Head": {
+  "tris": 32,
+  "min": [
+   -1.0,
+   -10.5,
+   26.0
+  ],
+  "max": [
+   5.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_10": {
+  "tris": 80,
+  "min": [
+   5.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   17.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_11_Sill": {
+  "tris": 32,
+  "min": [
+   17.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   23.0,
+   -9.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_12_Head": {
+  "tris": 32,
+  "min": [
+   17.0,
+   -10.5,
+   26.0
+  ],
+  "max": [
+   23.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_13": {
+  "tris": 64,
+  "min": [
+   23.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   33.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_14_Sill": {
+  "tris": 20,
+  "min": [
+   33.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   39.0,
+   -9.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_15_Head": {
+  "tris": 20,
+  "min": [
+   33.0,
+   -10.5,
+   26.0
+  ],
+  "max": [
+   39.0,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Front_16": {
+  "tris": 64,
+  "min": [
+   39.0,
+   -10.5,
+   16.2
+  ],
+  "max": [
+   44.5,
+   -9.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Front_P": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   -9.5,
+   16.4
+  ],
+  "max": [
+   43.5,
+   -9.4,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Back_01": {
+  "tris": 64,
+  "min": [
+   -36.5,
+   45.5,
+   16.2
+  ],
+  "max": [
+   -28.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_02_Sill": {
+  "tris": 32,
+  "min": [
+   -28.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   -22.0,
+   46.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_03_Head": {
+  "tris": 32,
+  "min": [
+   -28.0,
+   45.5,
+   26.0
+  ],
+  "max": [
+   -22.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_04": {
+  "tris": 80,
+  "min": [
+   -22.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   -11.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_05_Sill": {
+  "tris": 32,
+  "min": [
+   -11.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   -5.0,
+   46.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_06_Head": {
+  "tris": 32,
+  "min": [
+   -11.0,
+   45.5,
+   26.0
+  ],
+  "max": [
+   -5.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_07": {
+  "tris": 80,
+  "min": [
+   -5.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   4.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_08_Sill": {
+  "tris": 32,
+  "min": [
+   4.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   10.0,
+   46.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_09_Head": {
+  "tris": 32,
+  "min": [
+   4.0,
+   45.5,
+   26.0
+  ],
+  "max": [
+   10.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_10": {
+  "tris": 48,
+  "min": [
+   10.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   14.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_11_Head": {
+  "tris": 56,
+  "min": [
+   14.0,
+   45.5,
+   25.7
+  ],
+  "max": [
+   26.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_12": {
+  "tris": 32,
+  "min": [
+   26.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   30.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_13_Sill": {
+  "tris": 32,
+  "min": [
+   30.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   36.0,
+   46.5,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_14_Head": {
+  "tris": 32,
+  "min": [
+   30.0,
+   45.5,
+   26.0
+  ],
+  "max": [
+   36.0,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Back_15": {
+  "tris": 64,
+  "min": [
+   36.0,
+   45.5,
+   16.2
+  ],
+  "max": [
+   44.5,
+   46.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Back_N": {
+  "tris": 24,
+  "min": [
+   -35.5,
+   45.4,
+   16.4
+  ],
+  "max": [
+   43.5,
+   45.5,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Left_01": {
+  "tris": 48,
+  "min": [
+   -36.5,
+   -9.5,
+   16.2
+  ],
+  "max": [
+   -35.5,
+   -3.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_02_Sill": {
+  "tris": 32,
+  "min": [
+   -36.5,
+   -3.0,
+   16.2
+  ],
+  "max": [
+   -35.5,
+   4.0,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_03_Head": {
+  "tris": 32,
+  "min": [
+   -36.5,
+   -3.0,
+   26.0
+  ],
+  "max": [
+   -35.5,
+   4.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_04": {
+  "tris": 64,
+  "min": [
+   -36.5,
+   4.0,
+   16.2
+  ],
+  "max": [
+   -35.5,
+   15.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_05_Sill": {
+  "tris": 32,
+  "min": [
+   -36.5,
+   15.0,
+   16.2
+  ],
+  "max": [
+   -35.5,
+   21.0,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_06_Head": {
+  "tris": 32,
+  "min": [
+   -36.5,
+   15.0,
+   26.0
+  ],
+  "max": [
+   -35.5,
+   21.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_07": {
+  "tris": 48,
+  "min": [
+   -36.5,
+   21.0,
+   16.2
+  ],
+  "max": [
+   -35.5,
+   32.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_08_Sill": {
+  "tris": 20,
+  "min": [
+   -36.5,
+   32.0,
+   16.2
+  ],
+  "max": [
+   -35.5,
+   38.0,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_09_Head": {
+  "tris": 20,
+  "min": [
+   -36.5,
+   32.0,
+   26.0
+  ],
+  "max": [
+   -35.5,
+   38.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Left_10": {
+  "tris": 48,
+  "min": [
+   -36.5,
+   38.0,
+   16.2
+  ],
+  "max": [
+   -35.5,
+   45.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Left_P": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   -9.5,
+   16.4
+  ],
+  "max": [
+   -35.4,
+   45.5,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Right_01": {
+  "tris": 48,
+  "min": [
+   43.5,
+   -9.5,
+   16.2
+  ],
+  "max": [
+   44.5,
+   -3.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_02_Sill": {
+  "tris": 32,
+  "min": [
+   43.5,
+   -3.0,
+   16.2
+  ],
+  "max": [
+   44.5,
+   4.0,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_03_Head": {
+  "tris": 32,
+  "min": [
+   43.5,
+   -3.0,
+   26.0
+  ],
+  "max": [
+   44.5,
+   4.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_04": {
+  "tris": 64,
+  "min": [
+   43.5,
+   4.0,
+   16.2
+  ],
+  "max": [
+   44.5,
+   15.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_05_Sill": {
+  "tris": 32,
+  "min": [
+   43.5,
+   15.0,
+   16.2
+  ],
+  "max": [
+   44.5,
+   21.0,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_06_Head": {
+  "tris": 32,
+  "min": [
+   43.5,
+   15.0,
+   26.0
+  ],
+  "max": [
+   44.5,
+   21.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_07": {
+  "tris": 48,
+  "min": [
+   43.5,
+   21.0,
+   16.2
+  ],
+  "max": [
+   44.5,
+   32.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_08_Sill": {
+  "tris": 20,
+  "min": [
+   43.5,
+   32.0,
+   16.2
+  ],
+  "max": [
+   44.5,
+   38.0,
+   19.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_09_Head": {
+  "tris": 20,
+  "min": [
+   43.5,
+   32.0,
+   26.0
+  ],
+  "max": [
+   44.5,
+   38.0,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Right_10": {
+  "tris": 48,
+  "min": [
+   43.5,
+   38.0,
+   16.2
+  ],
+  "max": [
+   44.5,
+   45.5,
+   30.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Right_N": {
+  "tris": 12,
+  "min": [
+   43.4,
+   -9.5,
+   16.4
+  ],
+  "max": [
+   43.5,
+   45.5,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_Garage_Front_01": {
+  "tris": 32,
+  "min": [
+   -70.5,
+   -10.5,
+   0.0
+  ],
+  "max": [
+   -66.0,
+   -9.5,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Front_02_Head": {
+  "tris": 56,
+  "min": [
+   -66.0,
+   -10.5,
+   11.6
+  ],
+  "max": [
+   -40.0,
+   -9.5,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Front_03": {
+  "tris": 32,
+  "min": [
+   -40.0,
+   -10.5,
+   0.0
+  ],
+  "max": [
+   -36.5,
+   -9.5,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Back_01": {
+  "tris": 68,
+  "min": [
+   -70.5,
+   29.5,
+   0.0
+  ],
+  "max": [
+   -36.5,
+   30.5,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Left_01": {
+  "tris": 44,
+  "min": [
+   -70.5,
+   -9.5,
+   0.0
+  ],
+  "max": [
+   -69.5,
+   2.0,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Left_02_Sill": {
+  "tris": 12,
+  "min": [
+   -70.5,
+   2.0,
+   0.0
+  ],
+  "max": [
+   -69.5,
+   7.0,
+   5.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Left_03_Head": {
+  "tris": 12,
+  "min": [
+   -70.5,
+   2.0,
+   9.0
+  ],
+  "max": [
+   -69.5,
+   7.0,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Left_04": {
+  "tris": 56,
+  "min": [
+   -70.5,
+   7.0,
+   0.0
+  ],
+  "max": [
+   -69.5,
+   18.0,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Left_05_Sill": {
+  "tris": 12,
+  "min": [
+   -70.5,
+   18.0,
+   0.0
+  ],
+  "max": [
+   -69.5,
+   23.0,
+   5.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Left_06_Head": {
+  "tris": 12,
+  "min": [
+   -70.5,
+   18.0,
+   9.0
+  ],
+  "max": [
+   -69.5,
+   23.0,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_Garage_Left_07": {
+  "tris": 32,
+  "min": [
+   -70.5,
+   23.0,
+   0.0
+  ],
+  "max": [
+   -69.5,
+   29.5,
+   14.0
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y12_01": {
+  "tris": 160,
+  "min": [
+   -35.5,
+   11.7,
+   1.0
+  ],
+  "max": [
+   -2.15,
+   12.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y12_02_Head": {
+  "tris": 56,
+  "min": [
+   -2.15,
+   11.7,
+   11.35
+  ],
+  "max": [
+   10.15,
+   12.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y12_03": {
+  "tris": 128,
+  "min": [
+   10.15,
+   11.7,
+   1.0
+  ],
+  "max": [
+   43.5,
+   12.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Y12_N": {
+  "tris": 24,
+  "min": [
+   -35.5,
+   11.6,
+   1.2
+  ],
+  "max": [
+   43.5,
+   11.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_G_Y12_P": {
+  "tris": 24,
+  "min": [
+   -35.5,
+   12.3,
+   1.2
+  ],
+  "max": [
+   43.5,
+   12.4,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_X12_01": {
+  "tris": 48,
+  "min": [
+   11.7,
+   -9.5,
+   1.0
+  ],
+  "max": [
+   12.3,
+   -2.15,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_X12_02_Head": {
+  "tris": 32,
+  "min": [
+   11.7,
+   -2.15,
+   11.35
+  ],
+  "max": [
+   12.3,
+   4.15,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_X12_03": {
+  "tris": 64,
+  "min": [
+   11.7,
+   4.15,
+   1.0
+  ],
+  "max": [
+   12.3,
+   12.45,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_X12_04_Head": {
+  "tris": 32,
+  "min": [
+   11.7,
+   12.45,
+   11.35
+  ],
+  "max": [
+   12.3,
+   23.7,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_X12_N": {
+  "tris": 24,
+  "min": [
+   11.6,
+   -9.5,
+   1.2
+  ],
+  "max": [
+   11.7,
+   12.45,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_G_X12_P": {
+  "tris": 24,
+  "min": [
+   12.3,
+   -9.5,
+   1.2
+  ],
+  "max": [
+   12.4,
+   12.45,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_Xm8_01": {
+  "tris": 48,
+  "min": [
+   -8.3,
+   -9.5,
+   1.0
+  ],
+  "max": [
+   -7.7,
+   -2.15,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Xm8_02_Head": {
+  "tris": 32,
+  "min": [
+   -8.3,
+   -2.15,
+   10.35
+  ],
+  "max": [
+   -7.7,
+   4.15,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Xm8_03": {
+  "tris": 48,
+  "min": [
+   -8.3,
+   4.15,
+   1.0
+  ],
+  "max": [
+   -7.7,
+   11.7,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Xm8_N": {
+  "tris": 24,
+  "min": [
+   -8.4,
+   -9.5,
+   1.2
+  ],
+  "max": [
+   -8.3,
+   11.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_G_Xm8_P": {
+  "tris": 24,
+  "min": [
+   -7.7,
+   -9.5,
+   1.2
+  ],
+  "max": [
+   -7.6,
+   11.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_Xm22_01": {
+  "tris": 48,
+  "min": [
+   -22.3,
+   12.3,
+   1.0
+  ],
+  "max": [
+   -21.7,
+   23.7,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Xm22_N": {
+  "tris": 12,
+  "min": [
+   -22.4,
+   12.3,
+   1.2
+  ],
+  "max": [
+   -22.3,
+   23.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_G_Xm22_P": {
+  "tris": 12,
+  "min": [
+   -21.7,
+   12.3,
+   1.2
+  ],
+  "max": [
+   -21.6,
+   23.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_Xm12_01": {
+  "tris": 48,
+  "min": [
+   -12.3,
+   12.3,
+   1.0
+  ],
+  "max": [
+   -11.7,
+   23.7,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Xm12_N": {
+  "tris": 12,
+  "min": [
+   -12.4,
+   12.3,
+   1.2
+  ],
+  "max": [
+   -12.3,
+   23.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_G_Xm12_P": {
+  "tris": 12,
+  "min": [
+   -11.7,
+   12.3,
+   1.2
+  ],
+  "max": [
+   -11.6,
+   23.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_Xm4_01": {
+  "tris": 48,
+  "min": [
+   -4.3,
+   12.3,
+   1.0
+  ],
+  "max": [
+   -3.7,
+   23.7,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Xm4_N": {
+  "tris": 12,
+  "min": [
+   -4.4,
+   12.3,
+   1.2
+  ],
+  "max": [
+   -4.3,
+   23.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_G_Xm4_P": {
+  "tris": 12,
+  "min": [
+   -3.7,
+   12.3,
+   1.2
+  ],
+  "max": [
+   -3.6,
+   23.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_G_Y24_01": {
+  "tris": 32,
+  "min": [
+   -35.5,
+   23.7,
+   1.0
+  ],
+  "max": [
+   -32.15,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_02_Head": {
+  "tris": 32,
+  "min": [
+   -32.15,
+   23.7,
+   10.35
+  ],
+  "max": [
+   -25.85,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_03": {
+  "tris": 64,
+  "min": [
+   -25.85,
+   23.7,
+   1.0
+  ],
+  "max": [
+   -21.55,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_04_Head": {
+  "tris": 32,
+  "min": [
+   -21.55,
+   23.7,
+   10.35
+  ],
+  "max": [
+   -15.25,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_05": {
+  "tris": 64,
+  "min": [
+   -15.25,
+   23.7,
+   1.0
+  ],
+  "max": [
+   -10.75,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_06_Head": {
+  "tris": 32,
+  "min": [
+   -10.75,
+   23.7,
+   10.35
+  ],
+  "max": [
+   -4.45,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_07": {
+  "tris": 80,
+  "min": [
+   -4.45,
+   23.7,
+   1.0
+  ],
+  "max": [
+   1.35,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_08_Head": {
+  "tris": 32,
+  "min": [
+   1.35,
+   23.7,
+   11.35
+  ],
+  "max": [
+   10.15,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_09": {
+  "tris": 80,
+  "min": [
+   10.15,
+   23.7,
+   1.0
+  ],
+  "max": [
+   20.85,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_10_Head": {
+  "tris": 32,
+  "min": [
+   20.85,
+   23.7,
+   11.35
+  ],
+  "max": [
+   31.15,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_G_Y24_11": {
+  "tris": 64,
+  "min": [
+   31.15,
+   23.7,
+   1.0
+  ],
+  "max": [
+   43.5,
+   24.3,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_G_Y24_N": {
+  "tris": 72,
+  "min": [
+   -35.5,
+   23.6,
+   1.2
+  ],
+  "max": [
+   43.5,
+   23.7,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_G_Y24_P": {
+  "tris": 72,
+  "min": [
+   -35.5,
+   24.3,
+   1.2
+  ],
+  "max": [
+   43.5,
+   24.4,
+   1.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Y12_01": {
+  "tris": 96,
+  "min": [
+   -35.5,
+   11.7,
+   16.2
+  ],
+  "max": [
+   -14.15,
+   12.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Y12_02_Head": {
+  "tris": 56,
+  "min": [
+   -14.15,
+   11.7,
+   25.55
+  ],
+  "max": [
+   -7.85,
+   12.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Y12_03": {
+  "tris": 80,
+  "min": [
+   -7.85,
+   11.7,
+   16.2
+  ],
+  "max": [
+   2.35,
+   12.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Y12_04_Head": {
+  "tris": 32,
+  "min": [
+   2.35,
+   11.7,
+   25.55
+  ],
+  "max": [
+   8.65,
+   12.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Y12_05": {
+  "tris": 112,
+  "min": [
+   8.65,
+   11.7,
+   16.2
+  ],
+  "max": [
+   34.85,
+   12.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Y12_06_Head": {
+  "tris": 32,
+  "min": [
+   34.85,
+   11.7,
+   25.55
+  ],
+  "max": [
+   41.15,
+   12.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Y12_07": {
+  "tris": 32,
+  "min": [
+   41.15,
+   11.7,
+   16.2
+  ],
+  "max": [
+   43.5,
+   12.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Y12_N": {
+  "tris": 48,
+  "min": [
+   -35.5,
+   11.6,
+   16.4
+  ],
+  "max": [
+   43.5,
+   11.7,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_U_Y12_P": {
+  "tris": 48,
+  "min": [
+   -35.5,
+   12.3,
+   16.4
+  ],
+  "max": [
+   43.5,
+   12.4,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Xm4_01": {
+  "tris": 80,
+  "min": [
+   -4.3,
+   -9.5,
+   16.2
+  ],
+  "max": [
+   -3.7,
+   11.7,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Xm4_N": {
+  "tris": 12,
+  "min": [
+   -4.4,
+   -9.5,
+   16.4
+  ],
+  "max": [
+   -4.3,
+   11.7,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_U_Xm4_P": {
+  "tris": 12,
+  "min": [
+   -3.7,
+   -9.5,
+   16.4
+  ],
+  "max": [
+   -3.6,
+   11.7,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_X12_01": {
+  "tris": 80,
+  "min": [
+   11.7,
+   -9.5,
+   16.2
+  ],
+  "max": [
+   12.3,
+   11.7,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_X12_N": {
+  "tris": 12,
+  "min": [
+   11.6,
+   -9.5,
+   16.4
+  ],
+  "max": [
+   11.7,
+   11.7,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_U_X12_P": {
+  "tris": 12,
+  "min": [
+   12.3,
+   -9.5,
+   16.4
+  ],
+  "max": [
+   12.4,
+   11.7,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Y24_01": {
+  "tris": 240,
+  "min": [
+   -35.5,
+   23.7,
+   16.2
+  ],
+  "max": [
+   17.85,
+   24.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Y24_02_Head": {
+  "tris": 44,
+  "min": [
+   17.85,
+   23.7,
+   25.55
+  ],
+  "max": [
+   24.15,
+   24.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Y24_03": {
+  "tris": 64,
+  "min": [
+   24.15,
+   23.7,
+   16.2
+  ],
+  "max": [
+   43.5,
+   24.3,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Y24_N": {
+  "tris": 24,
+  "min": [
+   -35.5,
+   23.6,
+   16.4
+  ],
+  "max": [
+   43.5,
+   23.7,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_U_Y24_P": {
+  "tris": 24,
+  "min": [
+   -35.5,
+   24.3,
+   16.4
+  ],
+  "max": [
+   43.5,
+   24.4,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Xm14_01": {
+  "tris": 32,
+  "min": [
+   -14.3,
+   24.3,
+   16.2
+  ],
+  "max": [
+   -13.7,
+   31.85,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Xm14_02_Head": {
+  "tris": 32,
+  "min": [
+   -14.3,
+   31.85,
+   25.55
+  ],
+  "max": [
+   -13.7,
+   38.15,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Xm14_03": {
+  "tris": 48,
+  "min": [
+   -14.3,
+   38.15,
+   16.2
+  ],
+  "max": [
+   -13.7,
+   45.5,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Xm14_N": {
+  "tris": 24,
+  "min": [
+   -14.4,
+   24.3,
+   16.4
+  ],
+  "max": [
+   -14.3,
+   45.5,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_U_Xm14_P": {
+  "tris": 24,
+  "min": [
+   -13.7,
+   24.3,
+   16.4
+  ],
+  "max": [
+   -13.6,
+   45.5,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Wall_U_Xm2_01": {
+  "tris": 32,
+  "min": [
+   -2.3,
+   24.3,
+   16.2
+  ],
+  "max": [
+   -1.7,
+   31.85,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Xm2_02_Head": {
+  "tris": 32,
+  "min": [
+   -2.3,
+   31.85,
+   25.55
+  ],
+  "max": [
+   -1.7,
+   38.15,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Wall_U_Xm2_03": {
+  "tris": 48,
+  "min": [
+   -2.3,
+   38.15,
+   16.2
+  ],
+  "max": [
+   -1.7,
+   45.5,
+   29.4
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Baseboard_U_Xm2_N": {
+  "tris": 24,
+  "min": [
+   -2.4,
+   24.3,
+   16.4
+  ],
+  "max": [
+   -2.3,
+   45.5,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Baseboard_U_Xm2_P": {
+  "tris": 24,
+  "min": [
+   -1.7,
+   24.3,
+   16.4
+  ],
+  "max": [
+   -1.6,
+   45.5,
+   16.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Office_Frame": {
+  "tris": 108,
+  "min": [
+   -8.45,
+   -2.65,
+   1.2
+  ],
+  "max": [
+   -7.55,
+   4.65,
+   10.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Office_Leaf": {
+  "tris": 60,
+  "min": [
+   -9.03,
+   4.1,
+   1.25
+  ],
+  "max": [
+   -8.28,
+   9.9,
+   10.1
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Laundry_Frame": {
+  "tris": 108,
+  "min": [
+   -32.3,
+   23.55,
+   1.2
+  ],
+  "max": [
+   -25.35,
+   24.45,
+   10.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Laundry_Leaf": {
+  "tris": 36,
+  "min": [
+   -32.3,
+   17.88,
+   1.25
+  ],
+  "max": [
+   -31.55,
+   23.68,
+   10.1
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_HalfBath_Frame": {
+  "tris": 108,
+  "min": [
+   -21.7,
+   23.55,
+   1.2
+  ],
+  "max": [
+   -14.75,
+   24.45,
+   10.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_HalfBath_Leaf": {
+  "tris": 36,
+  "min": [
+   -21.7,
+   17.88,
+   1.25
+  ],
+  "max": [
+   -20.95,
+   23.68,
+   10.1
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Pantry_Frame": {
+  "tris": 108,
+  "min": [
+   -11.25,
+   23.55,
+   1.2
+  ],
+  "max": [
+   -4.3,
+   24.45,
+   10.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Pantry_Leaf": {
+  "tris": 36,
+  "min": [
+   -5.05,
+   17.88,
+   1.25
+  ],
+  "max": [
+   -4.3,
+   23.68,
+   10.1
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_FoyerHall_Frame": {
+  "tris": 108,
+  "min": [
+   -2.65,
+   11.55,
+   1.2
+  ],
+  "max": [
+   10.65,
+   12.45,
+   11.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_FoyerLiving_Frame": {
+  "tris": 108,
+  "min": [
+   11.55,
+   -2.65,
+   1.2
+  ],
+  "max": [
+   12.45,
+   4.65,
+   11.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_HallStair_Frame": {
+  "tris": 108,
+  "min": [
+   11.55,
+   12.45,
+   1.2
+  ],
+  "max": [
+   12.45,
+   23.7,
+   11.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_HallGreat_Frame": {
+  "tris": 108,
+  "min": [
+   0.85,
+   23.55,
+   1.2
+  ],
+  "max": [
+   10.65,
+   24.45,
+   11.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_StairGreat_Frame": {
+  "tris": 108,
+  "min": [
+   20.35,
+   23.55,
+   1.2
+  ],
+  "max": [
+   31.65,
+   24.45,
+   11.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_GarageMudroom_Frame": {
+  "tris": 120,
+  "min": [
+   -36.65,
+   13.35,
+   0.9
+  ],
+  "max": [
+   -35.35,
+   20.3,
+   10.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_MudroomStep": {
+  "tris": 12,
+  "min": [
+   -38.1,
+   13.25,
+   0.6
+  ],
+  "max": [
+   -36.5,
+   20.75,
+   0.9
+  ],
+  "material": "Concrete",
+  "main_role": "concrete",
+  "roles": [
+   "concrete"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_GarageMudroom_Leaf": {
+  "tris": 36,
+  "min": [
+   -42.32,
+   19.55,
+   1.25
+  ],
+  "max": [
+   -36.52,
+   20.3,
+   10.1
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Bedroom2_Frame": {
+  "tris": 108,
+  "min": [
+   -14.65,
+   11.55,
+   16.4
+  ],
+  "max": [
+   -7.35,
+   12.45,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Bedroom2_Leaf": {
+  "tris": 60,
+  "min": [
+   -19.9,
+   12.28,
+   16.45
+  ],
+  "max": [
+   -14.1,
+   13.03,
+   25.3
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Bathroom2_Frame": {
+  "tris": 108,
+  "min": [
+   1.85,
+   11.55,
+   16.4
+  ],
+  "max": [
+   9.15,
+   12.45,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Bathroom2_Leaf": {
+  "tris": 60,
+  "min": [
+   -3.4,
+   12.28,
+   16.45
+  ],
+  "max": [
+   2.4,
+   13.03,
+   25.3
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Bedroom3_Frame": {
+  "tris": 108,
+  "min": [
+   34.35,
+   11.55,
+   16.4
+  ],
+  "max": [
+   41.65,
+   12.45,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Bedroom3_Leaf": {
+  "tris": 60,
+  "min": [
+   29.1,
+   10.97,
+   16.45
+  ],
+  "max": [
+   34.9,
+   11.72,
+   25.3
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_MasterBedroom_Frame": {
+  "tris": 108,
+  "min": [
+   17.35,
+   23.55,
+   16.4
+  ],
+  "max": [
+   24.65,
+   24.45,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_MasterBedroom_Leaf": {
+  "tris": 60,
+  "min": [
+   24.1,
+   22.97,
+   16.45
+  ],
+  "max": [
+   29.9,
+   23.72,
+   25.3
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_WalkInCloset_Frame": {
+  "tris": 108,
+  "min": [
+   -2.45,
+   31.35,
+   16.4
+  ],
+  "max": [
+   -1.55,
+   38.65,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_WalkInCloset_Leaf": {
+  "tris": 60,
+  "min": [
+   -1.72,
+   38.1,
+   16.45
+  ],
+  "max": [
+   -0.97,
+   43.9,
+   25.3
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_MasterBath_Frame": {
+  "tris": 108,
+  "min": [
+   -14.45,
+   31.7,
+   16.4
+  ],
+  "max": [
+   -13.55,
+   38.65,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_MasterBath_Leaf": {
+  "tris": 36,
+  "min": [
+   -20.12,
+   31.7,
+   16.45
+  ],
+  "max": [
+   -14.32,
+   32.45,
+   25.3
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_int",
+  "roles": [
+   "brass",
+   "door_int"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Office_1": {
+  "tris": 252,
+  "min": [
+   -31.8,
+   -11.1,
+   3.15
+  ],
+  "max": [
+   -24.2,
+   -9.05,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Office_1": {
+  "tris": 12,
+  "min": [
+   -30.75,
+   -10.1,
+   4.25
+  ],
+  "max": [
+   -25.25,
+   -9.9,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Office_2": {
+  "tris": 12,
+  "min": [
+   -30.75,
+   -10.1,
+   7.55
+  ],
+  "max": [
+   -25.25,
+   -9.9,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Shutters_Office_1": {
+  "tris": 384,
+  "min": [
+   -34.3,
+   -10.88,
+   4.0
+  ],
+  "max": [
+   -21.7,
+   -10.6,
+   11.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "shutter",
+  "roles": [
+   "shutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Office_2": {
+  "tris": 252,
+  "min": [
+   -18.8,
+   -11.1,
+   3.15
+  ],
+  "max": [
+   -11.2,
+   -9.05,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Office_3": {
+  "tris": 12,
+  "min": [
+   -17.75,
+   -10.1,
+   4.25
+  ],
+  "max": [
+   -12.25,
+   -9.9,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Office_4": {
+  "tris": 12,
+  "min": [
+   -17.75,
+   -10.1,
+   7.55
+  ],
+  "max": [
+   -12.25,
+   -9.9,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Shutters_Office_2": {
+  "tris": 384,
+  "min": [
+   -21.3,
+   -10.88,
+   4.0
+  ],
+  "max": [
+   -8.7,
+   -10.6,
+   11.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "shutter",
+  "roles": [
+   "shutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Living_1": {
+  "tris": 180,
+  "min": [
+   19.2,
+   -11.1,
+   3.15
+  ],
+  "max": [
+   37.8,
+   -9.05,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Living_1": {
+  "tris": 12,
+  "min": [
+   20.25,
+   -10.1,
+   4.25
+  ],
+  "max": [
+   28.4,
+   -9.9,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Living_2": {
+  "tris": 12,
+  "min": [
+   28.6,
+   -10.1,
+   4.25
+  ],
+  "max": [
+   36.75,
+   -9.9,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Living_2": {
+  "tris": 252,
+  "min": [
+   43.05,
+   -3.8,
+   3.15
+  ],
+  "max": [
+   45.1,
+   4.8,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Living_3": {
+  "tris": 12,
+  "min": [
+   43.9,
+   -2.75,
+   4.25
+  ],
+  "max": [
+   44.1,
+   3.75,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Living_4": {
+  "tris": 12,
+  "min": [
+   43.9,
+   -2.75,
+   7.55
+  ],
+  "max": [
+   44.1,
+   3.75,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_StairHall_1": {
+  "tris": 252,
+  "min": [
+   43.05,
+   15.2,
+   3.15
+  ],
+  "max": [
+   45.1,
+   22.8,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_StairHall_1": {
+  "tris": 12,
+  "min": [
+   43.9,
+   16.25,
+   4.25
+  ],
+  "max": [
+   44.1,
+   21.75,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_StairHall_2": {
+  "tris": 12,
+  "min": [
+   43.9,
+   16.25,
+   7.55
+  ],
+  "max": [
+   44.1,
+   21.75,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Kitchen_1": {
+  "tris": 252,
+  "min": [
+   -22.8,
+   45.05,
+   3.15
+  ],
+  "max": [
+   -13.2,
+   47.1,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Kitchen_1": {
+  "tris": 12,
+  "min": [
+   -21.75,
+   45.9,
+   4.25
+  ],
+  "max": [
+   -14.25,
+   46.1,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Kitchen_2": {
+  "tris": 12,
+  "min": [
+   -21.75,
+   45.9,
+   7.55
+  ],
+  "max": [
+   -14.25,
+   46.1,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Kitchen_2": {
+  "tris": 252,
+  "min": [
+   -37.1,
+   34.2,
+   3.15
+  ],
+  "max": [
+   -35.05,
+   42.8,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Kitchen_3": {
+  "tris": 12,
+  "min": [
+   -36.1,
+   35.25,
+   4.25
+  ],
+  "max": [
+   -35.9,
+   41.75,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Kitchen_4": {
+  "tris": 12,
+  "min": [
+   -36.1,
+   35.25,
+   7.55
+  ],
+  "max": [
+   -35.9,
+   41.75,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Family_1": {
+  "tris": 252,
+  "min": [
+   23.2,
+   45.05,
+   3.15
+  ],
+  "max": [
+   31.8,
+   47.1,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Family_1": {
+  "tris": 12,
+  "min": [
+   24.25,
+   45.9,
+   4.25
+  ],
+  "max": [
+   30.75,
+   46.1,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Family_2": {
+  "tris": 12,
+  "min": [
+   24.25,
+   45.9,
+   7.55
+  ],
+  "max": [
+   30.75,
+   46.1,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Family_2": {
+  "tris": 252,
+  "min": [
+   34.2,
+   45.05,
+   3.15
+  ],
+  "max": [
+   42.8,
+   47.1,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Family_3": {
+  "tris": 12,
+  "min": [
+   35.25,
+   45.9,
+   4.25
+  ],
+  "max": [
+   41.75,
+   46.1,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Family_4": {
+  "tris": 12,
+  "min": [
+   35.25,
+   45.9,
+   7.55
+  ],
+  "max": [
+   41.75,
+   46.1,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Family_3": {
+  "tris": 252,
+  "min": [
+   43.05,
+   30.2,
+   3.15
+  ],
+  "max": [
+   45.1,
+   38.8,
+   11.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Family_5": {
+  "tris": 12,
+  "min": [
+   43.9,
+   31.25,
+   4.25
+  ],
+  "max": [
+   44.1,
+   37.75,
+   7.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Family_6": {
+  "tris": 12,
+  "min": [
+   43.9,
+   31.25,
+   7.55
+  ],
+  "max": [
+   44.1,
+   37.75,
+   10.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Bedroom2_1": {
+  "tris": 252,
+  "min": [
+   -31.8,
+   -11.1,
+   18.15
+  ],
+  "max": [
+   -24.2,
+   -9.05,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom2_1": {
+  "tris": 12,
+  "min": [
+   -30.75,
+   -10.1,
+   19.25
+  ],
+  "max": [
+   -25.25,
+   -9.9,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom2_2": {
+  "tris": 12,
+  "min": [
+   -30.75,
+   -10.1,
+   22.55
+  ],
+  "max": [
+   -25.25,
+   -9.9,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Shutters_Bedroom2_1": {
+  "tris": 384,
+  "min": [
+   -34.3,
+   -10.88,
+   19.0
+  ],
+  "max": [
+   -21.7,
+   -10.6,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "shutter",
+  "roles": [
+   "shutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Bedroom2_2": {
+  "tris": 252,
+  "min": [
+   -18.8,
+   -11.1,
+   18.15
+  ],
+  "max": [
+   -11.2,
+   -9.05,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom2_3": {
+  "tris": 12,
+  "min": [
+   -17.75,
+   -10.1,
+   19.25
+  ],
+  "max": [
+   -12.25,
+   -9.9,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom2_4": {
+  "tris": 12,
+  "min": [
+   -17.75,
+   -10.1,
+   22.55
+  ],
+  "max": [
+   -12.25,
+   -9.9,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Shutters_Bedroom2_2": {
+  "tris": 384,
+  "min": [
+   -21.3,
+   -10.88,
+   19.0
+  ],
+  "max": [
+   -8.7,
+   -10.6,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "shutter",
+  "roles": [
+   "shutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Bedroom2_3": {
+  "tris": 252,
+  "min": [
+   -37.1,
+   -3.8,
+   18.15
+  ],
+  "max": [
+   -35.05,
+   4.8,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom2_5": {
+  "tris": 12,
+  "min": [
+   -36.1,
+   -2.75,
+   19.25
+  ],
+  "max": [
+   -35.9,
+   3.75,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom2_6": {
+  "tris": 12,
+  "min": [
+   -36.1,
+   -2.75,
+   22.55
+  ],
+  "max": [
+   -35.9,
+   3.75,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Bathroom2_1": {
+  "tris": 180,
+  "min": [
+   -1.8,
+   -11.1,
+   18.15
+  ],
+  "max": [
+   5.8,
+   -9.05,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bathroom2_1": {
+  "tris": 12,
+  "min": [
+   -0.75,
+   -10.1,
+   19.25
+  ],
+  "max": [
+   4.75,
+   -9.9,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "frosted",
+  "roles": [
+   "frosted"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bathroom2_2": {
+  "tris": 12,
+  "min": [
+   -0.75,
+   -10.1,
+   22.55
+  ],
+  "max": [
+   4.75,
+   -9.9,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "frosted",
+  "roles": [
+   "frosted"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Shutters_Bathroom2_1": {
+  "tris": 384,
+  "min": [
+   -4.3,
+   -10.88,
+   19.0
+  ],
+  "max": [
+   8.3,
+   -10.6,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "shutter",
+  "roles": [
+   "shutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Bedroom3_1": {
+  "tris": 252,
+  "min": [
+   16.2,
+   -11.1,
+   18.15
+  ],
+  "max": [
+   23.8,
+   -9.05,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom3_1": {
+  "tris": 12,
+  "min": [
+   17.25,
+   -10.1,
+   19.25
+  ],
+  "max": [
+   22.75,
+   -9.9,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom3_2": {
+  "tris": 12,
+  "min": [
+   17.25,
+   -10.1,
+   22.55
+  ],
+  "max": [
+   22.75,
+   -9.9,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Shutters_Bedroom3_1": {
+  "tris": 384,
+  "min": [
+   13.7,
+   -10.88,
+   19.0
+  ],
+  "max": [
+   26.3,
+   -10.6,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "shutter",
+  "roles": [
+   "shutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Bedroom3_2": {
+  "tris": 252,
+  "min": [
+   32.2,
+   -11.1,
+   18.15
+  ],
+  "max": [
+   39.8,
+   -9.05,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom3_3": {
+  "tris": 12,
+  "min": [
+   33.25,
+   -10.1,
+   19.25
+  ],
+  "max": [
+   38.75,
+   -9.9,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom3_4": {
+  "tris": 12,
+  "min": [
+   33.25,
+   -10.1,
+   22.55
+  ],
+  "max": [
+   38.75,
+   -9.9,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Shutters_Bedroom3_2": {
+  "tris": 384,
+  "min": [
+   29.7,
+   -10.88,
+   19.0
+  ],
+  "max": [
+   42.3,
+   -10.6,
+   26.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "shutter",
+  "roles": [
+   "shutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Bedroom3_3": {
+  "tris": 252,
+  "min": [
+   43.05,
+   -3.8,
+   18.15
+  ],
+  "max": [
+   45.1,
+   4.8,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom3_5": {
+  "tris": 12,
+  "min": [
+   43.9,
+   -2.75,
+   19.25
+  ],
+  "max": [
+   44.1,
+   3.75,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Bedroom3_6": {
+  "tris": 12,
+  "min": [
+   43.9,
+   -2.75,
+   22.55
+  ],
+  "max": [
+   44.1,
+   3.75,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_UpperHall_1": {
+  "tris": 252,
+  "min": [
+   -37.1,
+   14.2,
+   18.15
+  ],
+  "max": [
+   -35.05,
+   21.8,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_UpperHall_1": {
+  "tris": 12,
+  "min": [
+   -36.1,
+   15.25,
+   19.25
+  ],
+  "max": [
+   -35.9,
+   20.75,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_UpperHall_2": {
+  "tris": 12,
+  "min": [
+   -36.1,
+   15.25,
+   22.55
+  ],
+  "max": [
+   -35.9,
+   20.75,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_UpperHall_2": {
+  "tris": 252,
+  "min": [
+   43.05,
+   14.2,
+   18.15
+  ],
+  "max": [
+   45.1,
+   21.8,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_UpperHall_3": {
+  "tris": 12,
+  "min": [
+   43.9,
+   15.25,
+   19.25
+  ],
+  "max": [
+   44.1,
+   20.75,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_UpperHall_4": {
+  "tris": 12,
+  "min": [
+   43.9,
+   15.25,
+   22.55
+  ],
+  "max": [
+   44.1,
+   20.75,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_MasterBath_1": {
+  "tris": 180,
+  "min": [
+   -28.8,
+   45.05,
+   18.15
+  ],
+  "max": [
+   -21.2,
+   47.1,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBath_1": {
+  "tris": 12,
+  "min": [
+   -27.75,
+   45.9,
+   19.25
+  ],
+  "max": [
+   -22.25,
+   46.1,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "frosted",
+  "roles": [
+   "frosted"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBath_2": {
+  "tris": 12,
+  "min": [
+   -27.75,
+   45.9,
+   22.55
+  ],
+  "max": [
+   -22.25,
+   46.1,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "frosted",
+  "roles": [
+   "frosted"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_MasterBath_2": {
+  "tris": 180,
+  "min": [
+   -37.1,
+   31.2,
+   18.15
+  ],
+  "max": [
+   -35.05,
+   38.8,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBath_3": {
+  "tris": 12,
+  "min": [
+   -36.1,
+   32.25,
+   19.25
+  ],
+  "max": [
+   -35.9,
+   37.75,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "frosted",
+  "roles": [
+   "frosted"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBath_4": {
+  "tris": 12,
+  "min": [
+   -36.1,
+   32.25,
+   22.55
+  ],
+  "max": [
+   -35.9,
+   37.75,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "frosted",
+  "roles": [
+   "frosted"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_WalkInCloset_1": {
+  "tris": 252,
+  "min": [
+   -11.8,
+   45.05,
+   18.15
+  ],
+  "max": [
+   -4.2,
+   47.1,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_WalkInCloset_1": {
+  "tris": 12,
+  "min": [
+   -10.75,
+   45.9,
+   19.25
+  ],
+  "max": [
+   -5.25,
+   46.1,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_WalkInCloset_2": {
+  "tris": 12,
+  "min": [
+   -10.75,
+   45.9,
+   22.55
+  ],
+  "max": [
+   -5.25,
+   46.1,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_MasterBedroom_1": {
+  "tris": 252,
+  "min": [
+   3.2,
+   45.05,
+   18.15
+  ],
+  "max": [
+   10.8,
+   47.1,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBedroom_1": {
+  "tris": 12,
+  "min": [
+   4.25,
+   45.9,
+   19.25
+  ],
+  "max": [
+   9.75,
+   46.1,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBedroom_2": {
+  "tris": 12,
+  "min": [
+   4.25,
+   45.9,
+   22.55
+  ],
+  "max": [
+   9.75,
+   46.1,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_MasterBedroom_2": {
+  "tris": 252,
+  "min": [
+   29.2,
+   45.05,
+   18.15
+  ],
+  "max": [
+   36.8,
+   47.1,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBedroom_3": {
+  "tris": 12,
+  "min": [
+   30.25,
+   45.9,
+   19.25
+  ],
+  "max": [
+   35.75,
+   46.1,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBedroom_4": {
+  "tris": 12,
+  "min": [
+   30.25,
+   45.9,
+   22.55
+  ],
+  "max": [
+   35.75,
+   46.1,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_MasterBedroom_3": {
+  "tris": 252,
+  "min": [
+   43.05,
+   31.2,
+   18.15
+  ],
+  "max": [
+   45.1,
+   38.8,
+   26.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBedroom_5": {
+  "tris": 12,
+  "min": [
+   43.9,
+   32.25,
+   19.25
+  ],
+  "max": [
+   44.1,
+   37.75,
+   22.45
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_MasterBedroom_6": {
+  "tris": 12,
+  "min": [
+   43.9,
+   32.25,
+   22.55
+  ],
+  "max": [
+   44.1,
+   37.75,
+   25.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Garage_1": {
+  "tris": 204,
+  "min": [
+   -71.1,
+   1.2,
+   4.15
+  ],
+  "max": [
+   -69.05,
+   7.8,
+   9.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Garage_1": {
+  "tris": 12,
+  "min": [
+   -70.1,
+   2.25,
+   5.25
+  ],
+  "max": [
+   -69.9,
+   6.75,
+   8.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Window_Garage_2": {
+  "tris": 204,
+  "min": [
+   -71.1,
+   17.2,
+   4.15
+  ],
+  "max": [
+   -69.05,
+   23.8,
+   9.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Garage_2": {
+  "tris": 12,
+  "min": [
+   -70.1,
+   18.25,
+   5.25
+  ],
+  "max": [
+   -69.9,
+   22.75,
+   8.75
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Front_Frame": {
+  "tris": 252,
+  "min": [
+   -5.5,
+   -11.0,
+   1.0
+  ],
+  "max": [
+   9.5,
+   -9.38,
+   12.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Foyer_1": {
+  "tris": 12,
+  "min": [
+   -4.4,
+   -10.1,
+   2.5
+  ],
+  "max": [
+   -2.1,
+   -9.9,
+   11.2
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_Foyer_2": {
+  "tris": 12,
+  "min": [
+   6.1,
+   -10.1,
+   2.5
+  ],
+  "max": [
+   8.4,
+   -9.9,
+   11.2
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Front_Leaf": {
+  "tris": 156,
+  "min": [
+   5.05,
+   -9.48,
+   1.3
+  ],
+  "max": [
+   5.95,
+   -2.48,
+   11.05
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "door_navy",
+  "roles": [
+   "brass",
+   "door_navy"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Patio_Frame": {
+  "tris": 132,
+  "min": [
+   1.25,
+   45.38,
+   1.0
+  ],
+  "max": [
+   14.75,
+   46.92,
+   11.25
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Patio_Panel1": {
+  "tris": 48,
+  "min": [
+   2.35,
+   46.03,
+   1.55
+  ],
+  "max": [
+   8.4,
+   46.27,
+   10.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_PatioDoor_1": {
+  "tris": 12,
+  "min": [
+   2.6,
+   46.05,
+   1.9
+  ],
+  "max": [
+   8.15,
+   46.25,
+   9.9
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Patio_Panel2": {
+  "tris": 72,
+  "min": [
+   4.2,
+   45.58,
+   1.55
+  ],
+  "max": [
+   10.25,
+   46.08,
+   10.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "metal",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_PatioDoor_2": {
+  "tris": 12,
+  "min": [
+   4.45,
+   45.75,
+   1.9
+  ],
+  "max": [
+   10.0,
+   45.95,
+   9.9
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Balcony_Frame": {
+  "tris": 132,
+  "min": [
+   13.25,
+   45.38,
+   16.2
+  ],
+  "max": [
+   26.75,
+   46.92,
+   26.45
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Balcony_Panel1": {
+  "tris": 48,
+  "min": [
+   14.35,
+   46.03,
+   16.75
+  ],
+  "max": [
+   20.4,
+   46.27,
+   25.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_BalconyDoor_1": {
+  "tris": 12,
+  "min": [
+   14.6,
+   46.05,
+   17.1
+  ],
+  "max": [
+   20.15,
+   46.25,
+   25.1
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Door_Balcony_Panel2": {
+  "tris": 72,
+  "min": [
+   14.35,
+   45.58,
+   16.75
+  ],
+  "max": [
+   20.4,
+   46.08,
+   25.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "metal",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Glass_BalconyDoor_2": {
+  "tris": 12,
+  "min": [
+   14.6,
+   45.75,
+   17.1
+  ],
+  "max": [
+   20.15,
+   45.95,
+   25.1
+  ],
+  "material": "Glass",
+  "main_role": "glass",
+  "roles": [
+   "glass"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Foundation": {
+  "tris": 12,
+  "min": [
+   -36.5,
+   -10.5,
+   0.0
+  ],
+  "max": [
+   44.5,
+   46.5,
+   1.0
+  ],
+  "material": "Concrete",
+  "main_role": "concrete",
+  "roles": [
+   "concrete"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Office": {
+  "tris": 12,
+  "min": [
+   -36.0,
+   -10.0,
+   1.0
+  ],
+  "max": [
+   -8.0,
+   12.0,
+   1.2
+  ],
+  "material": "WoodPlanks",
+  "main_role": "wood",
+  "roles": [
+   "wood"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Foyer": {
+  "tris": 12,
+  "min": [
+   -8.0,
+   -10.0,
+   1.0
+  ],
+  "max": [
+   12.0,
+   12.0,
+   1.2
+  ],
+  "material": "Slate",
+  "main_role": "slate",
+  "roles": [
+   "slate"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Living": {
+  "tris": 12,
+  "min": [
+   12.0,
+   -10.0,
+   1.0
+  ],
+  "max": [
+   44.0,
+   12.0,
+   1.2
+  ],
+  "material": "WoodPlanks",
+  "main_role": "wood",
+  "roles": [
+   "wood"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Laundry": {
+  "tris": 12,
+  "min": [
+   -36.0,
+   12.0,
+   1.0
+  ],
+  "max": [
+   -22.0,
+   24.0,
+   1.2
+  ],
+  "material": "Marble",
+  "main_role": "tile",
+  "roles": [
+   "tile"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_HalfBath": {
+  "tris": 12,
+  "min": [
+   -22.0,
+   12.0,
+   1.0
+  ],
+  "max": [
+   -12.0,
+   24.0,
+   1.2
+  ],
+  "material": "Marble",
+  "main_role": "tile",
+  "roles": [
+   "tile"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Pantry": {
+  "tris": 12,
+  "min": [
+   -12.0,
+   12.0,
+   1.0
+  ],
+  "max": [
+   -4.0,
+   24.0,
+   1.2
+  ],
+  "material": "WoodPlanks",
+  "main_role": "wood",
+  "roles": [
+   "wood"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Hall": {
+  "tris": 12,
+  "min": [
+   -4.0,
+   12.0,
+   1.0
+  ],
+  "max": [
+   12.0,
+   24.0,
+   1.2
+  ],
+  "material": "WoodPlanks",
+  "main_role": "wood",
+  "roles": [
+   "wood"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_StairHall": {
+  "tris": 12,
+  "min": [
+   12.0,
+   12.0,
+   1.0
+  ],
+  "max": [
+   44.0,
+   24.0,
+   1.2
+  ],
+  "material": "WoodPlanks",
+  "main_role": "wood",
+  "roles": [
+   "wood"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Kitchen": {
+  "tris": 12,
+  "min": [
+   -36.0,
+   24.0,
+   1.0
+  ],
+  "max": [
+   -2.0,
+   46.0,
+   1.2
+  ],
+  "material": "Marble",
+  "main_role": "tile",
+  "roles": [
+   "tile"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Dining": {
+  "tris": 12,
+  "min": [
+   -2.0,
+   24.0,
+   1.0
+  ],
+  "max": [
+   18.0,
+   46.0,
+   1.2
+  ],
+  "material": "WoodPlanks",
+  "main_role": "wood",
+  "roles": [
+   "wood"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Family": {
+  "tris": 12,
+  "min": [
+   18.0,
+   24.0,
+   1.0
+  ],
+  "max": [
+   44.0,
+   46.0,
+   1.2
+  ],
+  "material": "WoodPlanks",
+  "main_role": "wood",
+  "roles": [
+   "wood"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "CA_Vacuum_Bedroom2": {
+  "tris": 12,
+  "min": [
+   -36.0,
+   -10.0,
+   16.2
+  ],
+  "max": [
+   -4.0,
+   12.0,
+   16.4
+  ],
+  "material": "Fabric",
+  "main_role": "carpet",
+  "roles": [
+   "carpet"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_Bathroom2": {
+  "tris": 12,
+  "min": [
+   -4.0,
+   -10.0,
+   16.2
+  ],
+  "max": [
+   12.0,
+   12.0,
+   16.4
+  ],
+  "material": "Marble",
+  "main_role": "tile_bath",
+  "roles": [
+   "tile_bath"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "CA_Vacuum_Bedroom3": {
+  "tris": 12,
+  "min": [
+   12.0,
+   -10.0,
+   16.2
+  ],
+  "max": [
+   44.0,
+   12.0,
+   16.4
+  ],
+  "material": "Fabric",
+  "main_role": "carpet",
+  "roles": [
+   "carpet"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_UpperHall": {
+  "tris": 48,
+  "min": [
+   -36.0,
+   12.0,
+   16.2
+  ],
+  "max": [
+   44.0,
+   24.0,
+   16.4
+  ],
+  "material": "WoodPlanks",
+  "main_role": "wood",
+  "roles": [
+   "wood"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Floor_MasterBath": {
+  "tris": 12,
+  "min": [
+   -36.0,
+   24.0,
+   16.2
+  ],
+  "max": [
+   -14.0,
+   46.0,
+   16.4
+  ],
+  "material": "Marble",
+  "main_role": "tile_bath",
+  "roles": [
+   "tile_bath"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "CA_Vacuum_WalkInCloset": {
+  "tris": 12,
+  "min": [
+   -14.0,
+   24.0,
+   16.2
+  ],
+  "max": [
+   -2.0,
+   46.0,
+   16.4
+  ],
+  "material": "Fabric",
+  "main_role": "carpet",
+  "roles": [
+   "carpet"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "CA_Vacuum_MasterBedroom": {
+  "tris": 12,
+  "min": [
+   -2.0,
+   24.0,
+   16.2
+  ],
+  "max": [
+   44.0,
+   46.0,
+   16.4
+  ],
+  "material": "Fabric",
+  "main_role": "carpet",
+  "roles": [
+   "carpet"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Ceiling_Ground_1": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   -9.5,
+   15.2
+  ],
+  "max": [
+   43.5,
+   12.3,
+   15.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "ceiling",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "UpperSlab_1": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   -9.5,
+   15.4
+  ],
+  "max": [
+   43.5,
+   12.3,
+   16.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Ceiling_Ground_2": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   17.3,
+   15.2
+  ],
+  "max": [
+   43.5,
+   45.5,
+   15.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "ceiling",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "UpperSlab_2": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   17.3,
+   15.4
+  ],
+  "max": [
+   43.5,
+   45.5,
+   16.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Ceiling_Ground_3": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   12.3,
+   15.2
+  ],
+  "max": [
+   12.0,
+   17.3,
+   15.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "ceiling",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "UpperSlab_3": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   12.3,
+   15.4
+  ],
+  "max": [
+   12.0,
+   17.3,
+   16.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Ceiling_Ground_4": {
+  "tris": 12,
+  "min": [
+   33.0,
+   12.3,
+   15.2
+  ],
+  "max": [
+   43.5,
+   17.3,
+   15.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "ceiling",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "UpperSlab_4": {
+  "tris": 12,
+  "min": [
+   33.0,
+   12.3,
+   15.4
+  ],
+  "max": [
+   43.5,
+   17.3,
+   16.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Ceiling_Upper": {
+  "tris": 12,
+  "min": [
+   -35.5,
+   -9.5,
+   29.4
+  ],
+  "max": [
+   43.5,
+   45.5,
+   30.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "ceiling",
+  "roles": [
+   "ceiling"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Beam_KitchenDining": {
+  "tris": 12,
+  "min": [
+   -2.4,
+   24.3,
+   14.0
+  ],
+  "max": [
+   -1.6,
+   45.5,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Beam_DiningFamily": {
+  "tris": 12,
+  "min": [
+   17.6,
+   24.3,
+   14.0
+  ],
+  "max": [
+   18.4,
+   45.5,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "CA_PressureWash_GarageFloor": {
+  "tris": 12,
+  "min": [
+   -70.0,
+   -10.0,
+   0.0
+  ],
+  "max": [
+   -36.5,
+   30.0,
+   0.6
+  ],
+  "material": "Concrete",
+  "main_role": "garage_floor",
+  "roles": [
+   "garage_floor"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_Threshold": {
+  "tris": 12,
+  "min": [
+   -66.0,
+   -10.5,
+   0.0
+  ],
+  "max": [
+   -40.0,
+   -10.0,
+   0.6
+  ],
+  "material": "Concrete",
+  "main_role": "garage_floor",
+  "roles": [
+   "garage_floor"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_Ceiling": {
+  "tris": 12,
+  "min": [
+   -69.5,
+   -9.5,
+   13.6
+  ],
+  "max": [
+   -36.5,
+   29.5,
+   14.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "drywall",
+  "roles": [
+   "drywall"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_01": {
+  "tris": 12,
+  "min": [
+   12.0,
+   12.3,
+   1.2
+  ],
+  "max": [
+   13.3125,
+   17.0,
+   2.15
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_02": {
+  "tris": 12,
+  "min": [
+   13.3125,
+   12.3,
+   1.2
+  ],
+  "max": [
+   14.625,
+   17.0,
+   3.1
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_03": {
+  "tris": 12,
+  "min": [
+   14.625,
+   12.3,
+   1.2
+  ],
+  "max": [
+   15.9375,
+   17.0,
+   4.05
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_04": {
+  "tris": 12,
+  "min": [
+   15.9375,
+   12.3,
+   1.2
+  ],
+  "max": [
+   17.25,
+   17.0,
+   5.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_05": {
+  "tris": 12,
+  "min": [
+   17.25,
+   12.3,
+   1.2
+  ],
+  "max": [
+   18.5625,
+   17.0,
+   5.95
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_06": {
+  "tris": 12,
+  "min": [
+   18.5625,
+   12.3,
+   1.2
+  ],
+  "max": [
+   19.875,
+   17.0,
+   6.9
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_07": {
+  "tris": 12,
+  "min": [
+   19.875,
+   12.3,
+   1.2
+  ],
+  "max": [
+   21.1875,
+   17.0,
+   7.85
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_08": {
+  "tris": 12,
+  "min": [
+   21.1875,
+   12.3,
+   1.2
+  ],
+  "max": [
+   22.5,
+   17.0,
+   8.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_09": {
+  "tris": 12,
+  "min": [
+   22.5,
+   12.3,
+   1.2
+  ],
+  "max": [
+   23.8125,
+   17.0,
+   9.75
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_10": {
+  "tris": 12,
+  "min": [
+   23.8125,
+   12.3,
+   1.2
+  ],
+  "max": [
+   25.125,
+   17.0,
+   10.7
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_11": {
+  "tris": 12,
+  "min": [
+   25.125,
+   12.3,
+   1.2
+  ],
+  "max": [
+   26.4375,
+   17.0,
+   11.65
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_12": {
+  "tris": 12,
+  "min": [
+   26.4375,
+   12.3,
+   1.2
+  ],
+  "max": [
+   27.75,
+   17.0,
+   12.6
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_13": {
+  "tris": 12,
+  "min": [
+   27.75,
+   12.3,
+   1.2
+  ],
+  "max": [
+   29.0625,
+   17.0,
+   13.55
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_14": {
+  "tris": 12,
+  "min": [
+   29.0625,
+   12.3,
+   1.2
+  ],
+  "max": [
+   30.375,
+   17.0,
+   14.5
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_15": {
+  "tris": 12,
+  "min": [
+   30.375,
+   12.3,
+   1.2
+  ],
+  "max": [
+   31.6875,
+   17.0,
+   15.45
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Step_16": {
+  "tris": 12,
+  "min": [
+   31.6875,
+   12.3,
+   1.2
+  ],
+  "max": [
+   33.0,
+   17.0,
+   16.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "stair_tread",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_Skirt": {
+  "tris": 64,
+  "min": [
+   12.0,
+   17.0,
+   1.2
+  ],
+  "max": [
+   33.0,
+   17.15,
+   15.2
+  ],
+  "material": "Plaster",
+  "main_role": "wall",
+  "roles": [
+   "wall"
+  ],
+  "texture": "HouseWallAtlas"
+ },
+ "Stair_Handrail": {
+  "tris": 408,
+  "min": [
+   11.95,
+   16.4,
+   1.2
+  ],
+  "max": [
+   32.8,
+   17.08,
+   20.5
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "rail",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_WallRail": {
+  "tris": 60,
+  "min": [
+   12.5179,
+   12.3,
+   5.4709
+  ],
+  "max": [
+   31.5821,
+   12.76,
+   19.3777
+  ],
+  "material": "Wood",
+  "main_role": "rail",
+  "roles": [
+   "metal",
+   "rail"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Stair_OpeningRailing": {
+  "tris": 408,
+  "min": [
+   11.6,
+   12.3,
+   16.4
+  ],
+  "max": [
+   33.4,
+   17.65,
+   20.15
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "rail",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "CA_PressureWash_Porch": {
+  "tris": 12,
+  "min": [
+   -10.0,
+   -17.2,
+   0.0
+  ],
+  "max": [
+   18.0,
+   -10.5,
+   1.0
+  ],
+  "material": "Concrete",
+  "main_role": "porch",
+  "roles": [
+   "porch"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Porch_Step_2": {
+  "tris": 12,
+  "min": [
+   -10.0,
+   -18.6,
+   0.0
+  ],
+  "max": [
+   18.0,
+   -17.2,
+   0.767
+  ],
+  "material": "Concrete",
+  "main_role": "porch",
+  "roles": [
+   "porch"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Porch_Step_1": {
+  "tris": 12,
+  "min": [
+   -10.0,
+   -20.0,
+   0.0
+  ],
+  "max": [
+   18.0,
+   -18.6,
+   0.533
+  ],
+  "material": "Concrete",
+  "main_role": "porch",
+  "roles": [
+   "porch"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Porch_Post_L": {
+  "tris": 36,
+  "min": [
+   -9.4,
+   -17.0,
+   1.0
+  ],
+  "max": [
+   -8.0,
+   -15.6,
+   11.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Porch_Post_R": {
+  "tris": 36,
+  "min": [
+   16.0,
+   -17.0,
+   1.0
+  ],
+  "max": [
+   17.4,
+   -15.6,
+   11.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Porch_Beam": {
+  "tris": 12,
+  "min": [
+   -10.0,
+   -16.9,
+   11.8
+  ],
+  "max": [
+   18.0,
+   -15.7,
+   13.45
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Porch_Roof": {
+  "tris": 12,
+  "min": [
+   -11.0,
+   -21.0,
+   12.1
+  ],
+  "max": [
+   19.0,
+   -10.5,
+   15.0
+  ],
+  "material": "Slate",
+  "main_role": "roof",
+  "roles": [
+   "roof",
+   "soffit",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Porch_Gutter": {
+  "tris": 36,
+  "min": [
+   -11.0,
+   -22.4,
+   1.0
+  ],
+  "max": [
+   19.0,
+   -21.0,
+   12.65
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter",
+   "gutter_in"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Balcony_Deck": {
+  "tris": 12,
+  "min": [
+   6.0,
+   46.5,
+   15.6
+  ],
+  "max": [
+   36.0,
+   54.0,
+   16.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "deck",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Balcony_Beam": {
+  "tris": 12,
+  "min": [
+   6.0,
+   53.2,
+   14.8
+  ],
+  "max": [
+   36.0,
+   54.0,
+   15.6
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Balcony_Post_L": {
+  "tris": 24,
+  "min": [
+   5.85,
+   53.05,
+   0.0
+  ],
+  "max": [
+   6.95,
+   54.15,
+   14.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Balcony_Post_M": {
+  "tris": 24,
+  "min": [
+   20.45,
+   53.05,
+   0.0
+  ],
+  "max": [
+   21.55,
+   54.15,
+   14.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Balcony_Post_R": {
+  "tris": 24,
+  "min": [
+   35.05,
+   53.05,
+   0.0
+  ],
+  "max": [
+   36.15,
+   54.15,
+   14.8
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Balcony_Railing": {
+  "tris": 648,
+  "min": [
+   6.0,
+   46.5,
+   16.4
+  ],
+  "max": [
+   36.0,
+   54.0,
+   20.1
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Front_Ground": {
+  "tris": 880,
+  "min": [
+   -36.5,
+   -10.67,
+   1.4
+  ],
+  "max": [
+   44.5,
+   -10.5,
+   15.4
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Front_Upper": {
+  "tris": 928,
+  "min": [
+   -36.5,
+   -10.67,
+   16.6
+  ],
+  "max": [
+   44.5,
+   -10.5,
+   28.8
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Back_Ground": {
+  "tris": 888,
+  "min": [
+   -36.5,
+   46.5,
+   1.4
+  ],
+  "max": [
+   44.5,
+   46.67,
+   15.4
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Back_Upper": {
+  "tris": 900,
+  "min": [
+   -36.5,
+   46.5,
+   16.6
+  ],
+  "max": [
+   44.5,
+   46.67,
+   28.8
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Left_Ground": {
+  "tris": 340,
+  "min": [
+   -36.67,
+   -10.5,
+   1.4
+  ],
+  "max": [
+   -36.5,
+   46.5,
+   15.4
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Left_Upper": {
+  "tris": 600,
+  "min": [
+   -36.67,
+   -10.5,
+   16.6
+  ],
+  "max": [
+   -36.5,
+   46.5,
+   28.8
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Right_Ground": {
+  "tris": 712,
+  "min": [
+   44.5,
+   -10.5,
+   1.4
+  ],
+  "max": [
+   44.67,
+   46.5,
+   15.4
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Right_Upper": {
+  "tris": 600,
+  "min": [
+   44.5,
+   -10.5,
+   16.6
+  ],
+  "max": [
+   44.67,
+   46.5,
+   28.8
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Garage_Front": {
+  "tris": 244,
+  "min": [
+   -70.5,
+   -10.67,
+   1.4
+  ],
+  "max": [
+   -36.5,
+   -10.5,
+   13.3
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Garage_Back": {
+  "tris": 108,
+  "min": [
+   -70.5,
+   30.5,
+   1.4
+  ],
+  "max": [
+   -36.5,
+   30.67,
+   13.3
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Siding_Garage_Left": {
+  "tris": 484,
+  "min": [
+   -70.67,
+   -10.5,
+   1.4
+  ],
+  "max": [
+   -70.5,
+   30.5,
+   13.6
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "siding",
+   "siding_sh"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Trim_WaterTable": {
+  "tris": 108,
+  "min": [
+   -70.8,
+   -10.8,
+   0.85
+  ],
+  "max": [
+   44.8,
+   46.8,
+   1.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Foundation_Brick": {
+  "tris": 84,
+  "min": [
+   -70.72,
+   -10.72,
+   0.0
+  ],
+  "max": [
+   44.72,
+   46.72,
+   0.9
+  ],
+  "material": "Brick",
+  "main_role": "brick",
+  "roles": [
+   "brick"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Trim_BellyBand": {
+  "tris": 60,
+  "min": [
+   -36.8,
+   -10.8,
+   15.4
+  ],
+  "max": [
+   44.8,
+   46.8,
+   16.6
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Trim_Frieze": {
+  "tris": 48,
+  "min": [
+   -36.8,
+   -10.8,
+   28.8
+  ],
+  "max": [
+   44.8,
+   46.8,
+   30.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Trim_GarageBand": {
+  "tris": 24,
+  "min": [
+   -70.8,
+   -10.8,
+   13.3
+  ],
+  "max": [
+   -36.8,
+   30.8,
+   14.3
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Trim_CornerBoards": {
+  "tris": 156,
+  "min": [
+   -70.85,
+   -10.85,
+   0.9
+  ],
+  "max": [
+   44.85,
+   46.85,
+   30.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Roof_Main": {
+  "tris": 16,
+  "min": [
+   -38.5,
+   -12.5,
+   30.0
+  ],
+  "max": [
+   46.5,
+   48.5,
+   43.2083
+  ],
+  "material": "Slate",
+  "main_role": "roof",
+  "roles": [
+   "roof",
+   "soffit",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Roof_Main_Ridges": {
+  "tris": 60,
+  "min": [
+   -38.7267,
+   -12.7267,
+   30.2602
+  ],
+  "max": [
+   46.7267,
+   48.7267,
+   43.5083
+  ],
+  "material": "Slate",
+  "main_role": "ridge",
+  "roles": [
+   "ridge"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Roof_Main_Courses": {
+  "tris": 624,
+  "min": [
+   -36.3814,
+   -10.3814,
+   31.3477
+  ],
+  "max": [
+   44.3814,
+   46.3814,
+   42.3606
+  ],
+  "material": "Slate",
+  "main_role": "ridge",
+  "roles": [
+   "ridge"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Roof_Garage": {
+  "tris": 22,
+  "min": [
+   -72.5,
+   -12.5,
+   12.5
+  ],
+  "max": [
+   -36.5,
+   32.5,
+   22.85
+  ],
+  "material": "Slate",
+  "main_role": "roof",
+  "roles": [
+   "roof",
+   "soffit",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Roof_Garage_Ridge": {
+  "tris": 12,
+  "min": [
+   -53.3,
+   -12.6,
+   22.55
+  ],
+  "max": [
+   -52.7,
+   32.6,
+   23.15
+  ],
+  "material": "Slate",
+  "main_role": "ridge",
+  "roles": [
+   "ridge"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_GableFront": {
+  "tris": 60,
+  "min": [
+   -70.1,
+   -10.8,
+   14.0
+  ],
+  "max": [
+   -36.5,
+   -9.5,
+   22.55
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "gutter_in",
+   "siding",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_GableBack": {
+  "tris": 60,
+  "min": [
+   -70.1,
+   29.5,
+   14.0
+  ],
+  "max": [
+   -36.5,
+   30.8,
+   22.55
+  ],
+  "material": "WoodPlanks",
+  "main_role": "siding",
+  "roles": [
+   "gutter_in",
+   "siding",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Gutters_Main": {
+  "tris": 48,
+  "min": [
+   -39.1,
+   -13.1,
+   29.6
+  ],
+  "max": [
+   47.1,
+   49.1,
+   30.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter",
+   "gutter_in"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Gutter_Garage": {
+  "tris": 12,
+  "min": [
+   -73.1,
+   -12.5,
+   12.5
+  ],
+  "max": [
+   -72.5,
+   32.5,
+   13.0
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter",
+   "gutter_in"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Downspout_MainFR": {
+  "tris": 36,
+  "min": [
+   44.85,
+   -8.9,
+   0.6
+  ],
+  "max": [
+   46.8,
+   -8.4,
+   29.65
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Downspout_MainBR": {
+  "tris": 36,
+  "min": [
+   44.85,
+   44.4,
+   0.6
+  ],
+  "max": [
+   46.8,
+   44.9,
+   29.65
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Downspout_MainBL": {
+  "tris": 36,
+  "min": [
+   -38.8,
+   44.4,
+   0.6
+  ],
+  "max": [
+   -36.85,
+   44.9,
+   29.65
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Downspout_MainFL": {
+  "tris": 24,
+  "min": [
+   -38.8,
+   -8.9,
+   14.8
+  ],
+  "max": [
+   -36.85,
+   -8.4,
+   29.65
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Downspout_GarageF": {
+  "tris": 36,
+  "min": [
+   -72.8,
+   -8.9,
+   0.2
+  ],
+  "max": [
+   -70.85,
+   -8.4,
+   12.7
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Downspout_GarageB": {
+  "tris": 36,
+  "min": [
+   -72.8,
+   28.9,
+   0.2
+  ],
+  "max": [
+   -70.85,
+   29.4,
+   12.7
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "gutter",
+  "roles": [
+   "gutter"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_DoorTrim": {
+  "tris": 72,
+  "min": [
+   -66.6,
+   -10.8,
+   0.0
+  ],
+  "max": [
+   -39.4,
+   -9.5,
+   12.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_Door": {
+  "tris": 204,
+  "min": [
+   -65.8,
+   -9.2,
+   11.6
+  ],
+  "max": [
+   -40.2,
+   2.05,
+   12.35
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "garage_door",
+  "roles": [
+   "garage_door",
+   "garage_seam"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_DoorTracks": {
+  "tris": 72,
+  "min": [
+   -66.35,
+   -9.45,
+   0.6
+  ],
+  "max": [
+   -39.65,
+   2.4,
+   13.6
+  ],
+  "material": "Metal",
+  "main_role": "metal",
+  "roles": [
+   "metal"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Garage_Opener": {
+  "tris": 48,
+  "min": [
+   -54.0,
+   -9.3,
+   12.2
+  ],
+  "max": [
+   -52.0,
+   10.5,
+   13.6
+  ],
+  "material": "Metal",
+  "main_role": "metal",
+  "roles": [
+   "lamp",
+   "metal"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_GarageCeiling": {
+  "tris": 24,
+  "min": [
+   -55.5,
+   14.0,
+   13.2
+  ],
+  "max": [
+   -50.5,
+   16.0,
+   13.6
+  ],
+  "material": "Metal",
+  "main_role": "metal",
+  "roles": [
+   "light",
+   "metal"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Office": {
+  "tris": 56,
+  "min": [
+   -23.1549,
+   -0.1548,
+   14.98
+  ],
+  "max": [
+   -20.8451,
+   2.1548,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Office_Glow": {
+  "tris": 56,
+  "min": [
+   -22.9816,
+   0.0184,
+   14.52
+  ],
+  "max": [
+   -21.0184,
+   1.9816,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Foyer": {
+  "tris": 56,
+  "min": [
+   0.8452,
+   -0.1548,
+   14.98
+  ],
+  "max": [
+   3.1548,
+   2.1548,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Foyer_Glow": {
+  "tris": 56,
+  "min": [
+   1.0184,
+   0.0184,
+   14.52
+  ],
+  "max": [
+   2.9816,
+   1.9816,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Living": {
+  "tris": 56,
+  "min": [
+   26.5218,
+   -0.4782,
+   14.98
+  ],
+  "max": [
+   29.4782,
+   2.4782,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Living_Glow": {
+  "tris": 56,
+  "min": [
+   26.7435,
+   -0.2565,
+   14.52
+  ],
+  "max": [
+   29.2565,
+   2.2565,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Laundry": {
+  "tris": 56,
+  "min": [
+   -30.1549,
+   16.8451,
+   14.98
+  ],
+  "max": [
+   -27.8451,
+   19.1549,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Laundry_Glow": {
+  "tris": 56,
+  "min": [
+   -29.9816,
+   17.0184,
+   14.52
+  ],
+  "max": [
+   -28.0184,
+   18.9816,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_HalfBath": {
+  "tris": 56,
+  "min": [
+   -18.1549,
+   16.8451,
+   14.98
+  ],
+  "max": [
+   -15.8452,
+   19.1549,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_HalfBath_Glow": {
+  "tris": 56,
+  "min": [
+   -17.9816,
+   17.0184,
+   14.52
+  ],
+  "max": [
+   -16.0184,
+   18.9816,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Pantry": {
+  "tris": 56,
+  "min": [
+   -9.1548,
+   16.8451,
+   14.98
+  ],
+  "max": [
+   -6.8452,
+   19.1549,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Pantry_Glow": {
+  "tris": 56,
+  "min": [
+   -8.9816,
+   17.0184,
+   14.52
+  ],
+  "max": [
+   -7.0184,
+   18.9816,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Hall": {
+  "tris": 56,
+  "min": [
+   2.8452,
+   16.8451,
+   14.98
+  ],
+  "max": [
+   5.1548,
+   19.1549,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Hall_Glow": {
+  "tris": 56,
+  "min": [
+   3.0184,
+   17.0184,
+   14.52
+  ],
+  "max": [
+   4.9816,
+   18.9816,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_StairHall": {
+  "tris": 56,
+  "min": [
+   36.8451,
+   19.3451,
+   14.98
+  ],
+  "max": [
+   39.1549,
+   21.6549,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_StairHall_Glow": {
+  "tris": 56,
+  "min": [
+   37.0184,
+   19.5184,
+   14.52
+  ],
+  "max": [
+   38.9816,
+   21.4816,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Family": {
+  "tris": 56,
+  "min": [
+   29.5218,
+   33.5218,
+   14.98
+  ],
+  "max": [
+   32.4782,
+   36.4782,
+   15.2
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Family_Glow": {
+  "tris": 56,
+  "min": [
+   29.7435,
+   33.7435,
+   14.52
+  ],
+  "max": [
+   32.2565,
+   36.2565,
+   14.98
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Garage": {
+  "tris": 56,
+  "min": [
+   -63.4782,
+   18.5218,
+   13.38
+  ],
+  "max": [
+   -60.5218,
+   21.4782,
+   13.6
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Garage_Glow": {
+  "tris": 56,
+  "min": [
+   -63.2565,
+   18.7435,
+   12.92
+  ],
+  "max": [
+   -60.7435,
+   21.2565,
+   13.38
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Bedroom2": {
+  "tris": 56,
+  "min": [
+   -21.1549,
+   -0.1548,
+   29.18
+  ],
+  "max": [
+   -18.8451,
+   2.1548,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Bedroom2_Glow": {
+  "tris": 56,
+  "min": [
+   -20.9816,
+   0.0184,
+   28.72
+  ],
+  "max": [
+   -19.0184,
+   1.9816,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Bathroom2": {
+  "tris": 56,
+  "min": [
+   2.8452,
+   -0.1548,
+   29.18
+  ],
+  "max": [
+   5.1548,
+   2.1548,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Bathroom2_Glow": {
+  "tris": 56,
+  "min": [
+   3.0184,
+   0.0184,
+   28.72
+  ],
+  "max": [
+   4.9816,
+   1.9816,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Bedroom3": {
+  "tris": 56,
+  "min": [
+   26.8451,
+   -0.1548,
+   29.18
+  ],
+  "max": [
+   29.1549,
+   2.1548,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Bedroom3_Glow": {
+  "tris": 56,
+  "min": [
+   27.0184,
+   0.0184,
+   28.72
+  ],
+  "max": [
+   28.9816,
+   1.9816,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_UpperHall_W": {
+  "tris": 56,
+  "min": [
+   -15.1548,
+   16.8451,
+   29.18
+  ],
+  "max": [
+   -12.8452,
+   19.1549,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_UpperHall_W_Glow": {
+  "tris": 56,
+  "min": [
+   -14.9816,
+   17.0184,
+   28.72
+  ],
+  "max": [
+   -13.0184,
+   18.9816,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_UpperHall_E": {
+  "tris": 56,
+  "min": [
+   36.8451,
+   16.8451,
+   29.18
+  ],
+  "max": [
+   39.1549,
+   19.1549,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_UpperHall_E_Glow": {
+  "tris": 56,
+  "min": [
+   37.0184,
+   17.0184,
+   28.72
+  ],
+  "max": [
+   38.9816,
+   18.9816,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Stairwell": {
+  "tris": 56,
+  "min": [
+   21.3451,
+   13.6452,
+   29.18
+  ],
+  "max": [
+   23.6549,
+   15.9548,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_Stairwell_Glow": {
+  "tris": 56,
+  "min": [
+   21.5184,
+   13.8184,
+   28.72
+  ],
+  "max": [
+   23.4816,
+   15.7816,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_MasterBath": {
+  "tris": 56,
+  "min": [
+   -26.1549,
+   33.8451,
+   29.18
+  ],
+  "max": [
+   -23.8451,
+   36.1549,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_MasterBath_Glow": {
+  "tris": 56,
+  "min": [
+   -25.9816,
+   34.0184,
+   28.72
+  ],
+  "max": [
+   -24.0184,
+   35.9816,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_WalkInCloset": {
+  "tris": 56,
+  "min": [
+   -9.1548,
+   33.8451,
+   29.18
+  ],
+  "max": [
+   -6.8452,
+   36.1549,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_WalkInCloset_Glow": {
+  "tris": 56,
+  "min": [
+   -8.9816,
+   34.0184,
+   28.72
+  ],
+  "max": [
+   -7.0184,
+   35.9816,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_MasterBedroom": {
+  "tris": 56,
+  "min": [
+   19.5218,
+   33.5218,
+   29.18
+  ],
+  "max": [
+   22.4782,
+   36.4782,
+   29.4
+  ],
+  "material": "SmoothPlastic",
+  "main_role": "trim",
+  "roles": [
+   "brass",
+   "trim"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Ceiling_MasterBedroom_Glow": {
+  "tris": 56,
+  "min": [
+   19.7435,
+   33.7435,
+   28.72
+  ],
+  "max": [
+   22.2565,
+   36.2565,
+   29.18
+  ],
+  "material": "Neon",
+  "main_role": "light",
+  "roles": [
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Porch_L": {
+  "tris": 120,
+  "min": [
+   -6.95,
+   -11.8,
+   6.4
+  ],
+  "max": [
+   -5.85,
+   -10.5,
+   8.8
+  ],
+  "material": "Metal",
+  "main_role": "lamp",
+  "roles": [
+   "lamp",
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Porch_R": {
+  "tris": 120,
+  "min": [
+   9.65,
+   -11.8,
+   6.4
+  ],
+  "max": [
+   10.75,
+   -10.5,
+   8.8
+  ],
+  "material": "Metal",
+  "main_role": "lamp",
+  "roles": [
+   "lamp",
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Garage_L": {
+  "tris": 120,
+  "min": [
+   -68.85,
+   -11.8,
+   7.4
+  ],
+  "max": [
+   -67.75,
+   -10.5,
+   9.8
+  ],
+  "material": "Metal",
+  "main_role": "lamp",
+  "roles": [
+   "lamp",
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_Garage_R": {
+  "tris": 120,
+  "min": [
+   -38.75,
+   -11.8,
+   7.4
+  ],
+  "max": [
+   -37.65,
+   -10.5,
+   9.8
+  ],
+  "material": "Metal",
+  "main_role": "lamp",
+  "roles": [
+   "lamp",
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "Light_PorchCeiling": {
+  "tris": 48,
+  "min": [
+   1.35,
+   -14.65,
+   11.4
+  ],
+  "max": [
+   2.65,
+   -13.35,
+   13.8
+  ],
+  "material": "Metal",
+  "main_role": "lamp",
+  "roles": [
+   "lamp",
+   "light"
+  ],
+  "texture": "HouseShellPalette"
+ },
+ "_points": {
+  "total_tris": 35098,
+  "objects": 455,
+  "_note": "Blender coords: 1 unit = 1 stud, front/street -Y, Z up, Z 0 = baseplate top. Modelled in place. CA_* = cleaning areas, Glass_* = window panes (tag Window), Wall_* / CA_Vacuum_* / Ceiling_* / UpperSlab_* / Stair_Step_* are axis-aligned boxes (collision)."
+ }
+}
