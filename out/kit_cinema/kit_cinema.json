@@ -1245,7 +1245,7 @@
     10.0,
     0.0
    ],
-   "tris": 108,
+   "tris": 44,
    "parts": {
     "CinemaFloorCarpet8_CleanFloor": {
      "swatch": "cin_carpet",
@@ -1257,13 +1257,13 @@
       10.0,
       0.10000000149011612
      ],
-     "tris": 108,
+     "tris": 44,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
     }
    },
-   "notes": "Burgundy cinema carpet 8 x 8 x 0.2, slightly rounded edge. Whole tile = CinemaFloorCarpet8_CleanFloor (vacuum). Edge it with CinemaCarpetBorder8."
+   "notes": "Burgundy cinema carpet 8 x 8 x 0.2: one flat matte top with square top edges, so tiles laid side by side read as one seamless carpet (rounded vertical corners only). Whole tile = CinemaFloorCarpet8_CleanFloor (vacuum). Edge it with CinemaCarpetBorder8."
   },
   {
    "name": "CinemaFloorCarpet4",
@@ -1279,7 +1279,7 @@
     10.0,
     0.0
    ],
-   "tris": 108,
+   "tris": 44,
    "parts": {
     "CinemaFloorCarpet4_CleanFloor": {
      "swatch": "cin_carpet",
@@ -1291,13 +1291,13 @@
       10.0,
       0.10000000149011612
      ],
-     "tris": 108,
+     "tris": 44,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
     }
    },
-   "notes": "Burgundy cinema carpet 4 x 4 x 0.2, slightly rounded edge. Whole tile = CinemaFloorCarpet4_CleanFloor (vacuum). Edge it with CinemaCarpetBorder8."
+   "notes": "Burgundy cinema carpet 4 x 4 x 0.2: one flat matte top with square top edges, so tiles laid side by side read as one seamless carpet (rounded vertical corners only). Whole tile = CinemaFloorCarpet4_CleanFloor (vacuum). Edge it with CinemaCarpetBorder8."
   },
   {
    "name": "CinemaCarpetBorder8",
@@ -6829,5 +6829,5 @@
    "pivot": "wall"
   }
  ],
- "buildHash": "9d31ae4dc9e1"
+ "buildHash": "69768ca0fe0f"
 }

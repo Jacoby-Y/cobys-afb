@@ -1,0 +1,1320 @@
+{
+ "generator": "gen_cinema_backroom",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_cinema_backroom",
+ "assets": [
+  {
+   "name": "FireExtinguisherA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    0.7926864624023438,
+    0.8700000047683716,
+    2.513925790786743
+   ],
+   "bottomCenter": [
+    0.3963432312011719,
+    0.0,
+    0.0
+   ],
+   "tris": 2296,
+   "parts": {
+    "FireExtinguisherA_cbk_ext_red": {
+     "swatch": "cbk_ext_red",
+     "color": "B3202A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.36500000953674316,
+      -0.052218735218048096,
+      1.1565624475479126
+     ],
+     "tris": 680,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FireExtinguisherA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.41134321689605713,
+      -0.0322912335395813,
+      1.2585253715515137
+     ],
+     "tris": 616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FireExtinguisherA_cbk_label": {
+     "swatch": "cbk_label",
+     "color": "EDE6D3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.36500000953674316,
+      -0.3077722489833832,
+      1.0031249523162842
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FireExtinguisherA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.39250001311302185,
+      -0.16867074370384216,
+      1.7231249809265137
+     ],
+     "tris": 372,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "FireExtinguisherA_cbk_pin_yel": {
+     "swatch": "cbk_pin_yel",
+     "color": "E8B925",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.16500000655651093,
+      -0.024999991059303284,
+      2.3481249809265137
+     ],
+     "tris": 80,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FireExtinguisherA_cbk_gauge": {
+     "swatch": "cbk_gauge",
+     "color": "F2F0EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.36500000953674316,
+      -0.20600000023841858,
+      2.3031249046325684
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FireExtinguisherA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.36500000953674316,
+      0.012499988079071045,
+      1.4281249046325684
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    }
+   },
+   "notes": "10 lb ABC fire extinguisher in a steel wall bracket, 0.74 x 0.86 x 2.55. Pivot = back centre (wall). Mount with the bottom ~2.6 above the floor (pivot ~3.9). Front label is cream (no text).",
+   "pivot": "wall"
+  },
+  {
+   "name": "ToiletPaperCaseA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    2.624000310897827,
+    2.0269999504089355,
+    1.6119999885559082
+   ],
+   "bottomCenter": [
+    4.604686856269836,
+    0.0,
+    0.0
+   ],
+   "tris": 588,
+   "parts": {
+    "ToiletPaperCaseA_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.604686737060547,
+      0.003500014543533325,
+      0.800000011920929
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperCaseA_cardboard_dk": {
+     "swatch": "cardboard_dk",
+     "color": "957048",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.604686737060547,
+      0.003500044345855713,
+      1.212999939918518
+     ],
+     "tris": 100,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperCaseA_cbk_tape": {
+     "swatch": "cbk_tape",
+     "color": "C9A46E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.604686737060547,
+      0.003500044345855713,
+      1.38100004196167
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperCaseA_cbk_print_blue": {
+     "swatch": "cbk_print_blue",
+     "color": "2D5C9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.604686737060547,
+      0.0,
+      0.6150000095367432
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperCaseA_cbk_roll": {
+     "swatch": "cbk_roll",
+     "color": "F3F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.604686737060547,
+      -1.000499963760376,
+      0.9800000190734863
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Taped cardboard case of toilet paper, 2.6 x 2.0 x 1.6. Blue print band, roll icons, hand holes on the ends."
+  },
+  {
+   "name": "PaperTowelCaseA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    2.8239994049072266,
+    1.9270000457763672,
+    1.7120001316070557
+   ],
+   "bottomCenter": [
+    9.828686714172363,
+    0.0,
+    0.0
+   ],
+   "tris": 588,
+   "parts": {
+    "PaperTowelCaseA_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.828686714172363,
+      0.003500044345855713,
+      0.8500000238418579
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PaperTowelCaseA_cardboard_dk": {
+     "swatch": "cardboard_dk",
+     "color": "957048",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.828686714172363,
+      0.003500014543533325,
+      1.312999963760376
+     ],
+     "tris": 100,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PaperTowelCaseA_cbk_tape": {
+     "swatch": "cbk_tape",
+     "color": "C9A46E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.828686714172363,
+      0.003500014543533325,
+      1.4810000658035278
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PaperTowelCaseA_cbk_print_grn": {
+     "swatch": "cbk_print_grn",
+     "color": "3F7F4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.828686714172363,
+      0.003500044345855713,
+      0.3499999940395355
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PaperTowelCaseA_cbk_roll": {
+     "swatch": "cbk_roll",
+     "color": "F3F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.828686714172363,
+      -0.9505000114440918,
+      0.9800000190734863
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PaperTowelCaseA_cbk_print_blue": {
+     "swatch": "cbk_print_blue",
+     "color": "2D5C9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.828686714172363,
+      -0.9595000147819519,
+      0.9800000190734863
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Taped cardboard case of paper towel rolls, 2.8 x 1.9 x 1.7. Green print band, roll icons, hand holes."
+  },
+  {
+   "name": "ToiletPaperCaseOpenA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    3.044485092163086,
+    2.6298956871032715,
+    1.6030902862548828
+   ],
+   "bottomCenter": [
+    15.26292896270752,
+    0.0,
+    0.0
+   ],
+   "tris": 2188,
+   "parts": {
+    "ToiletPaperCaseOpenA_cardboard_dk": {
+     "swatch": "cardboard_dk",
+     "color": "957048",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.262928009033203,
+      5.960464477539063e-08,
+      0.019999999552965164
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperCaseOpenA_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.26292896270752,
+      0.0,
+      0.8015451431274414
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperCaseOpenA_cbk_print_blue": {
+     "swatch": "cbk_print_blue",
+     "color": "2D5C9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.26292896270752,
+      -1.0084999799728394,
+      0.6150000095367432
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperCaseOpenA_cbk_roll": {
+     "swatch": "cbk_roll",
+     "color": "F3F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.262928009033203,
+      -0.025000005960464478,
+      0.7774999737739563
+     ],
+     "tris": 1380,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperCaseOpenA_cbk_core": {
+     "swatch": "cbk_core",
+     "color": "A98760",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.262928009033203,
+      5.960464477539063e-08,
+      1.4049999713897705
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Opened toilet paper case, 2.6 x 2.0 x 1.6 box with its four top flaps folded out and down (3.3 x 2.7 overall), top layer of 4 x 3 rolls showing. Stock room / janitor shelf."
+  },
+  {
+   "name": "CleaningBottlesA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    1.7793617248535156,
+    0.7866091728210449,
+    1.3799999952316284
+   ],
+   "bottomCenter": [
+    20.17485237121582,
+    0.0,
+    0.0
+   ],
+   "tris": 1524,
+   "parts": {
+    "CleaningBottlesA_cbk_spray_blue": {
+     "swatch": "cbk_spray_blue",
+     "color": "3C8FD0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.03294563293457,
+      -0.021304607391357422,
+      0.6899999976158142
+     ],
+     "tris": 260,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CleaningBottlesA_cbk_label": {
+     "swatch": "cbk_label",
+     "color": "EDE6D3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.165607452392578,
+      -0.22760438919067383,
+      0.48000001907348633
+     ],
+     "tris": 68,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CleaningBottlesA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.759721755981445,
+      -0.09643849730491638,
+      1.0049999952316284
+     ],
+     "tris": 256,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CleaningBottlesA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.75156021118164,
+      -0.23612520098686218,
+      0.9497517347335815
+     ],
+     "tris": 176,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CleaningBottlesA_cbk_spray_grn": {
+     "swatch": "cbk_spray_grn",
+     "color": "5FAE4E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.010719299316406,
+      0.02869538962841034,
+      0.44999998807907104
+     ],
+     "tris": 188,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CleaningBottlesA_cbk_jug": {
+     "swatch": "cbk_jug",
+     "color": "E8E4D8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.673778533935547,
+      0.012152880430221558,
+      0.6363175511360168
+     ],
+     "tris": 564,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CleaningBottlesA_cbk_print_blue": {
+     "swatch": "cbk_print_blue",
+     "color": "2D5C9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.650718688964844,
+      -0.3873046040534973,
+      0.6599999666213989
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Two trigger spray bottles (blue glass cleaner, green all-purpose) and a 1 gal jug of floor cleaner, 1.75 x 0.8 x 1.45. Shelf / cart decor, non-colliding."
+  },
+  {
+   "name": "SyrupBottlesA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    1.4097061157226562,
+    0.5324785709381104,
+    1.6393749713897705
+   ],
+   "bottomCenter": [
+    24.269386291503906,
+    0.0,
+    0.0
+   ],
+   "tris": 1848,
+   "parts": {
+    "SyrupBottlesA_cbk_syrup_cherry": {
+     "swatch": "cbk_syrup_cherry",
+     "color": "8E1B2A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.769386291503906,
+      0.028223171830177307,
+      0.6221874952316284
+     ],
+     "tris": 416,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SyrupBottlesA_cbk_label": {
+     "swatch": "cbk_label",
+     "color": "EDE6D3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.269386291503906,
+      -0.08613990992307663,
+      0.5393750071525574
+     ],
+     "tris": 156,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SyrupBottlesA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.269386291503906,
+      -0.0514632910490036,
+      1.414374828338623
+     ],
+     "tris": 444,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SyrupBottlesA_cbk_syrup_cola": {
+     "swatch": "cbk_syrup_cola",
+     "color": "3A1E14",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.269386291503906,
+      0.0582231730222702,
+      0.6221874952316284
+     ],
+     "tris": 416,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SyrupBottlesA_cbk_syrup_lemon": {
+     "swatch": "cbk_syrup_lemon",
+     "color": "D9B22E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.769386291503906,
+      0.028223171830177307,
+      0.6221874952316284
+     ],
+     "tris": 416,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Three 750 ml flavour syrup bottles with pump tops (cherry, cola, lemon), 1.5 x 0.45 x 1.85. Concession stock shelf decor, non-colliding."
+  },
+  {
+   "name": "CO2TankRackA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    3.0,
+    1.3503026962280273,
+    6.7975006103515625
+   ],
+   "bottomCenter": [
+    1.5,
+    8.434948444366455,
+    0.0
+   ],
+   "tris": 5900,
+   "parts": {
+    "CO2TankRackA_cbk_tank": {
+     "swatch": "cbk_tank",
+     "color": "5E6B66",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      8.389720916748047,
+      3.0896875858306885
+     ],
+     "tris": 1088,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CO2TankRackA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      8.489720344543457,
+      3.4725003242492676
+     ],
+     "tris": 680,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CO2TankRackA_cbk_gauge": {
+     "swatch": "cbk_gauge",
+     "color": "F2F0EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      8.38971996307373,
+      5.898558616638184
+     ],
+     "tris": 496,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CO2TankRackA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      8.329720497131348,
+      6.347499847412109
+     ],
+     "tris": 280,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CO2TankRackA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.4291369915008545,
+      8.150720596313477,
+      6.447499752044678
+     ],
+     "tris": 424,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CO2TankRackA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5,
+      8.375185012817383,
+      4.457499980926514
+     ],
+     "tris": 2176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CO2TankRackA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.8300000429153442,
+      8.049720764160156,
+      6.425745010375977
+     ],
+     "tris": 260,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "CO2TankRackA_cbk_hose_red": {
+     "swatch": "cbk_hose_red",
+     "color": "A3282B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.3315417766571045,
+      8.601720809936523,
+      6.576871871948242
+     ],
+     "tris": 496,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Two 50 lb beverage CO2 cylinders (1.06 dia, 6.3 tall) in a steel wall rack: two uprights on a back rail, cradle bars at 1.4 and 4.3, one chain round each tank. Regulator with two gauges on the left tank, red gas hose up to the wall. Back (+Y) goes against the wall, 2.85 x 1.45 x 6.65."
+  },
+  {
+   "name": "IceMachineA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    3.8000001907348633,
+    4.239999771118164,
+    8.25
+   ],
+   "bottomCenter": [
+    7.400000095367432,
+    8.434947967529297,
+    0.0
+   ],
+   "tris": 1620,
+   "parts": {
+    "IceMachineA_BinDoor": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.400000095367432,
+      6.938770294189453,
+      5.002865791320801
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "IceMachineA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.400000095367432,
+      8.444948196411133,
+      4.164999961853027
+     ],
+     "tris": 436,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "IceMachineA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.400000095367432,
+      8.498619079589844,
+      3.8868720531463623
+     ],
+     "tris": 668,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "IceMachineA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.400000095367432,
+      8.434947967529297,
+      4.294999599456787
+     ],
+     "tris": 296,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "IceMachineA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.400000095367432,
+      8.879947662353516,
+      6.840000152587891
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "IceMachineA_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      8.699999809265137,
+      7.314948081970215,
+      8.029999732971191
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Modular ice maker head on a stainless storage bin, 3.8 x 4.35 x 8.25. Bin 5.45 tall on 0.5 legs; the angled bin door IceMachineA_BinDoor is separate (hinge on its top edge, lifts up and back). Head front is a dark louvred panel with a small status display. Back stays against a wall."
+  },
+  {
+   "name": "JanitorCartA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    5.679999351501465,
+    2.739999771118164,
+    5.680000305175781
+   ],
+   "bottomCenter": [
+    14.639999866485596,
+    8.434947967529297,
+    0.0
+   ],
+   "tris": 3420,
+   "parts": {
+    "JanitorCartA_CleanBag": {
+     "swatch": "cbk_bag_yel",
+     "color": "E2B421",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.904999732971191,
+      8.434947967529297,
+      2.484999895095825
+     ],
+     "tris": 316,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_cbk_cart_grey": {
+     "swatch": "cbk_cart_grey",
+     "color": "5B6066",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.608955383300781,
+      8.434947967529297,
+      2.463383197784424
+     ],
+     "tris": 780,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.010616302490234,
+      8.434947967529297,
+      3.9000000953674316
+     ],
+     "tris": 400,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.15999984741211,
+      8.434947967529297,
+      2.228349447250366
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "JanitorCartA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.395000457763672,
+      8.434947967529297,
+      0.5
+     ],
+     "tris": 400,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.600000381469727,
+      8.434947967529297,
+      0.3799999952316284
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "JanitorCartA_cbk_spray_blue": {
+     "swatch": "cbk_spray_blue",
+     "color": "3C8FD0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.326226234436035,
+      8.291983604431152,
+      4.990000247955322
+     ],
+     "tris": 260,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_cbk_label": {
+     "swatch": "cbk_label",
+     "color": "EDE6D3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.465246200561523,
+      8.2568359375,
+      4.780000686645508
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.77415657043457,
+      8.285980224609375,
+      5.305000305175781
+     ],
+     "tris": 256,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_cbk_spray_grn": {
+     "swatch": "cbk_spray_grn",
+     "color": "5FAE4E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      8.684947967529297,
+      4.75
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_cbk_jug": {
+     "swatch": "cbk_jug",
+     "color": "E8E4D8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.223060607910156,
+      8.548404693603516,
+      4.936317443847656
+     ],
+     "tris": 564,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "JanitorCartA_cbk_print_blue": {
+     "swatch": "cbk_print_blue",
+     "color": "2D5C9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.200000762939453,
+      8.148948669433594,
+      4.960000038146973
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Grey plastic janitor cart, 5.9 x 2.8 x 4.85: yellow vinyl trash bag on a frame at the -X end, caddy with two shelves and a lipped top tray (spray bottles, a jug), push handle at the +X end, two 1.0 rear wheels under the bag and two casters under the handle end. Bag = JanitorCartA_CleanBag."
+  },
+  {
+   "name": "FloorDrainA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    1.0,
+    1.0,
+    0.04500000178813934
+   ],
+   "bottomCenter": [
+    20.479999542236328,
+    8.434947967529297,
+    0.0
+   ],
+   "tris": 708,
+   "parts": {
+    "FloorDrainA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.479999542236328,
+      8.434947967529297,
+      0.019999999552965164
+     ],
+     "tris": 596,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "FloorDrainA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.479999542236328,
+      8.434947967529297,
+      0.006000000052154064
+     ],
+     "tris": 80,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FloorDrainA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.479999542236328,
+      8.434947967529297,
+      0.03750000149011612
+     ],
+     "tris": 32,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Round stainless floor drain, 1.0 dia x 0.04: flanged rim, dark sump, 7 grate bars and a centre screw. Sits on top of the floor (reads flush), non-colliding."
+  },
+  {
+   "name": "ConduitRunA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    0.7999992370605469,
+    0.38000011444091797,
+    8.0
+   ],
+   "bottomCenter": [
+    23.8799991607666,
+    8.434948444366455,
+    0.0
+   ],
+   "tris": 1524,
+   "parts": {
+    "ConduitRunA_cbk_conduit": {
+     "swatch": "cbk_conduit",
+     "color": "A9AEB2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.8799991607666,
+      8.444948196411133,
+      4.0
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.06
+    },
+    "ConduitRunA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.880001068115234,
+      8.254948616027832,
+      0.3799999952316284
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "ConduitRunA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.8799991607666,
+      8.258949279785156,
+      0.3799999952316284
+     ],
+     "tris": 60,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ConduitRunA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.8799991607666,
+      8.507640838623047,
+      3.4799997806549072
+     ],
+     "tris": 1224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Two grey EMT conduits on the wall, 0.8 x 0.4 x 8: a 4 in junction box at the bottom, one-hole straps every ~2.3. Pivot = back centre (wall). Rotate 90 deg about the wall normal for a horizontal run.",
+   "pivot": "wall"
+  },
+  {
+   "name": "ConduitRunLongA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    0.7999992370605469,
+    0.38000011444091797,
+    12.0
+   ],
+   "bottomCenter": [
+    27.18000030517578,
+    8.434948444366455,
+    0.0
+   ],
+   "tris": 2560,
+   "parts": {
+    "ConduitRunLongA_cbk_conduit": {
+     "swatch": "cbk_conduit",
+     "color": "A9AEB2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.18000030517578,
+      8.444948196411133,
+      6.0
+     ],
+     "tris": 256,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.06
+    },
+    "ConduitRunLongA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.18000030517578,
+      8.254948616027832,
+      6.0
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "ConduitRunLongA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.18000030517578,
+      8.258949279785156,
+      6.0
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ConduitRunLongA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.18000030517578,
+      8.507640838623047,
+      5.989999771118164
+     ],
+     "tris": 2040,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Two grey EMT conduits on the wall, 0.8 x 0.4 x 12: a 4 in junction box at the bottom and the top, one-hole straps every ~2.3. Pivot = back centre (wall). Rotate 90 deg about the wall normal for a horizontal run.",
+   "pivot": "wall"
+  }
+ ],
+ "buildHash": "42ac71472c32"
+}

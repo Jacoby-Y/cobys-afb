@@ -4,20 +4,20 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 
 | Family | Asset ID | Notes |
 |---|---|---|
-| gen_bath | 121603367275126 | rev 2 since (ID not recorded) |
+| gen_bath | 73708055313801 | buildHash 3a57cf735fbe · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_beds | 126992142918364 | |
-| gen_bins | 100401412759053 | |
-| gen_cabinets | 125712425862793 | rev 2 since (ID not recorded) |
+| gen_bins | 101178406724170 | buildHash ba6bd7ffd359 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
+| gen_cabinets | 108345657947308 | buildHash 9e63a3a042a8 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_chairs | 93459284568355 | rev 2 since (ID not recorded) |
-| gen_clutter | 82071005868611 | rev 2 since (ID not recorded) |
-| gen_electronics | 121248089797254 | rev 2 since (ID not recorded) |
+| gen_clutter | 101055761193253 | buildHash 588f759e6cc7 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
+| gen_electronics | 108732552823769 | buildHash 1fcd7d49ee98 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_fence | 122396536491425 | |
 | gen_frames | 133829776294972 | |
 | gen_kitchen_appliances | 133409274447356 | |
 | gen_landscape | 127533983932181 | |
-| gen_laundry | 99083741592888 | |
+| gen_laundry | 73464077074765 | buildHash 8958094118ae · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_lighting | 106190800194799 | rev 3 since (ID not recorded) |
-| gen_office_appliances | 99543513162753 | |
+| gen_office_appliances | 131453428330501 | buildHash 0e5bc0f8488c · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_office_decor | 103191953146085 | |
 | gen_office_partitions | 93958320575016 | |
 | gen_office_pods | 137613947001433 | |
@@ -26,27 +26,30 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | gen_play_patio | 117420542010136 | |
 | gen_shelving | 76287020516144 | |
 | gen_shrubs | 76887933811985 | |
-| gen_soft | 119496466783238 | |
+| gen_soft | 94507238220324 | buildHash d4806d293695 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_street | 116678079238997 | |
 | gen_tables | 93899112046256 | rev 2 since (ID not recorded) |
 | gen_trees | 75712663451711 | revised in place |
 | gen_upholstery | 79464326819124 | |
-| kit_office | 111957134645121 | |
+| kit_office | 110851943432317 | buildHash 62c66e6f80b5 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | kit_openings | 128859736068675 | |
 | kit_roof | — | not recorded |
 | kit_stairs | 82905627155191 | |
-| kit_walls | 134078558038704 | rev 2 |
+| kit_walls | 127940839976715 | buildHash dba7948b8698 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 
 ### Cinema families (2026-12-14, uploaded on the Cleaning Contracts place owner's account, user 11674443222)
 
 | Family | Asset ID | Notes |
 |---|---|---|
+| gen_cinema_backroom | 87723478188890 | buildHash 42ac71472c32 · bug #55 back-of-house props, 2026-12-15, account 11674443222 |
 | gen_cinema_debris | 90819541671362 | |
+| gen_cinema_extras | 123272768699566 | buildHash 09f3b45728e2 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_cinema_facade | 138574953617532 | |
-| gen_cinema_lobby | 135064660889813 | |
+| gen_cinema_lobby | 109108165049555 | buildHash a3a53665a546 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_cinema_lot | 97263181772119 | |
-| gen_cinema_props | 79041727226395 | |
-| gen_cinema_screen | 83513480023325 | |
-| gen_cinema_seats | 116523763607478 | |
+| gen_cinema_props | 81635213076586 | buildHash 9f2332e2e45a · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
+| gen_cinema_screen | 88568058113372 | buildHash c39c17c8d41e · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
+| gen_cinema_seats | 124853439572270 | buildHash 16275681a8c5 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_cinema_signs | 115484674867461 | |
-| kit_cinema | 98638392665448 | |
+| kit_cinema | 93999343408612 | buildHash 9d31ae4dc9e1 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
+| kit_cinema (carpet tiles only) | 102799553576551 | buildHash 69768ca0fe0f · bug #56 seamless CinemaFloorCarpet8/4, only these 2 reinstalled, 2026-12-15 |

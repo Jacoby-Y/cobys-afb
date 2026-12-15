@@ -427,6 +427,20 @@ def nosing(a, x0, x1, yf, top, neon=False):
         ext(a, "Nosing", prof, x0, x1, "cin_gold")
 
 
+def carpet_tile(a, n, h=0.2):
+    """Seamless n x n carpet slab (bug #56). The old rbox(bev=0.03, seg=2) rounded the top edge with 22.5-degree
+    steps, under the 35-degree sharp angle, so the single 8 x 8 top quad shared smoothed corner normals with the bevel
+    and shaded as a gradient across the whole tile: a seam at every tile join. Now the top is one flat face with
+    sharp 90-degree edges (flush with its neighbours, no groove), only the 4 vertical corners are rounded."""
+    bm = bmesh.new()
+    bmesh.ops.create_cube(bm, size=1.0)
+    bmesh.ops.scale(bm, vec=(n, n, h), verts=bm.verts)
+    bmesh.ops.translate(bm, vec=(0, 0, h / 2), verts=bm.verts)
+    vert = [e for e in bm.edges if abs(e.verts[0].co.z - e.verts[1].co.z) > 1e-6]
+    bmesh.ops.bevel(bm, geom=vert, offset=0.03, offset_type="OFFSET", segments=2, profile=0.5, affect="EDGES")
+    a._finish("CleanFloor", bm, "cin_carpet")
+
+
 def step_block(a, x0, x1, y0, y1, top, neon=False, nose=True):
     """Riser body + carpet tread (CleanFloor) + nosing, front edge at y0."""
     if top > 0.1 + 1e-6:
@@ -519,9 +533,10 @@ with lib.asset("CinemaMarbleTile", CAT, "Box",
     a.rbox("CleanFloor", (-1.5, -1.45, 0), (1.5, 1.45, 0.04), "cin_marble", bev=0.012, seg=1)
 for n in (8, 4):
     with lib.asset(f"CinemaFloorCarpet{n}", CAT, "Box",
-                   notes=f"Burgundy cinema carpet {n} x {n} x 0.2, slightly rounded edge. Whole tile = "
+                   notes=f"Burgundy cinema carpet {n} x {n} x 0.2: one flat matte top with square top edges, so tiles laid "
+                         f"side by side read as one seamless carpet (rounded vertical corners only). Whole tile = "
                          f"CinemaFloorCarpet{n}_CleanFloor (vacuum). Edge it with CinemaCarpetBorder8.") as a:
-        a.rbox("CleanFloor", (-n / 2, -n / 2, 0), (n / 2, n / 2, 0.2), "cin_carpet", bev=0.03, seg=2)
+        carpet_tile(a, n)
 with lib.asset("CinemaCarpetBorder8", CAT, "Box",
                notes="Gold metal carpet edge strip 8 long x 0.4 wide x 0.24 (0.04 above the carpet), rounded top, "
                      "runs along X; ends flush so strips tile end to end. Place it beside the carpet edge on the "
