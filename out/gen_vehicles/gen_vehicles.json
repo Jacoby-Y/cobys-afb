@@ -1,0 +1,407 @@
+{
+ "generator": "gen_vehicles",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_vehicles",
+ "assets": [
+  {
+   "name": "SedanA",
+   "category": "Vehicles",
+   "collision": "Box",
+   "size": [
+    10.459999084472656,
+    23.360004425048828,
+    7.195145606994629
+   ],
+   "bottomCenter": [
+    5.229999542236328,
+    0.0,
+    0.0
+   ],
+   "tris": 5904,
+   "parts": {
+    "SedanA_veh_paint": {
+     "swatch": "veh_paint",
+     "color": "3E5C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.229999542236328,
+      -0.010000228881835938,
+      4.044250011444092
+     ],
+     "tris": 1408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.229999542236328,
+      -0.009999275207519531,
+      3.6193649768829346
+     ],
+     "tris": 1850,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_veh_glass": {
+     "swatch": "veh_glass",
+     "color": "1C252D",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      5.23015022277832,
+      0.6049997806549072,
+      5.496750831604004
+     ],
+     "tris": 718,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.23005485534668,
+      -3.9050025939941406,
+      3.1939926147460938
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "SedanA_mirror": {
+     "swatch": "mirror",
+     "color": "BFD3DC",
+     "material": "Glass",
+     "transparency": 0.1,
+     "center": [
+      5.229999542236328,
+      -4.385000228881836,
+      4.450526237487793
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_veh_amber": {
+     "swatch": "veh_amber",
+     "color": "E8922C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.230079650878906,
+      -8.195001602172852,
+      2.6597368717193604
+     ],
+     "tris": 100,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_veh_head": {
+     "swatch": "veh_head",
+     "color": "DCE6EE",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      5.229999542236328,
+      -11.483779907226562,
+      2.7249999046325684
+     ],
+     "tris": 102,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.229999542236328,
+      0.004998683929443359,
+      2.75
+     ],
+     "tris": 162,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_veh_tail": {
+     "swatch": "veh_tail",
+     "color": "A3161F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.229999542236328,
+      11.5280122756958,
+      3.184999942779541
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.229999542236328,
+      -0.3100004196166992,
+      1.6000001430511475
+     ],
+     "tris": 672,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SedanA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.229999542236328,
+      -0.3100004196166992,
+      1.600000023841858
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "SedanA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.229999542236328,
+      -0.3100004196166992,
+      1.600000023841858
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Generic mid-size 4-door sedan, no brand. 15.5 x 6 x 4.8 ft at 1 ft = 1.5 studs: 23.2 long (Y) x 9.0 wide (10.1 over the mirrors) x 7.2 tall. Front = -Y (pivot LookVector), pivot bottom centre, tyres on the ground. Body colour = the SedanA_veh_paint MeshPart: recolour it for variety. Parked prop: no moving parts."
+  },
+  {
+   "name": "HatchbackA",
+   "category": "Vehicles",
+   "collision": "Box",
+   "size": [
+    10.15999984741211,
+    20.310009002685547,
+    7.312637805938721
+   ],
+   "bottomCenter": [
+    18.03999900817871,
+    0.0,
+    0.0
+   ],
+   "tris": 5884,
+   "parts": {
+    "HatchbackA_veh_paint": {
+     "swatch": "veh_paint",
+     "color": "3E5C7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.03999900817871,
+      0.0149993896484375,
+      4.093935966491699
+     ],
+     "tris": 1321,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.03999900817871,
+      0.012499809265136719,
+      3.859816312789917
+     ],
+     "tris": 1899,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_veh_glass": {
+     "swatch": "veh_glass",
+     "color": "1C252D",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      18.040090560913086,
+      2.6843175888061523,
+      5.638016700744629
+     ],
+     "tris": 744,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.040115356445312,
+      -2.930002212524414,
+      3.217916488647461
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "HatchbackA_mirror": {
+     "swatch": "mirror",
+     "color": "BFD3DC",
+     "material": "Glass",
+     "transparency": 0.1,
+     "center": [
+      18.03999900817871,
+      -3.6600000858306885,
+      4.484285831451416
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_veh_amber": {
+     "swatch": "veh_amber",
+     "color": "E8922C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.040082931518555,
+      -6.995000839233398,
+      2.6794896125793457
+     ],
+     "tris": 100,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_veh_head": {
+     "swatch": "veh_head",
+     "color": "DCE6EE",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      18.03999900817871,
+      -9.957545280456543,
+      2.7149999141693115
+     ],
+     "tris": 102,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.03999900817871,
+      0.005000114440917969,
+      3.0
+     ],
+     "tris": 162,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_veh_tail": {
+     "swatch": "veh_tail",
+     "color": "A3161F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.03999900817871,
+      9.626225471496582,
+      3.5850000381469727
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.03999900817871,
+      0.014999628067016602,
+      1.5499999523162842
+     ],
+     "tris": 672,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HatchbackA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.03999900817871,
+      0.014999628067016602,
+      1.5499999523162842
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HatchbackA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.03999900817871,
+      0.014999866485595703,
+      1.5499999523162842
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Generic compact 5-door hatchback, no brand. 13.5 x 5.8 x 4.9 ft: 20.2 long (Y) x 8.7 wide (9.8 over the mirrors) x 7.3 tall. Front = -Y, pivot bottom centre. Body colour = the HatchbackA_veh_paint MeshPart. Parked prop: no moving parts."
+  }
+ ],
+ "buildHash": "908fe10862c4"
+}

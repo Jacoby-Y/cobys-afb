@@ -53,3 +53,13 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | gen_cinema_signs | 115484674867461 | |
 | kit_cinema | 93999343408612 | buildHash 9d31ae4dc9e1 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | kit_cinema (carpet tiles only) | 102799553576551 | buildHash 69768ca0fe0f · bug #56 seamless CinemaFloorCarpet8/4, only these 2 reinstalled, 2026-12-15 |
+
+### Big Boy Cleaners HQ families (2026-12-15, place owner's account, user 11674443222)
+
+| Family | Asset ID | Notes |
+|---|---|---|
+| gen_cleaning_equipment | 117550861444946 | buildHash acc8e1cb68fe |
+| gen_hq_lobby | 136763902589455 | buildHash 7058975de38f |
+| gen_hq_props | 84737226556861 | buildHash 478cdb3a5467 |
+| gen_vehicles | 125274049732816 | buildHash 908fe10862c4 |
+| kit_shop | 119626197576249 | buildHash 89bb776f9983 |

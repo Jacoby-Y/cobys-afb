@@ -1,0 +1,1563 @@
+{
+ "generator": "gen_hq_lobby",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_hq_lobby",
+ "assets": [
+  {
+   "name": "HqBeamSeat4",
+   "category": "HQ",
+   "collision": "Hull",
+   "size": [
+    11.899999618530273,
+    2.752553939819336,
+    4.102933406829834
+   ],
+   "bottomCenter": [
+    5.949999809265137,
+    0.0,
+    0.0
+   ],
+   "tris": 4062,
+   "parts": {
+    "HqBeamSeat4_CleanSeat1": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.600000262260437,
+      -0.2262769639492035,
+      2.122499942779541
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_CleanBack1": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.600000262260437,
+      1.043001651763916,
+      3.2308077812194824
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_CleanSeat2": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.5,
+      -0.2262769639492035,
+      2.122499942779541
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_CleanBack2": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.5,
+      1.043001651763916,
+      3.2308077812194824
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_CleanSeat3": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.40000057220459,
+      -0.2262769639492035,
+      2.122499942779541
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_CleanBack3": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.40000057220459,
+      1.043001651763916,
+      3.2308077812194824
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_CleanSeat4": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.300000190734863,
+      -0.2262769639492035,
+      2.122499942779541
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_CleanBack4": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.300000190734863,
+      1.043001651763916,
+      3.2308077812194824
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.949999809265137,
+      0.023876428604125977,
+      1.529012680053711
+     ],
+     "tris": 968,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqBeamSeat4_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.949999809265137,
+      5.960464477539063e-08,
+      2.613671064376831
+     ],
+     "tris": 1238,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.950000286102295,
+      0.023723065853118896,
+      0.029999999329447746
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat4_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.950000286102295,
+      0.7112777829170227,
+      2.436434745788574
+     ],
+     "tris": 544,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Beam seating, 4 navy vinyl seats on one steel beam, seat pitch 2.9, seat top 2.25, arm top 3.1, back top 4.1. Two T-legs at x = +-2.90. Seat and back cushions are separate: HqBeamSeat4_CleanSeat1..4 and _CleanBack1..4 (1 = -X end). Rows back to back: 0.3 gap between the backs."
+  },
+  {
+   "name": "HqBeamSeat3",
+   "category": "HQ",
+   "collision": "Hull",
+   "size": [
+    9.0,
+    2.752553939819336,
+    4.102933406829834
+   ],
+   "bottomCenter": [
+    18.899999618530273,
+    0.0,
+    0.0
+   ],
+   "tris": 3308,
+   "parts": {
+    "HqBeamSeat3_CleanSeat1": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.999999046325684,
+      -0.2262769639492035,
+      2.122499942779541
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat3_CleanBack1": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.999999046325684,
+      1.043001651763916,
+      3.2308077812194824
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat3_CleanSeat2": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.899999618530273,
+      -0.2262769639492035,
+      2.122499942779541
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat3_CleanBack2": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.899999618530273,
+      1.043001651763916,
+      3.2308077812194824
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat3_CleanSeat3": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.799999237060547,
+      -0.2262769639492035,
+      2.122499942779541
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat3_CleanBack3": {
+     "swatch": "hql_vinyl",
+     "color": "1F3253",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.799999237060547,
+      1.043001651763916,
+      3.2308077812194824
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat3_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.899999618530273,
+      0.023876428604125977,
+      1.529012680053711
+     ],
+     "tris": 892,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqBeamSeat3_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.899999618530273,
+      5.960464477539063e-08,
+      2.613671064376831
+     ],
+     "tris": 980,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat3_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.899999618530273,
+      0.023723065853118896,
+      0.029999999329447746
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBeamSeat3_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.899999618530273,
+      0.7112777829170227,
+      2.436434745788574
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Beam seating, 3 navy vinyl seats on one steel beam, seat pitch 2.9, seat top 2.25, arm top 3.1, back top 4.1. Two T-legs at x = +-1.45. Seat and back cushions are separate: HqBeamSeat3_CleanSeat1..3 and _CleanBack1..3 (1 = -X end). Rows back to back: 0.3 gap between the backs."
+  },
+  {
+   "name": "HqServiceCounter",
+   "category": "HQ",
+   "collision": "Box",
+   "size": [
+    19.5,
+    3.830000162124634,
+    5.25
+   ],
+   "bottomCenter": [
+    35.650001525878906,
+    0.0,
+    0.0
+   ],
+   "tris": 3248,
+   "parts": {
+    "HqServiceCounter_CleanLedge": {
+     "swatch": "quartz",
+     "color": "ECE8E0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      -1.290000081062317,
+      5.175000190734863
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "HqServiceCounter_CleanWorktop": {
+     "swatch": "hql_laminate",
+     "color": "D7D5CF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      0.5249999761581421,
+      3.5250000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqServiceCounter_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      -1.4000000953674316,
+      2.559999942779541
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqServiceCounter_hql_navy": {
+     "swatch": "hql_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      0.13999998569488525,
+      1.8049999475479126
+     ],
+     "tris": 548,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqServiceCounter_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      0.14999985694885254,
+      2.559999942779541
+     ],
+     "tris": 740,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqServiceCounter_hql_blue": {
+     "swatch": "hql_blue",
+     "color": "2F7DE1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      -1.5600000619888306,
+      4.940000057220459
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqServiceCounter_hql_laminate": {
+     "swatch": "hql_laminate",
+     "color": "D7D5CF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      -1.0250000953674316,
+      4.260000228881836
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqServiceCounter_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      0.0549999475479126,
+      1.8075000047683716
+     ],
+     "tris": 356,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqServiceCounter_hql_white": {
+     "swatch": "hql_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.650001525878906,
+      0.19999992847442627,
+      1.9600000381469727
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqServiceCounter_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.602500915527344,
+      1.8200000524520874,
+      2.1500000953674316
+     ],
+     "tris": 1188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Reception / service counter 19.5 long. Customer side -Y: wood panels on a dark core, navy kick plate 0.6 tall, blue pinstripe, quartz transaction ledge top at 5.25 (HqServiceCounter_CleanLedge, y -2.0 .. -0.75 in pivot space). Staff side +Y: laminate worktop at desk height 3.6 (CleanWorktop, y -0.9 .. 1.8), knee spaces at x -7.3 .. -1.9 and 0.4 .. 4.6 (3.45 clear), 3-drawer pedestal at the -X end, 2-drawer file pedestal in the middle, door/drawer cabinet bank at the +X end. Chairs (e.g. OfficeChairA) roll in from +Y. Both ends closed with wood end panels."
+  },
+  {
+   "name": "HqBackCounter",
+   "category": "HQ",
+   "collision": "Box",
+   "size": [
+    15.0,
+    3.0500001907348633,
+    4.949999809265137
+   ],
+   "bottomCenter": [
+    7.5,
+    9.249999523162842,
+    0.0
+   ],
+   "tris": 2704,
+   "parts": {
+    "HqBackCounter_CleanTop": {
+     "swatch": "quartz",
+     "color": "ECE8E0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      9.264999389648438,
+      4.414999961853027
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "HqBackCounter_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      9.47499942779541,
+      0.27000001072883606
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBackCounter_hql_white": {
+     "swatch": "hql_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      9.364999771118164,
+      2.430000066757202
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBackCounter_quartz": {
+     "swatch": "quartz",
+     "color": "ECE8E0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      10.704999923706055,
+      4.704999923706055
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "HqBackCounter_hql_navy": {
+     "swatch": "hql_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      7.924999713897705,
+      2.424999952316284
+     ],
+     "tris": 1080,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBackCounter_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      7.809999465942383,
+      3.544999837875366
+     ],
+     "tris": 1320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Low back counter 15 long x 3.0 deep, quartz top at 4.5 (HqBackCounter_CleanTop) with a 4 in backsplash to 4.95. Back (+Y) against the wall. 5 bays: drawer over door, navy fronts, bar pulls, recessed black toe kick."
+  },
+  {
+   "name": "HqPrinter",
+   "category": "HQ",
+   "collision": "Box",
+   "size": [
+    2.4300003051757812,
+    2.25,
+    1.9199998378753662
+   ],
+   "bottomCenter": [
+    18.71500015258789,
+    9.25,
+    0.0
+   ],
+   "tris": 1664,
+   "parts": {
+    "HqPrinter_Lid": {
+     "swatch": "hql_print",
+     "color": "E3E4E1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.700000762939453,
+      9.309999465942383,
+      1.8299999237060547
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPrinter_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.700000762939453,
+      9.305000305175781,
+      0.02500000037252903
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPrinter_hql_print": {
+     "swatch": "hql_print",
+     "color": "E3E4E1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.700000762939453,
+      9.239999771118164,
+      0.8899999856948853
+     ],
+     "tris": 500,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPrinter_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.740001678466797,
+      9.265000343322754,
+      0.9700000286102295
+     ],
+     "tris": 704,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPrinter_hql_paper": {
+     "swatch": "hql_paper",
+     "color": "F5F3EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.525001525878906,
+      8.655000686645508,
+      0.9850000143051147
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPrinter_hql_blue": {
+     "swatch": "hql_blue",
+     "color": "2F7DE1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.625,
+      8.200000762939453,
+      0.8550000190734863
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPrinter_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      19.625,
+      8.155000686645508,
+      1.2300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Desktop laser printer / copier 2.4 x 2.2 x 2.0, sits on a desk or counter top. HqPrinter_Lid is the scanner lid (separate, hinge along its back edge y = 1.03, z = 1.75 in pivot space)."
+  },
+  {
+   "name": "HqGuestChair",
+   "category": "HQ",
+   "collision": "Hull",
+   "size": [
+    2.9000015258789062,
+    2.758199691772461,
+    4.1182861328125
+   ],
+   "bottomCenter": [
+    23.8799991607666,
+    9.25,
+    0.0
+   ],
+   "tris": 2100,
+   "parts": {
+    "HqGuestChair_CleanSeat": {
+     "swatch": "hql_charcoal",
+     "color": "3B3F46",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.8799991607666,
+      9.115228652954102,
+      2.143829345703125
+     ],
+     "tris": 222,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqGuestChair_CleanBack": {
+     "swatch": "hql_charcoal",
+     "color": "3B3F46",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.8799991607666,
+      10.305089950561523,
+      3.27164888381958
+     ],
+     "tris": 222,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqGuestChair_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.8799991607666,
+      9.240228652954102,
+      1.6953591108322144
+     ],
+     "tris": 1280,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "HqGuestChair_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.8799991607666,
+      9.297163963317871,
+      2.9803805351257324
+     ],
+     "tris": 376,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Sled-base guest chair 2.9 x 3.0 x 4.1, chrome frame, charcoal upholstery. Seat top 2.3 (HqGuestChair_CleanSeat), back HqGuestChair_CleanBack. Arms at 3.15."
+  },
+  {
+   "name": "HqWallSink",
+   "category": "HQ",
+   "collision": "Box",
+   "size": [
+    2.50140380859375,
+    2.2532005310058594,
+    2.189629316329956
+   ],
+   "bottomCenter": [
+    29.08070182800293,
+    9.25,
+    0.0
+   ],
+   "tris": 3192,
+   "parts": {
+    "HqWallSink_CleanBasin": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.08070182800293,
+      9.101600646972656,
+      1.3510336875915527
+     ],
+     "tris": 406,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "HqWallSink_porcelain": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.08070182800293,
+      9.25,
+      1.4160338640213013
+     ],
+     "tris": 706,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "HqWallSink_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.08070182800293,
+      9.685157775878906,
+      1.094814658164978
+     ],
+     "tris": 2080,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Accessible wall-hung lavatory, 2.5 W x 2.25 out x 2.19 H incl. trap and faucet. Wall pivot (centre of the back face). Rim is 0.52 above the pivot: for the 34 in accessible rim (4.25) put the pivot 3.73 above the floor (rim 5.1 -> pivot 4.58). HqWallSink_CleanBasin = inside of the bowl. Single lever faucet, P-trap and two angle stops into the wall.",
+   "pivot": "wall"
+  },
+  {
+   "name": "HqSnackVending",
+   "category": "HQ",
+   "collision": "Box",
+   "size": [
+    4.5,
+    4.670000076293945,
+    9.0
+   ],
+   "bottomCenter": [
+    35.08140182495117,
+    9.25,
+    0.0
+   ],
+   "tris": 4036,
+   "parts": {
+    "HqSnackVending_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      34.50640106201172,
+      7.15500020980835,
+      5.275000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_Flap": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.50640106201172,
+      6.994999885559082,
+      1.2300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.08140182495117,
+      9.154999732971191,
+      2.6449999809265137
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.08140182495117,
+      9.260000228881836,
+      4.559999942779541
+     ],
+     "tris": 524,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_hql_white": {
+     "swatch": "hql_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.531402587890625,
+      9.110000610351562,
+      5.409999847412109
+     ],
+     "tris": 368,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.08140182495117,
+      7.195000171661377,
+      4.564999580383301
+     ],
+     "tris": 304,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "HqSnackVending_hql_blue": {
+     "swatch": "hql_blue",
+     "color": "2F7DE1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.08140182495117,
+      7.37394380569458,
+      6.075833320617676
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_hql_yellow": {
+     "swatch": "hql_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.08140182495117,
+      7.368943691253662,
+      6.436666488647461
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      34.50640106201172,
+      7.325000286102295,
+      8.3149995803833
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.04640197753906,
+      8.954999923706055,
+      4.90916633605957
+     ],
+     "tris": 816,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqSnackVending_hql_snk_red": {
+     "swatch": "hql_snk_red",
+     "color": "D8402F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.506195068359375,
+      7.573944091796875,
+      5.0341668128967285
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_hql_snk_org": {
+     "swatch": "hql_snk_org",
+     "color": "E98A2B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.150150299072266,
+      7.585000038146973,
+      4.678333282470703
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_hql_snk_grn": {
+     "swatch": "hql_snk_grn",
+     "color": "4E9A45",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.491554260253906,
+      7.585000038146973,
+      4.678333282470703
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_hql_snk_pur": {
+     "swatch": "hql_snk_pur",
+     "color": "6A4C9C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.521080017089844,
+      7.585000038146973,
+      5.174166679382324
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_hql_snk_brn": {
+     "swatch": "hql_snk_brn",
+     "color": "6B4128",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      34.86315155029297,
+      7.585000038146973,
+      5.670000076293945
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      36.63140106201172,
+      7.024999618530273,
+      5.75
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSnackVending_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.63140106201172,
+      7.039999961853027,
+      5.175000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "HqSnackVending_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.08140182495117,
+      7.029999732971191,
+      1.7000000476837158
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Snack vending machine 4.5 x 4.5 x 9.0. Glass window HqSnackVending_CleanGlass (x -2.0 .. 0.85, z 2.2 .. 8.35 at y -2.2). Pickup flap HqSnackVending_Flap (moving): hinge along X at its top edge, z = 1.72, y = -2.3 (pivot space), pushes in up to 70 deg. Keypad column at the +X side. Header strip is a soft light (PointLight 0.25).",
+   "light": {
+    "role": "LightStrip",
+    "kind": "PointLight",
+    "brightness": 0.25,
+    "range": 7,
+    "color": "F4F8FF",
+    "shadows": false,
+    "part": "HqSnackVending_bulb"
+   }
+  },
+  {
+   "name": "HqLockerBench",
+   "category": "HQ",
+   "collision": "Box",
+   "size": [
+    6.75,
+    1.5,
+    2.25
+   ],
+   "bottomCenter": [
+    3.375,
+    18.636581420898438,
+    0.0
+   ],
+   "tris": 1380,
+   "parts": {
+    "HqLockerBench_CleanTop": {
+     "swatch": "birch",
+     "color": "DDBF94",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.375,
+      18.636581420898438,
+      2.1549999713897705
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqLockerBench_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.375,
+      18.636581420898438,
+      1.0399999618530273
+     ],
+     "tris": 888,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqLockerBench_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.375,
+      18.636581420898438,
+      0.07000000029802322
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Locker room bench 6.75 x 1.5, seat top 2.25: maple top (HqLockerBench_CleanTop) on two steel pedestals."
+  },
+  {
+   "name": "HqFoldingTable",
+   "category": "HQ",
+   "collision": "Box",
+   "size": [
+    9.0,
+    3.0,
+    3.5999999046325684
+   ],
+   "bottomCenter": [
+    13.75,
+    18.636581420898438,
+    0.0
+   ],
+   "tris": 1356,
+   "parts": {
+    "HqFoldingTable_CleanTop": {
+     "swatch": "hql_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.75,
+      18.636581420898438,
+      3.5
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFoldingTable_hql_white": {
+     "swatch": "hql_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.75,
+      18.636581420898438,
+      3.369999885559082
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFoldingTable_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.75,
+      18.636581420898438,
+      1.7299998998641968
+     ],
+     "tris": 964,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "HqFoldingTable_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.75,
+      18.636581420898438,
+      0.07999999821186066
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Folding table 9.0 x 3.0 (2 x 6 ft), top 3.6: white blow-moulded top (HqFoldingTable_CleanTop), grey legs."
+  },
+  {
+   "name": "HqFurnace",
+   "category": "HQ",
+   "collision": "Box",
+   "size": [
+    5.85999870300293,
+    4.103160858154297,
+    10.199999809265137
+   ],
+   "bottomCenter": [
+    23.679999351501465,
+    18.636579513549805,
+    0.0
+   ],
+   "tris": 2520,
+   "parts": {
+    "HqFurnace_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.334999084472656,
+      18.763160705566406,
+      0.05999999865889549
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFurnace_hql_furnace": {
+     "swatch": "hql_furnace",
+     "color": "CFC8B8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.334999084472656,
+      18.73316192626953,
+      3.799999952316284
+     ],
+     "tris": 324,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFurnace_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.334999084472656,
+      16.813159942626953,
+      3.825000047683716
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFurnace_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      23.334999084472656,
+      16.818161010742188,
+      1.524999976158142
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFurnace_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.069820404052734,
+      18.683338165283203,
+      5.149999618530273
+     ],
+     "tris": 136,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqFurnace_hql_yellow": {
+     "swatch": "hql_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.917499542236328,
+      17.48065948486328,
+      4.940000057220459
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFurnace_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.869140625,
+      18.763160705566406,
+      5.299999713897705
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "HqFurnace_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.69999885559082,
+      17.333160400390625,
+      3.0249998569488525
+     ],
+     "tris": 172,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFurnace_hql_pvc": {
+     "swatch": "hql_pvc",
+     "color": "F2F2EE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.495559692382812,
+      18.384078979492188,
+      5.159999847412109
+     ],
+     "tris": 768,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqFurnace_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.1299991607666,
+      18.163162231445312,
+      1.549593448638916
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "HqFurnace_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.23999786376953,
+      18.16316032409668,
+      3.0
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "HqFurnace_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.294998168945312,
+      17.663162231445312,
+      5.050000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Commercial upflow furnace / air handler: cabinet 3.75 x 3.75 x 7.5. The pivot (bottom centre of the whole bounds) is not the cabinet centre: the cabinet centre is at x = -0.35, y = +0.13 in pivot space (side return plenum at +X, gas valve handle at -Y). Supply plenum + duct stub up to 10.2 (meet a ceiling duct there), return plenum on the +X side with a filter door and its own duct stub up to 10.2. PVC vent pipes and conduit on the -X side also rise to 10.2; the gas line drops to the floor. Front (doors) faces -Y."
+  }
+ ],
+ "buildHash": "7058975de38f"
+}

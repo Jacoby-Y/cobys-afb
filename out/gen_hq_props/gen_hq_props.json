@@ -1,0 +1,1263 @@
+{
+ "generator": "gen_hq_props",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_hq_props",
+ "assets": [
+  {
+   "name": "HqCrewZoneMarking",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    13.5,
+    15.0,
+    0.02500000037252903
+   ],
+   "bottomCenter": [
+    6.75,
+    0.0,
+    0.0
+   ],
+   "tris": 1072,
+   "parts": {
+    "HqCrewZoneMarking_hqp_paint_y": {
+     "swatch": "hqp_paint_y",
+     "color": "F2BE3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.75,
+      0.0,
+      0.012500000186264515
+     ],
+     "tris": 1072,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Yellow floor paint 13.5 x 15.0 (9 x 10 ft): two 0.16 edge lines with 45 deg hatching in a 1.2 border, 'CREW ZONE' (1.0 tall, 7.2 wide) inside the front (-Y) edge, letters standing up toward +Y so they read from the front. Paint 0.02 thick, letters 0.025; place the pivot on the floor top (raised, no z-fighting). One merged part HqCrewZoneMarking_Paint, non-colliding."
+  },
+  {
+   "name": "HqBayStatusSign",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    9.799999237060547,
+    0.5900000333786011,
+    9.100000381469727
+   ],
+   "bottomCenter": [
+    20.899999618530273,
+    0.0,
+    0.0
+   ],
+   "tris": 1140,
+   "parts": {
+    "HqBayStatusSign_Face": {
+     "swatch": "hqp_face",
+     "color": "101B33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.899999618530273,
+      -0.2500000298023224,
+      2.5500001907348633
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayStatusSign_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.899999618530273,
+      0.009999990463256836,
+      2.549999952316284
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayStatusSign_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.899999618530273,
+      0.002499997615814209,
+      2.549999952316284
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayStatusSign_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.899999618530273,
+      -0.2737500071525574,
+      2.549999952316284
+     ],
+     "tris": 128,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqBayStatusSign_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.899999618530273,
+      -0.005000010132789612,
+      7.025000095367432
+     ],
+     "tris": 464,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Bay status sign hung from a ceiling joist: navy cabinet 9.8 x 0.5 x 5.1 with a yellow trim line. SurfaceGui target = HqBayStatusSign_Face: flat 9.0 x 4.5, dark navy SmoothPlastic, on the FRONT (Blender -Y = the model's front, the side the pivot LookVector points to; the same as the library's other SurfaceGui faces, e.g. MovieStandeeA_ArtFace, which use Face = Front; check once in Studio). Two steel rods 4 long from the sign top to two beam clamps; the clamp tops (z = 9.10) touch the joist bottom. PIVOT: the library pivot is the bottom centre of the sign, so place it with pivot y = joist bottom - 9.10 (the rod tops are 9.10 above the pivot, at x = +-3.6). Cabinet collides (Box); rods and clamps do not."
+  },
+  {
+   "name": "HqBayStatusSignDrop",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    9.80000114440918,
+    0.5900000333786011,
+    19.549999237060547
+   ],
+   "bottomCenter": [
+    33.20000171661377,
+    0.0,
+    0.0
+   ],
+   "tris": 1140,
+   "parts": {
+    "HqBayStatusSignDrop_Face": {
+     "swatch": "hqp_face",
+     "color": "101B33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.20000076293945,
+      -0.2500000298023224,
+      2.5500001907348633
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayStatusSignDrop_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.20000076293945,
+      0.009999990463256836,
+      2.549999952316284
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayStatusSignDrop_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.20000076293945,
+      0.002499997615814209,
+      2.549999952316284
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayStatusSignDrop_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.20000076293945,
+      -0.2737500071525574,
+      2.549999952316284
+     ],
+     "tris": 128,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqBayStatusSignDrop_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.20000076293945,
+      -0.005000010132789612,
+      12.25
+     ],
+     "tris": 464,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Bay status sign hung from a ceiling joist: navy cabinet 9.8 x 0.5 x 5.1 with a yellow trim line. SurfaceGui target = HqBayStatusSignDrop_Face: flat 9.0 x 4.5, dark navy SmoothPlastic, on the FRONT (Blender -Y = the model's front, the side the pivot LookVector points to; the same as the library's other SurfaceGui faces, e.g. MovieStandeeA_ArtFace, which use Face = Front; check once in Studio). Two steel rods 14.45 long from the sign top to two beam clamps; the clamp tops (z = 19.55) touch the joist bottom. PIVOT: the library pivot is the bottom centre of the sign, so place it with pivot y = joist bottom - 19.55 (the rod tops are 19.55 above the pivot, at x = +-3.6). Cabinet collides (Box); rods and clamps do not."
+  },
+  {
+   "name": "HqSignBand",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    30.0,
+    0.6149997711181641,
+    3.5
+   ],
+   "bottomCenter": [
+    15.0,
+    12.807499885559082,
+    0.0
+   ],
+   "tris": 1640,
+   "parts": {
+    "HqSignBand_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      12.859999656677246,
+      1.75
+     ],
+     "tris": 300,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSignBand_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      12.617500305175781,
+      1.2227728366851807
+     ],
+     "tris": 62,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSignBand_hqp_white": {
+     "swatch": "hqp_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.0,
+      12.622499465942383,
+      2.0299999713897705
+     ],
+     "tris": 1086,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqSignBand_hqp_blue": {
+     "swatch": "hqp_blue",
+     "color": "2F7DE1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      12.594999313354492,
+      1.850000023841858
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Facade sign band 30.0 x 3.5 x 0.4: navy band, raised white letters 'BIG BOY CLEANERS' (2.0 tall, 22.6 wide), round brand badge (squeegee + sparkle) at the left end, yellow line along the bottom. Wall pivot: Studio pivot = centre of the back face, the band bottom is 1.75 below it.",
+   "pivot": "wall"
+  },
+  {
+   "name": "HqBayNumber1",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    5.0,
+    0.21000003814697266,
+    1.600000023841858
+   ],
+   "bottomCenter": [
+    35.0,
+    12.80750036239624,
+    0.0
+   ],
+   "tris": 594,
+   "parts": {
+    "HqBayNumber1_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.0,
+      12.832500457763672,
+      0.800000011920929
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayNumber1_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.0,
+      12.737500190734863,
+      0.8000000715255737
+     ],
+     "tris": 422,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayNumber1_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.0,
+      12.735625267028809,
+      0.800000011920929
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Bay number plate 5.0 x 1.6: navy plate, yellow rim line and raised yellow 'BAY 1'. Goes over garage door 1. Wall pivot (bottom edge 0.80 below it). Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "HqBayNumber2",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    5.0,
+    0.21000003814697266,
+    1.600000023841858
+   ],
+   "bottomCenter": [
+    42.5,
+    12.80750036239624,
+    0.0
+   ],
+   "tris": 644,
+   "parts": {
+    "HqBayNumber2_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.5,
+      12.832500457763672,
+      0.800000011920929
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayNumber2_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.5,
+      12.737500190734863,
+      0.8000000715255737
+     ],
+     "tris": 472,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayNumber2_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.5,
+      12.735625267028809,
+      0.800000011920929
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Bay number plate 5.0 x 1.6: navy plate, yellow rim line and raised yellow 'BAY 2'. Goes over garage door 2. Wall pivot (bottom edge 0.80 below it). Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "HqBayNumber3",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    5.0,
+    0.21000003814697266,
+    1.600000023841858
+   ],
+   "bottomCenter": [
+    50.0,
+    12.80750036239624,
+    0.0
+   ],
+   "tris": 672,
+   "parts": {
+    "HqBayNumber3_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.0,
+      12.832500457763672,
+      0.800000011920929
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayNumber3_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.0,
+      12.737500190734863,
+      0.8000000715255737
+     ],
+     "tris": 500,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayNumber3_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.0,
+      12.735625267028809,
+      0.800000011920929
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Bay number plate 5.0 x 1.6: navy plate, yellow rim line and raised yellow 'BAY 3'. Goes over garage door 3. Wall pivot (bottom edge 0.80 below it). Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "HqBayNumber4",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    5.0,
+    0.20999908447265625,
+    1.600000023841858
+   ],
+   "bottomCenter": [
+    2.5,
+    31.614999771118164,
+    0.0
+   ],
+   "tris": 604,
+   "parts": {
+    "HqBayNumber4_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5,
+      31.639999389648438,
+      0.800000011920929
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayNumber4_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5,
+      31.545000076293945,
+      0.8000000715255737
+     ],
+     "tris": 432,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBayNumber4_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5,
+      31.54312515258789,
+      0.800000011920929
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Bay number plate 5.0 x 1.6: navy plate, yellow rim line and raised yellow 'BAY 4'. Goes over garage door 4. Wall pivot (bottom edge 0.80 below it). Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "HqPylonSign",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    10.899999618530273,
+    1.3999996185302734,
+    15.880001068115234
+   ],
+   "bottomCenter": [
+    12.949999809265137,
+    31.614998817443848,
+    0.0
+   ],
+   "tris": 4104,
+   "parts": {
+    "HqPylonSign_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      12.949999809265137,
+      31.614999771118164,
+      0.22499999403953552
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPylonSign_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.949999809265137,
+      31.614999771118164,
+      0.4950000047683716
+     ],
+     "tris": 280,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "HqPylonSign_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.950000762939453,
+      31.61499786376953,
+      8.180000305175781
+     ],
+     "tris": 912,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPylonSign_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.94999885559082,
+      31.614999771118164,
+      13.870000839233398
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPylonSign_hqp_white": {
+     "swatch": "hqp_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.950000762939453,
+      31.615001678466797,
+      13.25
+     ],
+     "tris": 1652,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqPylonSign_hqp_blue": {
+     "swatch": "hqp_blue",
+     "color": "2F7DE1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.94999885559082,
+      31.614999771118164,
+      14.200000762939453
+     ],
+     "tris": 1040,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Freestanding pylon sign, two-sided (same face front -Y and back +Y): navy cabinet 9.2 x 1.1 x 4.5 (bottom 11 above the ground) on two navy 0.5 steel posts 9.7 apart on concrete piers with base plates; yellow line under the cap. Faces: white, raised blue 'BIG BOY', navy 'CLEANERS', yellow bar, navy band with white 'COMMERCIAL & HOME CLEANING'. Pivot bottom centre (ground contact under the piers). Collides (Box)."
+  },
+  {
+   "name": "HqDispatchKiosk",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    1.5999984741210938,
+    1.4400482177734375,
+    5.220807075500488
+   ],
+   "bottomCenter": [
+    21.69999885559082,
+    31.615001678466797,
+    0.0
+   ],
+   "tris": 1134,
+   "parts": {
+    "HqDispatchKiosk_Screen": {
+     "swatch": "hqp_screen",
+     "color": "23558F",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      21.69999885559082,
+      31.297359466552734,
+      4.565596103668213
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqDispatchKiosk_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.69999885559082,
+      31.61497688293457,
+      0.10999999940395355
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqDispatchKiosk_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.69999885559082,
+      31.615001678466797,
+      2.7104034423828125
+     ],
+     "tris": 586,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqDispatchKiosk_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.69999885559082,
+      31.604976654052734,
+      1.3799999952316284
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqDispatchKiosk_hqp_blue": {
+     "swatch": "hqp_blue",
+     "color": "2F7DE1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.69999885559082,
+      31.40747833251953,
+      2.0999999046325684
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqDispatchKiosk_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.700000762939453,
+      31.207015991210938,
+      2.190214157104492
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqDispatchKiosk_hqp_white": {
+     "swatch": "hqp_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.69999885559082,
+      31.119976043701172,
+      3.009999990463257
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqDispatchKiosk_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.69999885559082,
+      31.0999755859375,
+      2.450000047683716
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Dispatch kiosk 1.6 x 1.2 x ~5.2: navy pedestal, blue stripe (front + sides) with a yellow pin line, white label plate 'DISPATCH', receipt slot, head tilted back 22 deg. Touch screen = HqDispatchKiosk_Screen (1.28 x 1.16, dark blue Glass, kept separate, faces the front -Y tilted up 22 deg) for a SurfaceGui (Face = Front, as the library's other screens). Pivot bottom centre. Collides (Box)."
+  },
+  {
+   "name": "HqNewspaperBox",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    1.6599998474121094,
+    1.5812492370605469,
+    4.5
+   ],
+   "bottomCenter": [
+    25.829999923706055,
+    31.614999771118164,
+    0.0
+   ],
+   "tris": 3404,
+   "parts": {
+    "HqNewspaperBox_Glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      25.610000610351562,
+      31.03437614440918,
+      3.3499999046325684
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": true,
+     "reflectance": 0
+    },
+    "HqNewspaperBox_hqp_ink": {
+     "swatch": "hqp_ink",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.829999923706055,
+      31.55963706970215,
+      2.0250000953674316
+     ],
+     "tris": 2468,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqNewspaperBox_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.952499389648438,
+      31.49386215209961,
+      1.934999942779541
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqNewspaperBox_hqp_box_y": {
+     "swatch": "hqp_box_y",
+     "color": "F5BE2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.829999923706055,
+      31.674375534057617,
+      2.875
+     ],
+     "tris": 456,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqNewspaperBox_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.610000610351562,
+      31.08937644958496,
+      3.3400001525878906
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqNewspaperBox_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.439998626708984,
+      31.056875228881836,
+      3.0500001907348633
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "HqNewspaperBox_hqp_white": {
+     "swatch": "hqp_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.350000381469727,
+      30.86687469482422,
+      3.4200000762939453
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Coin-op newspaper box 'THE DAILY GRIME' (the game's job newspaper), 1.6 x 1.4 x 4.5: yellow body and hood on a black pedestal, black lettering on the front and both sides, door window (HqNewspaperBox_Glass, double-sided) showing a folded paper, coin mechanism on the right with a price tag, pull handle. Front = -Y (window side). Pivot bottom centre. Collides (Box)."
+  },
+  {
+   "name": "HqBrochureRack",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    1.4000015258789062,
+    0.8999996185302734,
+    1.350000023841858
+   ],
+   "bottomCenter": [
+    29.85999870300293,
+    31.614998817443848,
+    0.0
+   ],
+   "tris": 1928,
+   "parts": {
+    "HqBrochureRack_hqp_navy": {
+     "swatch": "hqp_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.85999870300293,
+      31.61499786376953,
+      0.5857896208763123
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBrochureRack_glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      29.85999870300293,
+      31.625,
+      0.6949999928474426
+     ],
+     "tris": 300,
+     "collide": true,
+     "doubleSided": true,
+     "reflectance": 0
+    },
+    "HqBrochureRack_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.85999870300293,
+      31.643299102783203,
+      0.6292127370834351
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBrochureRack_hqp_blue": {
+     "swatch": "hqp_blue",
+     "color": "2F7DE1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.85999870300293,
+      31.609813690185547,
+      0.6351168155670166
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBrochureRack_hqp_white": {
+     "swatch": "hqp_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.85999870300293,
+      31.62411117553711,
+      0.7643051743507385
+     ],
+     "tris": 792,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqBrochureRack_hqp_yellow": {
+     "swatch": "hqp_yellow",
+     "color": "FFC83D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.85999870300293,
+      31.609813690185547,
+      0.6351168155670166
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Countertop brochure rack 1.4 x 0.9 x 1.35: clear acrylic, three stepped tiers of three pockets, each with a tri-fold leaflet (blue / yellow / navy covers with a white band) leaning back 10 deg, navy base. Front = -Y (lowest tier). Pivot bottom centre: set it on a counter top. Collides (Box)."
+  },
+  {
+   "name": "HqAccessAisleHatch",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    7.5,
+    26.999998092651367,
+    0.019999999552965164
+   ],
+   "bottomCenter": [
+    36.80999755859375,
+    31.614998817443848,
+    0.0
+   ],
+   "tris": 212,
+   "parts": {
+    "HqAccessAisleHatch_hqp_paint_b": {
+     "swatch": "hqp_paint_b",
+     "color": "2F6FCC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.80999755859375,
+      31.61499786376953,
+      0.009999999776482582
+     ],
+     "tris": 212,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Blue access-aisle hatching 7.5 x 27.0 (long side along Y): 0.3 outline + 45 deg stripes 0.36 wide every 1.6. Paint 0.02 thick; pivot on the asphalt / slab top. Goes beside an accessible bay. Non-colliding."
+  },
+  {
+   "name": "HqHighBayLight",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    2.6200027465820312,
+    2.6199989318847656,
+    3.2200000286102295
+   ],
+   "bottomCenter": [
+    44.369998931884766,
+    31.614999771118164,
+    0.0
+   ],
+   "tris": 2448,
+   "parts": {
+    "HqHighBayLight_hqp_alu": {
+     "swatch": "hqp_alu",
+     "color": "C9CDD2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.369998931884766,
+      31.614999771118164,
+      0.550000011920929
+     ],
+     "tris": 1056,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqHighBayLight_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.369998931884766,
+      31.61499786376953,
+      2.109999895095825
+     ],
+     "tris": 832,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "HqHighBayLight_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      44.369998931884766,
+      31.614999771118164,
+      0.9699999094009399
+     ],
+     "tris": 120,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqHighBayLight_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.369998931884766,
+      31.614999771118164,
+      1.7702608108520508
+     ],
+     "tris": 408,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "HqHighBayLight_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.369998931884766,
+      31.614999771118164,
+      2.4700000286102295
+     ],
+     "tris": 32,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Industrial LED high-bay: aluminium bell reflector 2.62 dia, finned driver, glowing lens inside the bell (soft white PointLight 0.4, range 40), hook eye and a 1.4 cord to a ceiling canopy. Hangs from its top: the canopy top is 3.20 above the library pivot (bottom centre = reflector rim), so place it with pivot y = joist / ceiling bottom - 3.20. Non-colliding.",
+   "light": {
+    "role": "Lens",
+    "kind": "PointLight",
+    "brightness": 0.4,
+    "range": 40,
+    "color": "F4F1E8",
+    "shadows": false,
+    "part": "HqHighBayLight_bulb"
+   }
+  },
+  {
+   "name": "HqWallPackLight",
+   "category": "HqProps",
+   "collision": "Box",
+   "size": [
+    1.3199996948242188,
+    0.8156833648681641,
+    1.2000000476837158
+   ],
+   "bottomCenter": [
+    48.84000015258789,
+    31.61500072479248,
+    0.0
+   ],
+   "tris": 476,
+   "parts": {
+    "HqWallPackLight_hqp_bronze": {
+     "swatch": "hqp_bronze",
+     "color": "3B342D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.84000015258789,
+      31.615001678466797,
+      0.5600000023841858
+     ],
+     "tris": 404,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqWallPackLight_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      48.84000015258789,
+      31.602842330932617,
+      0.3700000047683716
+     ],
+     "tris": 28,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HqWallPackLight_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.84000015258789,
+      31.602842330932617,
+      1.1400001049041748
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Exterior LED wall pack (dark bronze) with a glowing refractor angled down and two guard bars, photocell on top; soft warm PointLight 0.5, range 22. 1.32 wide x 0.82 out x 1.2 tall. Wall pivot: Studio pivot = centre of the back plate (0.6 above its bottom). Mount ~1.5 above a door head. Non-colliding.",
+   "pivot": "wall",
+   "light": {
+    "role": "Lens",
+    "kind": "PointLight",
+    "brightness": 0.5,
+    "range": 22,
+    "color": "FFE9C8",
+    "shadows": false,
+    "part": "HqWallPackLight_bulb"
+   }
+  }
+ ],
+ "buildHash": "478cdb3a5467"
+}
