@@ -17,6 +17,13 @@ Brief (style A, clean realistic; quality bar: gen_kitchen_appliances.py)
                          twin spout, drip tray + cup grille, smoked hopper lid (separate, keep) on top.
   * ServerRackA          2.8 x 7 x 3.5  42U black rack: plinth, four casters, side panels, top cap,
                          perforated front door (real holes, see servers + status LEDs through it), rear door.
+  Big Boy Movies (back of house):
+  * SafeA                2.3 x 3.0 x 2.3  dark green-grey cash safe on a plinth: proud door (separate, hinges on the
+                         +X edge, barrel hinges on the body), 3-spoke chrome wheel handle, combination dial, brass
+                         nameplate. Door parts: _Door, _DoorChrome, _DoorDial, _DoorPlate.
+  * ElectricalPanelA     2.4 x 4.5 (enclosure) x 0.5, wall pivot, 7.2 tall overall: grey panel board with a dead-front
+                         trim, door (separate, piano hinge on -X, latch, yellow warning label, directory card), three
+                         conduits up into a wireway on a strut with clamps.
 - Joins: drawers and doors sit on dark seam panels, handles go into the fronts, trays go into the bodies,
   bottle neck sits in the cooler collar, casters go into the plinths.
 - Budget: appliances <= 4000 tris each. No Roblox lights (LEDs are tiny Neon parts only).
@@ -27,6 +34,7 @@ import os
 import sys
 
 import bmesh
+import bpy
 from mathutils import Euler, Vector
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
@@ -46,6 +54,9 @@ PALETTE.update({
     "led_green": ("4BE37A", 0.3, 0.0, "Neon", 0),
     "led_blue": ("4FA8FF", 0.3, 0.0, "Neon", 0),
     "led_amber": ("F2A93B", 0.3, 0.0, "Neon", 0),
+    "safe_body": ("46524E", 0.4, 0.35, "SmoothPlastic", 0),    # dark green-grey safe steel
+    "panel_grey": ("A3A8AB", 0.5, 0.3, "SmoothPlastic", 0),    # grey powder-coated electrical enclosure
+    "warn_yel": ("F2C230", 0.5, 0.0, "SmoothPlastic", 0),      # warning label
 })
 
 CAT = "OfficeAppliances"
@@ -67,6 +78,14 @@ def caster(a, role, x, y, top, r=0.1, seg=12, cap=0.25):
     a.rbox(role + "Plate", (x - 0.12, y - 0.12, top - 0.04), (x + 0.12, y + 0.12, top + 0.03), "blk_metal", bev=0.015)
     a.rbox(role + "Fork", (x - 0.075, y - 0.06, r), (x + 0.075, y + 0.1, top - 0.02), "blk_metal", bev=0.02)
     a.tube(role + "Wheel", (x - 0.055, y, r), (x + 0.055, y, r), r, r, "rubber", seg=seg, cap_round=cap)
+
+
+def join_parts(a, obs):
+    """Join kept parts of one swatch into the first one (one mesh for a moving piece made of several shapes)."""
+    gone = {id(o) for o in obs[1:]}
+    a.parts = [p for p in a.parts if id(p) not in gone]
+    with bpy.context.temp_override(active_object=obs[0], selected_editable_objects=obs, selected_objects=obs):
+        bpy.ops.object.join()
 
 
 def foot(a, role, x, y, top, r=0.08):
@@ -376,6 +395,125 @@ def server_rack(lib, name="ServerRackA"):
             a.rbox(f"RearVent{i}", (-0.9, y1 - 0.02, z), (0.9, y1 + 0.02, z + 0.08), "black")
 
 
+# ------------------------------------------------------------------ safe (Big Boy Movies office)
+TO_NY = (R(90), 0, 0)   # lathe +Z -> -Y
+
+
+def safe(lib, name="SafeA"):
+    hx, y0, y1, H = 1.15, -1.0, 1.15, 3.0          # body half width, front face, back, top
+    dz0, dz1, dx = 0.38, 2.78, 0.98                # door bottom, top, half width
+    yd = y0 - 0.15                                 # door front face
+    with lib.asset(name, CAT, "Box",
+                   notes="Heavy steel cash safe 2.3 x 2.3 x 3.0 on a dark plinth. Door 1.96 x 2.4 is separate and "
+                         "swings on the +X (right) edge: hinge line x = +1.03, y = -1.07 (Blender, before centring; "
+                         "the knuckles on the body mark it). Door parts that move together: SafeA_Door, "
+                         "SafeA_DoorChrome (wheel handle + dial ring + knob), SafeA_DoorDial, SafeA_DoorPlate.") as a:
+        # plinth and body
+        a.rbox("Plinth", (-hx + 0.08, y0 + 0.08, 0.0), (hx - 0.08, y1 - 0.08, 0.2), "black", bev=0.03)
+        a.rbox("Body", (-hx, y0, 0.18), (hx, y1, H), "safe_body", bev=0.09, seg=2)
+        # door frame: dark gap plate under the proud door, recessed field round it
+        a.rbox("DoorGap", (-dx - 0.05, y0 - 0.04, dz0 - 0.05), (dx + 0.05, y0 + 0.02, dz1 + 0.05), "black", bev=0.02)
+        a.rbox("Door", (-dx, yd, dz0), (dx, y0 - 0.02, dz1), "safe_body", bev=0.06, seg=2, keep=True)
+        # steel frame strips round the door opening, slightly proud of the body face
+        fw = 0.09
+        for k, (lo, hi) in enumerate((((-dx - 0.05 - fw, dz0 - 0.05 - fw), (-dx - 0.05, dz1 + 0.05 + fw)),
+                                      ((dx + 0.05, dz0 - 0.05 - fw), (dx + 0.05 + fw, dz1 + 0.05 + fw)),
+                                      ((-dx - 0.05, dz0 - 0.05 - fw), (dx + 0.05, dz0 - 0.05)),
+                                      ((-dx - 0.05, dz1 + 0.05), (dx + 0.05, dz1 + 0.05 + fw)))):
+            a.rbox(f"Frame{k}", (lo[0], y0 - 0.03, lo[1]), (hi[0], y0 + 0.02, hi[1]), "steel_dk", bev=0.012)
+        # barrel hinges on the +X edge: knuckles grip the door edge and the body face
+        for i, z in enumerate((dz0 + 0.3, dz1 - 0.75)):
+            a.lathe(f"Hinge{i}", [(0, 0), (0.085, 0), (0.085, 0.45), (0.06, 0.48), (0, 0.49)], "steel_dk", seg=12,
+                    loc=(dx + 0.05, y0 - 0.07, z))
+            a.rbox(f"HingeLeaf{i}", (dx + 0.02, y0 - 0.02, z + 0.04), (dx + 0.12, y0 + 0.01, z + 0.41), "steel_dk",
+                   bev=0.01)
+        # wheel handle: hub + three spokes with ball knobs (all chrome, one kept mesh)
+        chrome = []
+        hz = 1.3
+        chrome.append(a.lathe("DoorChrome", [(0, 0), (0.15, 0), (0.15, 0.05), (0.12, 0.13), (0.08, 0.17), (0, 0.18)],
+                              "chrome", seg=16, loc=(0, yd + 0.01, hz), rot=TO_NY, keep=True))
+        for k in range(3):
+            ang = R(90 + 120 * k)
+            tip = (0.5 * math.cos(ang), yd - 0.14, hz + 0.5 * math.sin(ang))
+            chrome.append(a.tube("DoorChromeSpoke", (0, yd - 0.12, hz), tip, 0.05, 0.04, "chrome", seg=8, keep=True))
+            chrome.append(a.lathe("DoorChromeKnob", smooth_profile([(0, -0.07), (0.05, -0.06), (0.07, 0.0),
+                                                                   (0.05, 0.06), (0, 0.07)], per_seg=2),
+                                  "chrome", seg=10, loc=tip, keep=True))
+        # combination dial: chrome ring + knob, black numbered face (kept), brass index mark
+        dzc = 2.15
+        chrome.append(a.lathe("DoorChromeRing", [(0, 0), (0.27, 0), (0.27, 0.035), (0.24, 0.06), (0, 0.06)], "chrome",
+                              seg=24, loc=(0, yd + 0.01, dzc), rot=TO_NY, keep=True))
+        chrome.append(a.lathe("DoorChromeDialKnob", [(0, 0), (0.09, 0), (0.09, 0.16), (0.07, 0.2), (0, 0.2)],
+                              "chrome", seg=12, loc=(0, yd - 0.1, dzc), rot=TO_NY, keep=True))
+        a.lathe("DoorDial", [(0, 0), (0.21, 0), (0.21, 0.09), (0.18, 0.12), (0, 0.12)], "black", seg=24,
+                loc=(0, yd - 0.01, dzc), rot=TO_NY, keep=True)
+        join_parts(a, chrome)
+        a.rbox("DoorPlate", (-0.42, yd - 0.025, 2.5), (0.42, yd + 0.01, 2.66), "brass", bev=0.012, keep=True)
+        a.rbox("Index", (-0.025, yd - 0.035, dzc + 0.27), (0.025, yd + 0.01, dzc + 0.34), "brass", bev=0.006)
+        # bolt-down anchors at the plinth corners
+        for i, (x, y) in enumerate(((-0.85, -0.7), (0.85, -0.7), (-0.85, 0.85), (0.85, 0.85))):
+            a.lathe(f"Anchor{i}", [(0, 0.15), (0.07, 0.15), (0.07, 0.21), (0.05, 0.23), (0, 0.23)], "steel_dk",
+                    seg=8, loc=(x, y, 0))
+
+
+# ------------------------------------------------------------------ electrical panel (Big Boy Movies back of house)
+def electrical_panel(lib, name="ElectricalPanelA"):
+    hx, D, H = 1.2, 0.5, 4.5
+    dx, dz0, dz1 = 1.02, 0.22, 4.28
+    with lib.asset(name, CAT, "Box", pivot="wall",
+                   notes="Commercial electrical panel board 2.4 wide x 0.5 deep x 4.5 tall (wall pivot: centre of the "
+                         "back face of the whole piece, 3.6 above the enclosure bottom). Three conduits rise 2.1 from "
+                         "the top into a 3-wide wireway (top at 7.2 above the enclosure bottom), clamped to a strut "
+                         "channel. Mount the enclosure bottom ~1.4 above the floor (wireway top ~8.6). Door "
+                         "(ElectricalPanelA_Door + _DoorLatch + _DoorLabel + _DoorLabelText + _DoorCard) is separate and hinges on "
+                         "the -X edge: hinge line x = -1.04, y = -0.53 (back face at y = 0).") as a:
+        # enclosure tub and front trim (dead front frame)
+        a.rbox("Tub", (-hx + 0.03, -D + 0.08, 0.03), (hx - 0.03, 0.0, H - 0.03), "panel_grey", bev=0.03)
+        a.rbox("Trim", (-hx, -D, 0.0), (hx, -D + 0.1, H), "panel_grey", bev=0.04, seg=2)
+        a.rbox("DoorGap", (-dx - 0.04, -D - 0.015, dz0 - 0.04), (dx + 0.04, -D + 0.02, dz1 + 0.04), "black", bev=0.01)
+        a.rbox("Door", (-dx, -D - 0.05, dz0), (dx, -D - 0.005, dz1), "panel_grey", bev=0.025, seg=1, keep=True)
+        # continuous piano hinge on the -X edge (static)
+        a.tube("Hinge", (-dx - 0.02, -D - 0.03, dz0 + 0.05), (-dx - 0.02, -D - 0.03, dz1 - 0.05), 0.03, 0.03,
+               "steel", seg=8)
+        # flush latch handle on the +X side (moves with the door)
+        latch = [a.rbox("DoorLatch", (dx - 0.3, -D - 0.075, 2.0), (dx - 0.12, -D - 0.04, 2.55), "chrome", bev=0.015,
+                        keep=True),
+                 a.rbox("DoorLatchLever", (dx - 0.26, -D - 0.13, 2.12), (dx - 0.16, -D - 0.06, 2.42), "chrome",
+                        bev=0.025, keep=True),
+                 a.lathe("DoorLatchLock", [(0, 0), (0.045, 0), (0.045, 0.03), (0, 0.035)], "chrome", seg=10,
+                         loc=(dx - 0.21, -D - 0.07, 2.5), rot=TO_NY, keep=True)]
+        join_parts(a, latch)
+        # warning label (yellow plate, black header band with white text bars) and a directory card holder
+        a.rbox("DoorLabel", (-0.55, -D - 0.065, 3.35), (0.55, -D - 0.04, 3.95), "warn_yel", bev=0.01, keep=True)
+        text = [a.rbox("DoorLabelText", (-0.52, -D - 0.075, 3.75), (0.52, -D - 0.055, 3.92), "black", bev=0.0,
+                       keep=True)]
+        for i, (x0, x1) in enumerate(((-0.42, 0.42), (-0.45, 0.3), (-0.45, 0.38))):
+            z = 3.6 - i * 0.1
+            text.append(a.rbox(f"DoorLabelLine{i}", (x0, -D - 0.075, z), (x1, -D - 0.055, z + 0.045), "black",
+                               bev=0.0, keep=True))
+        join_parts(a, text)
+        a.rbox("DoorCard", (-0.6, -D - 0.06, 1.0), (0.2, -D - 0.035, 2.2), "paper", bev=0.01, keep=True)
+        # knockouts on the sides, bottom
+        for s in (-1, 1):
+            for i, z in enumerate((0.8, 3.7)):
+                a.lathe(f"Knockout{s}{i}", [(0, 0), (0.12, 0), (0.12, 0.012), (0, 0.015)], "steel_dk", seg=12,
+                        loc=(s * (hx - 0.04), -0.25, z), rot=(0, s * R(90), 0))
+        # conduits up into the wireway: connectors at the box top, mid coupling, strut with clamps
+        WZ0, WZ1 = 6.6, 7.2
+        for i, x in enumerate((-0.6, 0.0, 0.6)):
+            a.lathe(f"Connector{i}", [(0, 0), (0.16, 0), (0.16, 0.06), (0.13, 0.08), (0.13, 0.2), (0, 0.2)], "steel",
+                    seg=12, loc=(x, -0.22, H - 0.06))
+            a.tube(f"Conduit{i}", (x, -0.22, H + 0.1), (x, -0.22, WZ0 + 0.05), 0.1, 0.1, "steel", seg=12)
+            a.tube(f"Coupling{i}", (x, -0.22, 5.0), (x, -0.22, 5.18), 0.125, 0.125, "steel", seg=12)
+            a.rbox(f"Clamp{i}", (x - 0.13, -0.35, 5.72), (x + 0.13, -0.1, 5.84), "steel_dk", bev=0.02)
+        a.rbox("Strut", (-1.0, -0.12, 5.6), (1.0, 0.0, 5.96), "steel_dk", bev=0.02)
+        a.rbox("Wireway", (-1.6, -0.45, WZ0), (1.6, 0.0, WZ1), "panel_grey", bev=0.03)
+        a.rbox("WirewayCover", (-1.55, -0.48, WZ0 + 0.04), (1.55, -0.44, WZ1 - 0.04), "panel_grey", bev=0.015)
+        for i, x in enumerate((-1.2, 0.0, 1.2)):
+            a.lathe(f"Screw{i}", [(0, 0), (0.04, 0), (0.035, 0.02), (0, 0.025)], "steel", seg=8,
+                    loc=(x, -0.475, (WZ0 + WZ1) / 2), rot=TO_NY)
+
+
 if __name__ == "__main__":
     lib = Library("gen_office_appliances")
     copier(lib)
@@ -384,4 +522,6 @@ if __name__ == "__main__":
     water_cooler(lib)
     coffee_machine(lib)
     server_rack(lib)
+    safe(lib)
+    electrical_panel(lib)
     lib.finish()

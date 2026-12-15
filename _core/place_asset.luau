@@ -11,6 +11,7 @@
 -- Every asset's pivot is its bottom centre; at rotation 0 its front faces -Z (the pivot's LookVector).
 -- Kit walls: front = exterior (siding) side, pivot = wall line at the base. Sizes and pairings: kit/KIT_SPEC.md.
 -- Runs from the command bar or a server script (the library lives in ServerStorage).
+-- Also finds misc models (weapons, cars) installed in ServerStorage.MiscLibrary.
 local lib = script.Parent
 
 -- grid: snap x/z to this many studs (nil = no snapping). parent: where clones go (nil = workspace).
@@ -33,10 +34,17 @@ local index
 local function buildIndex()
 	if not index then
 		index = {}
-		for _, cat in lib:GetChildren() do
-			if cat:IsA("Folder") then
-				for _, m in cat:GetChildren() do
-					index[m.Name] = m
+		local roots = { lib, lib.Parent and lib.Parent:FindFirstChild("MiscLibrary") }
+		for _, root in roots do
+			for _, cat in root:GetChildren() do
+				if cat:IsA("Folder") then
+					for _, m in cat:GetChildren() do
+						if index[m.Name] then
+							warn(`Place: two assets named {m.Name} ({index[m.Name]:GetFullName()}, {m:GetFullName()}); using the first`)
+						else
+							index[m.Name] = m
+						end
+					end
 				end
 			end
 		end

@@ -15,7 +15,9 @@ Usage in a generator (generators/gen_<family>.py):
 
 Run: "C:/Program Files/Blender Foundation/Blender 5.3/blender.exe" --background --factory-startup --python gen_x.py
 Writes out/<generator>/: <gen>.blend, <gen>.glb, <gen>.json (manifest),
-<gen>.install.luau (Studio installer with the manifest embedded), renders/overview.png.
+<gen>.install.luau (Studio installer with the manifest embedded), renders/overview_front|back.png and, for
+families laid out in several rows, renders/rows/row_NN.png (gitignored). finish() fails if an asset name is
+already used by another family (library or misc). Held items: a.grip((x, y, z)) marks the hand position.
 Then check with the 3d-modeling inspector:
   blender --background --factory-startup --python ~/.claude/skills/3d-modeling/scripts/inspect_glb.py -- <gen>.glb <out>/inspect --unit 0.28 studs --ref 1.4
 
@@ -66,9 +68,13 @@ def write_atomic(path, text):
 
 
 def manifest_paths():
-    """Every built manifest, library and misc."""
-    return sorted(glob.glob(os.path.join(LIB_ROOT, "out", "*", "*.json")) +
-                  glob.glob(os.path.join(MISC_ROOT, "out", "*", "*.json")))
+    """Every built manifest (out/<family>/<family>.json), library and misc."""
+    found = []
+    for out in (os.path.join(LIB_ROOT, "out"), os.path.join(MISC_ROOT, "out")):
+        for path in glob.glob(os.path.join(out, "*", "*.json")):
+            if os.path.splitext(os.path.basename(path))[0] == os.path.basename(os.path.dirname(path)):
+                found.append(path)
+    return sorted(found)
 
 
 @contextmanager
@@ -297,15 +303,35 @@ class Library:
         bg.inputs["Color"].default_value = (0.62, 0.66, 0.72, 1)
         bg.inputs["Strength"].default_value = 0.9
 
+    def _frame(self, cam, lo, hi, d, fill=0.9):
+        """Aim cam along -d at the box lo..hi, then move and lens-shift it until the box's corners fill
+        `fill` of the frame, centred."""
+        from bpy_extras.object_utils import world_to_camera_view
+        corners = [Vector((x, y, z)) for x in (lo.x, hi.x) for y in (lo.y, hi.y) for z in (lo.z, hi.z)]
+        target = (lo + hi) / 2
+        aspect = self.scene.render.resolution_y / self.scene.render.resolution_x
+        cam.data.lens = 35
+        cam.data.shift_x = cam.data.shift_y = 0
+        cam.rotation_euler = (-d).to_track_quat("-Z", "Y").to_euler()
+        dist = max((hi - lo).length, 4.0)
+        for _ in range(8):
+            cam.location = target + d.normalized() * dist
+            bpy.context.view_layer.update()
+            pts = [world_to_camera_view(self.scene, cam, c) for c in corners]
+            if any(p.z <= 0 for p in pts):  # a corner behind the camera: back off
+                dist *= 1.5
+                continue
+            xs, ys = [p.x for p in pts], [p.y for p in pts]
+            cam.data.shift_x += ((min(xs) + max(xs)) / 2 - 0.5)
+            cam.data.shift_y += ((min(ys) + max(ys)) / 2 - 0.5) * aspect
+            extent = max(max(xs) - min(xs), max(ys) - min(ys))
+            dist *= max(0.5, min(2.0, extent / fill))
+
     def _shoot(self, cam, objs, views, folder):
         """Render objs from each (name, direction) in views, framed on their bounds."""
         lo, hi = bbox(objs)
-        span = max(hi.x - lo.x, (hi.y - lo.y) * 1.2, hi.z * 2.5)
-        target = Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, hi.z * 0.4))
         for nm, d in views:
-            cam.location = target + d.normalized() * span * 1.05
-            cam.rotation_euler = (target - cam.location).to_track_quat("-Z", "Y").to_euler()
-            cam.data.lens = 35
+            self._frame(cam, lo, hi, d)
             self.scene.render.filepath = os.path.join(folder, nm + ".png")
             bpy.ops.render.render(write_still=True)
 
@@ -372,6 +398,11 @@ class Asset:
         if et:
             return False
         self.rec["objects"] = merge_by_swatch(self)
+        # kept parts are exported under their own name: two with one role end up as '<name>' and '<name>.001'
+        dup = sorted(ob.name for ob in self.rec["objects"] if ob.name[-4:-3] == "." and ob.name[-3:].isdigit())
+        if dup:
+            raise ValueError(f"{self.name}: separate (keep=True) parts share a role, give each its own role "
+                             f"(e.g. WheelFL, WheelFR): {', '.join(dup)}")
         self.lib.assets.append(self.rec)
         return False
 
@@ -384,10 +415,6 @@ class Asset:
         if recalc:
             bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
         name = f"{self.name}_{role}"
-        if (keep or role.startswith("Clean")) and any(p.name == name for p in self.parts):
-            # kept parts are exported under their own name: a repeat becomes '<name>.001' in Blender
-            print(f"WARNING: {self.name} has two separate parts with role '{role}': give each its own role "
-                  "(e.g. WheelFL, WheelFR) so they stay distinct in Studio")
         me = bpy.data.meshes.new(name)
         bm.to_mesh(me)
         bm.free()

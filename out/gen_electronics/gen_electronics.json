@@ -1,6 +1,7 @@
 {
  "generator": "gen_electronics",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_gen_electronics",
  "assets": [
   {
@@ -385,13 +386,13 @@
    "category": "Electronics",
    "collision": "Box",
    "size": [
-    5.599998474121094,
-    0.4950000047683716,
+    5.599999904632568,
+    0.49499988555908203,
     3.1500000953674316
    ],
    "bottomCenter": [
-    34.400001525878906,
-    0.0,
+    2.799999952316284,
+    6.531085968017578,
     0.0
    ],
    "tris": 912,
@@ -402,8 +403,8 @@
      "material": "Glass",
      "transparency": 0,
      "center": [
-      34.400001525878906,
-      -0.20249998569488525,
+      2.799999713897705,
+      6.328585624694824,
       1.6100000143051147
      ],
      "tris": 44,
@@ -417,8 +418,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      34.400001525878906,
-      0.08750000596046448,
+      2.799999952316284,
+      6.618585586547852,
       1.5750000476837158
      ],
      "tris": 324,
@@ -432,8 +433,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      34.400001525878906,
-      -0.04999999701976776,
+      2.799999952316284,
+      6.481085777282715,
       1.5750000476837158
      ],
      "tris": 284,
@@ -447,8 +448,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      34.400001525878906,
-      -0.012499988079071045,
+      2.799999952316284,
+      6.518586158752441,
       1.6050000190734863
      ],
      "tris": 216,
@@ -462,8 +463,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      34.400001525878906,
-      -0.22499999403953552,
+      2.799999952316284,
+      6.30608606338501,
       0.06750000268220901
      ],
      "tris": 44,
@@ -481,12 +482,12 @@
    "collision": "Box",
    "size": [
     6.0,
-    0.4950000047683716,
+    0.49499988555908203,
     3.375
    ],
    "bottomCenter": [
-    42.70000076293945,
-    0.0,
+    11.100000381469727,
+    6.531085968017578,
     0.0
    ],
    "tris": 912,
@@ -497,8 +498,8 @@
      "material": "Glass",
      "transparency": 0,
      "center": [
-      42.70000076293945,
-      -0.20249998569488525,
+      11.100000381469727,
+      6.328585624694824,
       1.7225000858306885
      ],
      "tris": 44,
@@ -512,8 +513,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      42.70000076293945,
-      0.08750000596046448,
+      11.100000381469727,
+      6.618585586547852,
       1.6875
      ],
      "tris": 324,
@@ -527,8 +528,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      42.70000076293945,
-      -0.04999999701976776,
+      11.100000381469727,
+      6.481085777282715,
       1.6875
      ],
      "tris": 284,
@@ -542,8 +543,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      42.70000076293945,
-      -0.012499988079071045,
+      11.100000381469727,
+      6.518586158752441,
       1.7174999713897705
      ],
      "tris": 216,
@@ -557,8 +558,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      42.70000076293945,
-      -0.22499999403953552,
+      11.100000381469727,
+      6.30608606338501,
       0.06750000268220901
      ],
      "tris": 44,
@@ -576,12 +577,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    1.2400000095367432,
+    1.239999771118164,
     2.369999885559082
    ],
    "bottomCenter": [
-    49.70000076293945,
-    0.0,
+    18.100000381469727,
+    6.531085968017578,
     0.0
    ],
    "tris": 744,
@@ -592,8 +593,8 @@
      "material": "Glass",
      "transparency": 0,
      "center": [
-      49.70000076293945,
-      -0.2849999964237213,
+      18.100000381469727,
+      6.246086120605469,
       1.5299999713897705
      ],
      "tris": 44,
@@ -607,8 +608,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      49.70000076293945,
-      -0.23500001430511475,
+      18.100000381469727,
+      6.296085834503174,
       1.494999885559082
      ],
      "tris": 108,
@@ -622,8 +623,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      49.70000076293945,
-      -0.0599999874830246,
+      18.100000381469727,
+      6.471086025238037,
       1.5199999809265137
      ],
      "tris": 216,
@@ -637,8 +638,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      49.70000076293945,
-      -0.30250000953674316,
+      18.100000381469727,
+      6.228586196899414,
       0.675000011920929
      ],
      "tris": 44,
@@ -652,8 +653,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      49.70000076293945,
-      0.0,
+      18.100000381469727,
+      6.531085968017578,
       0.8100000023841858
      ],
      "tris": 332,
@@ -670,12 +671,12 @@
    "collision": "Box",
    "size": [
     2.0999984741210938,
-    0.7017826437950134,
+    0.7017827033996582,
     0.19148851931095123
    ],
    "bottomCenter": [
-    54.75,
-    0.0,
+    23.149999618530273,
+    6.531085729598999,
     0.0
    ],
    "tris": 564,
@@ -686,8 +687,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      54.75,
-      0.0,
+      23.149999618530273,
+      6.531085968017578,
       0.07718808948993683
      ],
      "tris": 108,
@@ -701,8 +702,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      54.75,
-      -0.02483426034450531,
+      23.149999618530273,
+      6.506251335144043,
       0.14562244713306427
      ],
      "tris": 456,
@@ -718,13 +719,13 @@
    "category": "Electronics",
    "collision": "Hull",
    "size": [
-    0.3000030517578125,
-    0.7518435716629028,
+    0.2999992370605469,
+    0.7518434524536133,
     0.1599999964237213
    ],
    "bottomCenter": [
-    58.45000076293945,
-    0.0,
+    26.850000381469727,
+    6.53108549118042,
     0.0
    ],
    "tris": 268,
@@ -735,8 +736,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      58.45000076293945,
-      -0.12592178583145142,
+      26.850000381469727,
+      6.405163764953613,
       0.07000000029802322
      ],
      "tris": 188,
@@ -750,8 +751,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      58.45000076293945,
-      0.0,
+      26.850000381469727,
+      6.53108549118042,
       0.08900830149650574
      ],
      "tris": 80,
@@ -767,13 +768,13 @@
    "category": "Electronics",
    "collision": "Box",
    "size": [
-    2.3000030517578125,
+    2.299999237060547,
     2.062171459197998,
     1.4236764907836914
    ],
    "bottomCenter": [
-    62.25,
-    0.0,
+    30.649999618530273,
+    6.531085729598999,
     0.0
    ],
    "tris": 544,
@@ -784,8 +785,8 @@
      "material": "Glass",
      "transparency": 0,
      "center": [
-      62.25,
-      0.6846179962158203,
+      30.649999618530273,
+      7.215703964233398,
       0.802649974822998
      ],
      "tris": 12,
@@ -799,8 +800,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      62.25,
-      0.0,
+      30.649999618530273,
+      6.531085968017578,
       0.7118382453918457
      ],
      "tris": 256,
@@ -814,8 +815,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      62.25,
-      -0.19608575105667114,
+      30.649999618530273,
+      6.335000038146973,
       0.10100000351667404
      ],
      "tris": 12,
@@ -829,8 +830,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      62.25,
-      0.29411986470222473,
+      30.649999618530273,
+      6.8252058029174805,
       0.7433879375457764
      ],
      "tris": 220,
@@ -844,8 +845,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      62.25,
-      -0.8110857605934143,
+      30.649999618530273,
+      5.720000267028809,
       0.10350000113248825
      ],
      "tris": 44,
@@ -861,13 +862,13 @@
    "category": "Electronics",
    "collision": "Box",
    "size": [
-    0.9499969482421875,
+    0.949999988079071,
     0.9600000381469727,
     1.7000000476837158
    ],
    "bottomCenter": [
-    66.375,
-    0.0,
+    0.4749999940395355,
+    13.40053415298462,
     0.0
    ],
    "tris": 688,
@@ -878,8 +879,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      66.375,
-      0.08000001311302185,
+      0.4749999940395355,
+      13.480534553527832,
       0.8500000238418579
      ],
      "tris": 108,
@@ -893,8 +894,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      66.375,
-      -0.3149999976158142,
+      0.4749999940395355,
+      13.085535049438477,
       0.8500000238418579
      ],
      "tris": 108,
@@ -908,8 +909,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      66.375,
-      -0.4150000214576721,
+      0.4749999940395355,
+      12.98553466796875,
       0.550000011920929
      ],
      "tris": 240,
@@ -923,8 +924,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      66.375,
-      -0.42000001668930054,
+      0.4749999940395355,
+      12.980534553527832,
       0.550000011920929
      ],
      "tris": 80,
@@ -938,8 +939,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      66.375,
-      -0.39500001072883606,
+      0.4749999940395355,
+      13.005534172058105,
       1.2999999523162842
      ],
      "tris": 108,
@@ -953,8 +954,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      66.375,
-      -0.33500000834465027,
+      0.4749999940395355,
+      13.065534591674805,
       0.1599999964237213
      ],
      "tris": 44,
@@ -970,13 +971,13 @@
    "category": "Electronics",
    "collision": "Box",
    "size": [
-    4.1999969482421875,
-    0.4399999976158142,
+    4.199999809265137,
+    0.4399995803833008,
     0.3799999952316284
    ],
    "bottomCenter": [
-    71.44999694824219,
-    0.0,
+    5.549999713897705,
+    13.40053415298462,
     0.0
    ],
    "tris": 528,
@@ -987,8 +988,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      71.44999694824219,
-      0.0,
+      5.549999713897705,
+      13.400533676147461,
       0.1899999976158142
      ],
      "tris": 328,
@@ -1002,8 +1003,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      71.44999694824219,
-      -0.16999998688697815,
+      5.549999713897705,
+      13.230533599853516,
       0.19499999284744263
      ],
      "tris": 108,
@@ -1017,8 +1018,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      71.44999694824219,
-      0.02000001072883606,
+      5.549999713897705,
+      13.420534133911133,
       0.019999999552965164
      ],
      "tris": 48,
@@ -1032,8 +1033,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      73.17999267578125,
-      -0.17499998211860657,
+      7.279999732971191,
+      13.225534439086914,
       0.18000000715255737
      ],
      "tris": 44,
@@ -1050,12 +1051,12 @@
    "collision": "Box",
    "size": [
     0.75,
-    0.6129492521286011,
+    0.6129493713378906,
     0.27390289306640625
    ],
    "bottomCenter": [
-    76.42500305175781,
-    0.0,
+    10.524999618530273,
+    13.400533676147461,
     0.0
    ],
    "tris": 904,
@@ -1066,8 +1067,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      76.42500305175781,
-      0.0066107213497161865,
+      10.524999618530273,
+      13.407144546508789,
       0.09126530587673187
      ],
      "tris": 108,
@@ -1081,8 +1082,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      76.42500305175781,
-      -0.01790514588356018,
+      10.524999618530273,
+      13.382628440856934,
       0.13695144653320312
      ],
      "tris": 616,
@@ -1096,8 +1097,8 @@
      "material": "Glass",
      "transparency": 0,
      "center": [
-      76.53500366210938,
-      0.15921901166439056,
+      10.63499927520752,
+      13.55975341796875,
       0.1909746378660202
      ],
      "tris": 44,
@@ -1111,8 +1112,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      76.41000366210938,
-      -0.001043766736984253,
+      10.510000228881836,
+      13.399490356445312,
       0.14573006331920624
      ],
      "tris": 92,
@@ -1126,8 +1127,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      76.72500610351562,
-      0.2815305292606354,
+      10.82499885559082,
+      13.682064056396484,
       0.1829186975955963
      ],
      "tris": 44,
@@ -1143,13 +1144,13 @@
    "category": "Electronics",
    "collision": "Box",
    "size": [
-    3.2861175537109375,
-    0.9979679584503174,
+    3.286111831665039,
+    0.9979686737060547,
     1.899999976158142
    ],
    "bottomCenter": [
-    80.94305419921875,
-    0.0,
+    15.043055534362793,
+    13.400534629821777,
     0.0
    ],
    "tris": 984,
@@ -1160,8 +1161,8 @@
      "material": "Glass",
      "transparency": 0,
      "center": [
-      80.09304809570312,
-      -0.33601605892181396,
+      14.193056106567383,
+      13.064517974853516,
       1.2750000953674316
      ],
      "tris": 44,
@@ -1175,8 +1176,8 @@
      "material": "Glass",
      "transparency": 0,
      "center": [
-      81.79306030273438,
-      -0.33601605892181396,
+      15.893054962158203,
+      13.064517974853516,
       1.2750000953674316
      ],
      "tris": 44,
@@ -1190,8 +1191,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      80.94305419921875,
-      0.04898397624492645,
+      15.043055534362793,
+      13.449518203735352,
       0.949999988079071
      ],
      "tris": 536,
@@ -1205,8 +1206,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      80.94305419921875,
-      -0.03601604700088501,
+      15.043055534362793,
+      13.364519119262695,
       1.2300000190734863
      ],
      "tris": 144,
@@ -1220,8 +1221,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      80.94305419921875,
-      -0.2910160422325134,
+      15.043055534362793,
+      13.109518051147461,
       1.25
      ],
      "tris": 216,
@@ -1231,6 +1232,251 @@
     }
    },
    "notes": "Dual monitor arm with a base plate on the desk, two 1.6 wide screens angled slightly inward. CleanScreenL/R are the wipe surfaces."
+  },
+  {
+   "name": "CCTVMonitorBank",
+   "category": "Electronics",
+   "collision": "Box",
+   "size": [
+    4.5,
+    1.6767253875732422,
+    2.6700000762939453
+   ],
+   "bottomCenter": [
+    21.436111450195312,
+    13.400533676147461,
+    0.0
+   ],
+   "tris": 3772,
+   "parts": {
+    "CCTVMonitorBank_CleanScreen1": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      19.956111907958984,
+      13.237171173095703,
+      1.0899999141693115
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_CleanScreen2": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      21.436111450195312,
+      13.237171173095703,
+      1.0899999141693115
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_CleanScreen3": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      22.91611099243164,
+      13.237171173095703,
+      1.0899999141693115
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_CleanScreen4": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      19.956111907958984,
+      13.237171173095703,
+      2.1700000762939453
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_CleanScreen5": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      21.436111450195312,
+      13.237171173095703,
+      2.1700000762939453
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_CleanScreen6": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      22.91611099243164,
+      13.237171173095703,
+      2.1700000762939453
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_cctv_grey": {
+     "swatch": "cctv_grey",
+     "color": "8C9196",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.436111450195312,
+      13.272171020507812,
+      0.22499999403953552
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.436111450195312,
+      13.400533676147461,
+      1.3350836038589478
+     ],
+     "tris": 1220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.436111450195312,
+      13.272171020507812,
+      0.32499998807907104
+     ],
+     "tris": 248,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.436912536621094,
+      13.269670486450195,
+      1.2718000411987305
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      22.016111373901367,
+      12.942171096801758,
+      0.9475000500679016
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_cctv_led": {
+     "swatch": "cctv_led",
+     "color": "4BE37A",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      21.016111373901367,
+      12.657171249389648,
+      0.2150000035762787
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_plastic_g": {
+     "swatch": "plastic_g",
+     "color": "9A9FA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.436111450195312,
+      13.221170425415039,
+      1.184999942779541
+     ],
+     "tris": 368,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CCTVMonitorBank_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.311111450195312,
+      13.297170639038086,
+      0.09999999403953552
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CCTVMonitorBank_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.436111450195312,
+      13.622171401977539,
+      1.4950000047683716
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    }
+   },
+   "notes": "Security CCTV monitor bank 4.5 x 1.4 x 2.7 for a desk top: steel riser shelf (open cubby with the DVR recorder and a camera joystick on top), 3 x 2 grid of 1.44 wide monitors on a post-and-crossbar frame, cable bundle down the back into the riser. Screens are CCTVMonitorBank_CleanScreen1..6 (wipe surfaces). Pivot bottom centre: put it on the desk top, back edge to the wall."
   }
- ]
+ ],
+ "buildHash": "1fcd7d49ee98"
 }

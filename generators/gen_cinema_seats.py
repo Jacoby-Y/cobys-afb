@@ -21,6 +21,9 @@ Brief - CinemaArmrestEnd / CinemaArmrestEndR: row-end armrest; the aisle face is
   front of the row looking at it), EndR = aisle on +X.
 Brief - CinemaRowPlate: 0.6 x 0.6 brass plate (wall pivot), raised rim round a dark field = TextFace for the
   row letter A-H in gold, two brass screw heads.
+Brief - CinemaWheelchairBay 4.5 x 6.9 x 0.03 (added 2026-12-14, Big Boy Movies v2): painted floor marking for a
+  wheelchair space: blue outline strips round the bay and a blue square with the white access symbol (head disc,
+  torso, seat/arm bar, leg, open wheel ring) built from thin flat shapes, no texture. ~150 tris. Non-colliding.
 """
 
 import math
@@ -44,6 +47,7 @@ PALETTE.update({
     "cin_red": ("8E1D26", 0.9, 0.0, "SmoothPlastic", 0),        # red seat fabric
     "cin_plate_dk": ("1C1A18", 0.4, 0.0, "SmoothPlastic", 0),   # dark field behind brass letters
     "cin_amber": ("FFB24F", 0.3, 0.0, "Neon", 0),               # aisle light lens
+    "cinx_bay_blue": ("1F5FAE", 0.6, 0.0, "SmoothPlastic", 0),  # accessible-bay floor paint
 })
 
 TILT = 10            # back lean, degrees
@@ -197,6 +201,62 @@ def row_plate(lib, name="CinemaRowPlate"):
         no_collide(a)
 
 
+# ------------------------------------------------------------------ CinemaWheelchairBay
+def flat(a, role, pts, z0, z1, swatch):
+    """Flat floor-paint shape: (x, y) polygon extruded from z0 to z1 (no bevel: it is 0.01-0.02 thick)."""
+    bm = bmesh.new()
+    A = [bm.verts.new((x, y, z0)) for x, y in pts]
+    B = [bm.verts.new((x, y, z1)) for x, y in pts]
+    bm.faces.new(A)
+    bm.faces.new(list(reversed(B)))
+    for i in range(len(pts)):
+        j = (i + 1) % len(pts)
+        bm.faces.new((A[i], A[j], B[j], B[i]))
+    bmesh.ops.triangulate(bm, faces=[f for f in bm.faces if len(f.verts) > 4], ngon_method="EAR_CLIP")
+    return a._finish(role, bm, swatch, smooth=False)
+
+
+def strip(p0, p1, w):
+    """Rectangle of width w along p0 -> p1."""
+    (x0, y0), (x1, y1) = p0, p1
+    L = math.hypot(x1 - x0, y1 - y0)
+    nx, ny = -(y1 - y0) / L * w / 2, (x1 - x0) / L * w / 2
+    return [(x0 + nx, y0 + ny), (x0 - nx, y0 - ny), (x1 - nx, y1 - ny), (x1 + nx, y1 + ny)]
+
+
+def wheelchair_bay(lib, name="CinemaWheelchairBay", W=4.5, D=6.9):
+    with lib.asset(name, category="CinemaAuditorium", collision="Box") as a:
+        hw, hd, s = W / 2, D / 2, 0.22
+        blue, white = "cinx_bay_blue", "paint_w"
+        # outline: four strips, corners overlapped
+        for k, (lo, hi) in enumerate((((-hw, -hd), (hw, -hd + s)), ((-hw, hd - s), (hw, hd)),
+                                      ((-hw, -hd), (-hw + s, hd)), ((hw - s, -hd), (hw, hd)))):
+            flat(a, f"Edge{k}", [(lo[0], lo[1]), (hi[0], lo[1]), (hi[0], hi[1]), (lo[0], hi[1])], 0.0, 0.02, blue)
+        # blue square with the white symbol (symbol 'up' = +Y: reads upright from the front)
+        q = 1.3
+        flat(a, "Square", [(-q, -q), (q, -q), (q, q), (-q, q)], 0.0, 0.02, blue)
+        S = 1.0
+        head = [(-0.12 * S + 0.17 * math.cos(math.tau * k / 10), 0.82 * S + 0.17 * math.sin(math.tau * k / 10))
+                for k in range(10)]
+        flat(a, "Head", head, 0.015, 0.03, white)
+        flat(a, "Torso", strip((-0.2, 0.58), (-0.28, -0.12), 0.2), 0.015, 0.03, white)
+        flat(a, "Arm", strip((-0.24, 0.3), (0.22, 0.3), 0.14), 0.015, 0.03, white)
+        flat(a, "Seat", strip((-0.36, -0.12), (0.38, -0.12), 0.18), 0.015, 0.03, white)
+        flat(a, "Leg", strip((0.32, -0.15), (0.6, -0.78), 0.17), 0.015, 0.03, white)
+        flat(a, "Foot", strip((0.52, -0.78), (0.8, -0.78), 0.14), 0.015, 0.03, white)
+        # wheel: open ring from 120 deg round the bottom to 30 deg (gap where the seat meets it)
+        cx, cy, ro, ri = -0.22, -0.4, 0.66, 0.5
+        angs = [R(120 + 270 * k / 12) for k in range(13)]
+        ring = [(cx + ro * math.cos(t), cy + ro * math.sin(t)) for t in angs] + \
+               [(cx + ri * math.cos(t), cy + ri * math.sin(t)) for t in reversed(angs)]
+        flat(a, "Wheel", ring, 0.015, 0.03, white)
+        no_collide(a)
+        a.rec["notes"] = (
+            f"Wheelchair space floor marking, {W} x {D} x 0.03: blue painted outline (0.22 wide) and a 2.6 blue square "
+            "with the white access symbol. Lay it flat on the floor/tread (pivot = bottom centre); the symbol reads "
+            "upright from the front (-Y side), so face the front toward the aisle. Non-colliding, no texture.")
+
+
 if __name__ == "__main__":
     lib = Library("gen_cinema_seats")
     seat(lib)
@@ -204,4 +264,5 @@ if __name__ == "__main__":
     armrest_end(lib, "CinemaArmrestEnd", -1)
     armrest_end(lib, "CinemaArmrestEndR", 1)
     row_plate(lib)
+    wheelchair_bay(lib)
     lib.finish()

@@ -25,6 +25,10 @@ Brief
   ends of both walls. End cap: trim boards wrapping a free wall end.
 - Floor tiles span z 0 .. 0.2; the walkable top is <Asset>_CleanFloor (concrete: _CleanSurface, garage floor).
 - Budget: <= 2,500 tris per wall piece, <= 600 per floor tile.
+- Big Boy Movies: IntWall4L / 8L / 16L and IntWallDoorL (lobby interior walls 18 tall, same build as IntWall*G; door
+  opening 4.5 x 9 in the 8 piece). TileWainscot4 / 8 / 16: restroom tile lining (wall pivot) for an interior wall face,
+  6.2 tall x 0.15 deep: grout bed, white 0.8 tiles with 0.04 grooves, grey sanitary cove and bullnose cap; it buries
+  the wall's baseboard. No moving or Clean parts.
 """
 
 import os
@@ -35,6 +39,9 @@ import bpy
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
 from lib_common import Asset, Library  # noqa: E402
+from palette import PALETTE  # noqa: E402
+
+PALETTE.update({"tile_trim": ("8F979C", 0.35, 0.0, "SmoothPlastic", 0)})   # grey cove / bullnose trim tile (TileWainscot)
 
 
 def fuse_kept(asset):
@@ -424,5 +431,73 @@ with lib.asset("ExtWallWin6CounterG", "ShellWalls", PCD,
                      "kitchen counter (3.8 above the wall base). Fill with WindowOverCounter6 at the wall line, z 4.4. "
                      + no_collide_note("ext")) as a:
     ext_wall(a, 8, H_G, [(-3.0, 3.0, 4.4, 10.0)])
+
+# ------------------------------------------------------------------ Big Boy Movies: lobby-height interior walls
+H_L = 18.0          # theater lobby / concessions / box office ceiling height
+for L in (4, 8, 16):
+    with lib.asset(f"IntWall{L}L", "ShellWalls", "Box",
+                   notes=f"Lobby interior wall {L} long, 0.6 thick, {H_L} tall (theater lobby side: ceiling 18). Same "
+                         "build as IntWall*G: plaster both sides as separate meshes _PlasterFront (-Y) / _PlasterBack "
+                         "(+Y), white baseboards. Pivot = wall line at the base. " + no_collide_note("int")) as a:
+        int_wall(a, L, H_L, [])
+with lib.asset("IntWallDoorL", "ShellWalls", PCD,
+               notes=f"Lobby interior wall 8 long, {H_L} tall, with a centred door opening 4.5 wide x 9 tall from the "
+                     "base (3 ft door). Baseboards stop 0.35 from the opening (a door unit's casing laps 0.35 onto each "
+                     "face). " + no_collide_note("int")) as a:
+    int_wall(a, 8, H_L, door(4.5, 9.0))
+
+
+# ------------------------------------------------------------------ restroom tile wainscot lining
+WS_T = 0.15                      # lining depth: tile face 0.15 off the plaster (covers the 0.1 baseboard)
+WS_TILE = 0.8                    # field tile 0.8 x 0.8, grout joint 0.04
+WS_COVE, WS_CAP0, WS_TOP = 0.6, 5.4, 6.2
+
+
+def wall_tile(bm, x0, x1, z0, z1, yb, yf, ins):
+    """Wall tile facing -Y: back at yb (buried in the grout bed), face at yf with chamfered edges (inset ins)."""
+    b = [bm.verts.new(p) for p in ((x0, yb, z0), (x1, yb, z0), (x1, yb, z1), (x0, yb, z1))]
+    f = [bm.verts.new(p) for p in ((x0 + ins, yf, z0 + ins), (x1 - ins, yf, z0 + ins), (x1 - ins, yf, z1 - ins),
+                                   (x0 + ins, yf, z1 - ins))]
+    for i in range(4):
+        j = (i + 1) % 4
+        bm.faces.new((b[i], b[j], f[j], f[i]))
+    bm.faces.new(f)
+
+
+def tile_wainscot(a, L):
+    g = 0.04
+    n = round(L / WS_TILE)
+    xs = [-L / 2 + k * L / n for k in range(n + 1)]
+    # grout bed: covers the wall face (and buries the 0.1 baseboard), top hidden under the bullnose
+    box(a, "Bed", (-L / 2, -0.11, 0.0), (L / 2, 0.0, WS_TOP - 0.1), "grout")
+    # field: 6 rows of 0.8 tiles, joints on a 0.8 grid from the piece end (half joints at the ends so pieces chain)
+    rows = round((WS_CAP0 - WS_COVE) / WS_TILE)
+    bm = bmesh.new()
+    for r in range(rows):
+        z0 = WS_COVE + r * WS_TILE
+        for xa, xb in zip(xs, xs[1:]):
+            wall_tile(bm, xa + g / 2, xb - g / 2, z0 + g / 2, z0 + WS_TILE - g / 2, -0.105, -WS_T, 0.02)
+    a._finish("Tile", bm, "tile_bath")
+    # sanitary cove base (toe out onto the floor, hidden below the 0.2 floor finish) and bullnose cap, same joints
+    cove = [(-0.105, 0.0), (-0.32, 0.0), (-0.32, 0.22), (-0.235, 0.29), (-0.165, 0.4), (-WS_T, WS_COVE - g / 2),
+            (-0.105, WS_COVE - g / 2)]
+    cap = [(-0.105, WS_CAP0 + g / 2), (-WS_T, WS_CAP0 + g / 2), (-WS_T, 5.92), (-0.135, 6.06), (-0.095, 6.15),
+           (-0.04, WS_TOP), (0.0, WS_TOP), (0.0, WS_TOP - 0.12)]
+    for xa, xb in zip(xs, xs[1:]):
+        prism(a, "Trim", cove, xa + g / 2, xb - g / 2, "tile_trim")
+        prism(a, "Trim", cap, xa + g / 2, xb - g / 2, "tile_trim")
+
+
+for L in (4, 8, 16):
+    with lib.asset(f"TileWainscot{L}", "ShellWalls", "Box", pivot="wall",
+                   notes=f"Restroom tile wainscot lining {L} long for an interior wall face: white 0.8 ceramic tile "
+                         "with 0.04 grout joints, grey sanitary cove base and bullnose cap, 6.2 tall (6 above the 0.2 "
+                         "floor finish), 0.15 deep (toe of the cove 0.32 at the floor, hidden under the floor finish). "
+                         "Wall pivot = centre of the back face: back face on the plaster face (0.3 off the wall line of "
+                         "an IntWall), bottom at the wall base, so the pivot sits 3.1 above the wall base. It buries "
+                         "the wall's baseboard. Ends unbevelled with half joints: chain on the length (next pivot = "
+                         "previous + (L1 + L2) / 2). Free ends show the grout bed: stop runs at a corner or door "
+                         "casing.") as a:
+        tile_wainscot(a, L)
 
 lib.finish()

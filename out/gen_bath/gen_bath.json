@@ -1,6 +1,7 @@
 {
  "generator": "gen_bath",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_gen_bath",
  "assets": [
   {
@@ -567,13 +568,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    3.410003662109375,
-    0.6062592267990112,
+    3.4100000858306885,
+    0.6062588691711426,
     6.400000095367432
    ],
    "bottomCenter": [
-    43.76102066040039,
-    0.0,
+    1.7050000429153442,
+    8.262499570846558,
     0.0
    ],
    "tris": 1842,
@@ -584,8 +585,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      43.76102066040039,
-      -0.07812961935997009,
+      1.7050001621246338,
+      8.184370040893555,
       3.5
      ],
      "tris": 108,
@@ -599,8 +600,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      44.849769592285156,
-      -0.013930097222328186,
+      2.793750047683716,
+      8.24856948852539,
       3.5999999046325684
      ],
      "tris": 442,
@@ -614,8 +615,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      43.76102066040039,
-      0.13499999046325684,
+      1.7050000429153442,
+      8.397499084472656,
       5.3708648681640625
      ],
      "tris": 288,
@@ -629,8 +630,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      43.76102066040039,
-      -0.07812961935997009,
+      1.7049999237060547,
+      8.184370040893555,
       3.2100000381469727
      ],
      "tris": 216,
@@ -644,8 +645,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      43.76102066040039,
-      -0.035629622638225555,
+      1.7050000429153442,
+      8.226869583129883,
       2.7820000648498535
      ],
      "tris": 636,
@@ -659,8 +660,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      43.76102066040039,
-      -0.23062962293624878,
+      1.7050000429153442,
+      8.031869888305664,
       6.170000076293945
      ],
      "tris": 152,
@@ -681,8 +682,8 @@
     1.781385064125061
    ],
    "bottomCenter": [
-    51.96602249145508,
-    0.0,
+    9.90999984741211,
+    8.262499809265137,
     0.0
    ],
    "tris": 3904,
@@ -693,8 +694,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      49.96602249145508,
-      -0.10000000894069672,
+      7.909999847412109,
+      8.16249942779541,
       0.8810001611709595
      ],
      "tris": 502,
@@ -708,8 +709,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      53.96602249145508,
-      -0.10000000894069672,
+      11.90999984741211,
+      8.16249942779541,
       0.8810001611709595
      ],
      "tris": 502,
@@ -723,8 +724,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      51.96602249145508,
-      0.0,
+      9.90999984741211,
+      8.262499809265137,
       0.9500001668930054
      ],
      "tris": 728,
@@ -738,8 +739,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      51.96602249145508,
-      -0.10000000894069672,
+      9.90999984741211,
+      8.162500381469727,
       0.8410000801086426
      ],
      "tris": 620,
@@ -753,8 +754,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      52.04669189453125,
-      0.20899057388305664,
+      9.990668296813965,
+      8.471490859985352,
       1.2181925773620605
      ],
      "tris": 1192,
@@ -768,8 +769,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      51.96602249145508,
-      0.06000003218650818,
+      9.90999984741211,
+      8.322500228881836,
       0.5549998879432678
      ],
      "tris": 360,
@@ -786,12 +787,12 @@
    "collision": "Box",
    "size": [
     1.0999984741210938,
-    0.38499999046325684,
+    0.38500022888183594,
     1.7572219371795654
    ],
    "bottomCenter": [
-    59.016021728515625,
-    0.0,
+    16.96000099182129,
+    8.262499809265137,
     0.0
    ],
    "tris": 600,
@@ -802,8 +803,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      59.016021728515625,
-      0.032499998807907104,
+      16.96000099182129,
+      8.295000076293945,
       1.0572220087051392
      ],
      "tris": 108,
@@ -817,8 +818,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      59.016021728515625,
-      -0.1274999976158142,
+      16.96000099182129,
+      8.135000228881836,
       1.1372220516204834
      ],
      "tris": 108,
@@ -832,8 +833,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      59.016021728515625,
-      -0.05500000715255737,
+      16.96000099182129,
+      8.207500457763672,
       0.9422221183776855
      ],
      "tris": 152,
@@ -847,8 +848,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      59.016021728515625,
-      -0.1340000033378601,
+      16.96000099182129,
+      8.128499984741211,
       0.9782897233963013
      ],
      "tris": 188,
@@ -862,8 +863,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      59.016021728515625,
-      -0.004999995231628418,
+      16.96000099182129,
+      8.257499694824219,
       0.1972220242023468
      ],
      "tris": 44,
@@ -880,13 +881,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    0.94000244140625,
-    0.6149999499320984,
+    0.9399986267089844,
+    0.6149997711181641,
     1.1265078783035278
    ],
    "bottomCenter": [
-    62.5360221862793,
-    0.0,
+    20.479999542236328,
+    8.262499809265137,
     0.0
    ],
    "tris": 948,
@@ -897,8 +898,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      62.5360221862793,
-      0.008013293147087097,
+      20.479999542236328,
+      8.270513534545898,
       0.6265078783035278
      ],
      "tris": 620,
@@ -912,8 +913,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      62.5360221862793,
-      -0.072752445936203,
+      20.479999542236328,
+      8.189746856689453,
       0.1301635503768921
      ],
      "tris": 156,
@@ -927,8 +928,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      62.5360221862793,
-      0.0,
+      20.479999542236328,
+      8.262499809265137,
       0.5551143884658813
      ],
      "tris": 172,
@@ -945,13 +946,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    0.44000244140625,
-    0.3199999928474426,
+    0.4399986267089844,
+    0.31999969482421875,
     0.7288000583648682
    ],
    "bottomCenter": [
-    65.72602081298828,
-    0.0,
+    23.670000076293945,
+    8.262499809265137,
     0.0
    ],
    "tris": 524,
@@ -962,8 +963,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      65.72602081298828,
-      0.019999995827674866,
+      23.670000076293945,
+      8.282499313354492,
       0.3988000154495239
      ],
      "tris": 188,
@@ -977,8 +978,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      65.72602081298828,
-      -0.11749997735023499,
+      23.670000076293945,
+      8.144999504089355,
       0.5088000297546387
      ],
      "tris": 108,
@@ -992,8 +993,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      65.72602081298828,
-      -0.07000000029802322,
+      23.670000076293945,
+      8.192499160766602,
       0.16439999639987946
      ],
      "tris": 228,
@@ -1004,6 +1005,875 @@
    },
    "notes": "Soap dispenser, wall pivot (back centre). Mount beside each faucet, box bottom ~3.8 above the floor.",
    "pivot": "wall"
+  },
+  {
+   "name": "StallFrontWideA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    4.549999237060547,
+    0.6662554740905762,
+    6.400000095367432
+   ],
+   "bottomCenter": [
+    28.665000915527344,
+    8.262500047683716,
+    0.0
+   ],
+   "tris": 2154,
+   "parts": {
+    "StallFrontWideA_Door": {
+     "swatch": "laminate_cg",
+     "color": "B2B9C1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.4950008392334,
+      8.21436882019043,
+      3.5
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StallFrontWideA_DoorLatch": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.983749389648438,
+      8.21436882019043,
+      3.112499713897705
+     ],
+     "tris": 754,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "StallFrontWideA_DoorHook": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.4950008392334,
+      8.427497863769531,
+      5.3708648681640625
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "StallFrontWideA_laminate_cg": {
+     "swatch": "laminate_cg",
+     "color": "B2B9C1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.665000915527344,
+      8.21436882019043,
+      3.2100000381469727
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StallFrontWideA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.665000915527344,
+      8.256868362426758,
+      2.7820000648498535
+     ],
+     "tris": 636,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "StallFrontWideA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.665000915527344,
+      8.061868667602539,
+      6.170000076293945
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Toilet stall front: hinge pilaster (-X) + strike pilaster (+X) 6.4 tall, headrail on the front (-Y) face. StallFrontWideA_Door (3.2 W, 1.0-6.0 high) is a moving part: hinge axis x = -1.785, y = -0.048 from the pivot, swings in (+Y). DoorLatch and DoorHook move with the door. Side partitions butt the pilasters' back (+Y) face; place fronts 4.50 apart for a row. Accessible stall front (wide door, wide strike pilaster): U pulls on both faces move with the door (part of DoorLatch); it can swing either way (real accessible doors swing out, -Y)."
+  },
+  {
+   "name": "SinkCounterTripleA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    15.0,
+    2.6999998092651367,
+    2.1619958877563477
+   ],
+   "bottomCenter": [
+    7.5,
+    15.512499332427979,
+    0.0
+   ],
+   "tris": 3948,
+   "parts": {
+    "SinkCounterTripleA_CleanBasinL": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.5,
+      15.362499237060547,
+      1.0809999704360962
+     ],
+     "tris": 218,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "SinkCounterTripleA_CleanBasinC": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      15.362499237060547,
+      1.0809999704360962
+     ],
+     "tris": 218,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "SinkCounterTripleA_CleanBasinR": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      15.362499237060547,
+      1.0809999704360962
+     ],
+     "tris": 218,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "SinkCounterTripleA_quartz": {
+     "swatch": "quartz",
+     "color": "ECE8E0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      15.51249885559082,
+      1.375
+     ],
+     "tris": 920,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "SinkCounterTripleA_porcelain": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      15.362500190734863,
+      1.0410000085830688
+     ],
+     "tris": 618,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "SinkCounterTripleA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      15.916319847106934,
+      1.508497953414917
+     ],
+     "tris": 1092,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "SinkCounterTripleA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      15.966712951660156,
+      1.838832139968872
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SinkCounterTripleA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.5,
+      15.57249927520752,
+      0.6549999713897705
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Wall-hung 3-basin commercial counter 15.0 x 2.7, back (+Y) on the wall, backsplash, no cabinet. Counter top 3.2 above the floor: put the pivot (bbox bottom centre = bracket feet) 1.75 above the floor. Sensor faucets. CleanBasinL / C / R = basin insides (scrub). Mirror: use gen_frames."
+  },
+  {
+   "name": "UrinalScreenA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    0.6259994506835938,
+    3.0,
+    5.5
+   ],
+   "bottomCenter": [
+    17.812999725341797,
+    15.512500762939453,
+    0.0
+   ],
+   "tris": 744,
+   "parts": {
+    "UrinalScreenA_laminate_cg": {
+     "swatch": "laminate_cg",
+     "color": "B2B9C1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.812999725341797,
+      15.512500762939453,
+      3.25
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "UrinalScreenA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.812999725341797,
+      15.687500953674316,
+      2.5
+     ],
+     "tris": 636,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "Privacy screen between urinals, wall pivot (back centre, wall = +Y): 3.0 out from the wall, laminate panel 1.0-5.5 above the floor on 2 wall brackets + a floor post. The post foot is the bbox bottom: put the pivot 2.75 above the floor. Place it midway between two UrinalA (urinal centres ~2.5 apart).",
+   "pivot": "wall"
+  },
+  {
+   "name": "GrabBarA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    2.9926986694335938,
+    0.3899993896484375,
+    0.3726983964443207
+   ],
+   "bottomCenter": [
+    22.12234878540039,
+    15.512499809265137,
+    0.0
+   ],
+   "tris": 548,
+   "parts": {
+    "GrabBarA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.12234878540039,
+      15.512499809265137,
+      0.18634919822216034
+     ],
+     "tris": 548,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Stainless grab bar 3.0 long (1.5 in bar on concealed flanges), wall pivot (back centre). Mount the bar ~2.6-2.8 above the floor, horizontal, beside / behind ToiletA.",
+   "pivot": "wall"
+  },
+  {
+   "name": "GrabBarLongA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    4.492698669433594,
+    0.3899993896484375,
+    0.3726983964443207
+   ],
+   "bottomCenter": [
+    28.365047454833984,
+    15.512499809265137,
+    0.0
+   ],
+   "tris": 548,
+   "parts": {
+    "GrabBarLongA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.365047454833984,
+      15.512499809265137,
+      0.18634919822216034
+     ],
+     "tris": 548,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Stainless grab bar 4.5 long (1.5 in bar on concealed flanges), wall pivot (back centre). Mount the bar ~2.6-2.8 above the floor, horizontal, beside / behind ToiletA.",
+   "pivot": "wall"
+  },
+  {
+   "name": "ToiletPaperHolderA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    1.2690505981445312,
+    0.5850000381469727,
+    1.5845247507095337
+   ],
+   "bottomCenter": [
+    33.74592208862305,
+    15.512500286102295,
+    0.0
+   ],
+   "tris": 996,
+   "parts": {
+    "ToiletPaperHolderA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.74592208862305,
+      15.522500038146973,
+      0.9500000476837158
+     ],
+     "tris": 460,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ToiletPaperHolderA_paper_w": {
+     "swatch": "paper_w",
+     "color": "F3F0E8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.74592208862305,
+      15.545000076293945,
+      0.7599999904632568
+     ],
+     "tris": 284,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperHolderA_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.74592208862305,
+      15.545000076293945,
+      0.949999988079071
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ToiletPaperHolderA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.74592208862305,
+      15.295000076293945,
+      0.44999998807907104
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ToiletPaperHolderA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.74592208862305,
+      15.237500190734863,
+      1.3499999046325684
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "ToiletPaperHolderA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.74592208862305,
+      15.255001068115234,
+      0.9900000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Jumbo-roll toilet paper dispenser (stainless), wall pivot (back centre). The housing centre is 0.16 above the pivot (tail hangs below). Mount the housing centre ~3.2 above the floor, beside ToiletA.",
+   "pivot": "wall"
+  },
+  {
+   "name": "BabyChangingStationA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    4.459999084472656,
+    0.5100002288818359,
+    2.7921204566955566
+   ],
+   "bottomCenter": [
+    39.11044692993164,
+    15.512499809265137,
+    0.0
+   ],
+   "tris": 926,
+   "parts": {
+    "BabyChangingStationA_CleanTable": {
+     "swatch": "bath_koala_cream",
+     "color": "E3DFD4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.11044692993164,
+      15.412500381469727,
+      1.3960602283477783
+     ],
+     "tris": 554,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BabyChangingStationA_bath_koala_grey": {
+     "swatch": "bath_koala_grey",
+     "color": "A8A69F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.11044692993164,
+      15.65250015258789,
+      1.3960602283477783
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BabyChangingStationA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.11044692993164,
+      15.467499732971191,
+      0.19606025516986847
+     ],
+     "tris": 216,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Fold-down baby changing station (Koala-style, horizontal), modelled closed; wall pivot (back centre). BabyChangingStationA_CleanTable is the bed: a moving part that folds down 90 deg on the hinge axis x along the bottom, y = -0.30, z = -1.20 from the pivot (bed face up once open, wipe it). Mount the bottom ~2.0 above the floor: pivot at floor + 3.40.",
+   "pivot": "wall"
+  },
+  {
+   "name": "DrinkingFountainA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    1.8921293020248413,
+    1.789999008178711,
+    1.272515892982483
+   ],
+   "bottomCenter": [
+    0.9460646510124207,
+    22.90750026702881,
+    0.0
+   ],
+   "tris": 1156,
+   "parts": {
+    "DrinkingFountainA_CleanBasin": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.9460646510124207,
+      23.012500762939453,
+      1.059999942779541
+     ],
+     "tris": 214,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "DrinkingFountainA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.9460646510124207,
+      22.922969818115234,
+      0.7749999761581421
+     ],
+     "tris": 310,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "DrinkingFountainA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.9460646510124207,
+      22.897499084472656,
+      0.681257963180542
+     ],
+     "tris": 588,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "DrinkingFountainA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.9460646510124207,
+      23.77750015258789,
+      0.574999988079071
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Wall-hung stainless drinking fountain, wall pivot (back centre). CleanBasin = bowl inside (scrub). Mount the rim 3.3 above the floor: pivot at floor + 2.69.",
+   "pivot": "wall"
+  },
+  {
+   "name": "DrinkingFountainPairA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    3.892129421234131,
+    1.789999008178711,
+    1.9725159406661987
+   ],
+   "bottomCenter": [
+    6.338194131851196,
+    22.90750026702881,
+    0.0
+   ],
+   "tris": 2268,
+   "parts": {
+    "DrinkingFountainPairA_CleanBasinLo": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.338193893432617,
+      23.012500762939453,
+      1.059999942779541
+     ],
+     "tris": 214,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "DrinkingFountainPairA_CleanBasinHi": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.338193893432617,
+      23.012500762939453,
+      1.7599999904632568
+     ],
+     "tris": 214,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "DrinkingFountainPairA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.338193893432617,
+      22.922969818115234,
+      1.125
+     ],
+     "tris": 620,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "DrinkingFountainPairA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.338193893432617,
+      22.897499084472656,
+      1.0312579870224
+     ],
+     "tris": 1176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "DrinkingFountainPairA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.338193893432617,
+      23.77750015258789,
+      0.8999999761581421
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Wall-hung stainless drinking fountain pair (hi-lo, accessible low bowl on the -X side), wall pivot (back centre). CleanBasinLo / CleanBasinHi = bowl inside (scrub). Mount the low rim 3.3 above the floor: pivot at floor + 3.04.",
+   "pivot": "wall"
+  },
+  {
+   "name": "RestroomSignMen",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    0.7999992370605469,
+    0.07559967041015625,
+    0.800000011920929
+   ],
+   "bottomCenter": [
+    11.184258460998535,
+    22.907499313354492,
+    0.0
+   ],
+   "tris": 350,
+   "parts": {
+    "RestroomSignMen_bath_sign_navy": {
+     "swatch": "bath_sign_navy",
+     "color": "2B3D57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.184258460998535,
+      22.915298461914062,
+      0.4000000059604645
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RestroomSignMen_appliance": {
+     "swatch": "appliance",
+     "color": "F0F0ED",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.184258460998535,
+      22.879499435424805,
+      0.4061223864555359
+     ],
+     "tris": 306,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.03
+    }
+   },
+   "notes": "Restroom door sign plate, wall pivot (back centre). Put it on the latch side of the door (or on the door), centre ~6.0 above the floor. Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "RestroomSignWomen",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    0.7999992370605469,
+    0.07559967041015625,
+    0.800000011920929
+   ],
+   "bottomCenter": [
+    14.484258651733398,
+    22.907499313354492,
+    0.0
+   ],
+   "tris": 402,
+   "parts": {
+    "RestroomSignWomen_bath_sign_navy": {
+     "swatch": "bath_sign_navy",
+     "color": "2B3D57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.484258651733398,
+      22.915298461914062,
+      0.4000000059604645
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RestroomSignWomen_appliance": {
+     "swatch": "appliance",
+     "color": "F0F0ED",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.484258651733398,
+      22.879499435424805,
+      0.4061223864555359
+     ],
+     "tris": 358,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.03
+    }
+   },
+   "notes": "Restroom door sign plate, wall pivot (back centre). Put it on the latch side of the door (or on the door), centre ~6.0 above the floor. Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "RestroomSignStaff",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    0.7999992370605469,
+    0.07559967041015625,
+    0.800000011920929
+   ],
+   "bottomCenter": [
+    17.784257888793945,
+    22.907499313354492,
+    0.0
+   ],
+   "tris": 560,
+   "parts": {
+    "RestroomSignStaff_bath_sign_navy": {
+     "swatch": "bath_sign_navy",
+     "color": "2B3D57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.784257888793945,
+      22.915298461914062,
+      0.4000000059604645
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RestroomSignStaff_appliance": {
+     "swatch": "appliance",
+     "color": "F0F0ED",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.794170379638672,
+      22.879499435424805,
+      0.42632633447647095
+     ],
+     "tris": 516,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.03
+    }
+   },
+   "notes": "Restroom door sign plate, wall pivot (back centre). Put it on the latch side of the door (or on the door), centre ~6.0 above the floor. Non-colliding.",
+   "pivot": "wall"
   }
- ]
+ ],
+ "buildHash": "3a57cf735fbe"
 }

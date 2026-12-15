@@ -29,6 +29,9 @@ Brief
 - CinemaBanquetteColumn 2.7 dia x ~3.9: fluted brass centre column with a brass planter bowl and soil (_Soil).
 - CinemaBoxOfficeBackdrop 26.6 x 10.6 x 0.45: walnut board wall with reveals, brass perimeter frame, brass sunray
   inlay fanning from behind the counter, a showtimes board (_ArtFace) and a sign band (_TextFace).
+- CinemaBoxOfficeBackdropS 18 x 10 x 0.45 (added 2026-12-14, Big Boy Movies v2, for the 21-wide box office wall):
+  the same walnut / brass / sunray design scaled down: 8 boards, showtimes board 9.2 x 3.2 (_ArtFace), sign band
+  12 x 1.0 (_TextFace), plus two small brass-framed "now showing" poster panels 2.1 x 3.05 (_PosterL / _PosterR) either side.
 - CinemaSconce 1.3 x 1.55 x 0.35: brass back plate, frosted fan shade (dim warm Neon) with brass ribs, stepped
   brass cap 1.3 wide; one soft light (0.3).
 - Budgets: decor <= 600 where small, furniture <= 2,500, banquette (upholstery) <= 6,000.
@@ -519,6 +522,59 @@ def backdrop(lib, name="CinemaBoxOfficeBackdrop", W=26.6, H=10.6, D=0.45):
         no_collide(a, *[f"Ray{k}" for k in range(17)], "Sun")
 
 
+def backdrop_small(lib, name="CinemaBoxOfficeBackdropS", W=18.0, H=10.0, D=0.45):
+    """CinemaBoxOfficeBackdrop design at a smaller size (own function: the original stays untouched)."""
+    bx, z0, z1 = 4.6, 4.7, 7.9          # showtimes board half width, bottom, top
+    sx_, s0, s1 = 6.0, 8.35, 9.35       # sign band half width, bottom, top
+    with lib.asset(name, CAT, "Box", pivot="wall",
+                   notes=f"Smaller box office backdrop wall {W:.0f} x {H:.0f} x {D}, for the 21-wide box office wall: "
+                         f"walnut boards with reveals, brass perimeter frame, brass sunray inlay. "
+                         f"{name}_ArtFace = showtimes board ({2 * bx:.1f} x {z1 - z0:.1f}, z {z0}-{z1} above the "
+                         f"floor, front face at y -0.42): showtimes image / SurfaceGui on its Front face. {name}_TextFace "
+                         f"= sign band ({2 * sx_:.0f} x {s1 - s0:.1f}, z {s0}-{s1}): SurfaceGui Front face, 'BOX OFFICE'. "
+                         f"{name}_PosterL / _PosterR = small poster panels (2.1 x 3.05, z 4.55-7.6) either side of the "
+                         f"board: poster images on their Front faces. Back on the wall, pivot y = floor + {H / 2:.1f}; "
+                         f"the box office counter stands in front of the centre.") as a:
+        hw = W / 2
+        a.rbox("Back", (-hw + 0.2, -0.16, 0.2), (hw - 0.2, 0.0, H - 0.2), "wood_dk")
+        n = 8
+        bw = (W - 0.8) / n
+        for k in range(n):
+            x0 = -hw + 0.4 + k * bw
+            a.rbox(f"Board{k}", (x0 + 0.03, -0.26, 0.4), (x0 + bw - 0.03, -0.14, H - 0.4), "walnut", bev=0.03)
+        o = [(-hw, 0), (hw, 0), (hw, H), (-hw, H)]
+        f = 0.4
+        i_ = [(-hw + f, f), (hw - f, f), (hw - f, H - f), (-hw + f, H - f)]
+        for k in range(4):
+            j = (k + 1) % 4
+            extrude(a, f"Frame{k}", [o[k], o[j], i_[j], i_[k]], "y", 0.0, -D, "brass", bev=0.04)
+        # sunray inlay fanning from a half sun on the bottom frame
+        cz, r0 = f, 2.0
+        nr = 13
+        for k in range(nr):
+            ang = R(10 + 160 * k / (nr - 1))
+            dx, dz = math.cos(ang), math.sin(ang)
+            ts = [(hw - f - 0.15) / abs(dx)] if abs(dx) > 1e-4 else []
+            ts.append((H - f - 0.15 - cz) / dz)
+            L = min(ts) - r0
+            mid = Vector((dx * (r0 + L / 2), -0.28, cz + dz * (r0 + L / 2)))
+            w = 0.18 if k % 2 == 0 else 0.1
+            a.rbox(f"Ray{k}", mid - Vector((L / 2, 0.06, w / 2)), mid + Vector((L / 2, 0.06, w / 2)), "brass",
+                   bev=0.015, rot=(0, -ang, 0))
+        half = [(1.8 * math.cos(R(t)), cz - 0.02 + 1.8 * math.sin(R(t))) for t in range(0, 181, 12)]
+        extrude(a, "Sun", half, "y", -0.2, -0.36, "brass", bev=0.04)
+        # showtimes board, sign band, two poster panels
+        a.rbox("BoardFrame", (-bx - 0.15, -0.36, z0 - 0.15), (bx + 0.15, -0.14, z1 + 0.15), "brass", bev=0.04, seg=2)
+        a.rbox("ArtFace", (-bx, -0.42, z0), (bx, -0.3, z1), "cin_board", bev=0.02, keep=True)
+        a.rbox("SignFrame", (-sx_ - 0.15, -0.36, s0 - 0.15), (sx_ + 0.15, -0.14, s1 + 0.15), "brass", bev=0.04, seg=2)
+        a.rbox("TextFace", (-sx_, -0.42, s0), (sx_, -0.3, s1), "cin_red", bev=0.02, keep=True)
+        for side, role in ((-1, "PosterL"), (1, "PosterR")):
+            xc = side * 6.8
+            a.rbox(f"{role}Frame", (xc - 1.2, -0.36, 4.4), (xc + 1.2, -0.14, 7.75), "brass", bev=0.04, seg=2)
+            a.rbox(role, (xc - 1.05, -0.42, 4.55), (xc + 1.05, -0.3, 7.6), "cin_board", bev=0.02, keep=True)
+        no_collide(a, *[f"Ray{k}" for k in range(nr)], "Sun")
+
+
 # ------------------------------------------------------------------ CinemaSconce
 def sconce(lib, name="CinemaSconce"):
     with lib.asset(name, CAT, "Box", pivot="wall",
@@ -572,4 +628,5 @@ if __name__ == "__main__":
     banquette_column(lib)
     backdrop(lib)
     sconce(lib)
+    backdrop_small(lib)
     lib.finish()

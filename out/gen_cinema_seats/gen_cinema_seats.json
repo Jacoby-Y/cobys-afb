@@ -1,6 +1,7 @@
 {
  "generator": "gen_cinema_seats",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_gen_cinema_seats",
  "assets": [
   {
@@ -461,6 +462,56 @@
    },
    "notes": "Brass row-letter plate 0.6 x 0.6, wall pivot (back centre). Mount on the aisle face of CinemaArmrestEnd / EndR. CinemaRowPlate_TextFace = the dark field (0.42 x 0.42): put a SurfaceGui on its front face with the row letter (A-H) in gold. Non-colliding.",
    "pivot": "wall"
+  },
+  {
+   "name": "CinemaWheelchairBay",
+   "category": "CinemaAuditorium",
+   "collision": "Box",
+   "size": [
+    4.5,
+    6.900000095367432,
+    0.029999999329447746
+   ],
+   "bottomCenter": [
+    19.559999465942383,
+    0.0,
+    0.0
+   ],
+   "tris": 256,
+   "parts": {
+    "CinemaWheelchairBay_cinx_bay_blue": {
+     "swatch": "cinx_bay_blue",
+     "color": "1F5FAE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.559999465942383,
+      0.0,
+      0.009999999776482582
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaWheelchairBay_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.522823333740234,
+      -0.0363369882106781,
+      0.022499999031424522
+     ],
+     "tris": 196,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Wheelchair space floor marking, 4.5 x 6.9 x 0.03: blue painted outline (0.22 wide) and a 2.6 blue square with the white access symbol. Lay it flat on the floor/tread (pivot = bottom centre); the symbol reads upright from the front (-Y side), so face the front toward the aisle. Non-colliding, no texture."
   }
- ]
+ ],
+ "buildHash": "16275681a8c5"
 }

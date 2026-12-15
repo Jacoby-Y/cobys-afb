@@ -1,6 +1,7 @@
 {
  "generator": "kit_office",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_kit_office",
  "assets": [
   {
@@ -325,12 +326,12 @@
    "collision": "Box",
    "size": [
     4.0,
-    1.159999966621399,
+    1.1599998474121094,
     14.0
    ],
    "bottomCenter": [
-    32.70000076293945,
-    0.0,
+    2.0,
+    5.929999828338623,
     0.0
    ],
    "tris": 84,
@@ -341,8 +342,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      32.70000076293945,
-      -0.48000001907348633,
+      2.0,
+      5.449999809265137,
       7.0
      ],
      "tris": 12,
@@ -356,8 +357,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      32.70000076293945,
-      0.48000001907348633,
+      2.0,
+      6.409999847412109,
       7.0
      ],
      "tris": 12,
@@ -371,8 +372,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      32.70000076293945,
-      0.0,
+      2.0,
+      5.929999828338623,
       7.0
      ],
      "tris": 12,
@@ -386,8 +387,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      32.70000076293945,
-      0.0,
+      2.0,
+      5.929999828338623,
       0.25
      ],
      "tris": 48,
@@ -404,12 +405,12 @@
    "collision": "PreciseConvexDecomposition",
    "size": [
     6.0,
-    1.159999966621399,
+    1.1599998474121094,
     14.0
    ],
    "bottomCenter": [
-    40.20000076293945,
-    0.0,
+    9.5,
+    5.929999828338623,
     0.0
    ],
    "tris": 932,
@@ -420,8 +421,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      40.20000076293945,
-      -0.48000001907348633,
+      9.5,
+      5.449999809265137,
       7.0
      ],
      "tris": 36,
@@ -435,8 +436,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      40.20000076293945,
-      0.48000001907348633,
+      9.5,
+      6.409999847412109,
       7.0
      ],
      "tris": 36,
@@ -450,8 +451,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      40.20000076293945,
-      0.0,
+      9.5,
+      5.929999828338623,
       7.0
      ],
      "tris": 36,
@@ -465,8 +466,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      40.20000076293945,
-      0.0,
+      9.5,
+      5.929999828338623,
       0.25
      ],
      "tris": 96,
@@ -480,8 +481,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      40.20000076293945,
-      0.0,
+      9.5,
+      5.929999828338623,
       4.650000095367432
      ],
      "tris": 528,
@@ -495,8 +496,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      40.176002502441406,
-      -0.35877642035484314,
+      9.47599983215332,
+      5.571223258972168,
       4.625
      ],
      "tris": 200,
@@ -512,13 +513,13 @@
    "category": "OfficeKit",
    "collision": "Box",
    "size": [
-    3.8000030517578125,
-    0.8472614884376526,
+    3.799999237060547,
+    0.8472614288330078,
     8.899999618530273
    ],
    "bottomCenter": [
-    47.60000228881836,
-    0.0,
+    16.899999618530273,
+    5.929999828338623,
     0.0
    ],
    "tris": 1064,
@@ -529,8 +530,8 @@
      "material": "Glass",
      "transparency": 0.6,
      "center": [
-      48.72500228881836,
-      -2.9802322387695312e-08,
+      18.024999618530273,
+      5.929999828338623,
       6.100000381469727
      ],
      "tris": 44,
@@ -544,8 +545,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      47.60000228881836,
-      -2.9802322387695312e-08,
+      16.899999618530273,
+      5.929999828338623,
       4.449999809265137
      ],
      "tris": 96,
@@ -559,8 +560,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      48.98500061035156,
-      0.0,
+      18.28499984741211,
+      5.929999828338623,
       5.125
      ],
      "tris": 924,
@@ -577,12 +578,12 @@
    "collision": "Box",
    "size": [
     4.0,
-    0.30000001192092896,
+    0.3000001907348633,
     14.0
    ],
    "bottomCenter": [
-    54.0,
-    0.0,
+    23.299999237060547,
+    5.929999828338623,
     0.0
    ],
    "tris": 204,
@@ -593,8 +594,8 @@
      "material": "Glass",
      "transparency": 0.4,
      "center": [
-      54.0,
-      0.0,
+      23.299999237060547,
+      5.929999828338623,
       7.0
      ],
      "tris": 44,
@@ -608,8 +609,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      54.0,
-      0.0,
+      23.299999237060547,
+      5.929999828338623,
       7.0
      ],
      "tris": 88,
@@ -623,8 +624,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      54.0,
-      0.0,
+      23.299999237060547,
+      5.929999828338623,
       7.0
      ],
      "tris": 48,
@@ -638,8 +639,8 @@
      "material": "Glass",
      "transparency": 0.15,
      "center": [
-      54.0,
-      -0.04699999839067459,
+      23.299999237060547,
+      5.882999420166016,
       4.175000190734863
      ],
      "tris": 24,
@@ -655,13 +656,13 @@
    "category": "OfficeKit",
    "collision": "Box",
    "size": [
-    3.8000030517578125,
-    0.7800000309944153,
+    3.799999237060547,
+    0.7799997329711914,
     9.0
    ],
    "bottomCenter": [
-    60.400001525878906,
-    0.0,
+    29.700000762939453,
+    5.929999828338623,
     0.0
    ],
    "tris": 968,
@@ -672,8 +673,8 @@
      "material": "Glass",
      "transparency": 0.4,
      "center": [
-      60.400001525878906,
-      0.0,
+      29.700000762939453,
+      5.929999828338623,
       4.50499963760376
      ],
      "tris": 44,
@@ -687,8 +688,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      60.400001525878906,
-      0.0,
+      29.700000762939453,
+      5.929999828338623,
       4.5
      ],
      "tris": 884,
@@ -702,8 +703,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      62.0,
-      -0.11500000953674316,
+      31.30000114440918,
+      5.814999580383301,
       0.20999999344348907
      ],
      "tris": 40,
@@ -724,8 +725,8 @@
     0.30000001192092896
    ],
    "bottomCenter": [
-    66.80000305175781,
-    0.0,
+    2.0,
+    13.510000228881836,
     0.0
    ],
    "tris": 188,
@@ -736,8 +737,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      66.80000305175781,
-      0.0,
+      2.0,
+      13.510000228881836,
       0.08250000327825546
      ],
      "tris": 44,
@@ -751,8 +752,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      66.80000305175781,
-      0.0,
+      2.0,
+      13.510000228881836,
       0.15000000596046448
      ],
      "tris": 144,
@@ -769,12 +770,12 @@
    "collision": "Box",
    "size": [
     9.0,
-    0.6200000047683716,
+    0.619999885559082,
     12.0
    ],
    "bottomCenter": [
-    75.80000305175781,
-    0.0,
+    11.0,
+    13.509999752044678,
     0.0
    ],
    "tris": 944,
@@ -785,8 +786,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      74.29400634765625,
-      0.13499999046325684,
+      9.493999481201172,
+      13.645000457763672,
       4.53000020980835
      ],
      "tris": 44,
@@ -800,8 +801,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      77.30599975585938,
-      0.13499999046325684,
+      12.506000518798828,
+      13.645000457763672,
       4.53000020980835
      ],
      "tris": 44,
@@ -815,8 +816,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      75.80000305175781,
-      0.07999999821186066,
+      11.0,
+      13.59000015258789,
       6.0
      ],
      "tris": 88,
@@ -830,8 +831,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      75.80000305175781,
-      0.05999999865889549,
+      11.0,
+      13.569999694824219,
       5.989999771118164
      ],
      "tris": 352,
@@ -845,8 +846,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      75.80000305175781,
-      0.03999999165534973,
+      11.0,
+      13.550000190734863,
       5.404999732971191
      ],
      "tris": 176,
@@ -860,8 +861,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      75.80000305175781,
-      0.0924999862909317,
+      11.0,
+      13.602499961853027,
       4.515000343322754
      ],
      "tris": 36,
@@ -875,8 +876,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      75.80000305175781,
-      -0.050000011920928955,
+      11.0,
+      13.460000038146973,
       0.02500000037252903
      ],
      "tris": 44,
@@ -890,8 +891,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      75.59500122070312,
-      -0.1550000160932541,
+      10.795000076293945,
+      13.354999542236328,
       10.399999618530273
      ],
      "tris": 160,
@@ -907,13 +908,13 @@
    "category": "OfficeKit",
    "collision": "Box",
    "size": [
-    0.600006103515625,
-    0.14000000059604645,
+    0.5999984741210938,
+    0.1400003433227539,
     1.100000023841858
    ],
    "bottomCenter": [
-    83.0999984741211,
-    0.0,
+    18.299999237060547,
+    13.509999752044678,
     0.0
    ],
    "tris": 540,
@@ -924,8 +925,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      83.0999984741211,
-      0.03999999910593033,
+      18.299999237060547,
+      13.549999237060547,
       0.550000011920929
      ],
      "tris": 108,
@@ -939,8 +940,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      83.0999984741211,
-      -0.009999997913837433,
+      18.299999237060547,
+      13.5,
       0.5499999523162842
      ],
      "tris": 272,
@@ -954,8 +955,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      83.0999984741211,
-      -0.024999994784593582,
+      18.299999237060547,
+      13.484999656677246,
       0.550000011920929
      ],
      "tris": 144,
@@ -969,8 +970,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      83.0999984741211,
-      -0.05999999865889549,
+      18.299999237060547,
+      13.449999809265137,
       0.550000011920929
      ],
      "tris": 16,
@@ -987,13 +988,13 @@
    "category": "OfficeKit",
    "collision": "Box",
    "size": [
-    3.8040008544921875,
-    0.838630735874176,
+    3.8039989471435547,
+    0.8386306762695312,
     8.899999618530273
    ],
    "bottomCenter": [
-    87.802001953125,
-    0.0,
+    23.001999855041504,
+    13.50999927520752,
     0.0
    ],
    "tris": 1480,
@@ -1004,8 +1005,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      87.80400085449219,
-      0.005684643983840942,
+      23.003999710083008,
+      13.515684127807617,
       4.449999809265137
      ],
      "tris": 448,
@@ -1019,8 +1020,8 @@
      "material": "Glass",
      "transparency": 0.6,
      "center": [
-      88.65399932861328,
-      0.005684643983840942,
+      23.854000091552734,
+      13.515684127807617,
       5.900000095367432
      ],
      "tris": 44,
@@ -1034,8 +1035,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      87.65399932861328,
-      0.03568464517593384,
+      22.854000091552734,
+      13.545683860778809,
       6.0099992752075195
      ],
      "tris": 404,
@@ -1049,8 +1050,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      87.80400085449219,
-      0.0,
+      23.003999710083008,
+      13.50999927520752,
       1.9500000476837158
      ],
      "tris": 572,
@@ -1064,8 +1065,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      85.90450286865234,
-      0.005684643983840942,
+      21.10449981689453,
+      13.515684127807617,
       6.125
      ],
      "tris": 12,
@@ -1081,13 +1082,13 @@
    "category": "OfficeKit",
    "collision": "Box",
    "size": [
-    1.6999969482421875,
-    0.2680000066757202,
+    1.7000007629394531,
+    0.26799964904785156,
     0.6600000262260437
    ],
    "bottomCenter": [
-    93.05400085449219,
-    0.0,
+    28.253999710083008,
+    13.510000228881836,
     0.0
    ],
    "tris": 276,
@@ -1098,8 +1099,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      93.05400085449219,
-      0.0,
+      28.253999710083008,
+      13.510000228881836,
       0.33000001311302185
      ],
      "tris": 232,
@@ -1113,8 +1114,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      93.05400085449219,
-      -0.10349999368190765,
+      28.253999710083008,
+      13.406499862670898,
       0.32999998331069946
      ],
      "tris": 44,
@@ -1134,6 +1135,135 @@
     "shadows": false,
     "part": "ExitSignA_exit_glow"
    }
+  },
+  {
+   "name": "CurtainWallBayTallA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    4.0,
+    0.5999984741210938,
+    18.0
+   ],
+   "bottomCenter": [
+    2.0,
+    20.860000610351562,
+    0.0
+   ],
+   "tris": 928,
+   "parts": {
+    "CurtainWallBayTallA_CleanGlass": {
+     "swatch": "cw_glass",
+     "color": "B4C8D2",
+     "material": "Glass",
+     "transparency": 0.4,
+     "center": [
+      2.1100001335144043,
+      20.860000610351562,
+      8.350000381469727
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallBayTallA_alu": {
+     "swatch": "alu",
+     "color": "B9BEC3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0,
+      20.860000610351562,
+      9.0
+     ],
+     "tris": 652,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "CurtainWallBayTallA_spandrel": {
+     "swatch": "spandrel",
+     "color": "3C4752",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.1399998664855957,
+      20.860000610351562,
+      17.349998474121094
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainWallBayTallA_gasket": {
+     "swatch": "gasket",
+     "color": "1F2124",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.1399998664855957,
+      20.860000610351562,
+      8.350000381469727
+     ],
+     "tris": 144,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Storefront curtain wall bay for the theater lobby: CurtainWallBayA made 18 tall. 4 wide (pivot = bay centre on the wall line, base = floor), 0.6 deep (y -0.3 .. 0.3), exterior = -Y. Mullion on the -X edge only: chain every 4 along +X, end a run with CurtainWallBayCornerTallA. Sill transom 0 .. 0.6, lower glass 0.6 .. 9.9, door-head transom 9.9 .. 10.5, upper glass 10.5 .. 16.1 (both panes are CurtainWallBayTallA_CleanGlass, colliding, wiped from both sides), head transom 16.1 .. 16.9, dark spandrel to 17.8, top rail to 18 (lobby ceiling). Gaskets non-colliding."
+  },
+  {
+   "name": "CurtainWallBayCornerTallA",
+   "category": "OfficeKit",
+   "collision": "Box",
+   "size": [
+    0.6999998092651367,
+    0.7000007629394531,
+    18.0
+   ],
+   "bottomCenter": [
+    6.849999904632568,
+    20.860000610351562,
+    0.0
+   ],
+   "tris": 440,
+   "parts": {
+    "CurtainWallBayCornerTallA_alu": {
+     "swatch": "alu",
+     "color": "B9BEC3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.849999904632568,
+      20.860000610351562,
+      9.0
+     ],
+     "tris": 368,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "CurtainWallBayCornerTallA_gasket": {
+     "swatch": "gasket",
+     "color": "1F2124",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.849999904632568,
+      20.860000610351562,
+      9.19999885559082
+     ],
+     "tris": 72,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Corner post for CurtainWallBayTallA runs, 0.7 x 0.7 x 18, pivot = the corner point (where the two curtain wall lines cross). As built: outside corner with the exterior on -Y and +X; rotate for the other corners. Dark reveal lines line up with the sill, door-head, head and top transoms of the 18 bay."
   }
- ]
+ ],
+ "buildHash": "62c66e6f80b5"
 }

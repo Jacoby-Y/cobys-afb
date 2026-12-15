@@ -6,3 +6,6 @@ style_test/inspect/
 # Python bytecode
 __pycache__/
 misc/out/*/inspect*/
+# Per-row review renders (lib_common.finish): for checking a family, not for the repo
+out/*/renders/rows/
+misc/out/*/renders/rows/

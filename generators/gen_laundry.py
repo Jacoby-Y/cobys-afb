@@ -24,6 +24,16 @@ Brief (style A, clean realistic; matches gen_kitchen_appliances: white 'applianc
 - Joins: feet go up into the body, door ring sits into the drum disc on the face, grips go into the ring,
   console band and drawers embed into the body front, legs go into the tub underside, trap goes into the wall plane.
 - Budget: <= 4,000 tris each.
+
+Big Boy Movies back of house (janitor closet / utility):
+  * MopSinkA       3.6 W x 3.6 D floor-mounted janitor mop basin: terrazzo body with a 1.25 curb, stainless cap on
+                   the curb, sloped floor to a centre strainer, stainless wall guard behind it (back = +Y, against the
+                   wall; pivot bottom centre), wall service faucet (two cross handles, vacuum breaker, wall brace),
+                   hose from the spout lying in the basin, pail hook on the spout. CleanBasin = inside (scrub).
+  * WaterHeaterA   2.4 dia tank x 7.0 tall commercial electric water heater on a 1.0 tall steel stand: jacket,
+                   top cover, cold / hot nipples with unions + copper risers (cut at 7.0 for the ceiling run), shutoff
+                   valve, junction box + conduit, two element access covers, rating plate, T&P valve with a copper
+                   discharge pipe down the front right to 0.35 above the floor, brass drain valve. No moving parts.
 """
 
 import math
@@ -38,8 +48,16 @@ sys.path.insert(0, HERE)
 from lib_common import Library, R  # noqa: E402
 from gen_kitchen_appliances import FRONT_ROT, hull  # noqa: E402
 from gen_bath import RR, C, aim, disc, join_parts, loft, smooth  # noqa: E402
+from palette import PALETTE  # noqa: E402
 
 BODY = "appliance"
+
+PALETTE.update({
+    "mopsink_terrazzo": ("CBC5B8", 0.45, 0.0, "SmoothPlastic", 0),   # MopSinkA terrazzo basin
+    "wh_jacket": ("D8D8D0", 0.4, 0.2, "SmoothPlastic", 0),           # WaterHeaterA enamelled jacket
+    "wh_copper": ("B4703F", 0.35, 1.0, "SmoothPlastic", 0),          # WaterHeaterA copper pipe
+    "wh_valve_red": ("C2362C", 0.45, 0.0, "SmoothPlastic", 0),       # WaterHeaterA shutoff lever
+})
 
 
 # ------------------------------------------------------------------ helpers
@@ -291,10 +309,169 @@ def utility_sink(lib, name="UtilitySinkA", w=2.3, d=2.1, rim=3.5):
         a.tube("Aerator", (0, fy - 0.68, rim + 0.42), (0, fy - 0.68, rim + 0.32), 0.055, 0.055, "chrome", seg=12)
 
 
+# ------------------------------------------------------------------ MopSinkA
+def mop_sink(lib, name="MopSinkA", S=3.6, curb=1.25):
+    h = S / 2
+    with lib.asset(name, category="Laundry", collision="Box",
+                   notes=f"Floor janitor mop basin {S} x {S}, curb {curb}; back (+Y) against the wall, pivot bottom "
+                         "centre (not a wall pivot). Wall guard + faucet sit on the back edge. CleanBasin = inside "
+                         "(scrub).") as a:
+        t = 0.3                              # curb wall thickness
+        ih = h - t
+        fz = 0.3                             # basin floor
+        body = [RR(h - 0.04, h - 0.04, 0.1, 0.0), RR(h, h, 0.14, 0.04), RR(h, h, 0.14, curb - 0.08),
+                RR(h - 0.04, h - 0.04, 0.12, curb - 0.04), RR(ih + 0.04, ih + 0.04, 0.06, curb - 0.04),
+                RR(ih, ih, 0.04, curb - 0.08)]
+        loft(a, "Body", body, "mopsink_terrazzo", k=4, cap0=True, wn=True)
+        inside = [RR(ih, ih, 0.04, curb - 0.08), RR(ih, ih, 0.04, fz + 0.08), RR(ih - 0.05, ih - 0.05, 0.04, fz),
+                  RR(0.5, 0.5, 0.4, fz - 0.03), RR(0.2, 0.2, 0.2, fz - 0.06)]
+        loft(a, "CleanBasin", inside, "mopsink_terrazzo", k=4, cap1=True, wn=True)
+        disc(a, "Drain", (0, 0, fz - 0.065), (0, 0, 1), [(0.2, 0), (0.2, 0.02), (0.16, 0.04), (0.0, 0.05)], "steel",
+             k=4)
+        # stainless cap over the whole curb (U section, ends tucked into the terrazzo)
+        cap = [RR(h - 0.02, h - 0.02, 0.15, curb - 0.16), RR(h + 0.03, h + 0.03, 0.16, curb - 0.14),
+               RR(h + 0.03, h + 0.03, 0.16, curb - 0.01), RR(h, h, 0.15, curb + 0.02),
+               RR(ih + 0.0, ih + 0.0, 0.04, curb + 0.02), RR(ih - 0.03, ih - 0.03, 0.03, curb - 0.01),
+               RR(ih - 0.03, ih - 0.03, 0.03, curb - 0.14), RR(ih + 0.02, ih + 0.02, 0.04, curb - 0.16)]
+        loft(a, "Cap", cap, "steel", k=4, closed=True)
+        # stainless wall guard behind the basin, standing on the back curb
+        wy = h - 0.06                        # guard front face (wall plane = h)
+        a.rbox("Guard", (-h, wy, curb - 0.05), (h, h, 4.6), "steel", bev=0.02)
+        a.rbox("GuardCap", (-h - 0.01, wy - 0.03, 4.54), (h + 0.01, h, 4.64), "steel", bev=0.02)
+        # wall service faucet: flanges, arms, body bar, cross handles, vacuum breaker, spout, wall brace
+        fz_ = 3.7
+        by = wy - 0.3
+        n0 = len(a.parts)
+        for s in (-1, 1):
+            x = s * 0.36
+            disc(a, f"Flange{s}", (x, wy + 0.01, fz_), (0, -1, 0), [(0.13, 0), (0.13, 0.02), (0.09, 0.05)], "chrome")
+            a.tube(f"Arm{s}", (x, wy + 0.02, fz_), (x, by - 0.02, fz_), 0.055, 0.055, "chrome", seg=12)
+            a.tube(f"Bonnet{s}", (x, by, fz_), (x, by, fz_ + 0.22), 0.065, 0.05, "chrome", seg=12)
+            for j, (dx, dy) in enumerate(((1, 0), (0, 1))):
+                a.tube(f"Cross{s}{j}", (x - dx * 0.13, by - dy * 0.13, fz_ + 0.24),
+                       (x + dx * 0.13, by + dy * 0.13, fz_ + 0.24), 0.026, 0.026, "chrome", seg=8, cap_round=1.0)
+            lathe_at(a, f"Index{s}", [(0, -0.03), (0.05, -0.03), (0.05, 0.02), (0, 0.04)],
+                     "paint_w" if s > 0 else "chrome", aim((x, by, fz_ + 0.25), (0, 0, 1)), seg=10)
+        a.tube("BodyBar", (-0.42, by, fz_), (0.42, by, fz_), 0.075, 0.075, "chrome", seg=12, cap_round=0.4)
+        a.tube("Breaker", (0, by, fz_), (0, by, fz_ + 0.5), 0.06, 0.06, "chrome", seg=12)
+        lathe_at(a, "BreakerCap", [(0, 0), (0.09, 0), (0.09, 0.08), (0.06, 0.12), (0, 0.12)], "chrome",
+                 aim((0, by, fz_ + 0.48), (0, 0, 1)), seg=12)
+        sp = [(0, by, fz_), (0, by - 0.08, fz_ - 0.1), (0, by - 0.2, fz_ - 0.3), (0, by - 0.26, fz_ - 0.55)]
+        a.sweep("Spout", sp, 0.055, "chrome", res=5)
+        oz = fz_ - 0.55
+        oy = by - 0.26
+        a.tube("Outlet", (0, oy, oz + 0.02), (0, oy, oz - 0.14), 0.07, 0.07, "chrome", seg=12)
+        # wall brace from the spout back to the guard
+        a.tube("Brace", (0, oy + 0.03, oz + 0.05), (0, wy + 0.02, oz - 0.15), 0.025, 0.025, "chrome", seg=8)
+        disc(a, "BraceFlange", (0, wy + 0.01, oz - 0.15), (0, -1, 0), [(0.07, 0), (0.07, 0.02), (0.05, 0.035)],
+             "chrome")
+        # pail hook: J hook welded to the front of the spout
+        a.sweep("PailHook", [(0, oy - 0.04, oz + 0.12), (0, oy - 0.18, oz + 0.1), (0, oy - 0.25, oz - 0.02),
+                             (0, oy - 0.2, oz - 0.12), (0, oy - 0.13, oz - 0.08)], 0.022, "chrome", res=4)
+        n1 = len(a.parts)
+        for ob in a.parts[n0:n1]:
+            ob.data.set_sharp_from_angle(angle=R(60))
+        # hose: from the outlet down into the basin, lying in a loose loop on the floor
+        hz = fz + 0.05
+        hose = [(0, oy, oz - 0.12), (0, oy - 0.02, oz - 0.6), (0.05, oy - 0.15, 1.6), (0.2, oy - 0.45, 0.8),
+                (0.35, 0.6, hz + 0.08), (0.75, 0.1, hz), (0.6, -0.6, hz), (-0.1, -0.85, hz), (-0.75, -0.4, hz),
+                (-0.7, 0.3, hz), (-0.25, 0.55, hz)]
+        a.sweep("Hose", hose, 0.06, "rubber", res=4)
+        e0, e1 = Vector(hose[-1]), Vector(hose[-2])
+        a.tube("HoseEnd", e0 + (e1 - e0).normalized() * 0.08, e0 - (e1 - e0).normalized() * 0.1, 0.075, 0.065, "brass",
+               seg=10)
+
+
+# ------------------------------------------------------------------ WaterHeaterA
+def water_heater(lib, name="WaterHeaterA", R_=1.2, top=6.25, stand=1.0):
+    with lib.asset(name, category="Laundry", collision="Box",
+                   notes="Commercial electric tank water heater on a steel stand, 2.4 dia tank, 7.0 tall to the "
+                         "pipe stubs (cut where the ceiling run continues). T&P discharge pipe on the front right.") as a:
+        # steel stand: angle legs, top plate, braces, foot pads
+        L = 1.12
+        for i, (sx, sy) in enumerate(((-1, -1), (1, -1), (-1, 1), (1, 1))):
+            x, y = sx * L, sy * L
+            a.rbox(f"LegA{i}", (x - 0.08, y - 0.08, 0.04), (x + 0.08, y + 0.08, stand - 0.04), "steel_dk", bev=0.02)
+            a.rbox(f"Pad{i}", (x - 0.13, y - 0.13, 0.0), (x + 0.13, y + 0.13, 0.06), "steel_dk", bev=0.02)
+        a.rbox("StandTop", (-L - 0.1, -L - 0.1, stand - 0.1), (L + 0.1, L + 0.1, stand), "steel_dk", bev=0.03)
+        for s in (-1, 1):
+            a.rbox(f"BraceX{s}", (-L, s * L - 0.04, 0.32), (L, s * L + 0.04, 0.42), "steel_dk", bev=0.015)
+            a.rbox(f"BraceY{s}", (s * L - 0.04, -L, 0.32), (s * L + 0.04, L, 0.42), "steel_dk", bev=0.015)
+        # tank: base ring, jacket with a rolled shoulder, top cover
+        z0 = stand
+        a.lathe("BaseRing", [(0, z0 - 0.01), (R_ - 0.02, z0 - 0.01), (R_ + 0.02, z0 + 0.03), (R_ + 0.02, z0 + 0.2),
+                             (R_ - 0.02, z0 + 0.24), (0, z0 + 0.24)], "panel_dk", seg=32)
+        jacket = [(0, z0 + 0.15), (R_ - 0.01, z0 + 0.15), (R_, z0 + 0.2), (R_, top - 0.25), (R_ - 0.03, top - 0.12),
+                  (R_ - 0.1, top - 0.04), (R_ - 0.2, top), (0, top)]
+        a.lathe("Jacket", jacket, "wh_jacket", seg=32)
+        a.lathe("TopCover", [(0, top - 0.02), (R_ - 0.24, top - 0.02), (R_ - 0.26, top + 0.04), (R_ - 0.3, top + 0.06),
+                             (0, top + 0.06)], "panel_dk", seg=32)
+
+        def az(theta, r, z):
+            """Point on azimuth theta (deg, 0 = front -Y, + towards +X) at radius r."""
+            t = R(theta)
+            return Vector((r * math.sin(t), -r * math.cos(t), z))
+
+        def flat_on(role, theta, z0_, z1_, w, sw, out=0.03):
+            """Thin plate standing on the jacket at azimuth theta (embedded at its edges)."""
+            sag = R_ - math.sqrt(R_ * R_ - (w / 2) ** 2)
+            ob = a.rbox(role, (-w / 2, -R_ - out, z0_), (w / 2, -R_ + sag + 0.02, z1_), sw, bev=0.015)
+            ob.rotation_euler = (0, 0, R(theta))
+            ob.location = Matrix.Rotation(R(theta), 3, "Z") @ ob.location
+            return ob
+
+        # element access covers + rating plate
+        flat_on("CoverUpper", 0, 4.9, 5.55, 0.6, "wh_jacket", out=0.04)
+        flat_on("CoverLower", 0, 1.75, 2.4, 0.6, "wh_jacket", out=0.04)
+        flat_on("Rating", -42, 3.0, 4.1, 0.62, "steel", out=0.015)
+        flat_on("RatingText", -42, 3.15, 3.95, 0.5, "paint_w", out=0.025)
+        flat_on("Warning", 0, 4.45, 4.7, 0.5, "wh_valve_red", out=0.02)
+        # cold / hot connections: steel nipple, brass union, copper riser to 7.0
+        for s, red in ((-1, False), (1, True)):
+            x = s * 0.55
+            a.tube(f"Nipple{s}", (x, 0, top - 0.05), (x, 0, top + 0.25), 0.065, 0.065, "steel_dk", seg=12)
+            a.lathe(f"Union{s}", [(0, 0), (0.1, 0), (0.11, 0.02), (0.11, 0.14), (0.1, 0.16), (0, 0.16)], "brass",
+                    seg=8, loc=(x, 0, top + 0.22))
+            a.tube(f"Riser{s}", (x, 0, top + 0.35), (x, 0, 7.0), 0.07, 0.07, "wh_copper", seg=12)
+            if not red:   # ball shutoff on the cold side
+                a.lathe("Valve", [(0, 0), (0.1, 0), (0.12, 0.05), (0.12, 0.17), (0.1, 0.22), (0, 0.22)], "brass",
+                        seg=10, loc=(x, 0, top + 0.42))
+                a.tube("ValveStem", (x, 0, top + 0.53), (x, -0.16, top + 0.53), 0.025, 0.025, "brass", seg=6)
+                a.rbox("ValveLever", (x - 0.05, -0.5, top + 0.5), (x + 0.05, -0.14, top + 0.56), "wh_valve_red",
+                       bev=0.02)
+        # electric junction box + flexible conduit up to the ceiling run
+        a.rbox("JBox", (-0.22, 0.38, top + 0.02), (0.22, 0.78, top + 0.3), "steel_dk", bev=0.03)
+        a.tube("Conduit", (0, 0.58, top + 0.28), (0, 0.58, 7.0), 0.045, 0.045, "steel_dk", seg=8)
+        # T&P relief valve on the front right, discharge pipe down to just above the floor
+        th = 40
+        tz = top - 0.55
+        v0, v1 = az(th, R_ - 0.05, tz), az(th, R_ + 0.22, tz)
+        a.tube("TPBoss", v0, v1, 0.07, 0.07, "brass", seg=10)
+        vb = az(th, R_ + 0.3, tz)
+        a.lathe("TPBody", [(0, -0.12), (0.1, -0.12), (0.11, 0.0), (0.1, 0.14), (0.06, 0.2), (0, 0.2)], "brass", seg=10,
+                loc=vb)
+        lv = az(th, R_ + 0.3, tz + 0.2)
+        a.rbox("TPLever", (lv.x - 0.03, lv.y - 0.03, lv.z - 0.02), (lv.x + 0.03, lv.y + 0.03, lv.z + 0.03), "brass",
+               bev=0.01)
+        a.tube("TPLeverArm", lv, az(th - 9, R_ + 0.3, tz + 0.18), 0.02, 0.02, "brass", seg=6)
+        pr = R_ + 0.3
+        a.tube("TPPipe", az(th, pr, tz - 0.08), az(th, pr, 0.35), 0.06, 0.06, "wh_copper", seg=10)
+        for i, zc in enumerate((3.8, 1.6)):   # clips holding the pipe off the jacket
+            a.tube(f"Clip{i}", az(th, R_ - 0.03, zc), az(th, pr, zc), 0.035, 0.035, "steel_dk", seg=6)
+        # drain valve at the bottom front
+        dz = z0 + 0.45
+        a.tube("DrainNipple", az(0, R_ - 0.05, dz), az(0, R_ + 0.16, dz), 0.055, 0.055, "brass", seg=10)
+        a.lathe("DrainBody", [(0, -0.08), (0.08, -0.08), (0.09, 0.05), (0.06, 0.1), (0, 0.1)], "brass", seg=10,
+                loc=az(0, R_ + 0.2, dz))
+        a.tube("DrainBib", az(0, R_ + 0.2, dz - 0.02), az(0, R_ + 0.2, dz - 0.18), 0.045, 0.045, "brass", seg=10)
+
+
 if __name__ == "__main__":
     lib = Library("gen_laundry")
     washer(lib)
     dryer(lib)
     top_loader(lib)
     utility_sink(lib)
+    mop_sink(lib)
+    water_heater(lib)
     lib.finish()

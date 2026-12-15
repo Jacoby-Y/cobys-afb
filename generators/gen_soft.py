@@ -11,6 +11,8 @@ Brief
   folded towels stacked on the seat. Budget <= 600.
 - ShowerCurtainA: 1.6 wide x 5.4 tall x ~0.3. Silhouette: pleated curtain hanging from rings on a chrome rod.
   Pleats = sine cross-section, deeper toward the hem, gathered at the rings. Budget <= 1500.
+- EntryMatA (Big Boy Movies entrance): 24 x 9 x 0.06 commercial walk-off mat. Black rubber border with a ramped
+  edge, charcoal carpet with ribs along Y (walking direction) = EntryMatA_CleanRug (vacuum). Budget <= 800.
 """
 
 import math
@@ -21,6 +23,9 @@ import bmesh
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
 from lib_common import Library  # noqa: E402
+from palette import PALETTE  # noqa: E402
+
+PALETTE.update({"mat_char": ("5A5F67", 0.95, 0.0, "SmoothPlastic", 0)})   # walk-off mat carpet (EntryMatA)
 
 BODY_H = 0.16     # rug body thickness (old house: 0.15)
 TOP_H = 0.19      # top of border / stripes
@@ -189,6 +194,54 @@ def curtain(lib):
             a.lathe(f"Ring{k}", prof, "chrome", seg=10, loc=(x, 0, ring_cz), rot=(0, math.pi / 2, 0), closed=True)
 
 
+def ring_prof(a, role, x0, y0, x1, y1, prof, swatch):
+    """Rectangular ring (mitred corners) with any (inset d, z) cross-section, closed back to the first point."""
+    bm = bmesh.new()
+    rows = []
+    for d, z in prof:
+        pts = [(x0 + d, y0 + d), (x1 - d, y0 + d), (x1 - d, y1 - d), (x0 + d, y1 - d)]
+        rows.append([bm.verts.new((px, py, z)) for px, py in pts])
+    n = len(prof)
+    for k in range(n):
+        r0, r1 = rows[k], rows[(k + 1) % n]
+        for i in range(4):
+            j = (i + 1) % 4
+            bm.faces.new((r0[i], r0[j], r1[j], r1[i]))
+    return a._finish(role, bm, swatch)
+
+
+def entry_mat(lib, name="EntryMatA", W=24.0, D=9.0):
+    """Commercial walk-off mat: rubber border with a ramped edge, ribbed carpet field (ribs along Y, the walking
+    direction) as one CleanRug mesh."""
+    hx, hy, bw, top = W / 2, D / 2, 0.45, 0.06
+    with lib.asset(name, category="Soft", collision="Box",
+                   notes=f"Commercial walk-off entrance mat {W:g} x {D:g} x 0.06: black rubber border with a ramped "
+                         "edge, charcoal ribbed carpet (ribs run along Y, the walking direction: lay it with Y through "
+                         "the doors). Carpet = EntryMatA_CleanRug (vacuum area). Pivot bottom centre, sits on the floor "
+                         "finish.") as a:
+        ring_prof(a, "Border", -hx, -hy, hx, hy, [(0, 0.0), (0, 0.008), (0.3, top), (bw, top), (bw, 0.0)], "rubber")
+        # carpet: base pad tucked under the border lip + ribs
+        fx, fy = hx - bw + 0.02, hy - bw + 0.02
+        bm = bmesh.new()
+
+        def block(prof, y0, y1):
+            A = [bm.verts.new((x, y0, z)) for x, z in prof]
+            B = [bm.verts.new((x, y1, z)) for x, z in prof]
+            n = len(prof)
+            for i in range(n):
+                j = (i + 1) % n
+                bm.faces.new((A[i], B[i], B[j], A[j]))
+            bm.faces.new(A[::-1])
+            bm.faces.new(B)
+        block([(-fx, 0.0), (fx, 0.0), (fx, 0.034), (-fx, 0.034)], -fy, fy)
+        n = round(2 * fx / 0.45)
+        pitch = 2 * fx / n
+        for i in range(n):
+            xc = -fx + (i + 0.5) * pitch
+            block([(xc - 0.16, 0.03), (xc + 0.16, 0.03), (xc + 0.12, 0.057), (xc - 0.12, 0.057)], -fy, fy)
+        a._finish("CleanRug", bm, "mat_char")
+
+
 if __name__ == "__main__":
     lib = Library("gen_soft")
     # bordered: border + thin inset line (field, border, line)
@@ -208,4 +261,5 @@ if __name__ == "__main__":
     rug(lib, "runner", 36, 4, "fab_green", "rug_bord", "striped", line="rug_bord_dk", teeth=4, stripes=5)   # UpperHall
     towel_stool(lib)
     curtain(lib)
+    entry_mat(lib)
     lib.finish()

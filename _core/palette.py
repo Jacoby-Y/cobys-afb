@@ -10,14 +10,16 @@ Colours come from the Suburban House palettes so the library matches the current
 """
 
 class _Swatches(dict):
-    """PALETTE.update() refuses to redefine a swatch: two families picking the same name would otherwise
-    silently recolour each other. Pick a more specific name (scope_lens, not lens)."""
+    """PALETTE.update() refuses to change an existing swatch (repeating it unchanged is fine): two families
+    giving one name different colours would otherwise silently recolour each other. Pick a more specific
+    name (scope_lens, not lens). tools/make_catalog.py also reports names built with different colours."""
 
     def update(self, other=(), **kw):
         other = dict(other, **kw)
-        dup = sorted(set(other) & set(self))
-        if dup:
-            raise KeyError(f"swatch already defined in _core/palette.py: {', '.join(dup)}")
+        changed = sorted(k for k in other if k in self and tuple(other[k]) != tuple(self[k]))
+        if changed:
+            raise KeyError("swatch already defined with other values in _core/palette.py: " + ", ".join(
+                f"{k} {self[k]} -> {other[k]}" for k in changed))
         super().update(other)
 
 

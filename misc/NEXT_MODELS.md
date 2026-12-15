@@ -7,7 +7,7 @@ Stand-alone models with no tie to a building or a room: props for gameplay, vehi
 Planned elsewhere and not repeated here: box truck, delivery van, sprinter van, yard truck, forklifts and the 53 ft trailer (in the main [NEXT_MODELS.md](../NEXT_MODELS.md), Warehouse: dock and Warehouse: robots and vehicles).
 
 ## Weapons
-Held items: grip at the pivot, barrel or blade pointing toward -Z, sized for a Roblox character's hand.
+Held items: pivot at the bottom centre, grip marked with `a.grip()` (see [README.md](README.md)), barrel or blade pointing toward -Z, sized for a Roblox character's hand.
 - Pistol, semi-automatic (polymer frame)
 - Revolver, six-shot, wood grips
 
@@ -39,7 +39,7 @@ Held items: grip at the pivot, barrel or blade pointing toward -Z, sized for a R
 - Gun safe, standing (door open and closed)
 
 ## Cars
-Pivot at the bottom centre between the axles, front toward -Z. Wheels as separate parts so they can be spun or swapped. Generic, unbranded bodies.
+Pivot at the bottom centre between the axles, front toward -Z. Wheels as separate parts so they can be spun or swapped (`keep=True`, one role per wheel: `WheelFL`, `WheelFR`...). Generic, unbranded bodies.
 - Compact hatchback
 - Mid-size sedan
 - Station wagon
@@ -129,7 +129,7 @@ Loose items to collect, carry and sell.
 - Fossil in stone (shell, bone)
 
 ## Mining: hand tools
-Held items, same rule as weapons: grip at the pivot, head pointing toward -Z.
+Held items, same rule as weapons: pivot at the bottom centre, grip marked with `a.grip()`, head pointing toward -Z.
 - Pickaxe, wood handle, iron head
 - Pickaxe tiers: stone, copper, iron, steel, gold, crystal-tipped
 - Mattock / pick-mattock

@@ -36,6 +36,27 @@ Office restroom additions (ASSET_LIB.md 11)
 - SinkCounterDoubleA: 8 x 1.5 solid-surface deck (top 3.0 above the floor) with 2 undermount ovals, apron front
   and returns, 3 steel wall brackets, 2 chrome faucets.
 - PaperTowelDispenserA, HandDryerA, SoapDispenserA: wall pivot, small steel / white boxes with real detail.
+
+Theater restroom additions (Big Boy Movies, ASSET_LIB.md 13): plain commercial, seen at standing height
+- StallFrontWideA: accessible stall front 4.5 W x 6.4 H, same build as StallFrontA (shared stall_front_build), door
+  3.2 W (moving, StallFrontWideA_Door) with U pulls on both faces joined into DoorLatch (moving), wide strike pilaster.
+- SinkCounterTripleA: 15 x 2.7 wall-hung solid-surface counter, top 3.2, backsplash, apron + returns, 3 undermount
+  ovals (CleanBasinL/C/R), 3 deck sensor faucets (gooseneck, sensor eye), 4 steel brackets.
+- UrinalScreenA (wall pivot): 0.15 laminate panel 3.0 out from the wall x 4.5 tall (1.0-5.5 above the floor), round
+  front corners, chrome wall angle brackets both faces, floor post + shoe + clamp near the front.
+- GrabBarA / GrabBarLongA (wall pivot): stainless 1.5 in bar bent back to concealed flanges, 3.0 / 4.5 long,
+  0.38 tall, 0.39 out. Silhouette: a long rounded U lying on its side.
+- ToiletPaperHolderA (wall pivot): round stainless jumbo-roll housing r 0.64 x 0.56 deep, opening cut across the
+  bottom showing the roll, paper tail, tear bar, key lock, level window.
+- BabyChangingStationA (wall pivot): Koala-style horizontal unit, real size 4.4 W x 2.8 H x 0.51 deep closed: grey
+  HDPE shell on the wall, cream bed folded up in front (CleanTable, moving: folds down on the bottom pins) with a
+  grip recess and a label recess.
+- DrinkingFountainA / DrinkingFountainPairA (wall pivot): stainless wall-hung bowl 1.9 W x 1.76 out x 0.95 H on a
+  wall plate, CleanBasin, angled bubbler, front push bar, chrome P-trap into the wall; the pair is a hi-lo unit
+  (high bowl 0.7 above the low one).
+- RestroomSignMen / RestroomSignWomen / RestroomSignStaff (wall pivot): 0.8 x 0.8 navy plate, raised white
+  pictograms from flat shapes (Staff = man | woman over the wheelchair symbol), braille dots. <= 600 tris.
+- Budget: small decor <= 600 (bars, holder, signs), furniture <= 2,500, counter <= 4,000.
 """
 
 import math
@@ -54,6 +75,10 @@ from palette import PALETTE  # noqa: E402
 PALETTE.update({
     "laminate_cg": ("B2B9C1", 0.45, 0.0, "SmoothPlastic", 0),   # cool grey stall laminate
     "paper_w": ("F3F0E8", 0.85, 0.0, "SmoothPlastic", 0),       # paper towel
+    # theater restroom swatches (Big Boy Movies)
+    "bath_koala_grey": ("A8A69F", 0.6, 0.0, "SmoothPlastic", 0),    # baby changing station shell (HDPE)
+    "bath_koala_cream": ("E3DFD4", 0.6, 0.0, "SmoothPlastic", 0),   # baby changing station bed
+    "bath_sign_navy": ("2B3D57", 0.5, 0.0, "SmoothPlastic", 0),     # restroom sign plates
 })
 
 
@@ -548,11 +573,20 @@ def stall_partition(lib, name="StallPartitionA", D=5.0, H=6.4, T=0.15):
 
 # ------------------------------------------------------------------ StallFrontA
 def stall_front(lib, name="StallFrontA", H=6.4, DW=2.4):
-    pw, pt = 0.45, 0.18                    # pilaster width / depth
+    stall_front_build(lib, name, H, DW)
+
+
+def stall_front_wide(lib, name="StallFrontWideA", H=6.4, DW=3.2):
+    """Accessible stall front: 4.5 overall (wide strike pilaster), U pulls on both faces of the door."""
+    stall_front_build(lib, name, H, DW, pwR=4.5 - DW - 0.06 - 0.45, pulls=True)
+
+
+def stall_front_build(lib, name, H, DW, pwL=0.45, pwR=0.45, pulls=False):
+    pt = 0.18                              # pilaster depth (widths pwL hinge side, pwR strike side)
     gap = 0.03
     dx0, dx1 = -DW / 2, DW / 2
-    xL0, xL1 = dx0 - gap - pw, dx0 - gap   # hinge pilaster
-    xR0, xR1 = dx1 + gap, dx1 + gap + pw   # strike pilaster
+    xL0, xL1 = dx0 - gap - pwL, dx0 - gap  # hinge pilaster
+    xR0, xR1 = dx1 + gap, dx1 + gap + pwR  # strike pilaster
     dz0, dz1, dt = 1.0, 6.0, 0.1           # door bottom / top / thickness
     with lib.asset(name, category="Bath", collision="Box") as a:
         for nm, x0, x1 in (("PilasterL", xL0, xL1), ("PilasterR", xR0, xR1)):
@@ -584,6 +618,12 @@ def stall_front(lib, name="StallFrontA", H=6.4, DW=2.4):
         latch.append(disc(a, "LatchTurn", (dx1 - 0.2, -dt / 2 + 0.005, lz), (0, -1, 0),
                           [(0.1, 0), (0.1, 0.02), (0.08, 0.035), (0.03, 0.04), (0.03, 0.09), (0.0, 0.1)], "chrome",
                           keep=True))
+        if pulls:   # accessible door: U pulls on both faces below the latch (move with the door)
+            px = dx1 - 0.3
+            for s, sy in (("Out", -1), ("In", 1)):
+                f0, f1 = sy * (dt / 2 - 0.01), sy * (dt / 2 + 0.2)
+                latch.append(bent_pipe(a, f"Pull{s}", [(px, f0, 2.5), (px, f1, 2.5), (px, f1, 3.25), (px, f0, 3.25)],
+                                       0.035, 0.08, "chrome", seg=8, nb=3, keep=True))
         join_parts(a, latch)
         a.rbox("Keeper", (xR0 - 0.005, pt / 2 - 0.01, lz - 0.1), (xR0 + 0.16, pt / 2 + 0.11, lz + 0.1), "chrome",
                bev=0.02, seg=1)
@@ -600,6 +640,10 @@ def stall_front(lib, name="StallFrontA", H=6.4, DW=2.4):
                           f"x = {hx - (lo.x + hi.x) / 2:.3f}, y = {-(lo.y + hi.y) / 2:.3f} from the pivot, swings in (+Y). "
                           f"DoorLatch and DoorHook move with the door. Side partitions butt the pilasters' back (+Y) "
                           f"face; place fronts {xR1 - xL0:.2f} apart for a row.")
+        if pulls:
+            a.rec["notes"] = a.rec["notes"].replace("StallFrontA_Door", f"{name}_Door") + (
+                " Accessible stall front (wide door, wide strike pilaster): U pulls on both faces move with the door "
+                "(part of DoorLatch); it can swing either way (real accessible doors swing out, -Y).")
 
 
 # ------------------------------------------------------------------ SinkCounterDoubleA
@@ -703,6 +747,409 @@ def soap_dispenser(lib, name="SoapDispenserA"):
         a.rec["notes"] = "Soap dispenser, wall pivot (back centre). Mount beside each faucet, box bottom ~3.8 above the floor."
 
 
+# ------------------------------------------------------------------ theater restroom helpers (Big Boy Movies)
+def solid_rows(a, role, rows, swatch, k=6, keep=False, sharp=35):
+    """Closed solid lofted through (section, M) rows, both ends capped, normals recalculated."""
+    bm = bmesh.new()
+    loops = [[bm.verts.new(M @ Vector(p)) for p in loop_pts(s, k)] for s, M in rows]
+    n = len(loops[0])
+    for j in range(len(loops) - 1):
+        A, B = loops[j], loops[j + 1]
+        for i in range(n):
+            i2 = (i + 1) % n
+            bm.faces.new((A[i], A[i2], B[i2], B[i]))
+    bm.faces.new(list(reversed(loops[0])))
+    bm.faces.new(loops[-1])
+    bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=1e-5)
+    return a._finish(role, bm, swatch, keep=keep, recalc=True, sharp=sharp)
+
+
+def slab_x(a, role, outline, x0, x1, ch, swatch, keep=False):
+    """Plate in the YZ plane from x0 to x1, faces chamfered by ch: outline(e) -> [(y, z), ...] inset by e
+    (same point count for every e)."""
+    bm = bmesh.new()
+    loops = [[bm.verts.new((x, y, z)) for y, z in outline(e)]
+             for x, e in ((x0, ch), (x0 + ch, 0.0), (x1 - ch, 0.0), (x1, ch))]
+    n = len(loops[0])
+    for j in range(3):
+        A, B = loops[j], loops[j + 1]
+        for i in range(n):
+            i2 = (i + 1) % n
+            bm.faces.new((A[i], A[i2], B[i2], B[i]))
+    bm.faces.new(list(reversed(loops[0])))
+    bm.faces.new(loops[-1])
+    return a._finish(role, bm, swatch, keep=keep, recalc=True, sharp=30)
+
+
+def flat2d(a, role, pts, y0, y1, swatch, keep=False, back=True):
+    """Prism from a 2-D outline [(x, z), ...] in the wall plane, from y0 out to y1 (front = more negative y).
+    back=False leaves the back face off (glyphs sunk into a plate: nobody sees it)."""
+    if sum(x0 * z1 - x1 * z0 for (x0, z0), (x1, z1) in zip(pts, pts[1:] + pts[:1])) < 0:
+        pts = pts[::-1]                    # counter-clockwise seen from the front: front face points -Y
+    bm = bmesh.new()
+    b = [bm.verts.new((x, y0, z)) for x, z in pts]
+    f = [bm.verts.new((x, y1, z)) for x, z in pts]
+    n = len(pts)
+    for i in range(n):
+        i2 = (i + 1) % n
+        bm.faces.new((b[i], b[i2], f[i2], f[i]))
+    if back:
+        bm.faces.new(list(reversed(b)))
+    bm.faces.new(f)
+    return a._finish(role, bm, swatch, keep=keep, recalc=False, sharp=30)
+
+
+def circle2d(cx, cz, r, n=20):
+    return [(cx + r * math.cos(math.tau * i / n), cz + r * math.sin(math.tau * i / n)) for i in range(n)]
+
+
+def capsule2d(p0, p1, w, n=6):
+    """Stadium outline around the segment p0-p1, width w."""
+    (x0, z0), (x1, z1) = p0, p1
+    ang = math.atan2(z1 - z0, x1 - x0)
+    h = w / 2
+    pts = [(x1 + h * math.cos(ang - math.pi / 2 + math.pi * i / n), z1 + h * math.sin(ang - math.pi / 2 + math.pi * i / n))
+           for i in range(n + 1)]
+    pts += [(x0 + h * math.cos(ang + math.pi / 2 + math.pi * i / n), z0 + h * math.sin(ang + math.pi / 2 + math.pi * i / n))
+            for i in range(n + 1)]
+    return pts
+
+
+def arc2d(cx, cz, r0, r1, a0, a1, n=16):
+    """Annulus sector outline (radii r0 < r1, angles a0 -> a1 in degrees)."""
+    outer = [(cx + r1 * math.cos(R(a0 + (a1 - a0) * i / n)), cz + r1 * math.sin(R(a0 + (a1 - a0) * i / n)))
+             for i in range(n + 1)]
+    inner = [(cx + r0 * math.cos(R(a1 - (a1 - a0) * i / n)), cz + r0 * math.sin(R(a1 - (a1 - a0) * i / n)))
+             for i in range(n + 1)]
+    return outer + inner
+
+
+def bent_pipe(a, role, pts, r, bend, swatch, seg=12, nb=6, keep=False):
+    """Round bar along a polyline with every corner bent at radius ~bend (grab bars, U pulls, traps)."""
+    pts = [Vector(p) for p in pts]
+    path = [pts[0]]
+    for i in range(1, len(pts) - 1):
+        p0, p1, p2 = pts[i - 1], pts[i], pts[i + 1]
+        d0, d1 = (p1 - p0).normalized(), (p2 - p1).normalized()
+        th = math.acos(max(-1.0, min(1.0, d0.dot(d1))))
+        if th < 1e-4:
+            path.append(p1)
+            continue
+        t = min(bend * math.tan(th / 2), (p1 - p0).length * 0.49, (p2 - p1).length * 0.49)
+        A, B = p1 - d0 * t, p1 + d1 * t
+        for j in range(nb + 1):
+            u = j / nb
+            path.append((1 - u) ** 2 * A + 2 * (1 - u) * u * p1 + u * u * B)
+    path.append(pts[-1])
+    tans = [(path[min(i + 1, len(path) - 1)] - path[max(i - 1, 0)]).normalized() for i in range(len(path))]
+    up = Vector((0, 0, 1)) if abs(tans[0].z) < 0.9 else Vector((1, 0, 0))
+    nrm = tans[0].cross(up).normalized()
+    bm = bmesh.new()
+    rings = []
+    for i, p in enumerate(path):
+        nrm = (nrm - tans[i] * nrm.dot(tans[i])).normalized()
+        bi = tans[i].cross(nrm)
+        rings.append([bm.verts.new(p + r * (math.cos(math.tau * k / seg) * nrm + math.sin(math.tau * k / seg) * bi))
+                      for k in range(seg)])
+    for j in range(len(rings) - 1):
+        A, B = rings[j], rings[j + 1]
+        for k in range(seg):
+            k2 = (k + 1) % seg
+            bm.faces.new((A[k], A[k2], B[k2], B[k]))
+    bm.faces.new(list(reversed(rings[0])))
+    bm.faces.new(rings[-1])
+    return a._finish(role, bm, swatch, keep=keep, recalc=True, sharp=40)
+
+
+def bool_cut(a, ob, cutter, sharp=35):
+    """Subtract cutter (a part made for it) from ob, then drop the cutter."""
+    a.parts.remove(cutter)
+    bpy.context.view_layer.update()
+    m = ob.modifiers.new("B", "BOOLEAN")
+    m.operation, m.object = "DIFFERENCE", cutter
+    with bpy.context.temp_override(object=ob, active_object=ob):
+        bpy.ops.object.modifier_apply(modifier="B")
+    bpy.data.objects.remove(cutter)
+    ob.data.set_sharp_from_angle(angle=R(sharp))
+
+
+# ------------------------------------------------------------------ SinkCounterTripleA
+def sink_counter_triple(lib, name="SinkCounterTripleA", W=15.0, D=2.7, TOP=3.2, xs=(-5.0, 0.0, 5.0)):
+    hx, hy = W / 2, D / 2
+    dz = TOP - 0.15                        # deck underside
+    by, sy = -0.15, 0.7                    # basin centre y / oval stretch
+    rh = 0.8                               # hole radius in x
+    with lib.asset(name, category="Bath", collision="Box") as a:
+        deck = a.rbox("Deck", (-hx, -hy, dz), (hx, hy, TOP), "quartz", bev=0.04, seg=2)
+        for bx in xs:
+            cut = loft(a, "Cut", [C(rh, dz - 0.2, bx, by, sy, sy), C(rh, TOP - 0.03, bx, by, sy, sy),
+                                  C(rh + 0.035, TOP, bx, by, sy, sy), C(rh + 0.1, TOP + 0.2, bx, by, sy, sy)],
+                       "quartz", k=5, cap0=True, cap1=True)
+            bool_cut(a, deck, cut)
+        # backsplash, apron front and short returns (solid surface)
+        a.rbox("Splash", (-hx, hy - 0.09, TOP - 0.02), (hx, hy, TOP + 0.45), "quartz", bev=0.03, seg=2)
+        a.rbox("Apron", (-hx, -hy + 0.003, TOP - 0.6), (hx, -hy + 0.13, dz + 0.02), "quartz", bev=0.035, seg=2)
+        for sx in (-1, 1):
+            a.rbox(f"Return{'L' if sx < 0 else 'R'}", (min(sx * hx, sx * (hx - 0.13)), -hy + 0.1, TOP - 0.6),
+                   (max(sx * hx, sx * (hx - 0.13)), hy, dz + 0.02), "quartz", bev=0.035, seg=2)
+        fy = hy - 0.42                     # faucet line, in front of the splash
+        for i, bx in enumerate(xs):
+            side = "LCR"[i] if len(xs) == 3 else str(i)
+            out = [(0.13, dz - 0.52), (0.39, dz - 0.49), (0.64, dz - 0.40), (0.83, dz - 0.23), (0.89, dz - 0.09),
+                   (0.93, dz + 0.002), (rh - 0.02, dz + 0.002)]
+            loft(a, f"Basin{side}", [C(r, z, bx, by, sy, sy) for r, z in out], "porcelain", k=4, cap0=True)
+            ins = [(rh - 0.02, dz + 0.002), (0.76, dz - 0.1), (0.67, dz - 0.27), (0.5, dz - 0.38), (0.28, dz - 0.43),
+                   (0.11, dz - 0.44)]
+            loft(a, f"CleanBasin{side}", [C(r, z, bx, by, sy, sy) for r, z in ins], "porcelain", k=5,
+                 cap1=True)
+            disc(a, f"Drain{side}", (bx, by, dz - 0.445), (0, 0, 1), [(0.09, 0), (0.09, 0.012), (0.07, 0.02)],
+                 "chrome", k=4)
+            # sensor faucet: flared base, column, gooseneck spout reaching over the bowl, sensor eye
+            loft(a, f"FaucetBody{side}", [C(0.12, TOP - 0.01), C(0.12, TOP + 0.04), C(0.085, TOP + 0.08),
+                                         C(0.068, TOP + 0.5), C(0.06, TOP + 0.56)],
+                 "chrome", k=3, cap0=True, cap1=True, M=Matrix.Translation((bx, fy, 0)))
+            bent_pipe(a, f"Spout{side}", [(bx, fy, TOP + 0.45), (bx, fy, TOP + 0.66), (bx, fy - 0.85, TOP + 0.66),
+                                          (bx, fy - 0.85, TOP + 0.5)], 0.052, 0.14, "chrome", seg=8, nb=3)
+            disc(a, f"Outlet{side}", (bx, fy - 0.85, TOP + 0.51), (0, 0, -1), [(0.045, 0), (0.045, 0.02)], "panel_dk",
+                 k=2)
+            disc(a, f"Sensor{side}", (bx, fy - 0.06, TOP + 0.3), (0, -1, 0), [(0.035, 0), (0.035, 0.03),
+                                                                               (0.025, 0.04)], "panel_dk", k=2)
+        # steel wall brackets under the deck, between and outside the bowls
+        bxs = (-hx + 0.4, (xs[0] + xs[1]) / 2, (xs[1] + xs[2]) / 2, hx - 0.4)
+        for i, x in enumerate(bxs):
+            a.rbox(f"BrLeg{i}", (x - 0.06, hy - 0.12, 1.75), (x + 0.06, hy, dz + 0.01), "steel_dk", bev=0.02, seg=1)
+            a.rbox(f"BrArm{i}", (x - 0.06, -hy + 0.12, dz - 0.1), (x + 0.06, hy - 0.01, dz + 0.01), "steel_dk",
+                   bev=0.02, seg=1)
+            a.tube(f"BrBrace{i}", (x, hy - 0.08, 1.9), (x, -hy + 0.45, dz - 0.06), 0.04, 0.04, "steel_dk", seg=6)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Wall-hung {len(xs)}-basin commercial counter {W} x {D}, back (+Y) on the wall, backsplash, "
+                          f"no cabinet. Counter top {TOP} above the floor: put the pivot (bbox bottom centre = bracket "
+                          f"feet) {lo.z:.2f} above the floor. Sensor faucets. CleanBasinL / C / R = basin insides "
+                          f"(scrub). Mirror: use gen_frames.")
+
+
+# ------------------------------------------------------------------ UrinalScreenA
+def urinal_screen(lib, name="UrinalScreenA", D=3.0, z0=1.0, z1=5.5, T=0.15):
+    ht = T / 2
+    r = 0.45                               # front corner radius
+
+    def outline(e, n=5):
+        pts = [(0.0, z0 + e)]
+        for i in range(n + 1):
+            ang = R(270 - 90 * i / n)
+            pts.append((-D + r + (r - e) * math.cos(ang), z0 + r + (r - e) * math.sin(ang)))
+        for i in range(n + 1):
+            ang = R(180 - 90 * i / n)
+            pts.append((-D + r + (r - e) * math.cos(ang), z1 - r + (r - e) * math.sin(ang)))
+        pts.append((0.0, z1 - e))
+        return pts
+
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        slab_x(a, "Panel", outline, -ht, ht, 0.035, "laminate_cg")
+        # wall angle brackets, both faces (like StallPartitionA)
+        for sx in (-1, 1):
+            for z in (z0 + 0.5, z1 - 0.95):
+                a.rbox(f"WallBr{'L' if sx < 0 else 'R'}{int(z * 10)}",
+                       (min(sx * ht, sx * (ht + 0.06)) - 0.002 * sx, -0.42, z),
+                       (max(sx * ht, sx * (ht + 0.06)) - 0.002 * sx, 0.0, z + 0.45), "chrome", bev=0.02, seg=1)
+                a.rbox(f"WallFl{'L' if sx < 0 else 'R'}{int(z * 10)}",
+                       (min(sx * ht, sx * (ht + 0.24)) - 0.002 * sx, -0.05, z),
+                       (max(sx * ht, sx * (ht + 0.24)) - 0.002 * sx, 0.0, z + 0.45), "chrome", bev=0.015, seg=1)
+        # floor post near the front: shoe, post, clamp hugging the panel bottom
+        py = -D + 0.5
+        a.lathe("Shoe", [(0, 0), (0.15, 0), (0.15, 0.03), (0.12, 0.06), (0.08, 0.08), (0, 0.08)], "chrome", seg=16,
+                loc=(0, py, 0))
+        a.tube("Post", (0, py, 0.06), (0, py, z0 + 0.05), 0.055, 0.055, "chrome", seg=12)
+        a.rbox("Clamp", (-ht - 0.045, py - 0.14, z0 - 0.08), (ht + 0.045, py + 0.14, z0 + 0.22), "chrome", bev=0.03,
+               seg=2)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Privacy screen between urinals, wall pivot (back centre, wall = +Y): {D} out from the wall, "
+                          f"laminate panel {z0}-{z1} above the floor on 2 wall brackets + a floor post. The post foot "
+                          f"is the bbox bottom: put the pivot {(hi.z - lo.z) / 2:.2f} above the floor. Place it "
+                          f"midway between two UrinalA (urinal centres ~2.5 apart).")
+
+
+# ------------------------------------------------------------------ GrabBarA / GrabBarLongA
+def grab_bar(lib, name="GrabBarA", L=3.0):
+    fr = 0.19                              # flange radius
+    by = -0.30                             # bar centre out from the wall
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        xe = L / 2 - fr
+        for sx in (-1, 1):
+            disc(a, f"Flange{'L' if sx < 0 else 'R'}", (sx * xe, 0, 0), (0, -1, 0),
+                 [(fr, 0), (fr, 0.02), (fr - 0.03, 0.045), (0.12, 0.07), (0.1, 0.095)], "steel", k=4)
+        bent_pipe(a, "Bar", [(-xe, -0.03, 0), (-xe, by, 0), (xe, by, 0), (xe, -0.03, 0)], 0.09, 0.2, "steel",
+                  seg=10, nb=4)
+        a.rec["notes"] = (f"Stainless grab bar {L} long (1.5 in bar on concealed flanges), wall pivot (back centre). "
+                          f"Mount the bar ~2.6-2.8 above the floor, horizontal, beside / behind ToiletA.")
+
+
+# ------------------------------------------------------------------ ToiletPaperHolderA
+def tp_holder(lib, name="ToiletPaperHolderA"):
+    Rr, Dd = 0.64, 0.56                    # housing radius / depth
+    out = Matrix.Rotation(R(90), 4, "X")   # local +Z -> -Y (out of the wall)
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        prof = [(Rr - 0.02, 0.0), (Rr, 0.02), (Rr, 0.1), (Rr - 0.018, 0.112), (Rr, 0.124), (Rr, Dd - 0.08),
+                (Rr - 0.02, Dd - 0.03), (Rr - 0.07, Dd), (Rr - 0.12, Dd + 0.005)]
+        body = solid_rows(a, "Housing", [(C(r, d), out) for r, d in prof], "steel", k=6)
+        # dispensing opening across the bottom front (the roll shows through it)
+        cutter = a.rbox("Cut", (-0.4, -Dd - 0.2, -Rr - 0.2), (0.4, -0.13, -0.28), "steel", bev=0.06, seg=2)
+        bool_cut(a, body, cutter)
+        # jumbo roll inside (axis out of the wall) with its core, and the tail hanging out of the opening
+        a.lathe("Roll", [(0.16, 0), (0.55, 0), (0.57, 0.02), (0.57, 0.34), (0.55, 0.36), (0.16, 0.36)], "paper_w",
+                seg=20, closed=True, loc=(0, -0.08, 0), rot=(R(90), 0, 0))
+        a.lathe("Core", [(0.13, -0.01), (0.165, -0.01), (0.165, 0.37), (0.13, 0.37)], "cardboard", seg=12,
+                closed=True, loc=(0, -0.08, 0), rot=(R(90), 0, 0))
+        a.rbox("Tail", (-0.008, -0.43, -0.95), (0.008, -0.09, -0.55), "paper_w", bev=0.004, seg=1)
+        # serrated tear bar across the opening's front, key lock and level window on the cover
+        a.rbox("TearBar", (-0.42, -Dd + 0.02, -0.53), (0.42, -Dd + 0.08, -0.47), "steel_dk", bev=0.015, seg=1)
+        disc(a, "Lock", (0, -Dd + 0.01, 0.4), (0, -1, 0), [(0.06, 0), (0.06, 0.02), (0.04, 0.035)], "chrome", k=3)
+        a.rbox("Window", (-0.04, -Dd - 0.01, -0.12), (0.04, -Dd + 0.03, 0.2), "panel_dk", bev=0.015, seg=1)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Jumbo-roll toilet paper dispenser (stainless), wall pivot (back centre). The housing centre "
+                          f"is {-(lo.z + hi.z) / 2:.2f} above the pivot (tail hangs below). Mount the housing centre "
+                          f"~3.2 above the floor, beside ToiletA.")
+
+
+# ------------------------------------------------------------------ BabyChangingStationA
+def baby_station(lib, name="BabyChangingStationA", W=4.4, H=2.8):
+    hx, hh = W / 2, H / 2
+    zc = hh                                # centre height (bottom at 0 before the wall pivot)
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        # back shell on the wall
+        solid_rows(a, "Shell", wall_frames([(hx - 0.03, hh - 0.03, 0.3, 0.0, zc, 0), (hx, hh, 0.32, 0.03, zc, 0),
+                                            (hx, hh, 0.32, 0.19, zc, 0), (hx - 0.04, hh - 0.04, 0.28, 0.23, zc, 0)]),
+                   "bath_koala_grey", k=5)
+        # folded bed (moving: hinges down on the bottom pins); front face has a grip recess and a label panel
+        leaf = solid_rows(a, "CleanTable",
+                          wall_frames([(hx - 0.07, hh - 0.07, 0.26, 0.2, zc, 0), (hx - 0.04, hh - 0.04, 0.28, 0.24, zc, 0),
+                                       (hx - 0.04, hh - 0.04, 0.28, 0.44, zc, 0),
+                                       (hx - 0.08, hh - 0.08, 0.24, 0.49, zc, 0),
+                                       (hx - 0.16, hh - 0.16, 0.18, 0.51, zc, 0)]), "bath_koala_cream", k=5)
+        grip = flat2d(a, "Cut", capsule2d((-0.45, H - 0.38), (0.45, H - 0.38), 0.2, n=6), -0.42, -0.7,
+                      "bath_koala_cream")
+        bool_cut(a, leaf, grip)
+        label = solid_rows(a, "Cut", wall_frames([(1.2, 0.55, 0.12, 0.49, zc - 0.3, 0),
+                                                  (1.2, 0.55, 0.12, 0.6, zc - 0.3, 0)]), "bath_koala_cream", k=3)
+        bool_cut(a, leaf, label)
+        # raised pictogram in the label recess (adult beside a baby on the table): part of the bed, moves with it
+        lz = zc - 0.3
+        icon = man2d(-0.55, lz - 0.42, 1.7) + [capsule2d((-0.3, lz - 0.02), (0.75, lz - 0.02), 0.07),
+                                               circle2d(0.62, lz + 0.12, 0.08, 14),
+                                               capsule2d((0.02, lz + 0.09), (0.48, lz + 0.09), 0.12)]
+        join_parts(a, [leaf] + [flat2d(a, f"Icon{i}", pts, -0.47, -0.5 - 0.002 * (i % 3), "bath_koala_cream",
+                                       keep=True, back=False) for i, pts in enumerate(icon)])
+        # hinge pins through the shell sides into the bed, with caps on the shell sides
+        for sx in (-1, 1):
+            s = "L" if sx < 0 else "R"
+            a.tube(f"Pin{s}", (sx * (hx - 0.6), -0.3, 0.2), (sx * (hx + 0.01), -0.3, 0.2), 0.05, 0.05, "steel", seg=10)
+            disc(a, f"PinCap{s}", (sx * (hx - 0.005), -0.3, 0.2), (sx, 0, 0), [(0.08, 0), (0.08, 0.02), (0.06, 0.035)],
+                 "steel", k=3)
+        no_collide(a, "PinL", "PinR", "PinCapL", "PinCapR")
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Fold-down baby changing station (Koala-style, horizontal), modelled closed; wall pivot "
+                          f"(back centre). BabyChangingStationA_CleanTable is the bed: a moving part that folds down "
+                          f"90 deg on the hinge axis x along the bottom, y = {-0.3 - hi.y:.2f}, z = "
+                          f"{0.2 - (lo.z + hi.z) / 2:.2f} from the pivot (bed face up once open, wipe it). Mount the "
+                          f"bottom ~2.0 above the floor: pivot at floor + {2.0 + (hi.z - lo.z) / 2:.2f}.")
+
+
+# ------------------------------------------------------------------ DrinkingFountainA / DrinkingFountainPairA
+def fountain_unit(a, sfx, x, zr):
+    """One wall-hung stainless bowl (back flat on the wall y = 0), rim top at zr. Returns nothing."""
+    outer = [(0.80, 0.70, 0.35, zr - 0.95), (0.90, 0.82, 0.42, zr - 0.91), (0.95, 0.88, 0.46, zr - 0.82),
+             (0.95, 0.88, 0.46, zr - 0.06), (0.94, 0.87, 0.45, zr - 0.015), (0.91, 0.84, 0.43, zr),
+             (0.86, 0.79, 0.40, zr - 0.02)]
+    loft(a, f"Shroud{sfx}", [RR(hx, hy, r, z, x, -hy) for hx, hy, r, z in outer], "steel", k=6, cap0=True, wn=True)
+    inner = [(0.86, 0.79, 0.40, zr - 0.02, -0.79), (0.80, 0.72, 0.37, zr - 0.10, -0.76),
+             (0.64, 0.55, 0.3, zr - 0.25, -0.66), (0.40, 0.34, 0.2, zr - 0.34, -0.56),
+             (0.25, 0.22, 0.14, zr - 0.36, -0.54)]
+    loft(a, f"CleanBasin{sfx}", [RR(hx, hy, r, z, x, cy) for hx, hy, r, z, cy in inner], "steel", k=6, cap1=True,
+         wn=True)
+    disc(a, f"Drain{sfx}", (x, -0.54, zr - 0.365), (0, 0, 1), [(0.1, 0), (0.1, 0.012), (0.08, 0.02)], "chrome", k=4)
+    # bubbler on a boss at the back of the bowl, angled toward the front
+    disc(a, f"Bubbler{sfx}", (x, -0.36, zr - 0.38), (0, -0.25, 1),
+         [(0.1, 0), (0.1, 0.18), (0.08, 0.26), (0.065, 0.3), (0.075, 0.33), (0.07, 0.37), (0.045, 0.4),
+          (0.02, 0.41)], "chrome", k=4)
+    # front push bar
+    a.rbox(f"Push{sfx}", (x - 0.34, -1.79, zr - 0.44), (x + 0.34, -1.74, zr - 0.28), "chrome", bev=0.02, seg=2)
+    # P-trap out of the shroud bottom back into the wall
+    bent_pipe(a, f"Trap{sfx}", [(x, -0.54, zr - 0.85), (x, -0.54, zr - 1.1), (x, -0.02, zr - 1.1)], 0.06, 0.12,
+              "chrome", seg=10, nb=4)
+
+
+def drinking_fountain(lib, name="DrinkingFountainA", pair=False):
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        if pair:
+            fountain_unit(a, "Lo", -1.0, 0.0)
+            fountain_unit(a, "Hi", 1.0, 0.7)
+            a.rbox("WallPlate", (-1.8, -0.05, -1.25), (1.8, 0.0, 0.55), "steel_dk", bev=0.02, seg=1)
+        else:
+            fountain_unit(a, "", 0.0, 0.0)
+            a.rbox("WallPlate", (-0.8, -0.05, -1.25), (0.8, 0.0, -0.1), "steel_dk", bev=0.02, seg=1)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        zp = (lo.z + hi.z) / 2             # pivot height in build coords (lower rim = 0)
+        a.rec["notes"] = (f"Wall-hung stainless drinking fountain{' pair (hi-lo, accessible low bowl on the -X side)' if pair else ''}, "
+                          f"wall pivot (back centre). CleanBasin{'Lo / CleanBasinHi' if pair else ''} = bowl inside "
+                          f"(scrub). Mount the {'low ' if pair else ''}rim 3.3 above the floor: pivot at floor + "
+                          f"{3.3 + zp:.2f}.")
+
+
+# ------------------------------------------------------------------ restroom door signs
+def man2d(cx, z0, s):
+    P = lambda pts: [(cx + x * s, z0 + z * s) for x, z in pts]   # noqa: E731
+    body = P([(-0.075, 0), (-0.014, 0), (-0.014, 0.19), (0.014, 0.19), (0.014, 0), (0.075, 0), (0.08, 0.35),
+              (0.07, 0.375), (0.05, 0.385), (-0.05, 0.385), (-0.07, 0.375), (-0.08, 0.35)])
+    arms = [P(capsule2d((sx * 0.112, 0.36), (sx * 0.118, 0.17), 0.042, n=4)) for sx in (-1, 1)]
+    return [body, P(circle2d(0, 0.45, 0.055, 14))] + arms
+
+
+def woman2d(cx, z0, s):
+    P = lambda pts: [(cx + x * s, z0 + z * s) for x, z in pts]   # noqa: E731
+    dress = P([(-0.13, 0.13), (0.13, 0.13), (0.075, 0.355), (0.06, 0.378), (0.04, 0.385), (-0.04, 0.385),
+               (-0.06, 0.378), (-0.075, 0.355)])
+    legs = [P([(sx * 0.026, 0), (sx * 0.062, 0), (sx * 0.062, 0.14), (sx * 0.026, 0.14)]) for sx in (-1, 1)]
+    legs[0].reverse()
+    arms = [P(capsule2d((sx * 0.1, 0.355), (sx * 0.152, 0.2), 0.04, n=4)) for sx in (-1, 1)]
+    return [dress, P(circle2d(0, 0.45, 0.055, 14))] + legs + arms
+
+
+def wheelchair2d(cx, z0, s):
+    P = lambda pts: [(cx + x * s, z0 + z * s) for x, z in pts]   # noqa: E731
+    return [P(arc2d(-0.03, 0.12, 0.088, 0.12, 60, 330, n=10)), P(circle2d(-0.02, 0.38, 0.045, 12)),
+            P(capsule2d((-0.03, 0.31), (-0.045, 0.17), 0.05, n=4)), P(capsule2d((-0.035, 0.26), (0.06, 0.24), 0.038, n=4)),
+            P(capsule2d((-0.045, 0.17), (0.09, 0.17), 0.05, n=4)), P(capsule2d((0.09, 0.17), (0.13, 0.04), 0.045, n=4)),
+            P(capsule2d((0.13, 0.04), (0.19, 0.04), 0.04, n=4))]
+
+
+def restroom_sign(lib, name, kind):
+    S, T = 0.8, 0.06                       # plate size / thickness
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        a.rbox("Plate", (-S / 2, -T, 0.0), (S / 2, 0.0, S), "bath_sign_navy", bev=0.025, seg=1)
+        if kind == "men":
+            shapes, braille = man2d(0, 0.27, 0.92), 4
+        elif kind == "women":
+            shapes, braille = woman2d(0, 0.27, 0.92), 5
+        else:   # all-gender / accessible staff restroom: man | woman over the wheelchair symbol
+            shapes = man2d(-0.14, 0.44, 0.62) + woman2d(0.14, 0.44, 0.62) + wheelchair2d(0.02, 0.1, 0.62)
+            shapes.append([(-0.008, 0.44), (0.008, 0.44), (0.008, 0.74), (-0.008, 0.74)])
+            braille = 0
+        for i, pts in enumerate(shapes):
+            flat2d(a, f"Glyph{i}", pts, -T + 0.004, -T - 0.012 - 0.0012 * (i % 4), "appliance", back=False)
+        for i in range(braille):        # raised braille dots under the pictogram
+            col, row = divmod(i, 2)
+            disc(a, f"Dot{i}", (-0.06 + col * 0.045, -T + 0.003, 0.09 + row * 0.04), (0, -1, 0),
+                 [(0.012, 0), (0.012, 0.006), (0.007, 0.012)], "appliance", k=2)
+        no_collide(a)
+        a.rec["notes"] = ("Restroom door sign plate, wall pivot (back centre). Put it on the latch side of the door "
+                          "(or on the door), centre ~6.0 above the floor. Non-colliding.")
+
+
 if __name__ == "__main__":
     lib = Library("gen_bath")
     toilet(lib)
@@ -718,4 +1165,16 @@ if __name__ == "__main__":
     paper_towel(lib)
     hand_dryer(lib)
     soap_dispenser(lib)
+    stall_front_wide(lib)
+    sink_counter_triple(lib)
+    urinal_screen(lib)
+    grab_bar(lib)
+    grab_bar(lib, "GrabBarLongA", L=4.5)
+    tp_holder(lib)
+    baby_station(lib)
+    drinking_fountain(lib)
+    drinking_fountain(lib, "DrinkingFountainPairA", pair=True)
+    restroom_sign(lib, "RestroomSignMen", "men")
+    restroom_sign(lib, "RestroomSignWomen", "women")
+    restroom_sign(lib, "RestroomSignStaff", "staff")
     lib.finish()

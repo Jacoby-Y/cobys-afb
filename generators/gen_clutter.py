@@ -8,6 +8,9 @@ Style A, clean realistic, everything SmoothPlastic. 1 unit = 1 stud, standing on
 Budgets: small decor <= 600 tris; a few multi-piece props (canister set, fruit bowl, dish rack, ladders, hose reel)
 go up to 1,200.
 Clean parts: only the glass coffee carafe (CleanCarafe). Moving parts (kept separate): tub lids, toolbox lids.
+- WetFloorSignA 1.0 W x ~0.9 D x 2.0 H (Big Boy Movies / janitor): yellow folding A-frame "caution wet floor" sign,
+  two tapered moulded panels with a hand-hold slot, hinge cap on top, rubber foot strips. WetFloorSignA_ArtFace =
+  flat face on the front (-Y) panel, kept separate as the target for the caution text / icon (SurfaceGui later).
 """
 
 import math
@@ -18,8 +21,10 @@ import bmesh
 from mathutils import Vector
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_common import Library, R, smooth_profile  # noqa: E402
 from palette import PALETTE  # noqa: E402
+from gen_cabinets import rrect, slab  # noqa: E402
 
 # swatches from the old house that the main palette does not have (yet); main session moves these to palette.py
 for _k, _v in {
@@ -40,6 +45,7 @@ for _k, _v in {
     "pen_red": ("C23A32", 0.4, 0.0, "SmoothPlastic", 0),
     "pencil_y": ("E3B930", 0.5, 0.0, "SmoothPlastic", 0),
     "pencil_wood": ("D9B98A", 0.8, 0.0, "SmoothPlastic", 0),
+    "wfs_yellow": ("FFD21F", 0.45, 0.0, "SmoothPlastic", 0),   # WetFloorSignA safety yellow
 }.items():
     PALETTE.setdefault(_k, _v)
 
@@ -600,6 +606,54 @@ def desk_tray(lib, name="DeskTrayA"):
                    "paint_w" if i == 0 else "paint_cr", bev=0.006, rot=(0, 0, R(yaw)))
 
 
+# ------------------------------------------------------------------ janitor
+def wet_floor_sign(lib, name="WetFloorSignA", W=1.0, H=2.0, tilt=12.0, T=0.05):
+    """Folding A-frame: each panel is a tapered moulded board (outline in local x / y, thickness along local z)
+    stood up at +-tilt degrees from vertical; a hinge cap joins the tops."""
+    L = (H - 0.08) / math.cos(R(tilt))      # panel length along its slope
+    run = L * math.sin(R(tilt))
+    tw, rc = 0.42, 0.13                     # top half width, top corner radius
+
+    def half_w(y):
+        return W / 2 - (W / 2 - tw) * min(1.0, y / (L - rc))
+
+    outline = [(-W / 2 + 0.03, 0.0), (W / 2 - 0.03, 0.0), (W / 2, 0.03)]
+    for i in range(4):                      # right top corner
+        ang = R(90 * i / 3)
+        outline.append((tw - rc + rc * math.cos(ang), L - rc + rc * math.sin(ang)))
+    for i in range(4):                      # left top corner
+        ang = R(90 + 90 * i / 3)
+        outline.append((-tw + rc + rc * math.cos(ang), L - rc + rc * math.sin(ang)))
+    outline.append((-W / 2, 0.03))
+    hole = rrect(0.0, L - 0.24, 0.4, 0.12, 0.06, k=2)
+
+    def place(ob, front):
+        th = R(90 - tilt) if front else R(90 + tilt)
+        yb = -(run + 0.035) if front else run + 0.035
+        ob.rotation_euler = (th, 0, 0)
+        ob.location = (0, yb, 0.02)
+        return ob
+
+    with lib.asset(name, CAT, "Box",
+                   notes="Folding A-frame caution sign. WetFloorSignA_ArtFace = flat face on the front (-Y) panel for "
+                         "the 'CAUTION WET FLOOR' text / icon (SurfaceGui on the face pointing -Y and slightly up).") as a:
+        for front in (True, False):
+            tag = "F" if front else "B"
+            place(slab(a, f"Panel{tag}", "wfs_yellow", outline, -T / 2, T / 2, holes=[hole], bev=0.012), front)
+            yb = -(run + 0.035) if front else run + 0.035
+            a.rbox(f"Foot{tag}", (-W / 2 + 0.04, yb - 0.05, 0.0), (W / 2 - 0.04, yb + 0.05, 0.07), "rubber", bev=0.02)
+        # flat art face on the front panel's outer side, inset from the tapered edges
+        fy0, fy1, m = 0.22, L - 0.42, 0.07
+        face = [(-half_w(fy0) + m, fy0), (half_w(fy0) - m, fy0), (half_w(fy1) - m, fy1), (-half_w(fy1) + m, fy1)]
+        place(slab(a, "ArtFace", "wfs_yellow", face, T / 2 - 0.01, T / 2 + 0.012, bev=0.004), True)
+        a.parts[-1]["keep"] = True
+        # hinge cap joining the two tops (moulded carry handle)
+        zt = L * math.cos(R(tilt)) + 0.02
+        a.tube("Hinge", (-tw + 0.06, 0, zt), (tw - 0.06, 0, zt), 0.07, 0.07, "wfs_yellow", seg=8, cap_round=0.5)
+        for s in (-1, 1):
+            a.tube(f"Pin{s}", (s * (tw - 0.1), 0, zt), (s * (tw + 0.01), 0, zt), 0.04, 0.04, "black", seg=6)
+
+
 # ------------------------------------------------------------------ main
 if __name__ == "__main__":
     lib = Library("gen_clutter")
@@ -641,4 +695,5 @@ if __name__ == "__main__":
     crumpled_paper(lib)
     coffee_cup(lib)
     desk_tray(lib)
+    wet_floor_sign(lib)
     lib.finish()

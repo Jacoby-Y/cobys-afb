@@ -17,18 +17,18 @@ Every asset in the library follows these rules, so pieces from any family fit to
 | Rule | Value |
 |---|---|
 | Units | 1 Blender unit = 1 stud. Doorways 9 tall, kitchen counters 3.6 (carcass 3.2), vanities 3.2, seat tops ~1.6, nightstand 2.4 |
-| Pivot | Bottom centre (floor contact point). Wall-mounted items: back centre |
+| Pivot | Bottom centre (floor contact point). Wall-mounted items: back centre. Held items also mark the hand with `a.grip()` (→ `Grip` Attachment in Studio) |
 | Facing | Front faces −Y in Blender. In Studio the Model's pivot LookVector = front |
-| Naming | Asset = PascalCase, no underscores (`NightstandA`, `SofaModern3`). Parts = `<Asset>_<Role>` (`NightstandA_Body`) |
+| Naming | Asset = PascalCase, no underscores (`NightstandA`, `SofaModern3`), unique across the whole library and misc. Parts = `<Asset>_<Role>` (`NightstandA_Body`) |
 | Materials | One mesh per swatch per asset: parts sharing a swatch are merged. In Studio each becomes a MeshPart with the swatch's `Material` + `Color`. No textures, no palette image |
 | Roblox materials | Every swatch is SmoothPlastic (Glass / Neon where needed); metals get a little `Reflectance`. Only ground slabs (concrete, turf, mulch, gravel, asphalt, soil) use a textured material |
 | Separate pieces | Never merged: `_Clean*` surfaces and moving parts |
 | Bevels | Every visible edge bevelled, 0.03–0.14 studs |
 | Tris budget | Small decor ≤ 600 · furniture ≤ 2,500 · upholstery ≤ 6,000 · appliances / hero props ≤ 4,000 · trees ≤ 5,000 |
 | Collision | Box for most, Hull for chairs and trees; set per asset in the manifest |
-| Export | One `.glb` per family, meshes only, transforms applied, assets in a row along +X |
-| Studio home | `ServerStorage.AssetLibrary.<Category>.<Asset>`: Model, anchored, WorldPivot at bottom centre facing front |
-| Attributes | Model: `AssetName`, `Generator`, `LibraryVersion`. MeshPart: `Swatch` |
+| Export | One `.glb` per family, meshes only, transforms applied, assets in rows along +X (wrapping to +Y) |
+| Studio home | `ServerStorage.AssetLibrary.<Category>.<Asset>` (misc: `ServerStorage.MiscLibrary`): Model, anchored, WorldPivot at bottom centre facing front |
+| Attributes | Model: `AssetName`, `Generator`, `LibraryVersion` (manifest format), `BuildHash` (which build), `GripOffset` (held items). MeshPart: `Swatch` |
 | Lights | Soft. Indoor 0.2–0.45 brightness (table lamp 0.24, ceiling 0.3–0.36), outdoor up to 0.6. `lib_common.light()` caps at 0.6 and defaults to 0.3. Brighter lights wash pale rooms out to white |
 
 ## Shell kit grid
@@ -36,7 +36,7 @@ Walls snap to a 2-stud grid (lengths 2/4/8/12/16), 10 studs per house storey, 14
 
 ## Checking an asset
 Before an asset counts as done:
-1. Render it from 4 sides (`out/<family>/renders/`) and look at the render.
+1. Render it from 4 sides (`out/<family>/renders/`; `renders/rows/` has a closer view per row) and look at the render.
 2. No blocky edges, no inside-out faces, no floating parts, nothing sinking into the floor.
 3. Under the tris budget; pivot at the bottom centre; facing −Y.
 4. `_Clean*` meshes present and named for every interactive surface.

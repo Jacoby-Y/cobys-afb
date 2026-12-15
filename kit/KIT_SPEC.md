@@ -58,6 +58,18 @@ They match the Suburban House (`reference/suburban-house/HOUSE_SPEC.md`, `refere
 - Chaining walls: pivots are bbox centres, so the next pivot = previous + (L1 + L2) / 2.
 - Ceiling tiles: bottom at 14.1 (ground) / 13.1 (upper) above the wall base, so the top touches the upper slab.
 
+## Lobby-height interior walls and tile wainscot (Big Boy Movies)
+- `IntWall4L`, `IntWall8L`, `IntWall16L`: interior walls **18 tall** (theater lobby / concessions / box office ceiling 18),
+  same build as `IntWall*G` (0.6 thick, plaster `_PlasterFront` / `_PlasterBack`, baseboards). `IntWallDoorL`: 8 long
+  with a centred **4.5 wide × 9 tall** door opening (3 ft door) from the base; baseboards stop 0.35 from the opening.
+  Back-of-house and restroom walls (15 tall) use the ground-storey `IntWall*G` pieces.
+- `TileWainscot4`, `TileWainscot8`, `TileWainscot16`: restroom tile lining for an interior wall face. **Wall pivot**
+  (centre of the back face): put the back face on the plaster face (0.3 off an interior wall line), bottom at the wall
+  base, i.e. pivot 3.1 above the wall base. 6.2 tall (6 above the 0.2 floor finish), 0.15 deep (the cove toe reaches
+  0.32 but only below the floor finish). White 0.8 tiles, 0.04 grout joints, grey sanitary cove (to 0.6) and bullnose
+  cap (5.4 to 6.2). It hides the wall's baseboard. Chain on the length like walls; joints sit on a 0.8 grid from each
+  piece end, so runs line up. Free ends show the grout bed: end runs at a corner or a door casing.
+
 ## Balcony rails
 - `BalconyRail7p5`, `BalconyRail8`, `BalconyRail12`, `BalconyRail15`: length = post centre to post centre, a post on
   each end (0.5 square, cap to 3.82), top rail 3.6, stand on the deck top. Chain them on the post centres: the end posts
@@ -71,6 +83,9 @@ centre on the wall line), but **ceiling 14** above the base (z = 0 = walkable fl
   0.6-12.1 (`_CleanGlass`, both sides), head transom 12.1-12.9, spandrel, top rail to 14.
   `CurtainWallBayCornerA` 0.7 x 0.7 post on the corner point. `CurtainWallGateA` replaces 3 bays (12 wide): van
   opening 10.5 x 10.6, short glass above. `CurtainWallPanelLooseA` 4 x 11.5 removed pane (lean it ~6 deg).
+- `CurtainWallBayTallA` 4 x 18 x 0.6 (theater lobby storefront, ceiling 18): same bay and chaining, with a door-head
+  transom 9.9-10.5 splitting the glass (lower 0.6-9.9, upper 10.5-16.1, both `_CleanGlass`), head transom 16.1-16.9,
+  spandrel, top rail to 18. `CurtainWallBayCornerTallA` 0.7 x 0.7 x 18 corner post.
 - `PartitionWallA` 4 x 14 x 1.0 (paint `_PaintFront` / `_PaintBack`, 0.5 dark cove base). `PartitionDoorwayA` 6 wide
   with a 4 x 9 opening and hollow-metal frame (clear 3.8 x 8.9): put `OfficeDoorA` / `StairDoorA` at doorway-local
   Blender (0, -0.325, 0) (StairDoorA: see its notes for the exact y), hinge on -X, swings to -Y.
@@ -102,3 +117,37 @@ grid, lengths 4 / 8 / 16.
   1.9 deep, gold nosings and an amber neon slot. Seats (`gen_cinema_seats`) sit 2.76 apart (2.10 seat + 0.66 armrest).
 - **Stage** 9 × `CinemaStage8` (8 × 14 × 3); `CinemaStageLip8` pivot 0.2 in front of the stage face.
 - `CinemaAcousticPanel` 8 × 17 (wall pivot), `CinemaAisleLight8` (end to end).
+
+### Cinema v2: single-screen theater (2026-12-14)
+Lobby / concessions / back of house walls **18** tall, auditorium **42**. Same wall line, pivots, brick module and course
+grid as above, so v2 pieces chain with each other at (L1 + L2) / 2.
+- **Brick walls** `CinemaBrickWall18x4/8/16`, `CinemaBrickWall42x4/8/16`: 0.4 plinth, 17 / 41 courses, then a 0.6
+  stone coping band to the wall top. **Corners** `CinemaBrickCorner18/42`: placed exactly like `CinemaBrickCornerLobby`
+  (corner point = pivot + Blender (+0.4, -0.4)).
+- **Door walls** `CinemaBrickWall42Door12` (9 × 9 opening) for `CinemaExitDoors9`, `CinemaBrickWall18Door8` (4.5 × 9)
+  for `CinemaExitDoor`. Bricks are cut clean at the opening; the door casing laps 0.35 over the cut.
+- **Screen wall** `CinemaBrickWallBroken42` 24 long: van hole centred, 20 between joints at the floor (~16-17 clear past
+  the broken bricks), top 13.4. Rest of the screen wall: `CinemaBrickWall42x16 / x8`.
+- **Dividing walls** (42, plaster both faces as `_PaintFront` / `_PaintBack`): `CinemaDivWall42x8/16`,
+  `CinemaDivWall42Door12` (bare 9 × 9 opening for `CinemaAudDoors9`), `CinemaDivWall42Port8` (2.5 × 1.5 port opening,
+  sill 4.0, for `CinemaProjectionPort`; booth = +Y).
+- **Door units** fill their opening in plan (frame depth = the 1.0 wall, casings lap 0.35 on both faces). Put the unit
+  at the door wall's pivot, then shift it along its own local Z by the offset in its notes (the bbox is not centred on
+  the wall line because of the pulls / threshold): `CinemaAudDoors9` local Z −0.064, `CinemaExitDoor` and
+  `CinemaExitDoors9` local Z −0.095. Leaves swing to Blender −Y (LookVector side): face −Y toward the corridor for
+  the auditorium doors (push bars face the seats) and toward the outside for the exits. Leaves are separate parts
+  (`_LeafL*`, `_LeafR*` or `_Leaf*`, plus `_CleanGlassL/R` on the auditorium doors); hinge axes are in the notes.
+- **Projection port** `CinemaProjectionPort`: wall pivot (back face = booth side). In `CinemaDivWall42Port8` put its
+  pivot at wall-local Blender (0, +0.76, +5.62) = Roblox local (0, 5.62, +0.76).
+- **Stadium seating** (tread 11, rise 1.6, row k sits 11·k behind row A): the floor in front of row A is
+  `CinemaFloorCarpet8/4` (top 0.2). `CinemaRiser11{A-F}{8,16}` tread tops A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8
+  (1.6 per row above the carpet, so the top seat row is 9.8). Top walkway behind row F: `CinemaRiser11Walk8/16`
+  (9.8, no nosing). Every piece runs from z 0 to its tread.
+- **Aisle** `CinemaAisleFlight11{A-F}` 3 wide × 11 deep: four 2.75 × 0.4 steps from the row in front (floor 0.2 for A)
+  up to its own row; the last step lands level with the row. Place each flight at the **same y as its row**, beside it;
+  flights chain every 11 in y. Wider aisle: flights side by side every 3 in x.
+- **Handrail** `CinemaAisleRail11`: one per flight, pivot at the flight's x (± offset, e.g. ±1.1 for a side rail) and y,
+  z = the flight's base level (0.2 for A, +1.6 per row). Six chain seamlessly (+11 y, +1.6 z); posts every 5.5.
+- **Stage** `CinemaStage10x8` 8 × 10.5 × 3 (front lip: `CinemaStageLip8` unchanged, pivot 0.2 in front of the stage
+  face). Beside the van hole: `CinemaStageBroken` (smashed +X end) and `CinemaStageBrokenMirror` (smashed −X end); they
+  include their own torn lip, so their 8 × 10.5 cell centre = pivot + Blender (+0.03 resp. −0.03, +0.20).

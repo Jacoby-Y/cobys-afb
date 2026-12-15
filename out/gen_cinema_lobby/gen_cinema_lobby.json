@@ -1,6 +1,7 @@
 {
  "generator": "gen_cinema_lobby",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_gen_cinema_lobby",
  "assets": [
   {
@@ -259,12 +260,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    0.20000000298023224,
+    0.19999980926513672,
     15.0
    ],
    "bottomCenter": [
-    42.58000183105469,
-    0.0,
+    4.0,
+    9.000000476837158,
     0.0
    ],
    "tris": 44,
@@ -275,8 +276,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      42.58000183105469,
-      0.0,
+      4.0,
+      9.0,
       7.5
      ],
      "tris": 44,
@@ -294,12 +295,12 @@
    "collision": "Box",
    "size": [
     2.5,
-    1.090000033378601,
+    1.0900001525878906,
     15.0
    ],
    "bottomCenter": [
-    50.33000183105469,
-    0.0,
+    11.75,
+    9.0,
     0.0
    ],
    "tris": 1412,
@@ -310,8 +311,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      50.33000183105469,
-      0.0,
+      11.75,
+      9.0,
       7.5
      ],
      "tris": 700,
@@ -325,8 +326,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      50.33000183105469,
-      5.960464477539063e-08,
+      11.75,
+      9.0,
       7.789999485015869
      ],
      "tris": 712,
@@ -343,13 +344,13 @@
    "category": "CinemaLobby",
    "collision": "Box",
    "size": [
-    11.39999771118164,
-    0.7000000476837158,
+    11.40000057220459,
+    0.6999998092651367,
     12.850000381469727
    ],
    "bottomCenter": [
-    59.77999687194824,
-    0.0,
+    21.20000123977661,
+    9.000000476837158,
     0.0
    ],
    "tris": 1236,
@@ -360,8 +361,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      59.779998779296875,
-      0.050000011920928955,
+      21.200000762939453,
+      9.050000190734863,
       6.425000190734863
      ],
      "tris": 600,
@@ -375,8 +376,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      59.779998779296875,
-      -0.20000000298023224,
+      21.200000762939453,
+      8.80000114440918,
       6.300000190734863
      ],
      "tris": 636,
@@ -398,8 +399,8 @@
     0.8500000238418579
    ],
    "bottomCenter": [
-    70.97999572753906,
-    0.0,
+    32.400001525878906,
+    9.0,
     0.0
    ],
    "tris": 164,
@@ -410,8 +411,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      70.97999572753906,
-      0.0,
+      32.400001525878906,
+      9.0,
       0.7200000286102295
      ],
      "tris": 44,
@@ -425,8 +426,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      70.97999572753906,
-      0.0,
+      32.400001525878906,
+      9.0,
       0.42500001192092896
      ],
      "tris": 88,
@@ -440,8 +441,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      70.97999572753906,
-      0.0,
+      32.400001525878906,
+      9.0,
       0.1599999964237213
      ],
      "tris": 32,
@@ -457,13 +458,13 @@
    "category": "CinemaLobby",
    "collision": "Box",
    "size": [
-    5.399993896484375,
-    5.400000095367432,
+    5.400001525878906,
+    5.399999618530273,
     4.25
    ],
    "bottomCenter": [
-    79.18000030517578,
-    0.0,
+    40.599998474121094,
+    9.0,
     0.0
    ],
    "tris": 3788,
@@ -474,8 +475,8 @@
      "material": "Glass",
      "transparency": 0.25,
      "center": [
-      79.18000030517578,
-      0.0,
+      40.599998474121094,
+      9.0,
       1.3949999809265137
      ],
      "tris": 1752,
@@ -489,8 +490,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      79.18000030517578,
-      0.0,
+      40.599998474121094,
+      9.0,
       2.125
      ],
      "tris": 1812,
@@ -504,8 +505,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      79.18000030517578,
-      0.0,
+      40.599998474121094,
+      9.0,
       1.7000000476837158
      ],
      "tris": 224,
@@ -530,13 +531,13 @@
    "category": "CinemaLobby",
    "collision": "Hull",
    "size": [
-    6.5399932861328125,
     6.539999961853027,
+    6.540000915527344,
     1.75
    ],
    "bottomCenter": [
-    87.6500015258789,
-    0.0,
+    3.2699999809265137,
+    20.270000457763672,
     0.0
    ],
    "tris": 4576,
@@ -547,8 +548,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      87.6500015258789,
-      0.0,
+      3.2699999809265137,
+      20.270000457763672,
       1.0149999856948853
      ],
      "tris": 2240,
@@ -562,8 +563,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      87.6500015258789,
-      0.0,
+      3.2699999809265137,
+      20.270000457763672,
       1.399999976158142
      ],
      "tris": 896,
@@ -577,8 +578,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      87.6500015258789,
-      0.0,
+      3.2699999809265137,
+      20.270000457763672,
       0.07999999821186066
      ],
      "tris": 480,
@@ -592,8 +593,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      87.6500015258789,
-      0.0,
+      3.2699999809265137,
+      20.270000457763672,
       0.44999998807907104
      ],
      "tris": 576,
@@ -607,8 +608,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      87.6500015258789,
-      0.0,
+      3.2699999809265137,
+      20.270000457763672,
       1.0699999332427979
      ],
      "tris": 384,
@@ -624,13 +625,13 @@
    "category": "CinemaLobby",
    "collision": "Hull",
    "size": [
-    2.6999969482421875,
-    2.700000047683716,
+    2.700000762939453,
+    2.700000762939453,
     3.819999933242798
    ],
    "bottomCenter": [
-    94.7699966430664,
-    0.0,
+    10.390000343322754,
+    20.270000457763672,
     0.0
    ],
    "tris": 2352,
@@ -641,8 +642,8 @@
      "material": "Ground",
      "transparency": 0,
      "center": [
-      94.7699966430664,
-      0.0,
+      10.390000343322754,
+      20.270000457763672,
       3.674999952316284
      ],
      "tris": 192,
@@ -656,8 +657,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      94.7699966430664,
-      0.0,
+      10.390000343322754,
+      20.270000457763672,
       1.909999966621399
      ],
      "tris": 1840,
@@ -671,8 +672,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      94.7699966430664,
-      0.0,
+      10.390000343322754,
+      20.270000457763672,
       0.5299999713897705
      ],
      "tris": 320,
@@ -688,13 +689,13 @@
    "category": "CinemaLobby",
    "collision": "Box",
    "size": [
-    26.600006103515625,
-    0.44999998807907104,
+    26.599998474121094,
+    0.4500007629394531,
     10.600000381469727
    ],
    "bottomCenter": [
-    111.91999816894531,
-    0.0,
+    27.540000438690186,
+    20.270000457763672,
     0.0
    ],
    "tris": 1900,
@@ -705,8 +706,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      111.91999816894531,
-      -0.13500002026557922,
+      27.540000915527344,
+      20.13500213623047,
       6.800000190734863
      ],
      "tris": 44,
@@ -720,8 +721,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      111.91999816894531,
-      -0.13500002026557922,
+      27.540000915527344,
+      20.13500213623047,
       9.600000381469727
      ],
      "tris": 44,
@@ -735,8 +736,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      111.91999816894531,
-      0.14499999582767487,
+      27.540000915527344,
+      20.415000915527344,
       5.299999713897705
      ],
      "tris": 12,
@@ -750,8 +751,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      111.91999816894531,
-      0.025000005960464478,
+      27.540000915527344,
+      20.295001983642578,
       5.299999713897705
      ],
      "tris": 528,
@@ -765,8 +766,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      111.91999816894531,
-      0.0,
+      27.540000915527344,
+      20.270000457763672,
       5.300000190734863
      ],
      "tris": 1272,
@@ -783,13 +784,13 @@
    "category": "CinemaLobby",
    "collision": "Box",
    "size": [
-    1.2999954223632812,
-    0.3500000238418579,
+    1.3000030517578125,
+    0.35000038146972656,
     1.5499999523162842
    ],
    "bottomCenter": [
-    128.36999130249023,
-    7.450580596923828e-09,
+    43.9900016784668,
+    20.269999504089355,
     0.0
    ],
    "tris": 1200,
@@ -800,8 +801,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      128.3699951171875,
-      7.450580596923828e-09,
+      43.9900016784668,
+      20.270000457763672,
       0.7749999761581421
      ],
      "tris": 1116,
@@ -815,8 +816,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      128.3699951171875,
-      -0.030000004917383194,
+      43.9900016784668,
+      20.239999771118164,
       0.75
      ],
      "tris": 84,
@@ -836,6 +837,132 @@
     "shadows": false,
     "part": "CinemaSconce_cin_glow"
    }
+  },
+  {
+   "name": "CinemaBoxOfficeBackdropS",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    18.0,
+    0.4500007629394531,
+    10.0
+   ],
+   "bottomCenter": [
+    9.0,
+    28.764999389648438,
+    0.0
+   ],
+   "tris": 1852,
+   "parts": {
+    "CinemaBoxOfficeBackdropS_ArtFace": {
+     "swatch": "cin_board",
+     "color": "17181B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.0,
+      28.630001068115234,
+      6.300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdropS_TextFace": {
+     "swatch": "cin_red",
+     "color": "7C1E25",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.0,
+      28.630001068115234,
+      8.850000381469727
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdropS_PosterL": {
+     "swatch": "cin_board",
+     "color": "17181B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.1999998092651367,
+      28.630001068115234,
+      6.074999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdropS_PosterR": {
+     "swatch": "cin_board",
+     "color": "17181B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.800000190734863,
+      28.630001068115234,
+      6.074999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdropS_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.0,
+      28.90999984741211,
+      5.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdropS_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.0,
+      28.790000915527344,
+      5.0
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdropS_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.0,
+      28.764999389648438,
+      5.0
+     ],
+     "tris": 1312,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Smaller box office backdrop wall 18 x 10 x 0.45, for the 21-wide box office wall: walnut boards with reveals, brass perimeter frame, brass sunray inlay. CinemaBoxOfficeBackdropS_ArtFace = showtimes board (9.2 x 3.2, z 4.7-7.9 above the floor, front face at y -0.42): showtimes image / SurfaceGui on its Front face. CinemaBoxOfficeBackdropS_TextFace = sign band (12 x 1.0, z 8.35-9.35): SurfaceGui Front face, 'BOX OFFICE'. CinemaBoxOfficeBackdropS_PosterL / _PosterR = small poster panels (2.1 x 3.05, z 4.55-7.6) either side of the board: poster images on their Front faces. Back on the wall, pivot y = floor + 5.0; the box office counter stands in front of the centre.",
+   "pivot": "wall"
   }
- ]
+ ],
+ "buildHash": "a3a53665a546"
 }

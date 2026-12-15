@@ -10,6 +10,12 @@ asset pivot (bottom centre of the whole bbox, wheels / handle included) is writt
 - BinOfficeA 1.5 x 1.2 x 1.6: open tapered wastebasket (dark grey plastic), rolled rim, no lid.
 - BinWheelieA / BinRecycleA 2.4 x 3.4 x 3.8: 240 L wheelie bins (grey / blue), hollow body, rear axle + two tyres,
   rear handle bar, hinged lid with a front grip. The recycle bin has a raised recycling triangle.
+- CinemaTrashCan 2.25 x 2.25 x 3.70 (Big Boy Movies lobby): art-deco walnut cabinet receptacle on a black base,
+  brass bands, corner pilasters, raised panels with brass inlay lines, a front push-flap opening (1.36 wide x 0.82
+  tall, bottom 2.3 above the floor) in a brass frame, black liner bin inside (rim below the opening) and a bronze
+  cup tray on top. Separate parts: CinemaTrashCan_Tray (kept: the flat cup tray) and CinemaTrashCan_Flap (brass
+  push flap: moving, non-colliding, hinged along X at the top of the opening, rests pushed in 12 deg). Drop-off
+  bin in the game: nothing but the non-colliding flap sits in the opening.
 """
 
 import math
@@ -30,6 +36,8 @@ PALETTE.update({
     "bin_trash_lid": ("2C3035", 0.5, 0.0, "SmoothPlastic", 0),
     "bin_rec": ("2F70C6", 0.5, 0.0, "SmoothPlastic", 0),
     "bin_rec_lid": ("F2C230", 0.5, 0.0, "SmoothPlastic", 0),
+    "ctc_tray": ("4A3C2E", 0.35, 0.8, "SmoothPlastic", 0),    # CinemaTrashCan bronze cup tray
+    "ctc_base": ("18191B", 0.25, 0.0, "SmoothPlastic", 0),    # CinemaTrashCan black polished base
 })
 
 
@@ -195,6 +203,94 @@ def wheelie(lib, name, body, lid_sw, recycle=False):
         hinge_note(a, hy_, hz_, "Wheels and rear handle are on the +Y (back) side; push/pull the bin from there.")
 
 
+# ------------------------------------------------------------------ CinemaTrashCan
+def cinema_trash_can(lib, name="CinemaTrashCan"):
+    with lib.asset(name, category="Bins", collision="Box", notes="") as a:
+        def bx(role, x0, x1, y0, y1, z0_, z1_, sw, bev=0.03, seg=1, **kw):
+            return a.rbox(role, (min(x0, x1), min(y0, y1), z0_), (max(x0, x1), max(y0, y1), z1_), sw, bev=bev,
+                          seg=seg, **kw)
+
+        B = 1.06                         # body half width (tray rim reaches 1.125)
+        z0, ztop = 0.3, 3.3              # body walls
+        ox, oz0, oz1 = 0.68, 2.3, 3.12   # front opening: half width, bottom, top
+        t = 0.1                          # wall thickness
+        # black base (toe recess under the body) and floor deck
+        bx("Base", -B + 0.06, B - 0.06, -B + 0.06, B - 0.06, 0.0, z0 + 0.02, "ctc_base", bev=0.04, seg=2)
+        bx("Floor", -B + 0.02, B - 0.02, -B + 0.02, B - 0.02, z0 - 0.02, z0 + 0.08, "walnut")
+        # walls, the front split round the opening
+        bx("WallL", -B, -B + t, -B, B, z0, ztop, "walnut")
+        bx("WallR", B - t, B, -B, B, z0, ztop, "walnut")
+        bx("WallB", -B, B, B - t, B, z0, ztop, "walnut")
+        bx("WallF", -B, B, -B, -B + t, z0, oz0, "walnut")
+        for s in (-1, 1):
+            bx(f"Stile{s}", s * ox, s * B, -B, -B + t, oz0 - 0.05, ztop, "walnut")
+        bx("Header", -ox - 0.05, ox + 0.05, -B, -B + t, oz1, ztop, "walnut")
+        # corner pilasters, standing a hair proud of the walls
+        for i, (sx, sy) in enumerate(((-1, -1), (1, -1), (-1, 1), (1, 1))):
+            bx(f"Post{i}", sx * (B + 0.02), sx * (B - 0.15), sy * (B + 0.02), sy * (B - 0.15), z0 + 0.04, ztop - 0.02,
+               "walnut", bev=0.05)
+        # stepped walnut deck under the tray
+        e = B + 0.04
+        bx("Deck", -e, e, -e, e, ztop - 0.03, ztop + 0.1, "walnut", bev=0.04)
+        bx("Deck2", -e + 0.05, e - 0.05, -e + 0.05, e - 0.05, ztop + 0.08, ztop + 0.2, "walnut", bev=0.03)
+        # brass bands round the body: above the base, at the opening sill, under the deck
+        bw = B + 0.035
+        for j, (b0, b1) in enumerate(((z0 + 0.06, z0 + 0.12), (oz0 - 0.24, oz0 - 0.18), (ztop - 0.09, ztop - 0.03))):
+            # closed ring section: up the outside (with small chamfers), back down the hidden inside
+            ring = [RR(bw - 0.012, bw - 0.012, 0.03, b0), RR(bw, bw, 0.04, b0 + 0.012), RR(bw, bw, 0.04, b1 - 0.012),
+                    RR(bw - 0.012, bw - 0.012, 0.03, b1), RR(B - 0.05, B - 0.05, 0.02, b1),
+                    RR(B - 0.05, B - 0.05, 0.02, b0)]
+            loft(a, f"Band{j}", ring, "brass", k=2, closed=True)
+        # raised panels with vertical brass inlay lines: lower front and both sides
+        pz0, pz1 = z0 + 0.3, oz0 - 0.4
+        bx("PanelF", -0.72, 0.72, -B - 0.025, -B + 0.03, pz0, pz1, "walnut")
+        for i, x in enumerate((-0.3, 0.0, 0.3)):
+            bx(f"InlayF{i}", x - 0.022, x + 0.022, -B - 0.04, -B, pz0 + 0.14, pz1 - 0.14, "brass", bev=0.01)
+        for s in (-1, 1):
+            bx(f"PanelS{s}", s * (B + 0.025), s * (B - 0.03), -0.72, 0.72, pz0, pz1, "walnut")
+            for i, y in enumerate((-0.18, 0.18)):
+                bx(f"InlayS{s}{i}", s * (B + 0.04), s * B, y - 0.022, y + 0.022, pz0 + 0.14, pz1 - 0.14, "brass",
+                   bev=0.01)
+        # brass frame round the opening
+        fy0, fy1, fw = -B - 0.04, -B + 0.03, 0.06
+        bx("FrameT", -ox - fw, ox + fw, fy0, fy1, oz1 - 0.01, oz1 + fw, "brass", bev=0.015)
+        bx("FrameB", -ox - fw, ox + fw, fy0, fy1, oz0 - fw, oz0 + 0.01, "brass", bev=0.015)
+        for s in (-1, 1):
+            bx(f"FrameS{s}", s * (ox - 0.01), s * (ox + fw), fy0, fy1, oz0 - fw, oz1 + fw, "brass", bev=0.015)
+        # black liner bin inside, rim just below the opening sill (bag folded over the rolled rim)
+        lz = z0 + 0.08
+        bucket(a, "Liner", "black", 0.86, 0.86, 0.9, 0.9, 0.12, 0.14, oz0 - 0.12 - lz, 0.03, 0.05, ease=0.05,
+               bead=0.03, M=at(0, 0, lz), k=4)
+        # push flap: hinged along X at the top of the opening, resting pushed in 12 deg (dark slit at the bottom)
+        hy, hz = -B + t / 2, oz1 - 0.02
+        L = oz1 - oz0 - 0.05
+        ang = R(12)
+
+        def on_flap(d):   # point d down the flap from the hinge
+            return hy + math.sin(ang) * d, hz - math.cos(ang) * d
+
+        cy, cz = on_flap(L / 2)
+        flap = bx("Flap", -ox + 0.03, ox - 0.03, cy - 0.025, cy + 0.025, cz - L / 2, cz + L / 2, "ctc_tray", bev=0.015,
+                  rot=(ang, 0, 0), keep=True)
+        by, bz = on_flap(L - 0.17)
+        bar = bx("FlapBar", -ox + 0.16, ox - 0.16, by - 0.065, by - 0.005, bz - 0.04, bz + 0.04, "ctc_tray", bev=0.02,
+                 rot=(ang, 0, 0), keep=True)
+        join_parts(a, [flap, bar])
+        a.tube("FlapPin", (-ox - 0.02, hy, hz), (ox + 0.02, hy, hz), 0.03, 0.03, "brass", seg=8)
+        # cup tray on top (separate part): shallow bronze tray with a rolled rim, top at 3.7
+        tz = ztop + 0.18
+        bucket(a, "Tray", "ctc_tray", 1.1, 1.1, 1.1, 1.1, 0.12, 0.12, 3.7 - tz, 0.04, 0.05, ease=0.03, bead=0.025,
+               M=at(0, 0, tz), k=4, keep=True)
+        no_collide(a, "Flap", "FlapPin")
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (f"Art-deco lobby trash can, drop-off bin. Opening on the front (-Y): {2 * ox:.2f} wide x "
+                          f"{oz1 - oz0:.2f} tall, bottom {oz0:.2f} above the pivot; only the non-colliding flap is in "
+                          f"it. Flap = {name}_Flap (bronze, moves): hinge line along X at y = "
+                          f"{hy - (lo.y + hi.y) / 2:+.2f}, z = {hz:.2f}; it rests pushed in 12 deg, rotate about that "
+                          f"line (bottom edge towards +Y) to open further. Tray = {name}_Tray (flat cup tray, top 3.7).")
+
+
 if __name__ == "__main__":
     lib = Library("gen_bins")
     kitchen_bin(lib)
@@ -202,4 +298,5 @@ if __name__ == "__main__":
     office_bin(lib)
     wheelie(lib, "BinWheelieA", "bin_trash", "bin_trash_lid")
     wheelie(lib, "BinRecycleA", "bin_rec", "bin_rec_lid", recycle=True)
+    cinema_trash_can(lib)
     lib.finish()

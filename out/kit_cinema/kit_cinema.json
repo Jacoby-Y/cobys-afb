@@ -1,6 +1,7 @@
 {
  "generator": "kit_cinema",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_kit_cinema",
  "assets": [
   {
@@ -1040,8 +1041,8 @@
     0.10000000149011612
    ],
    "bottomCenter": [
-    158.36000061035156,
-    0.0,
+    4.0,
+    10.0,
     0.0
    ],
    "tris": 12,
@@ -1052,8 +1053,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      158.36000061035156,
-      0.0,
+      4.0,
+      10.0,
       0.05000000074505806
      ],
      "tris": 12,
@@ -1074,8 +1075,8 @@
     0.10000000149011612
    ],
    "bottomCenter": [
-    168.86000061035156,
-    0.0,
+    14.5,
+    10.0,
     0.0
    ],
    "tris": 12,
@@ -1086,8 +1087,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      168.86000061035156,
-      0.0,
+      14.5,
+      10.0,
       0.05000000074505806
      ],
      "tris": 12,
@@ -1108,8 +1109,8 @@
     0.699999988079071
    ],
    "bottomCenter": [
-    179.36000061035156,
-    0.0,
+    25.0,
+    10.0,
     0.0
    ],
    "tris": 60,
@@ -1120,8 +1121,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      179.36000061035156,
-      0.0,
+      25.0,
+      10.0,
       0.3499999940395355
      ],
      "tris": 60,
@@ -1142,8 +1143,8 @@
     0.20000000298023224
    ],
    "bottomCenter": [
-    189.86000061035156,
-    0.0,
+    35.5,
+    10.0,
     0.0
    ],
    "tris": 172,
@@ -1154,8 +1155,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      189.86000061035156,
-      0.0,
+      35.5,
+      10.0,
       0.1599999964237213
      ],
      "tris": 80,
@@ -1169,8 +1170,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      189.86000061035156,
-      0.0,
+      35.5,
+      10.0,
       0.1599999964237213
      ],
      "tris": 80,
@@ -1184,8 +1185,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      189.86000061035156,
-      0.0,
+      35.5,
+      10.0,
       0.07500000298023224
      ],
      "tris": 12,
@@ -1202,12 +1203,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    2.9000000953674316,
+    2.8999996185302734,
     0.03999999910593033
    ],
    "bottomCenter": [
-    197.86000061035156,
-    0.0,
+    43.5,
+    10.0,
     0.0
    ],
    "tris": 44,
@@ -1218,8 +1219,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      197.86000061035156,
-      0.0,
+      43.5,
+      10.0,
       0.019999999552965164
      ],
      "tris": 44,
@@ -1240,8 +1241,8 @@
     0.20000000298023224
    ],
    "bottomCenter": [
-    205.86000061035156,
-    0.0,
+    51.5,
+    10.0,
     0.0
    ],
    "tris": 108,
@@ -1252,8 +1253,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      205.86000061035156,
-      0.0,
+      51.5,
+      10.0,
       0.10000000149011612
      ],
      "tris": 108,
@@ -1274,8 +1275,8 @@
     0.20000000298023224
    ],
    "bottomCenter": [
-    214.36000061035156,
-    0.0,
+    60.0,
+    10.0,
     0.0
    ],
    "tris": 108,
@@ -1286,8 +1287,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      214.36000061035156,
-      0.0,
+      60.0,
+      10.0,
       0.10000000149011612
      ],
      "tris": 108,
@@ -1304,12 +1305,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    0.4000000059604645,
+    0.39999961853027344,
     0.24500000476837158
    ],
    "bottomCenter": [
-    222.86000061035156,
-    0.0,
+    68.5,
+    10.0,
     0.0
    ],
    "tris": 28,
@@ -1320,8 +1321,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      222.86000061035156,
-      0.0,
+      68.5,
+      10.0,
       0.12250000238418579
      ],
      "tris": 28,
@@ -1338,12 +1339,12 @@
    "collision": "Box",
    "size": [
     0.399993896484375,
-    0.4000000059604645,
+    0.39999961853027344,
     0.24500000476837158
    ],
    "bottomCenter": [
-    229.55999755859375,
-    0.0,
+    75.19999694824219,
+    10.0,
     0.0
    ],
    "tris": 108,
@@ -1354,8 +1355,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      229.55999755859375,
-      0.0,
+      75.19999694824219,
+      10.0,
       0.12250000238418579
      ],
      "tris": 108,
@@ -1372,12 +1373,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    3.799999952316284,
+    3.799999237060547,
     0.20000000298023224
    ],
    "bottomCenter": [
-    236.25999450683594,
-    0.0,
+    81.9000015258789,
+    10.0,
     0.0
    ],
    "tris": 24,
@@ -1388,8 +1389,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      236.25999450683594,
-      0.0,
+      81.9000015258789,
+      10.0,
       0.15000000596046448
      ],
      "tris": 12,
@@ -1403,8 +1404,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      236.25999450683594,
-      0.0,
+      81.9000015258789,
+      10.0,
       0.05000000074505806
      ],
      "tris": 12,
@@ -1420,13 +1421,13 @@
    "category": "ShellCinema",
    "collision": "Box",
    "size": [
-    16.000015258789062,
-    3.799999952316284,
+    16.0,
+    3.799999237060547,
     0.20000000298023224
    ],
    "bottomCenter": [
-    250.76000213623047,
-    0.0,
+    96.4000015258789,
+    10.0,
     0.0
    ],
    "tris": 24,
@@ -1437,8 +1438,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      250.760009765625,
-      0.0,
+      96.4000015258789,
+      10.0,
       0.15000000596046448
      ],
      "tris": 12,
@@ -1452,8 +1453,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      250.760009765625,
-      0.0,
+      96.4000015258789,
+      10.0,
       0.05000000074505806
      ],
      "tris": 12,
@@ -1470,12 +1471,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    3.799999952316284,
+    3.799999237060547,
     0.20000000298023224
    ],
    "bottomCenter": [
-    262.760009765625,
-    0.0,
+    108.4000015258789,
+    10.0,
     0.0
    ],
    "tris": 24,
@@ -1486,8 +1487,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      262.760009765625,
-      0.0,
+      108.4000015258789,
+      10.0,
       0.15000000596046448
      ],
      "tris": 12,
@@ -1501,8 +1502,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      262.760009765625,
-      0.0,
+      108.4000015258789,
+      10.0,
       0.05000000074505806
      ],
      "tris": 12,
@@ -1519,12 +1520,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    3.799999952316284,
+    3.799999237060547,
     0.8999999761581421
    ],
    "bottomCenter": [
-    270.760009765625,
-    0.0,
+    116.4000015258789,
+    10.0,
     0.0
    ],
    "tris": 40,
@@ -1535,8 +1536,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      270.760009765625,
-      0.0899999737739563,
+      116.4000015258789,
+      10.09000015258789,
       0.8500000238418579
      ],
      "tris": 12,
@@ -1550,8 +1551,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      270.760009765625,
-      0.0,
+      116.4000015258789,
+      10.0,
       0.4000000059604645
      ],
      "tris": 12,
@@ -1565,8 +1566,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      270.760009765625,
-      -1.809999942779541,
+      116.4000015258789,
+      8.190000534057617,
       0.8500000238418579
      ],
      "tris": 16,
@@ -1583,12 +1584,12 @@
    "collision": "Box",
    "size": [
     16.0,
-    3.799999952316284,
+    3.799999237060547,
     0.8999999761581421
    ],
    "bottomCenter": [
-    285.260009765625,
-    0.0,
+    130.89999389648438,
+    10.0,
     0.0
    ],
    "tris": 40,
@@ -1599,8 +1600,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      285.260009765625,
-      0.0899999737739563,
+      130.89999389648438,
+      10.09000015258789,
       0.8500000238418579
      ],
      "tris": 12,
@@ -1614,8 +1615,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      285.260009765625,
-      0.0,
+      130.89999389648438,
+      10.0,
       0.4000000059604645
      ],
      "tris": 12,
@@ -1629,8 +1630,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      285.260009765625,
-      -1.809999942779541,
+      130.89999389648438,
+      8.190000534057617,
       0.8500000238418579
      ],
      "tris": 16,
@@ -1647,12 +1648,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    3.799999952316284,
+    3.799999237060547,
     0.8999999761581421
    ],
    "bottomCenter": [
-    297.260009765625,
-    0.0,
+    142.89999389648438,
+    10.0,
     0.0
    ],
    "tris": 136,
@@ -1663,8 +1664,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      297.260009765625,
-      0.0899999737739563,
+      142.89999389648438,
+      10.09000015258789,
       0.6749999523162842
      ],
      "tris": 24,
@@ -1678,8 +1679,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      297.260009765625,
-      0.0,
+      142.89999389648438,
+      10.0,
       0.4000000059604645
      ],
      "tris": 24,
@@ -1693,8 +1694,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      297.260009765625,
-      -0.8600000143051147,
+      142.89999389648438,
+      9.140000343322754,
       0.6749999523162842
      ],
      "tris": 64,
@@ -1708,8 +1709,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      297.260009765625,
-      -0.9175000190734863,
+      142.89999389648438,
+      9.082500457763672,
       0.6675000190734863
      ],
      "tris": 24,
@@ -1726,12 +1727,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    3.799999952316284,
+    3.799999237060547,
     1.600000023841858
    ],
    "bottomCenter": [
-    305.260009765625,
-    0.0,
+    150.89999389648438,
+    10.0,
     0.0
    ],
    "tris": 40,
@@ -1742,8 +1743,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      305.260009765625,
-      0.0899999737739563,
+      150.89999389648438,
+      10.09000015258789,
       1.5499999523162842
      ],
      "tris": 12,
@@ -1757,8 +1758,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      305.260009765625,
-      0.0,
+      150.89999389648438,
+      10.0,
       0.75
      ],
      "tris": 12,
@@ -1772,8 +1773,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      305.260009765625,
-      -1.809999942779541,
+      150.89999389648438,
+      8.190000534057617,
       1.5499999523162842
      ],
      "tris": 16,
@@ -1790,12 +1791,12 @@
    "collision": "Box",
    "size": [
     16.0,
-    3.799999952316284,
+    3.799999237060547,
     1.600000023841858
    ],
    "bottomCenter": [
-    319.760009765625,
-    0.0,
+    8.0,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -1806,8 +1807,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      319.760009765625,
-      0.0899999737739563,
+      8.0,
+      20.989999771118164,
       1.5499999523162842
      ],
      "tris": 12,
@@ -1821,8 +1822,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      319.760009765625,
-      0.0,
+      8.0,
+      20.899999618530273,
       0.75
      ],
      "tris": 12,
@@ -1836,8 +1837,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      319.760009765625,
-      -1.809999942779541,
+      8.0,
+      19.09000015258789,
       1.5499999523162842
      ],
      "tris": 16,
@@ -1854,12 +1855,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    3.799999952316284,
+    3.799999237060547,
     1.600000023841858
    ],
    "bottomCenter": [
-    331.760009765625,
-    0.0,
+    20.0,
+    20.899999618530273,
     0.0
    ],
    "tris": 136,
@@ -1870,8 +1871,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      331.760009765625,
-      0.0899999737739563,
+      20.0,
+      20.989999771118164,
       1.375
      ],
      "tris": 24,
@@ -1885,8 +1886,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      331.760009765625,
-      0.0,
+      20.0,
+      20.899999618530273,
       0.75
      ],
      "tris": 24,
@@ -1900,8 +1901,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      331.760009765625,
-      -0.8600000143051147,
+      20.0,
+      20.040000915527344,
       1.375
      ],
      "tris": 64,
@@ -1915,8 +1916,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      331.760009765625,
-      -0.9175000190734863,
+      20.0,
+      19.982500076293945,
       1.3675000667572021
      ],
      "tris": 24,
@@ -1933,12 +1934,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    3.799999952316284,
+    3.799999237060547,
     2.299999952316284
    ],
    "bottomCenter": [
-    339.760009765625,
-    0.0,
+    28.0,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -1949,8 +1950,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      339.760009765625,
-      0.0899999737739563,
+      28.0,
+      20.989999771118164,
       2.25
      ],
      "tris": 12,
@@ -1964,8 +1965,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      339.760009765625,
-      0.0,
+      28.0,
+      20.899999618530273,
       1.100000023841858
      ],
      "tris": 12,
@@ -1979,8 +1980,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      339.760009765625,
-      -1.809999942779541,
+      28.0,
+      19.09000015258789,
       2.25
      ],
      "tris": 16,
@@ -1997,12 +1998,12 @@
    "collision": "Box",
    "size": [
     16.0,
-    3.799999952316284,
+    3.799999237060547,
     2.299999952316284
    ],
    "bottomCenter": [
-    354.260009765625,
-    0.0,
+    42.5,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -2013,8 +2014,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      354.260009765625,
-      0.0899999737739563,
+      42.5,
+      20.989999771118164,
       2.25
      ],
      "tris": 12,
@@ -2028,8 +2029,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      354.260009765625,
-      0.0,
+      42.5,
+      20.899999618530273,
       1.100000023841858
      ],
      "tris": 12,
@@ -2043,8 +2044,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      354.260009765625,
-      -1.809999942779541,
+      42.5,
+      19.09000015258789,
       2.25
      ],
      "tris": 16,
@@ -2061,12 +2062,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    3.799999952316284,
+    3.799999237060547,
     2.299999952316284
    ],
    "bottomCenter": [
-    366.260009765625,
-    0.0,
+    54.5,
+    20.899999618530273,
     0.0
    ],
    "tris": 136,
@@ -2077,8 +2078,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      366.260009765625,
-      0.0899999737739563,
+      54.5,
+      20.989999771118164,
       2.075000047683716
      ],
      "tris": 24,
@@ -2092,8 +2093,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      366.260009765625,
-      0.0,
+      54.5,
+      20.899999618530273,
       1.100000023841858
      ],
      "tris": 24,
@@ -2107,8 +2108,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      366.260009765625,
-      -0.8600000143051147,
+      54.5,
+      20.040000915527344,
       2.075000047683716
      ],
      "tris": 64,
@@ -2122,8 +2123,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      366.260009765625,
-      -0.9175000190734863,
+      54.5,
+      19.982500076293945,
       2.067500114440918
      ],
      "tris": 24,
@@ -2140,12 +2141,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    3.799999952316284,
+    3.799999237060547,
     3.0
    ],
    "bottomCenter": [
-    374.260009765625,
-    0.0,
+    62.5,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -2156,8 +2157,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      374.260009765625,
-      0.0899999737739563,
+      62.5,
+      20.989999771118164,
       2.950000047683716
      ],
      "tris": 12,
@@ -2171,8 +2172,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      374.260009765625,
-      0.0,
+      62.5,
+      20.899999618530273,
       1.4500000476837158
      ],
      "tris": 12,
@@ -2186,8 +2187,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      374.260009765625,
-      -1.809999942779541,
+      62.5,
+      19.09000015258789,
       2.950000047683716
      ],
      "tris": 16,
@@ -2204,12 +2205,12 @@
    "collision": "Box",
    "size": [
     16.0,
-    3.799999952316284,
+    3.799999237060547,
     3.0
    ],
    "bottomCenter": [
-    388.760009765625,
-    0.0,
+    77.0,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -2220,8 +2221,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      388.760009765625,
-      0.0899999737739563,
+      77.0,
+      20.989999771118164,
       2.950000047683716
      ],
      "tris": 12,
@@ -2235,8 +2236,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      388.760009765625,
-      0.0,
+      77.0,
+      20.899999618530273,
       1.4500000476837158
      ],
      "tris": 12,
@@ -2250,8 +2251,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      388.760009765625,
-      -1.809999942779541,
+      77.0,
+      19.09000015258789,
       2.950000047683716
      ],
      "tris": 16,
@@ -2268,12 +2269,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    3.799999952316284,
+    3.799999237060547,
     3.0
    ],
    "bottomCenter": [
-    400.760009765625,
-    0.0,
+    89.0,
+    20.899999618530273,
     0.0
    ],
    "tris": 136,
@@ -2284,8 +2285,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      400.760009765625,
-      0.0899999737739563,
+      89.0,
+      20.989999771118164,
       2.7750000953674316
      ],
      "tris": 24,
@@ -2299,8 +2300,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      400.760009765625,
-      0.0,
+      89.0,
+      20.899999618530273,
       1.4500000476837158
      ],
      "tris": 24,
@@ -2314,8 +2315,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      400.760009765625,
-      -0.8600000143051147,
+      89.0,
+      20.040000915527344,
       2.7750000953674316
      ],
      "tris": 64,
@@ -2329,8 +2330,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      400.760009765625,
-      -0.9175000190734863,
+      89.0,
+      19.982500076293945,
       2.7674999237060547
      ],
      "tris": 24,
@@ -2347,12 +2348,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    3.799999952316284,
+    3.799999237060547,
     3.700000047683716
    ],
    "bottomCenter": [
-    408.760009765625,
-    0.0,
+    97.0,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -2363,8 +2364,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      408.760009765625,
-      0.0899999737739563,
+      97.0,
+      20.989999771118164,
       3.6500000953674316
      ],
      "tris": 12,
@@ -2378,8 +2379,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      408.760009765625,
-      0.0,
+      97.0,
+      20.899999618530273,
       1.7999999523162842
      ],
      "tris": 12,
@@ -2393,8 +2394,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      408.760009765625,
-      -1.809999942779541,
+      97.0,
+      19.09000015258789,
       3.6500000953674316
      ],
      "tris": 16,
@@ -2411,12 +2412,12 @@
    "collision": "Box",
    "size": [
     16.0,
-    3.799999952316284,
+    3.799999237060547,
     3.700000047683716
    ],
    "bottomCenter": [
-    423.260009765625,
-    0.0,
+    111.5,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -2427,8 +2428,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      423.260009765625,
-      0.0899999737739563,
+      111.5,
+      20.989999771118164,
       3.6500000953674316
      ],
      "tris": 12,
@@ -2442,8 +2443,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      423.260009765625,
-      0.0,
+      111.5,
+      20.899999618530273,
       1.7999999523162842
      ],
      "tris": 12,
@@ -2457,8 +2458,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      423.260009765625,
-      -1.809999942779541,
+      111.5,
+      19.09000015258789,
       3.6500000953674316
      ],
      "tris": 16,
@@ -2475,12 +2476,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    3.799999952316284,
+    3.799999237060547,
     3.700000047683716
    ],
    "bottomCenter": [
-    435.260009765625,
-    0.0,
+    123.5,
+    20.899999618530273,
     0.0
    ],
    "tris": 136,
@@ -2491,8 +2492,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      435.260009765625,
-      0.0899999737739563,
+      123.5,
+      20.989999771118164,
       3.4749999046325684
      ],
      "tris": 24,
@@ -2506,8 +2507,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      435.260009765625,
-      0.0,
+      123.5,
+      20.899999618530273,
       1.7999999523162842
      ],
      "tris": 24,
@@ -2521,8 +2522,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      435.260009765625,
-      -0.8600000143051147,
+      123.5,
+      20.040000915527344,
       3.4749999046325684
      ],
      "tris": 64,
@@ -2536,8 +2537,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      435.260009765625,
-      -0.9175000190734863,
+      123.5,
+      19.982500076293945,
       3.4674999713897705
      ],
      "tris": 24,
@@ -2554,12 +2555,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    3.799999952316284,
+    3.799999237060547,
     4.400000095367432
    ],
    "bottomCenter": [
-    443.260009765625,
-    0.0,
+    131.5,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -2570,8 +2571,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      443.260009765625,
-      0.0899999737739563,
+      131.5,
+      20.989999771118164,
       4.350000381469727
      ],
      "tris": 12,
@@ -2585,8 +2586,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      443.260009765625,
-      0.0,
+      131.5,
+      20.899999618530273,
       2.1500000953674316
      ],
      "tris": 12,
@@ -2600,8 +2601,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      443.260009765625,
-      -1.809999942779541,
+      131.5,
+      19.09000015258789,
       4.350000381469727
      ],
      "tris": 16,
@@ -2618,12 +2619,12 @@
    "collision": "Box",
    "size": [
     16.0,
-    3.799999952316284,
+    3.799999237060547,
     4.400000095367432
    ],
    "bottomCenter": [
-    457.760009765625,
-    0.0,
+    146.0,
+    20.899999618530273,
     0.0
    ],
    "tris": 40,
@@ -2634,8 +2635,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      457.760009765625,
-      0.0899999737739563,
+      146.0,
+      20.989999771118164,
       4.350000381469727
      ],
      "tris": 12,
@@ -2649,8 +2650,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      457.760009765625,
-      0.0,
+      146.0,
+      20.899999618530273,
       2.1500000953674316
      ],
      "tris": 12,
@@ -2664,8 +2665,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      457.760009765625,
-      -1.809999942779541,
+      146.0,
+      19.09000015258789,
       4.350000381469727
      ],
      "tris": 16,
@@ -2682,12 +2683,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    3.799999952316284,
+    3.8000030517578125,
     4.400000095367432
    ],
    "bottomCenter": [
-    469.760009765625,
-    0.0,
+    1.5,
+    34.79999923706055,
     0.0
    ],
    "tris": 136,
@@ -2698,8 +2699,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      469.760009765625,
-      0.0899999737739563,
+      1.5,
+      34.88999938964844,
       4.175000190734863
      ],
      "tris": 24,
@@ -2713,8 +2714,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      469.760009765625,
-      0.0,
+      1.5,
+      34.79999923706055,
       2.1500000953674316
      ],
      "tris": 24,
@@ -2728,8 +2729,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      469.760009765625,
-      -0.8600000143051147,
+      1.5,
+      33.939998626708984,
       4.175000190734863
      ],
      "tris": 64,
@@ -2743,8 +2744,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      469.760009765625,
-      -0.9175000190734863,
+      1.5,
+      33.88249969482422,
       4.167500019073486
      ],
      "tris": 24,
@@ -2761,12 +2762,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    3.799999952316284,
+    3.8000030517578125,
     5.099999904632568
    ],
    "bottomCenter": [
-    477.760009765625,
-    0.0,
+    9.5,
+    34.79999923706055,
     0.0
    ],
    "tris": 40,
@@ -2777,8 +2778,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      477.760009765625,
-      0.0899999737739563,
+      9.5,
+      34.88999938964844,
       5.050000190734863
      ],
      "tris": 12,
@@ -2792,8 +2793,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      477.760009765625,
-      0.0,
+      9.5,
+      34.79999923706055,
       2.5
      ],
      "tris": 12,
@@ -2807,8 +2808,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      477.760009765625,
-      -1.809999942779541,
+      9.5,
+      32.98999786376953,
       5.050000190734863
      ],
      "tris": 16,
@@ -2825,12 +2826,12 @@
    "collision": "Box",
    "size": [
     16.0,
-    3.799999952316284,
+    3.8000030517578125,
     5.099999904632568
    ],
    "bottomCenter": [
-    492.260009765625,
-    0.0,
+    24.0,
+    34.79999923706055,
     0.0
    ],
    "tris": 40,
@@ -2841,8 +2842,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      492.260009765625,
-      0.0899999737739563,
+      24.0,
+      34.88999938964844,
       5.050000190734863
      ],
      "tris": 12,
@@ -2856,8 +2857,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      492.260009765625,
-      0.0,
+      24.0,
+      34.79999923706055,
       2.5
      ],
      "tris": 12,
@@ -2871,8 +2872,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      492.260009765625,
-      -1.809999942779541,
+      24.0,
+      32.98999786376953,
       5.050000190734863
      ],
      "tris": 16,
@@ -2889,12 +2890,12 @@
    "collision": "Box",
    "size": [
     3.0,
-    3.799999952316284,
+    3.8000030517578125,
     5.099999904632568
    ],
    "bottomCenter": [
-    504.260009765625,
-    0.0,
+    36.0,
+    34.79999923706055,
     0.0
    ],
    "tris": 136,
@@ -2905,8 +2906,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      504.260009765625,
-      0.0899999737739563,
+      36.0,
+      34.88999938964844,
       4.875
      ],
      "tris": 24,
@@ -2920,8 +2921,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      504.260009765625,
-      0.0,
+      36.0,
+      34.79999923706055,
       2.5
      ],
      "tris": 24,
@@ -2935,8 +2936,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      504.260009765625,
-      -0.8600000143051147,
+      36.0,
+      33.939998626708984,
       4.875
      ],
      "tris": 64,
@@ -2950,8 +2951,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      504.260009765625,
-      -0.9175000190734863,
+      36.0,
+      33.88249969482422,
       4.867500305175781
      ],
      "tris": 24,
@@ -2972,8 +2973,8 @@
     3.0
    ],
    "bottomCenter": [
-    512.260009765625,
-    0.0,
+    44.0,
+    34.79999923706055,
     0.0
    ],
    "tris": 744,
@@ -2984,8 +2985,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      512.260009765625,
-      0.0,
+      44.0,
+      34.79999923706055,
       2.929999828338623
      ],
      "tris": 720,
@@ -2999,8 +3000,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      512.260009765625,
-      0.0,
+      44.0,
+      34.79999923706055,
       1.4299999475479126
      ],
      "tris": 12,
@@ -3014,8 +3015,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      512.260009765625,
-      0.0,
+      44.0,
+      34.79999923706055,
       2.869999885559082
      ],
      "tris": 12,
@@ -3032,12 +3033,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    0.4000000059604645,
+    0.40000152587890625,
     3.0
    ],
    "bottomCenter": [
-    522.760009765625,
-    0.0,
+    54.5,
+    34.79999923706055,
     0.0
    ],
    "tris": 96,
@@ -3048,8 +3049,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      522.760009765625,
-      0.0,
+      54.5,
+      34.79999923706055,
       1.5
      ],
      "tris": 96,
@@ -3066,12 +3067,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    0.40000003576278687,
+    0.40000152587890625,
     17.0
    ],
    "bottomCenter": [
-    533.260009765625,
-    0.0,
+    65.0,
+    34.79999923706055,
     0.0
    ],
    "tris": 468,
@@ -3082,8 +3083,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      533.260009765625,
-      0.0,
+      65.0,
+      34.79999923706055,
       8.5
      ],
      "tris": 188,
@@ -3097,8 +3098,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      533.260009765625,
-      -0.030000001192092896,
+      65.0,
+      34.769996643066406,
       8.5
      ],
      "tris": 280,
@@ -3116,12 +3117,12 @@
    "collision": "Box",
    "size": [
     8.0,
-    0.30000001192092896,
+    0.3000030517578125,
     0.07999999821186066
    ],
    "bottomCenter": [
-    543.760009765625,
-    0.0,
+    75.5,
+    34.79999923706055,
     0.0
    ],
    "tris": 48,
@@ -3132,8 +3133,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      543.760009765625,
-      0.0,
+      75.5,
+      34.79999923706055,
       0.03999999910593033
      ],
      "tris": 36,
@@ -3147,8 +3148,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      543.760009765625,
-      0.0,
+      75.5,
+      34.79999923706055,
       0.049000002443790436
      ],
      "tris": 12,
@@ -3158,6 +3159,3675 @@
     }
    },
    "notes": "Aisle floor light strip 8 long x 0.3 wide x 0.08: brushed dark metal channel with a recessed amber neon strip (the glow, non-colliding); ends flush so strips tile end to end along X. Lies on the floor finish beside the aisle. No Roblox light (neon only)."
+  },
+  {
+   "name": "CinemaBrickWall18x4",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.0600013732910156,
+    18.0
+   ],
+   "bottomCenter": [
+    84.0,
+    34.80000114440918,
+    0.0
+   ],
+   "tris": 408,
+   "parts": {
+    "CinemaBrickWall18x4_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.0,
+      34.410003662109375,
+      8.90999984741211
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x4_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.0,
+      34.380001068115234,
+      0.20000000298023224
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x4_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.0,
+      34.36000061035156,
+      8.885000228881836
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x4_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.0,
+      34.855003356933594,
+      9.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x4_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.0,
+      35.310001373291016,
+      9.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x4_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      84.0,
+      34.349998474121094,
+      17.700000762939453
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Exterior brick wall 4 long x 18 tall x 1.0 (lobby / back-of-house). Same brick, bond and course grid as CinemaBrickWallLobby/Aud: 0.4 stone plinth, 17 courses, then a 0.6 stone coping band to 18 (0.06 proud, drip chamfer). Pivot = wall line at the base; exterior brick -Y, dark plaster +Y. Chain at (L1 + L2) / 2. Pressure wash: _CleanBrick, _CleanMortar, _CleanPlinth."
+  },
+  {
+   "name": "CinemaBrickWall18x8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    1.0600013732910156,
+    18.0
+   ],
+   "bottomCenter": [
+    92.5,
+    34.80000114440918,
+    0.0
+   ],
+   "tris": 700,
+   "parts": {
+    "CinemaBrickWall18x8_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.5,
+      34.410003662109375,
+      8.90999984741211
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x8_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.5,
+      34.380001068115234,
+      0.20000000298023224
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x8_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.5,
+      34.36000061035156,
+      8.885000228881836
+     ],
+     "tris": 628,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x8_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.5,
+      34.855003356933594,
+      9.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x8_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.5,
+      35.310001373291016,
+      9.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x8_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.5,
+      34.349998474121094,
+      17.700000762939453
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Exterior brick wall 8 long x 18 tall x 1.0 (lobby / back-of-house). Same brick, bond and course grid as CinemaBrickWallLobby/Aud: 0.4 stone plinth, 17 courses, then a 0.6 stone coping band to 18 (0.06 proud, drip chamfer). Pivot = wall line at the base; exterior brick -Y, dark plaster +Y. Chain at (L1 + L2) / 2. Pressure wash: _CleanBrick, _CleanMortar, _CleanPlinth."
+  },
+  {
+   "name": "CinemaBrickWall18x16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    1.0600013732910156,
+    18.0
+   ],
+   "bottomCenter": [
+    107.0,
+    34.80000114440918,
+    0.0
+   ],
+   "tris": 1284,
+   "parts": {
+    "CinemaBrickWall18x16_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      107.0,
+      34.410003662109375,
+      8.90999984741211
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x16_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      107.0,
+      34.380001068115234,
+      0.20000000298023224
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x16_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      107.0,
+      34.36000061035156,
+      8.885000228881836
+     ],
+     "tris": 1212,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x16_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      107.0,
+      34.855003356933594,
+      9.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x16_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      107.0,
+      35.310001373291016,
+      9.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18x16_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      107.0,
+      34.349998474121094,
+      17.700000762939453
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Exterior brick wall 16 long x 18 tall x 1.0 (lobby / back-of-house). Same brick, bond and course grid as CinemaBrickWallLobby/Aud: 0.4 stone plinth, 17 courses, then a 0.6 stone coping band to 18 (0.06 proud, drip chamfer). Pivot = wall line at the base; exterior brick -Y, dark plaster +Y. Chain at (L1 + L2) / 2. Pressure wash: _CleanBrick, _CleanMortar, _CleanPlinth."
+  },
+  {
+   "name": "CinemaBrickCorner18",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    2.0,
+    2.0,
+    18.0
+   ],
+   "bottomCenter": [
+    118.5,
+    34.80000305175781,
+    0.0
+   ],
+   "tris": 1428,
+   "parts": {
+    "CinemaBrickCorner18_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      118.5,
+      34.80000305175781,
+      0.20000000298023224
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickCorner18_CleanQuoin": {
+     "swatch": "cin_brick_dk",
+     "color": "6F3A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      118.5,
+      34.80000305175781,
+      8.90000057220459
+     ],
+     "tris": 1240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickCorner18_mortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      118.9000015258789,
+      34.400001525878906,
+      9.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickCorner18_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      118.5,
+      34.80000305175781,
+      17.700000762939453
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Outside corner pier 18 tall, same footprint and placement as CinemaBrickCornerLobby: corner point = pivot + Blender (+0.4, -0.4) (Roblox local X -0.4, Z -0.4); right-hand corner of a wall facing -Y, rotate -90 deg about Z for the left-hand one. Quoins (_CleanQuoin) on 17 courses, coping wrapped round the top."
+  },
+  {
+   "name": "CinemaBrickWall42x4",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.0600013732910156,
+    42.0
+   ],
+   "bottomCenter": [
+    124.0,
+    34.80000114440918,
+    0.0
+   ],
+   "tris": 648,
+   "parts": {
+    "CinemaBrickWall42x4_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      34.410003662109375,
+      20.90999984741211
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x4_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      34.380001068115234,
+      0.20000000298023224
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x4_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      34.36000061035156,
+      20.885000228881836
+     ],
+     "tris": 576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x4_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      34.855003356933594,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x4_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      35.310001373291016,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x4_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      34.349998474121094,
+      41.70000076293945
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Exterior brick wall 4 long x 42 tall x 1.0 (auditorium). Same brick, bond and course grid as CinemaBrickWallLobby/Aud: 0.4 stone plinth, 41 courses, then a 0.6 stone coping band to 42 (0.06 proud, drip chamfer). Pivot = wall line at the base; exterior brick -Y, dark plaster +Y. Chain at (L1 + L2) / 2. Pressure wash: _CleanBrick, _CleanMortar, _CleanPlinth."
+  },
+  {
+   "name": "CinemaBrickWall42x8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    1.0600013732910156,
+    42.0
+   ],
+   "bottomCenter": [
+    132.5,
+    34.80000114440918,
+    0.0
+   ],
+   "tris": 1132,
+   "parts": {
+    "CinemaBrickWall42x8_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      132.5,
+      34.410003662109375,
+      20.90999984741211
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x8_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      132.5,
+      34.380001068115234,
+      0.20000000298023224
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x8_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      132.5,
+      34.36000061035156,
+      20.885000228881836
+     ],
+     "tris": 1060,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x8_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      132.5,
+      34.855003356933594,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x8_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      132.5,
+      35.310001373291016,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x8_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      132.5,
+      34.349998474121094,
+      41.70000076293945
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Exterior brick wall 8 long x 42 tall x 1.0 (auditorium). Same brick, bond and course grid as CinemaBrickWallLobby/Aud: 0.4 stone plinth, 41 courses, then a 0.6 stone coping band to 42 (0.06 proud, drip chamfer). Pivot = wall line at the base; exterior brick -Y, dark plaster +Y. Chain at (L1 + L2) / 2. Pressure wash: _CleanBrick, _CleanMortar, _CleanPlinth."
+  },
+  {
+   "name": "CinemaBrickWall42x16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    1.0600013732910156,
+    42.0
+   ],
+   "bottomCenter": [
+    147.0,
+    34.80000114440918,
+    0.0
+   ],
+   "tris": 2100,
+   "parts": {
+    "CinemaBrickWall42x16_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.0,
+      34.410003662109375,
+      20.90999984741211
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x16_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.0,
+      34.380001068115234,
+      0.20000000298023224
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x16_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.0,
+      34.36000061035156,
+      20.885000228881836
+     ],
+     "tris": 2028,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x16_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.0,
+      34.855003356933594,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x16_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.0,
+      35.310001373291016,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42x16_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.0,
+      34.349998474121094,
+      41.70000076293945
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Exterior brick wall 16 long x 42 tall x 1.0 (auditorium). Same brick, bond and course grid as CinemaBrickWallLobby/Aud: 0.4 stone plinth, 41 courses, then a 0.6 stone coping band to 42 (0.06 proud, drip chamfer). Pivot = wall line at the base; exterior brick -Y, dark plaster +Y. Chain at (L1 + L2) / 2. Pressure wash: _CleanBrick, _CleanMortar, _CleanPlinth."
+  },
+  {
+   "name": "CinemaBrickCorner42",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    2.0,
+    2.0,
+    42.0
+   ],
+   "bottomCenter": [
+    1.0,
+    52.30000305175781,
+    0.0
+   ],
+   "tris": 2004,
+   "parts": {
+    "CinemaBrickCorner42_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.0,
+      52.30000305175781,
+      0.20000000298023224
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickCorner42_CleanQuoin": {
+     "swatch": "cin_brick_dk",
+     "color": "6F3A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.0,
+      52.30000305175781,
+      20.899999618530273
+     ],
+     "tris": 1816,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickCorner42_mortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.399999976158142,
+      51.900001525878906,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickCorner42_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.0,
+      52.30000305175781,
+      41.70000076293945
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Outside corner pier 42 tall, same footprint and placement as CinemaBrickCornerLobby: corner point = pivot + Blender (+0.4, -0.4) (Roblox local X -0.4, Z -0.4); right-hand corner of a wall facing -Y, rotate -90 deg about Z for the left-hand one. Quoins (_CleanQuoin) on 41 courses, coping wrapped round the top."
+  },
+  {
+   "name": "CinemaBrickWall42Door12",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    12.0,
+    1.0600013732910156,
+    42.0
+   ],
+   "bottomCenter": [
+    10.5,
+    52.30000114440918,
+    0.0
+   ],
+   "tris": 1348,
+   "parts": {
+    "CinemaBrickWall42Door12_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.5,
+      51.910003662109375,
+      20.90999984741211
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42Door12_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.5,
+      51.880001068115234,
+      0.20000000298023224
+     ],
+     "tris": 32,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42Door12_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.5,
+      51.86000061035156,
+      20.885000228881836
+     ],
+     "tris": 1188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42Door12_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.5,
+      52.355003356933594,
+      21.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42Door12_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.5,
+      52.810001373291016,
+      21.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall42Door12_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.5,
+      51.849998474121094,
+      41.70000076293945
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Auditorium brick wall 12 long x 42 tall with a centred 9 x 9 door opening (x -4.5..4.5 from the wall base; bricks cut clean at the opening, the door casing laps 0.35 over the cut). Fill with CinemaExitDoors9 (outswing emergency exit) at the same pivot (see its notes). PCD."
+  },
+  {
+   "name": "CinemaBrickWall18Door8",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    8.0,
+    1.0600013732910156,
+    18.0
+   ],
+   "bottomCenter": [
+    23.0,
+    52.30000114440918,
+    0.0
+   ],
+   "tris": 612,
+   "parts": {
+    "CinemaBrickWall18Door8_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.0,
+      51.910003662109375,
+      8.90999984741211
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18Door8_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.0,
+      51.880001068115234,
+      0.20000000298023224
+     ],
+     "tris": 32,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18Door8_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.0,
+      51.86000061035156,
+      8.885000228881836
+     ],
+     "tris": 452,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18Door8_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.0,
+      52.355003356933594,
+      9.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18Door8_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.0,
+      52.810001373291016,
+      9.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWall18Door8_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.0,
+      51.849998474121094,
+      17.700000762939453
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Lobby / back-of-house brick wall 8 long x 18 tall with a centred 4.5 x 9 door opening. Fill with CinemaExitDoor at the same pivot (see its notes). PCD collision."
+  },
+  {
+   "name": "CinemaBrickWallBroken42",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    24.0,
+    1.5868759155273438,
+    42.0
+   ],
+   "bottomCenter": [
+    41.5,
+    52.29999923706055,
+    0.0
+   ],
+   "tris": 3894,
+   "parts": {
+    "CinemaBrickWallBroken42_CleanMortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.5,
+      51.64656066894531,
+      20.90999984741211
+     ],
+     "tris": 324,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWallBroken42_CleanBrick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.5,
+      52.05156326293945,
+      20.885000228881836
+     ],
+     "tris": 2318,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWallBroken42_CleanPlinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.5,
+      51.61656188964844,
+      0.20000000298023224
+     ],
+     "tris": 32,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWallBroken42_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.5,
+      52.09156036376953,
+      21.0
+     ],
+     "tris": 348,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWallBroken42_cin_plaster_dk": {
+     "swatch": "cin_plaster_dk",
+     "color": "3B3A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.5,
+      52.54656219482422,
+      21.0
+     ],
+     "tris": 348,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWallBroken42_cin_plinth": {
+     "swatch": "cin_plinth",
+     "color": "5E5B57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.5,
+      51.58656311035156,
+      41.70000076293945
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBrickWallBroken42_cin_rebar": {
+     "swatch": "cin_rebar",
+     "color": "6B4636",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.5,
+      52.55823516845703,
+      7.6741437911987305
+     ],
+     "tris": 504,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Screen wall section 24 long x 42 tall x 1.0 with the hole the work van backed through, centred: stepped along the courses, 20 between joints at the floor (plinth broken through; broken full-depth bricks stick 0.6-1.8 in, so ~16-17 clear), narrowing from course 9 to a top at 13.4. Interior plaster broken back 0-0.9, rusty rebar (_cin_rebar) bent inward (+Y) out of the block core at the edges and head. Coping on top like CinemaBrickWall42x*. Build the rest of the screen wall with CinemaBrickWall42x16 / x8. Pressure wash _CleanBrick / _CleanMortar / _CleanPlinth; scatter CinemaLooseBrick. PCD collision keeps the hole open."
+  },
+  {
+   "name": "CinemaDivWall42x8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    1.0999984741210938,
+    42.0
+   ],
+   "bottomCenter": [
+    60.0,
+    52.29999923706055,
+    0.0
+   ],
+   "tris": 68,
+   "parts": {
+    "CinemaDivWall42x8_PaintFront": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.0,
+      51.81999969482422,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42x8_PaintBack": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.0,
+      52.779998779296875,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42x8_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.0,
+      52.29999923706055,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42x8_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.0,
+      52.29999923706055,
+      0.25
+     ],
+     "tris": 32,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Auditorium dividing wall 8 long x 42 tall x 1.0, plaster both faces as separate meshes CinemaDivWall42x8_PaintFront (-Y) / _PaintBack (+Y) so each room can be recoloured; dark rubber base 0.5 both faces (non-colliding). Pivot = wall line at the base."
+  },
+  {
+   "name": "CinemaDivWall42x16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    1.0999984741210938,
+    42.0
+   ],
+   "bottomCenter": [
+    74.5,
+    52.29999923706055,
+    0.0
+   ],
+   "tris": 68,
+   "parts": {
+    "CinemaDivWall42x16_PaintFront": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.5,
+      51.81999969482422,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42x16_PaintBack": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.5,
+      52.779998779296875,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42x16_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.5,
+      52.29999923706055,
+      21.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42x16_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.5,
+      52.29999923706055,
+      0.25
+     ],
+     "tris": 32,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Auditorium dividing wall 16 long x 42 tall x 1.0, plaster both faces as separate meshes CinemaDivWall42x16_PaintFront (-Y) / _PaintBack (+Y) so each room can be recoloured; dark rubber base 0.5 both faces (non-colliding). Pivot = wall line at the base."
+  },
+  {
+   "name": "CinemaDivWall42Door12",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    12.0,
+    1.0999984741210938,
+    42.0
+   ],
+   "bottomCenter": [
+    91.0,
+    52.29999923706055,
+    0.0
+   ],
+   "tris": 172,
+   "parts": {
+    "CinemaDivWall42Door12_PaintFront": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      91.0,
+      51.81999969482422,
+      21.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42Door12_PaintBack": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      91.0,
+      52.779998779296875,
+      21.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42Door12_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      91.0,
+      52.29999923706055,
+      21.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42Door12_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      91.0,
+      52.29999923706055,
+      0.25
+     ],
+     "tris": 64,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Dividing wall 12 long x 42 tall (plaster both faces) with a centred bare 9 x 9 opening (x -4.5..4.5) for CinemaAudDoors9 (frame + casings come with the doors; place them at this pivot, see their notes). Base stops 0.35 short of the opening under the casing. PCD."
+  },
+  {
+   "name": "CinemaDivWall42Port8",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    8.0,
+    1.0999984741210938,
+    42.0
+   ],
+   "bottomCenter": [
+    103.5,
+    52.29999923706055,
+    0.0
+   ],
+   "tris": 176,
+   "parts": {
+    "CinemaDivWall42Port8_PaintFront": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.5,
+      51.81999969482422,
+      21.0
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42Port8_PaintBack": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.5,
+      52.779998779296875,
+      21.0
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42Port8_cin_core": {
+     "swatch": "cin_core",
+     "color": "5A5552",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.5,
+      52.29999923706055,
+      21.0
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDivWall42Port8_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.5,
+      52.29999923706055,
+      0.25
+     ],
+     "tris": 32,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Booth / auditorium dividing wall 8 long x 42 tall with a centred 2.5 x 1.5 port opening, sill 4.0 above the wall base (x -1.25..1.25, z 4.0..5.5) for CinemaProjectionPort (projection or observation port; two of these side by side give the two ports 8 apart). Booth = +Y."
+  },
+  {
+   "name": "CinemaRiser11A8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    11.0,
+    1.7999999523162842
+   ],
+   "bottomCenter": [
+    114.0,
+    52.29999923706055,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11A8_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      114.0,
+      52.38999938964844,
+      1.75
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11A8_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      114.0,
+      52.29999923706055,
+      0.8500000238418579
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11A8_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      114.0,
+      46.88999938964844,
+      1.75
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row A, 8 long x 11 deep, tread top 1.8: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11A8_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11A16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    11.0,
+    1.7999999523162842
+   ],
+   "bottomCenter": [
+    128.5,
+    52.29999923706055,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11A16_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      128.5,
+      52.38999938964844,
+      1.75
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11A16_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      128.5,
+      52.29999923706055,
+      0.8500000238418579
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11A16_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      128.5,
+      46.88999938964844,
+      1.75
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row A, 16 long x 11 deep, tread top 1.8: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11A16_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11B8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    11.0,
+    3.4000000953674316
+   ],
+   "bottomCenter": [
+    143.0,
+    52.29999923706055,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11B8_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      143.0,
+      52.38999938964844,
+      3.3499999046325684
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11B8_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      143.0,
+      52.29999923706055,
+      1.649999976158142
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11B8_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      143.0,
+      46.88999938964844,
+      3.3499999046325684
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row B, 8 long x 11 deep, tread top 3.4: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11B8_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11B16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    11.0,
+    3.4000000953674316
+   ],
+   "bottomCenter": [
+    8.0,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11B16_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.0,
+      68.38999938964844,
+      3.3499999046325684
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11B16_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.0,
+      68.30000305175781,
+      1.649999976158142
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11B16_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.0,
+      62.8900032043457,
+      3.3499999046325684
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row B, 16 long x 11 deep, tread top 3.4: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11B16_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11C8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    11.0,
+    5.0
+   ],
+   "bottomCenter": [
+    22.5,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11C8_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.5,
+      68.38999938964844,
+      4.949999809265137
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11C8_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.5,
+      68.30000305175781,
+      2.450000047683716
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11C8_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.5,
+      62.8900032043457,
+      4.949999809265137
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row C, 8 long x 11 deep, tread top 5.0: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11C8_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11C16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    11.0,
+    5.0
+   ],
+   "bottomCenter": [
+    37.0,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11C16_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.0,
+      68.38999938964844,
+      4.949999809265137
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11C16_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.0,
+      68.30000305175781,
+      2.450000047683716
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11C16_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.0,
+      62.8900032043457,
+      4.949999809265137
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row C, 16 long x 11 deep, tread top 5.0: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11C16_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11D8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    11.0,
+    6.599999904632568
+   ],
+   "bottomCenter": [
+    51.5,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11D8_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.5,
+      68.38999938964844,
+      6.550000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11D8_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.5,
+      68.30000305175781,
+      3.25
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11D8_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.5,
+      62.8900032043457,
+      6.550000190734863
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row D, 8 long x 11 deep, tread top 6.6: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11D8_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11D16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    11.0,
+    6.599999904632568
+   ],
+   "bottomCenter": [
+    66.0,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11D16_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.0,
+      68.38999938964844,
+      6.550000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11D16_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.0,
+      68.30000305175781,
+      3.25
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11D16_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.0,
+      62.8900032043457,
+      6.550000190734863
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row D, 16 long x 11 deep, tread top 6.6: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11D16_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11E8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    11.0,
+    8.199999809265137
+   ],
+   "bottomCenter": [
+    80.5,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11E8_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      80.5,
+      68.38999938964844,
+      8.149999618530273
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11E8_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      80.5,
+      68.30000305175781,
+      4.050000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11E8_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      80.5,
+      62.8900032043457,
+      8.149999618530273
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row E, 8 long x 11 deep, tread top 8.2: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11E8_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11E16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    11.0,
+    8.199999809265137
+   ],
+   "bottomCenter": [
+    95.0,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11E16_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.0,
+      68.38999938964844,
+      8.149999618530273
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11E16_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.0,
+      68.30000305175781,
+      4.050000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11E16_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.0,
+      62.8900032043457,
+      8.149999618530273
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row E, 16 long x 11 deep, tread top 8.2: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11E16_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11F8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    11.0,
+    9.800000190734863
+   ],
+   "bottomCenter": [
+    109.5,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11F8_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      109.5,
+      68.38999938964844,
+      9.75
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11F8_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      109.5,
+      68.30000305175781,
+      4.849999904632568
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11F8_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      109.5,
+      62.8900032043457,
+      9.75
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row F, 8 long x 11 deep, tread top 9.8: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11F8_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11F16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    11.0,
+    9.800000190734863
+   ],
+   "bottomCenter": [
+    124.0,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 40,
+   "parts": {
+    "CinemaRiser11F16_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      68.38999938964844,
+      9.75
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11F16_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      68.30000305175781,
+      4.849999904632568
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11F16_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.0,
+      62.8900032043457,
+      9.75
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Riser row F, 16 long x 11 deep, tread top 9.8: black riser body (front face 1.5 tall), burgundy carpet tread CinemaRiser11F16_CleanFloor, gold nosing on the front (-Y) edge. Chain along X at (W1 + W2) / 2. Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11Walk8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    11.0,
+    9.800000190734863
+   ],
+   "bottomCenter": [
+    138.5,
+    68.30000305175781,
+    0.0
+   ],
+   "tris": 24,
+   "parts": {
+    "CinemaRiser11Walk8_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      138.5,
+      68.30000305175781,
+      9.75
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11Walk8_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      138.5,
+      68.30000305175781,
+      4.849999904632568
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Top walkway behind row F, 8 long x 11 deep, carpet top 9.8 (level with row F), no nosing (it butts row F's back). _CleanFloor (vacuum). Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaRiser11Walk16",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    16.0,
+    11.0,
+    9.800000190734863
+   ],
+   "bottomCenter": [
+    8.0,
+    84.3499984741211,
+    0.0
+   ],
+   "tris": 24,
+   "parts": {
+    "CinemaRiser11Walk16_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.0,
+      84.3499984741211,
+      9.75
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRiser11Walk16_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.0,
+      84.3499984741211,
+      4.849999904632568
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Top walkway behind row F, 16 long x 11 deep, carpet top 9.8 (level with row F), no nosing (it butts row F's back). _CleanFloor (vacuum). Stadium seating, 11-deep treads rising 1.6 per row (four 0.4 aisle steps). Tread tops above the wall base (the 0.2 carpet floor in front of row A is CinemaFloorCarpet8/4): A 1.8, B 3.4, C 5.0, D 6.6, E 8.2, F 9.8, top walkway 9.8 (CinemaRiser11Walk). Row k sits 11 * k behind row A (pivot y); every piece runs from z 0 up to its tread. Aisle flights CinemaAisleFlight11X sit beside row X on the same y."
+  },
+  {
+   "name": "CinemaAisleFlight11A",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    3.0,
+    11.099998474121094,
+    1.7999999523162842
+   ],
+   "bottomCenter": [
+    20.0,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 560,
+   "parts": {
+    "CinemaAisleFlight11A_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.0,
+      84.49000549316406,
+      1.149999976158142
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11A_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.0,
+      84.4000015258789,
+      0.8500000238418579
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11A_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.0,
+      83.06500244140625,
+      1.1100000143051147
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAisleFlight11A_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.0,
+      83.00999450683594,
+      0.9550000429153442
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaAisleFlight11A_cin_neon": {
+     "swatch": "cin_neon",
+     "color": "FFC873",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      20.0,
+      82.97250366210938,
+      0.9550000429153442
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Aisle flight for row A: 3 wide x 11 deep, four steps 2.75 deep x 0.4 rise from 0.2 (carpet floor) to 1.8 (row A): step tops 0.6, 1.0, 1.4, 1.8. Gold nosings, a small brass step light with an amber lens on each riser. Place on the same y as CinemaRiser11A* beside it, flights chain every 11 in y and the last step of each lands level with its row. Treads _CleanFloor (vacuum). For a wider aisle place 2-3 flights side by side (x every 3)."
+  },
+  {
+   "name": "CinemaAisleFlight11B",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    3.0,
+    11.099998474121094,
+    3.4000000953674316
+   ],
+   "bottomCenter": [
+    25.5,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 560,
+   "parts": {
+    "CinemaAisleFlight11B_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.5,
+      84.49000549316406,
+      2.75
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11B_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.5,
+      84.4000015258789,
+      1.649999976158142
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11B_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.5,
+      83.06500244140625,
+      2.7100000381469727
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAisleFlight11B_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.5,
+      83.00999450683594,
+      2.554999828338623
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaAisleFlight11B_cin_neon": {
+     "swatch": "cin_neon",
+     "color": "FFC873",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      25.5,
+      82.97250366210938,
+      2.555000066757202
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Aisle flight for row B: 3 wide x 11 deep, four steps 2.75 deep x 0.4 rise from 1.8 (row A) to 3.4 (row B): step tops 2.2, 2.6, 3.0, 3.4. Gold nosings, a small brass step light with an amber lens on each riser. Place on the same y as CinemaRiser11B* beside it, flights chain every 11 in y and the last step of each lands level with its row. Treads _CleanFloor (vacuum). For a wider aisle place 2-3 flights side by side (x every 3)."
+  },
+  {
+   "name": "CinemaAisleFlight11C",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    3.0,
+    11.099998474121094,
+    5.0
+   ],
+   "bottomCenter": [
+    31.0,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 560,
+   "parts": {
+    "CinemaAisleFlight11C_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.0,
+      84.49000549316406,
+      4.349999904632568
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11C_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.0,
+      84.4000015258789,
+      2.450000047683716
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11C_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.0,
+      83.06500244140625,
+      4.309999942779541
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAisleFlight11C_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.0,
+      83.00999450683594,
+      4.15500020980835
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaAisleFlight11C_cin_neon": {
+     "swatch": "cin_neon",
+     "color": "FFC873",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      31.0,
+      82.97250366210938,
+      4.154999732971191
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Aisle flight for row C: 3 wide x 11 deep, four steps 2.75 deep x 0.4 rise from 3.4 (row B) to 5.0 (row C): step tops 3.8, 4.2, 4.6, 5.0. Gold nosings, a small brass step light with an amber lens on each riser. Place on the same y as CinemaRiser11C* beside it, flights chain every 11 in y and the last step of each lands level with its row. Treads _CleanFloor (vacuum). For a wider aisle place 2-3 flights side by side (x every 3)."
+  },
+  {
+   "name": "CinemaAisleFlight11D",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    3.0,
+    11.099998474121094,
+    6.599999904632568
+   ],
+   "bottomCenter": [
+    36.5,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 560,
+   "parts": {
+    "CinemaAisleFlight11D_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.5,
+      84.49000549316406,
+      5.949999809265137
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11D_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.5,
+      84.4000015258789,
+      3.25
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11D_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.5,
+      83.06500244140625,
+      5.909999847412109
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAisleFlight11D_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.5,
+      83.00999450683594,
+      5.755000114440918
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaAisleFlight11D_cin_neon": {
+     "swatch": "cin_neon",
+     "color": "FFC873",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      36.5,
+      82.97250366210938,
+      5.755000114440918
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Aisle flight for row D: 3 wide x 11 deep, four steps 2.75 deep x 0.4 rise from 5.0 (row C) to 6.6 (row D): step tops 5.4, 5.8, 6.2, 6.6. Gold nosings, a small brass step light with an amber lens on each riser. Place on the same y as CinemaRiser11D* beside it, flights chain every 11 in y and the last step of each lands level with its row. Treads _CleanFloor (vacuum). For a wider aisle place 2-3 flights side by side (x every 3)."
+  },
+  {
+   "name": "CinemaAisleFlight11E",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    3.0,
+    11.099998474121094,
+    8.199999809265137
+   ],
+   "bottomCenter": [
+    42.0,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 560,
+   "parts": {
+    "CinemaAisleFlight11E_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.0,
+      84.49000549316406,
+      7.550000190734863
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11E_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.0,
+      84.4000015258789,
+      4.050000190734863
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11E_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.0,
+      83.06500244140625,
+      7.510000228881836
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAisleFlight11E_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.0,
+      83.00999450683594,
+      7.355000019073486
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaAisleFlight11E_cin_neon": {
+     "swatch": "cin_neon",
+     "color": "FFC873",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      42.0,
+      82.97250366210938,
+      7.355000019073486
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Aisle flight for row E: 3 wide x 11 deep, four steps 2.75 deep x 0.4 rise from 6.6 (row D) to 8.2 (row E): step tops 7.0, 7.4, 7.8, 8.2. Gold nosings, a small brass step light with an amber lens on each riser. Place on the same y as CinemaRiser11E* beside it, flights chain every 11 in y and the last step of each lands level with its row. Treads _CleanFloor (vacuum). For a wider aisle place 2-3 flights side by side (x every 3)."
+  },
+  {
+   "name": "CinemaAisleFlight11F",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    3.0,
+    11.099998474121094,
+    9.800000190734863
+   ],
+   "bottomCenter": [
+    47.5,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 560,
+   "parts": {
+    "CinemaAisleFlight11F_CleanFloor": {
+     "swatch": "cin_carpet",
+     "color": "6E1E29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.5,
+      84.49000549316406,
+      9.149999618530273
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11F_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.5,
+      84.4000015258789,
+      4.849999904632568
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAisleFlight11F_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.5,
+      83.06500244140625,
+      9.110000610351562
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAisleFlight11F_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.5,
+      83.00999450683594,
+      8.954999923706055
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaAisleFlight11F_cin_neon": {
+     "swatch": "cin_neon",
+     "color": "FFC873",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      47.5,
+      82.97250366210938,
+      8.954999923706055
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Aisle flight for row F: 3 wide x 11 deep, four steps 2.75 deep x 0.4 rise from 8.2 (row E) to 9.8 (row F): step tops 8.6, 9.0, 9.4, 9.8. Gold nosings, a small brass step light with an amber lens on each riser. Place on the same y as CinemaRiser11F* beside it, flights chain every 11 in y and the last step of each lands level with its row. Treads _CleanFloor (vacuum). For a wider aisle place 2-3 flights side by side (x every 3)."
+  },
+  {
+   "name": "CinemaAisleRail11",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    0.339996337890625,
+    11.023849487304688,
+    5.082005500793457
+   ],
+   "bottomCenter": [
+    51.66999816894531,
+    84.3499984741211,
+    0.0
+   ],
+   "tris": 472,
+   "parts": {
+    "CinemaAisleRail11_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      51.66999816894531,
+      84.3499984741211,
+      2.5410027503967285
+     ],
+     "tris": 472,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Brass handrail for one aisle flight: rail 11 long rising 1.6 (parallel to the nosing line, centre 3 above it), two posts cored 0.4 into the treads (y -4.125 and +1.375, every 5.5 when chained) with floor flanges and collars. Place at the flight's pivot x +- offset (e.g. +-1.1 for a side rail), same y, z = the flight's base level (0.2 for A, then +1.6 per row); 6 chain end to end (+11 y, +1.6 z) without a seam."
+  },
+  {
+   "name": "CinemaStage10x8",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    8.0,
+    10.5,
+    3.0
+   ],
+   "bottomCenter": [
+    58.34000015258789,
+    84.3499984741211,
+    0.0
+   ],
+   "tris": 544,
+   "parts": {
+    "CinemaStage10x8_CleanFloor": {
+     "swatch": "cin_stage",
+     "color": "6A4930",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      58.34000015258789,
+      84.3499984741211,
+      2.929999828338623
+     ],
+     "tris": 520,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStage10x8_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      58.34000015258789,
+      84.3499984741211,
+      1.4299999475479126
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStage10x8_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      58.34000015258789,
+      84.3499984741211,
+      2.869999885559082
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stage section 8 wide x 10.5 deep x 3 tall (the v2 stage): CinemaStage8 build at 10.5 deep, 13 plank rows with staggered butt joints, black body. _CleanFloor (vacuum). Front edge: CinemaStageLip8 unchanged (pivot 0.2 in front of the stage face), so there is no separate 10.5 lip."
+  },
+  {
+   "name": "CinemaStageBroken",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    7.933692932128906,
+    10.900001525878906,
+    3.0
+   ],
+   "bottomCenter": [
+    68.80684280395508,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 1186,
+   "parts": {
+    "CinemaStageBroken_CleanFloor": {
+     "swatch": "cin_stage",
+     "color": "6A4930",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      68.74977111816406,
+      84.55000305175781,
+      2.9099998474121094
+     ],
+     "tris": 598,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStageBroken_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      67.58999633789062,
+      84.55000305175781,
+      1.4299999475479126
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStageBroken_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      68.43999481201172,
+      84.55000305175781,
+      1.4500000476837158
+     ],
+     "tris": 348,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStageBroken_cin_stage": {
+     "swatch": "cin_stage",
+     "color": "6A4930",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      71.66310119628906,
+      83.92500305175781,
+      1.3353745937347412
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStageBroken_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      67.36499786376953,
+      79.10000610351562,
+      1.5
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Stage section 8 x 10.5 x 3 next to the van hole, broken at its +X end (seen from the audience: right); the other end butts the next CinemaStage10x8. Body cut back, exposed joists and posts (one joist snapped, half on the floor), planks broken off with splintered tips, two fallen planks, torn skirts; includes its own gold lip (torn too). Planks _CleanFloor (vacuum). Pivot = bbox bottom centre: the stage-section centre (the 8 x 10.5 grid cell) = pivot + Blender (+0.03, +0.20) = Roblox local (-0.03, 0, +0.20). Pair: CinemaStageBroken on one side of the hole, CinemaStageBrokenMirror on the other. PCD collision."
+  },
+  {
+   "name": "CinemaStageBrokenMirror",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    7.933692932128906,
+    10.900001525878906,
+    3.0
+   ],
+   "bottomCenter": [
+    79.24054336547852,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 1186,
+   "parts": {
+    "CinemaStageBrokenMirror_CleanFloor": {
+     "swatch": "cin_stage",
+     "color": "6A4930",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.29761505126953,
+      84.55000305175781,
+      2.9099998474121094
+     ],
+     "tris": 598,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStageBrokenMirror_cin_riser": {
+     "swatch": "cin_riser",
+     "color": "252428",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      80.45738983154297,
+      84.55000305175781,
+      1.4299999475479126
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStageBrokenMirror_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.60739135742188,
+      84.55000305175781,
+      1.4500000476837158
+     ],
+     "tris": 348,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStageBrokenMirror_cin_stage": {
+     "swatch": "cin_stage",
+     "color": "6A4930",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      76.38427734375,
+      83.92500305175781,
+      1.3353745937347412
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaStageBrokenMirror_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      80.68238830566406,
+      79.10000610351562,
+      1.5
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Stage section 8 x 10.5 x 3 next to the van hole, broken at its -X end (seen from the audience: left); the other end butts the next CinemaStage10x8. Body cut back, exposed joists and posts (one joist snapped, half on the floor), planks broken off with splintered tips, two fallen planks, torn skirts; includes its own gold lip (torn too). Planks _CleanFloor (vacuum). Pivot = bbox bottom centre: the stage-section centre (the 8 x 10.5 grid cell) = pivot + Blender (-0.03, +0.20) = Roblox local (+0.03, 0, +0.20). Pair: CinemaStageBroken on one side of the hole, CinemaStageBrokenMirror on the other. PCD collision."
+  },
+  {
+   "name": "CinemaAudDoors9",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    9.699996948242188,
+    1.3275527954101562,
+    9.350000381469727
+   ],
+   "bottomCenter": [
+    90.55738830566406,
+    84.34999465942383,
+    0.0
+   ],
+   "tris": 3880,
+   "parts": {
+    "CinemaAudDoors9_LeafL": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      88.43738555908203,
+      84.04377746582031,
+      4.5
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAudDoors9_CleanGlassL": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      88.43739318847656,
+      84.04377746582031,
+      5.149999618530273
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAudDoors9_LeafLBrass": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      88.43739318847656,
+      84.06614685058594,
+      4.315000057220459
+     ],
+     "tris": 776,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAudDoors9_LeafLPad": {
+     "swatch": "cin_door_pad",
+     "color": "5E1A24",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      88.43739318847656,
+      84.04377746582031,
+      4.699999809265137
+     ],
+     "tris": 416,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAudDoors9_LeafR": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.62239074707031,
+      84.01876831054688,
+      4.5
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAudDoors9_CleanGlassR": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      92.67738342285156,
+      84.04377746582031,
+      5.149999618530273
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAudDoors9_LeafRBrass": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.67738342285156,
+      84.06614685058594,
+      4.315000057220459
+     ],
+     "tris": 776,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAudDoors9_LeafRPad": {
+     "swatch": "cin_door_pad",
+     "color": "5E1A24",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      92.67738342285156,
+      84.04377746582031,
+      4.699999809265137
+     ],
+     "tris": 416,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAudDoors9_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      90.55738830566406,
+      84.41377258300781,
+      4.675000190734863
+     ],
+     "tris": 696,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAudDoors9_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C8A052",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      90.55738830566406,
+      84.41377258300781,
+      4.435000419616699
+     ],
+     "tris": 476,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Auditorium double doors for a 9 x 9 opening (CinemaDivWall42Door12): walnut frame through the 1.0 wall (clear 8.5 x 8.75), two-step walnut casings with a gold bead lapping 0.35 onto both faces, brass threshold. Two walnut leaves 4.22 x 8.46 with padded burgundy panels (both faces), brass beads and kick plates, a 0.8 x 1.4 vision lite each (CinemaAudDoors9_CleanGlassL / R, Window), push bars on +Y (auditorium side, put +Y toward the seats) and vertical pulls on -Y; they swing out to -Y. Moving parts are kept separate: L: parts CinemaAudDoors9_LeafL* + CinemaAudDoors9_CleanGlassL, hinge axis at local X +4.25, Z -0.43, swings to Blender -Y (local -Z); R: parts CinemaAudDoors9_LeafR* + CinemaAudDoors9_CleanGlassR, hinge axis at local X -4.25, Z -0.43, swings to Blender -Y (local -Z). Pivot = bbox bottom centre: the opening centre on the wall line = pivot + Blender (0, +0.064, 0) (the pulls stick out on -Y), so place the doors at the wall pivot + Roblox local (0, 0, -0.064). PCD."
+  },
+  {
+   "name": "CinemaExitDoor",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    5.1999969482421875,
+    1.30999755859375,
+    9.350000381469727
+   ],
+   "bottomCenter": [
+    100.50739288330078,
+    84.3499984741211,
+    0.0
+   ],
+   "tris": 1232,
+   "parts": {
+    "CinemaExitDoor_Leaf": {
+     "swatch": "cin_exit_paint",
+     "color": "5A646C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      100.50739288330078,
+      84.09500122070312,
+      4.5400004386901855
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaExitDoor_LeafBar": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      100.64239501953125,
+      84.2249984741211,
+      3.3499999046325684
+     ],
+     "tris": 368,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CinemaExitDoor_LeafDark": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      100.1773910522461,
+      84.30000305175781,
+      6.105000019073486
+     ],
+     "tris": 272,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CinemaExitDoor_cin_exit_paint": {
+     "swatch": "cin_exit_paint",
+     "color": "5A646C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      100.50739288330078,
+      84.44499969482422,
+      4.675000190734863
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaExitDoor_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      100.48489379882812,
+      84.31999969482422,
+      4.199999809265137
+     ],
+     "tris": 116,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Single emergency exit, 4.5 x 9 opening (CinemaBrickWall18Door8): leaf 4.06 x 8.46, painted steel (cin_exit_paint), hollow-metal frame with 0.35 frame faces on both wall faces, steel threshold sloping to the outside. Inside (+Y): panic bar (touch bar + mechanism case), parallel-arm closer on the top rail with its shoe under the head; outside (-Y): flush, hinges, latch guard plate. Swings OUT to -Y (put -Y to the outside). Moving parts kept separate: Leaf: parts CinemaExitDoor_Leaf*, hinge axis at local X +2.05, Z -0.38, swings to Blender -Y (local -Z). Pivot = bbox bottom centre; opening centre on the wall line = pivot + Blender (0, +0.095, 0), so place at the wall pivot + Roblox local (0, 0, -0.095). PCD."
+  },
+  {
+   "name": "CinemaExitDoors9",
+   "category": "ShellCinema",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    9.699996948242188,
+    1.30999755859375,
+    9.350000381469727
+   ],
+   "bottomCenter": [
+    110.45738983154297,
+    84.3499984741211,
+    0.0
+   ],
+   "tris": 1968,
+   "parts": {
+    "CinemaExitDoors9_LeafL": {
+     "swatch": "cin_exit_paint",
+     "color": "5A646C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      108.31239318847656,
+      84.09500122070312,
+      4.5400004386901855
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaExitDoors9_LeafLBar": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      108.33738708496094,
+      84.3499984741211,
+      3.510000228881836
+     ],
+     "tris": 324,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CinemaExitDoors9_LeafLDark": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      107.90238952636719,
+      84.30000305175781,
+      6.105000019073486
+     ],
+     "tris": 272,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CinemaExitDoors9_LeafR": {
+     "swatch": "cin_exit_paint",
+     "color": "5A646C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      112.54238891601562,
+      84.06999969482422,
+      4.5400004386901855
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaExitDoors9_LeafRBar": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      112.577392578125,
+      84.3499984741211,
+      3.510000228881836
+     ],
+     "tris": 324,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CinemaExitDoors9_LeafRDark": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      113.01239013671875,
+      84.30000305175781,
+      6.105000019073486
+     ],
+     "tris": 272,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CinemaExitDoors9_cin_exit_paint": {
+     "swatch": "cin_exit_paint",
+     "color": "5A646C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.45738983154297,
+      84.44499969482422,
+      4.675000190734863
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaExitDoors9_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.45738983154297,
+      84.31999969482422,
+      4.199999809265137
+     ],
+     "tris": 212,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Double emergency exit, 9 x 9 opening (CinemaBrickWall42Door12): two leaves 4.22 x 8.46, painted steel (cin_exit_paint), hollow-metal frame with 0.35 frame faces on both wall faces, steel threshold sloping to the outside. Inside (+Y): panic bar (touch bar + mechanism case), parallel-arm closer on the top rail with its shoe under the head; outside (-Y): flush, hinges, astragal on the right leaf. Swings OUT to -Y (put -Y to the outside). Moving parts kept separate: L: parts CinemaExitDoors9_LeafL*, hinge axis at local X +4.30, Z -0.38, swings to Blender -Y (local -Z); R: parts CinemaExitDoors9_LeafR*, hinge axis at local X -4.30, Z -0.38, swings to Blender -Y (local -Z). Pivot = bbox bottom centre; opening centre on the wall line = pivot + Blender (0, +0.095, 0), so place at the wall pivot + Roblox local (0, 0, -0.095). PCD."
+  },
+  {
+   "name": "CinemaProjectionPort",
+   "category": "ShellCinema",
+   "collision": "Box",
+   "size": [
+    3.100006103515625,
+    1.3100051879882812,
+    3.749999761581421
+   ],
+   "bottomCenter": [
+    119.35739135742188,
+    84.35000228881836,
+    0.0
+   ],
+   "tris": 1124,
+   "parts": {
+    "CinemaProjectionPort_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      119.35739135742188,
+      84.43499755859375,
+      1.0
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaProjectionPort_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      119.35739135742188,
+      84.35000610351562,
+      1.8749998807907104
+     ],
+     "tris": 924,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaProjectionPort_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      119.35739135742188,
+      84.86500549316406,
+      1.7999999523162842
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CinemaProjectionPort_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      119.35739135742188,
+      84.90499877929688,
+      2.759999990463257
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Projection / observation port for a 2.5 x 1.5 opening in a 1.0 wall (CinemaDivWall42Port8, sill 4.0): black steel sleeve with face frames lapping 0.25 on both faces, one pane CinemaProjectionPort_CleanGlass (Window, both sides) between glazing stops toward the booth, and on the booth side (+Y = back) a steel fire shutter stowed above the port in guide channels with a housing and fusible link. Wall pivot (centre of the back face, booth side): the opening's bottom centre on the wall line = pivot + Blender (0, -0.76, -1.62). So in CinemaDivWall42Port8 place the pivot at wall-local Blender (0, +0.76, +5.62).",
+   "pivot": "wall"
   }
- ]
+ ],
+ "buildHash": "9d31ae4dc9e1"
 }

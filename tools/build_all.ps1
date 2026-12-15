@@ -25,9 +25,12 @@ foreach ($g in $gens) {
 }
 # The Windows Store "python" stub exists but fails, so test that python really runs.
 $hasPy = $false; try { & python --version *> $null; $hasPy = ($LASTEXITCODE -eq 0) } catch {}
+# make_catalog also fails on duplicate asset names (library + misc) and duplicate swatches.
 if ($hasPy) { & python "$root\tools\make_catalog.py" }
 else { & uv run --no-project python "$root\tools\make_catalog.py" }
+if ($LASTEXITCODE -ne 0) { $failed += "make_catalog (see ERROR lines above)" }
 # Shrink the new renders to palette PNGs (about 3x smaller) so the repo stays small.
-& uv run --no-project --with pillow python "$root\tools\compress_images.py" "$root\out" "$root\misc\out"
+# --min-age 0: the builds above are done, so their just-written renders are safe to compress.
+& uv run --no-project --with pillow python "$root\tools\compress_images.py" --min-age 0 "$root\out" "$root\misc\out"
 if ($failed) { Write-Host "FAILED: $($failed -join ', ')"; exit 1 }
 Write-Host "All $($gens.Count) built."

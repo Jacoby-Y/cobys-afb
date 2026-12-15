@@ -1,6 +1,6 @@
 # Roblox uploads
 
-Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Others can't load these until they are shared or released; upload your own copy instead. When a family is re-uploaded, replace its ID here.
+Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Others can't load these until they are shared or released; upload your own copy instead. When a family is re-uploaded, replace its row: the new ID and the `buildHash` from its manifest (`out/<family>/<family>.json`). Installed models carry a `BuildHash` attribute, so you can tell which upload a place is using. Rows marked "ID not recorded" predate this: the next re-upload of that family fills them in.
 
 | Family | Asset ID | Notes |
 |---|---|---|

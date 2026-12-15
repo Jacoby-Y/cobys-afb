@@ -81,9 +81,9 @@ blender --background --factory-startup --python .claude/skills/3d-modeling/scrip
 Needed after changing or adding assets. Otherwise `dist/AssetLibrary.rbxm` is simpler.
 
 1. Create a ModuleScript `ServerStorage.AssetLibraryTools.InstallAsset` with the source of `_core/install_asset.luau` (once per place).
-2. Upload the family's `.glb` (`out/<family>/<family>.glb`) with the 3D Importer or Open Cloud, and insert it into `ServerStorage` named as the manifest's `importName` (e.g. `_LibImport_gen_bins`).
-3. Run `out/<family>/<family>.install.luau` in the command bar. Large families are split into `.install.part1..N.luau`; run each in order.
-4. Assets appear as Models in `ServerStorage.AssetLibrary.<Category>.<Asset>`: anchored, pivot at the bottom centre with LookVector = front, each MeshPart coloured from its swatch, attributes `AssetName`, `Generator`, `LibraryVersion`, `Swatch`.
+2. Upload the family's `.glb` (`out/<family>/<family>.glb`) with the 3D Importer or Open Cloud, and insert it into `ServerStorage` named as the manifest's `importName` (e.g. `_LibImport_gen_bins`). Record the upload in [UPLOADS.md](UPLOADS.md): asset ID and the manifest's `buildHash`, replacing the family's old row.
+3. Run `out/<family>/<family>.install.luau` in the command bar. Large families are split into `.install.part1..N.luau`; run each in order. The installer stops, before changing anything, if another family already has an asset with one of these names.
+4. Assets appear as Models in `ServerStorage.AssetLibrary.<Category>.<Asset>` (misc families: `ServerStorage.MiscLibrary`, so they stay out of the `.rbxm`): anchored, pivot at the bottom centre with LookVector = front, each MeshPart coloured from its swatch, attributes `AssetName`, `Generator`, `LibraryVersion` (manifest format), `BuildHash` (which build), `Swatch`. Held items also get a `Grip` Attachment and a `GripOffset` attribute.
 5. Add the helper (once per place): a ModuleScript `ServerStorage.AssetLibrary.Place` with the source of `_core/place_asset.luau`.
 6. Refresh `dist/AssetLibrary.rbxm`: right-click `ServerStorage.AssetLibrary` > **Save to File…** and save over the old file. Scripts can't save files, so this step is manual.
 
@@ -94,6 +94,11 @@ Needed after changing or adding assets. Otherwise `dist/AssetLibrary.rbxm` is si
 - Add a variant: a new call in the family's generator (one line, usually).
 - New family: copy a small generator (e.g. `gen_bins.py`), keep the conventions, use existing swatches from `_core/palette.py` (add new ones there, never inline colours).
 - Check every asset against the list in [CONVENTIONS.md](CONVENTIONS.md#checking-an-asset) before committing.
+- Asset names are global across every family, library and misc: `Place` finds assets by name alone. `lib.finish()` fails the build if another family already ships a name, and `make_catalog.py` fails on duplicates. Use specific names (`BoothTufted`, not `Booth`).
+- Swatches: a shared colour goes in `_core/palette.py`. A generator-local `PALETTE.update()` may repeat a core swatch unchanged but not change it, and must not reuse another family's local name for a different colour (`make_catalog.py` warns: the cinema families already have nine such clashes, e.g. three different `cin_red`).
+- Held items (weapons, tools): pivot at the bottom centre like everything else, plus `a.grip((x, y, z))` for the hand position (studs, after any scaling). The installer adds a `Grip` Attachment there.
+- Separate moving parts (wheels, doors) need `keep=True` and their own role each (`WheelFL`, `WheelFR`): parts sharing a swatch are otherwise merged into one mesh, and two kept parts with one role fail the build.
+- Families with many assets are laid out in rows. Besides `renders/overview_front|back.png`, the build writes `renders/rows/row_NN.png` (one per row, gitignored): check those, the overview is too small to judge single assets.
 - Keep [README.md](README.md) plain-language for non-technical readers; technical detail belongs here.
 
 ## Modelling many assets at once
@@ -102,7 +107,7 @@ When asked for a batch (several items, a whole section of NEXT_MODELS.md, "do al
 
 1. **Plan first, in one pass.** Sort the items into families: an existing generator gets new variant calls; items that don't fit one get a new generator. Similar items are one generator with parameters (every sedan, SUV and pickup is `gen_cars.py` with different numbers), never one script per asset. Read the family's existing generator and CONVENTIONS.md once, up front.
 2. **Shared files first, by one agent.** Any new swatches go into `_core/palette.py`, and any new shared helper goes into `_core/lib_common.py`, before the family work starts. These are the only files families share, so after this step families can't collide.
-3. **One agent per family, in parallel.** Each family writes only its own generator and its own `out/<family>/` (or `misc/out/<family>/`), so families can be built side by side. Use the `do-all` skill (or the Agent tool) with one agent per family; the 3D work runs on Opus and must load the `3d-modeling` skill. Never split one family across agents: they would overwrite the same generator.
+3. **One agent per family, in parallel.** Renders are limited to 2 Blender processes at a time machine-wide (`$env:AFB_RENDER_SLOTS` to change); other builds wait for a slot. Each family writes only its own generator and its own `out/<family>/` (or `misc/out/<family>/`), so families can be built side by side. Use the `do-all` skill (or the Agent tool) with one agent per family; the 3D work runs on Opus and must load the `3d-modeling` skill. Never split one family across agents: they would overwrite the same generator.
 4. **One Blender run per family.** Add every variant of the family, then build it once (`blender ... --python generators/gen_x.py`) and check the whole family at once (renders, contact sheet, CONVENTIONS checklist). Fix and rebuild the family, not single assets.
-5. **Finish once, at the end.** After all families are done: `python tools/make_catalog.py`, then `compress_images.py` on `out` and `misc/out` (or one `build_all.ps1 <names>` run for exactly the families touched), delete the built items from NEXT_MODELS.md, then one commit. Don't rerun `build_all.ps1` with no names for a batch: it rebuilds all 41 families.
+5. **Finish once, at the end.** After all families are done: `python tools/make_catalog.py`, then `compress_images.py` on `out` and `misc/out` (or one `build_all.ps1 <names>` run for exactly the families touched), delete the built items from NEXT_MODELS.md, then one commit. Don't rerun `build_all.ps1` with no names for a batch: it rebuilds all 41 families. Don't commit intermediate fix-and-rebuild rounds: every committed rebuild stores a new copy of the family's `.blend`, `.glb` and renders in Git LFS.
 6. **Studio last.** Upload and install each family's `.glb` once, after its build is final, not after every fix.

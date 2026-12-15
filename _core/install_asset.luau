@@ -1,8 +1,12 @@
 -- ModuleScript: ServerStorage.AssetLibraryTools.InstallAsset (source of truth: _core/install_asset.luau)
 -- require(...)(manifestJson): turns an imported generator GLB (inserted as manifest.importName in ServerStorage)
--- into one Model per asset in ServerStorage.AssetLibrary.<Category>, replacing older versions, then deletes the import.
+-- into one Model per asset in ServerStorage.<libraryRoot>.<Category> (AssetLibrary; MiscLibrary for misc/ families,
+-- so they stay out of AssetLibrary.rbxm), replacing older versions, then deletes the import.
 -- Per Model: anchored MeshParts with Material + Color from their palette swatch, WorldPivot at the bottom
--- centre with LookVector = the asset's front, attributes AssetName / Generator / LibraryVersion.
+-- centre with LookVector = the asset's front, attributes AssetName / Generator / LibraryVersion / BuildHash.
+-- Held items (manifest "grip"): a "Grip" Attachment at the hand position, oriented like the pivot, and a
+-- GripOffset attribute (the grip in pivot space).
+-- Refuses to install (before changing anything) if another family already has an asset of the same name.
 -- lib_common.py writes out/<gen>/<gen>.install.luau: the one-line call with the manifest, for execute_luau (Edit).
 local HttpService = game:GetService("HttpService")
 return function(manifestJson)
@@ -10,6 +14,33 @@ local M = HttpService:JSONDecode(manifestJson)
 local SS = game:GetService("ServerStorage")
 local src = SS:FindFirstChild(M.importName) or workspace:FindFirstChild(M.importName)
 assert(src, "import not found: insert the uploaded model as " .. M.importName .. " first")
+
+-- Asset names are global (Place finds assets by name): stop if another family owns one of these names.
+-- Same family, other category (the asset moved): the old copy is removed below.
+local existing = {} -- name -> { models }
+for _, rootName in { "AssetLibrary", "MiscLibrary" } do
+	local root = SS:FindFirstChild(rootName)
+	if root then
+		for _, cat in root:GetChildren() do
+			if cat:IsA("Folder") then
+				for _, m in cat:GetChildren() do
+					existing[m.Name] = existing[m.Name] or {}
+					table.insert(existing[m.Name], m)
+				end
+			end
+		end
+	end
+end
+local clashes = {}
+for _, a in M.assets do
+	for _, m in existing[a.name] or {} do
+		local gen = m:GetAttribute("Generator")
+		if gen ~= M.generator then
+			table.insert(clashes, a.name .. " (already in " .. tostring(gen) .. ", " .. m:GetFullName() .. ")")
+		end
+	end
+end
+assert(#clashes == 0, "asset names used by another family, rename them: " .. table.concat(clashes, "; "))
 
 -- part name -> {asset, info}
 local want = {}
@@ -94,19 +125,32 @@ if #names >= 1 then
 end
 
 -- library folders
-local lib = SS:FindFirstChild("AssetLibrary") or Instance.new("Folder")
-lib.Name = "AssetLibrary"
+local libName = M.libraryRoot or "AssetLibrary"
+local lib = SS:FindFirstChild(libName) or Instance.new("Folder")
+lib.Name = libName
 lib.Parent = SS
+
+-- where a Blender layout position ends up in the world: offset from a found part of the same asset
+local function worldOf(a, pos)
+	for pname, info in a.parts do
+		local p = found[pname]
+		if p then
+			return p.Position + (toRbx(pos) - toRbx(info.center))
+		end
+	end
+	return nil
+end
 
 local report = { installed = {}, missing = missing, extra = extra, yawDeg = math.deg(yaw), scale = scale }
 for _, a in M.assets do
 	local cat = lib:FindFirstChild(a.category) or Instance.new("Folder")
 	cat.Name = a.category
 	cat.Parent = lib
-	local old = cat:FindFirstChild(a.name)
-	if old then
-		old:Destroy()
+	for _, old in existing[a.name] or {} do
+		old:Destroy() -- same family (checked above): older version, possibly in another category
 	end
+	-- grip position, read before the parts move
+	local gripWorld = a.grip and worldOf(a, a.grip)
 	local model = Instance.new("Model")
 	model.Name = a.name
 	for pname, info in a.parts do
@@ -149,6 +193,21 @@ for _, a in M.assets do
 		bottom = cf.Position - Vector3.new(0, 0, size.Z / 2)
 	end
 	model.WorldPivot = CFrame.lookAt(bottom, bottom + Vector3.new(0, 0, 1))
+	if gripWorld then
+		-- Attachment on the part nearest the grip (an Attachment needs a part); same orientation as the pivot
+		local best, bestD = nil, math.huge
+		for _, p in model:GetChildren() do
+			local d = (p.Position - gripWorld).Magnitude
+			if d < bestD then
+				best, bestD = p, d
+			end
+		end
+		local att = Instance.new("Attachment")
+		att.Name = "Grip"
+		att.Parent = best
+		att.WorldCFrame = model.WorldPivot.Rotation + gripWorld
+		model:SetAttribute("GripOffset", model.WorldPivot:PointToObjectSpace(gripWorld))
+	end
 	if a.light and a.light.part and model:FindFirstChild(a.light.part) then
 		local part = model[a.light.part]
 		local att = Instance.new("Attachment")
@@ -164,6 +223,9 @@ for _, a in M.assets do
 	model:SetAttribute("AssetName", a.name)
 	model:SetAttribute("Generator", M.generator)
 	model:SetAttribute("LibraryVersion", M.libraryVersion)
+	if M.buildHash then
+		model:SetAttribute("BuildHash", M.buildHash)
+	end
 	model:PivotTo(CFrame.new(0, 0, 0))
 	model.Parent = cat
 	table.insert(report.installed, a.category .. "/" .. a.name .. " (" .. #model:GetChildren() .. " parts, "

@@ -3,6 +3,11 @@
 Old house (reference/suburban-house/HouseFurniture.py): tv() 16:9 widths 5.0 (Master), 5.6 (Living), 6.0 (Family) on a small foot,
 total height 0.4 + w*9/16; monitor() 3.0 wide bezel on a stand + keyboard 2.2 x 0.65 + mouse on the office desk.
 Front faces -Y. Screens are the dark `screen` swatch as separate <Asset>_CleanScreen parts.
+
+Big Boy Movies (back office):
+- CCTVMonitorBank 4.5 x ~1.6 x 2.7, sits on a desk: steel riser shelf with the DVR recorder + PoE switch in its open
+  cubby and a PTZ joystick on top, 3 x 2 grid of 1.44 wide monitors on two posts and two crossbars, cable bundle down
+  the back into a grommet. Screens CCTVMonitorBank_CleanScreen1..6. No moving parts.
 """
 
 import math
@@ -13,6 +18,12 @@ from mathutils import Matrix, Vector
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
 from lib_common import Library, R  # noqa: E402
+from palette import PALETTE  # noqa: E402
+
+PALETTE.update({
+    "cctv_led": ("4BE37A", 0.3, 0.0, "Neon", 0),   # green status LED (CCTV recorder)
+    "cctv_grey": ("8C9196", 0.5, 0.3, "SmoothPlastic", 0),  # powder-coated riser shelf
+})
 
 FRONT_ROT = (R(90), 0, 0)  # lathe +Z -> -Y
 
@@ -228,6 +239,98 @@ def monitor_dual(lib, name="MonitorDualArmA"):
             a.lathe(f"Joint{n}", [(0, 0), (0.1, 0), (0.1, 0.12), (0, 0.12)], "panel_dk", seg=12, loc=(cx, 0.22, z0 + ph / 2 - 0.06))
 
 
+def cctv_monitor(a, n, cx, z0, w=1.44, h=1.04):
+    """One small security monitor of the CCTV bank: bezel, screen (CleanScreen<n>), rear housing, VESA plate
+    reaching back to the crossbar at y 0.25."""
+    yf = -0.05
+    a.rbox(f"Bezel{n}", (cx - w / 2, yf, z0), (cx + w / 2, yf + 0.13, z0 + h), "black", bev=0.03, seg=1)
+    a.rbox(f"CleanScreen{n}", (cx - w / 2 + 0.06, yf - 0.02, z0 + 0.1), (cx + w / 2 - 0.06, yf + 0.05, z0 + h - 0.06),
+           "screen", bev=0.01)
+    a.rbox(f"Rear{n}", (cx - w * 0.36, yf + 0.11, z0 + h * 0.18), (cx + w * 0.36, yf + 0.25, z0 + h * 0.84),
+           "panel_dk", bev=0.05, seg=1)
+    a.rbox(f"Vesa{n}", (cx - 0.22, 0.18, z0 + h / 2 - 0.22), (cx + 0.22, 0.27, z0 + h / 2 + 0.22), "blk_metal",
+           bev=0.02)
+    a.rbox(f"Led{n}", (cx + w / 2 - 0.16, yf - 0.025, z0 + 0.035), (cx + w / 2 - 0.12, yf + 0.02, z0 + 0.065),
+           "display", bev=0.006)
+
+
+def cctv_bank(lib, name="CCTVMonitorBank"):
+    W2, D0, D1, RH = 2.25, -0.7, 0.7, 0.45      # riser half width, depth, height
+    with lib.asset(name, category="Electronics", collision="Box",
+                   notes="Security CCTV monitor bank 4.5 x 1.4 x 2.7 for a desk top: steel riser shelf (open cubby "
+                         "with the DVR recorder and a camera joystick on top), 3 x 2 grid of 1.44 wide monitors on a "
+                         "post-and-crossbar frame, cable bundle down the back into the riser. Screens are "
+                         "CCTVMonitorBank_CleanScreen1..6 (wipe surfaces). Pivot bottom centre: put it on the desk top, "
+                         "back edge to the wall.") as a:
+        # riser shelf: bottom, top, sides, back (open front cubby)
+        a.rbox("RiserBottom", (-W2, D0, 0.0), (W2, D1, 0.05), "cctv_grey", bev=0.02)
+        a.rbox("RiserTop", (-W2, D0, RH - 0.06), (W2, D1, RH), "cctv_grey", bev=0.025)
+        for s in (-1, 1):
+            xa, xb = sorted((s * W2, s * (W2 - 0.06)))
+            a.rbox(f"RiserSide{s}", (xa, D0, 0.03), (xb, D1, RH - 0.04), "cctv_grey", bev=0.015)
+        a.rbox("RiserBack", (-W2 + 0.04, D1 - 0.05, 0.03), (W2 - 0.04, D1, RH - 0.04), "cctv_grey", bev=0.01)
+        a.rbox("RiserLip", (-W2 + 0.02, D0 - 0.01, RH - 0.09), (W2 - 0.02, D0 + 0.04, RH - 0.03), "black",
+               bev=0.01)
+        for i, x in enumerate((-W2 + 0.25, W2 - 0.25)):
+            for j, y in enumerate((D0 + 0.2, D1 - 0.2)):
+                a.rbox(f"Foot{i}{j}", (x - 0.1, y - 0.1, -0.0), (x + 0.1, y + 0.1, 0.02), "rubber", bev=0.008)
+        # DVR recorder in the cubby: body, front fascia, drive bay, status LEDs, vents
+        dx0, dx1 = -1.95, -0.05
+        a.rbox("Dvr", (dx0, D0 + 0.12, 0.04), (dx1, D1 - 0.08, 0.3), "panel_dk", bev=0.03, seg=1)
+        a.rbox("DvrFascia", (dx0 + 0.02, D0 + 0.09, 0.06), (dx1 - 0.02, D0 + 0.14, 0.28), "black", bev=0.015)
+        a.rbox("DvrBay", (dx0 + 0.15, D0 + 0.075, 0.12), (dx0 + 0.85, D0 + 0.11, 0.2), "panel_dk", bev=0.008)
+        for i in range(4):
+            x = dx1 - 0.25 - i * 0.12
+            a.rbox(f"DvrLed{i}", (x - 0.025, D0 + 0.07, 0.2), (x + 0.025, D0 + 0.1, 0.23),
+                   "display" if i != 1 else "cctv_led", bev=0.005)
+        a.rbox("DvrPower", (dx1 - 0.28, D0 + 0.07, 0.1), (dx1 - 0.16, D0 + 0.1, 0.16), "plastic_g", bev=0.01)
+        # second box: PoE switch beside it
+        a.rbox("Switch", (0.15, D0 + 0.15, 0.04), (1.6, D1 - 0.1, 0.16), "steel_dk", bev=0.02)
+        for i in range(8):
+            x = 0.32 + i * 0.15
+            a.rbox(f"Port{i}", (x - 0.05, D0 + 0.12, 0.07), (x + 0.05, D0 + 0.16, 0.12), "black", bev=0.005)
+        # PTZ camera joystick controller on the riser top, front right
+        jx, jy = 1.5, -0.38
+        a.rbox("Ptz", (jx - 0.5, jy - 0.24, RH - 0.01), (jx + 0.5, jy + 0.24, RH + 0.12), "panel_dk", bev=0.04, seg=1)
+        a.rbox("PtzLcd", (jx - 0.42, jy - 0.14, RH + 0.1), (jx - 0.08, jy + 0.12, RH + 0.135), "display", bev=0.008)
+        for i in range(3):
+            a.rbox(f"PtzKey{i}", (jx - 0.42 + i * 0.12, jy - 0.21, RH + 0.1), (jx - 0.33 + i * 0.12, jy - 0.16,
+                                                                                RH + 0.14), "plastic_g", bev=0.008)
+        a.lathe("PtzBoot", [(0, 0), (0.12, 0), (0.1, 0.05), (0.06, 0.08), (0, 0.09)], "rubber", seg=12,
+                loc=(jx + 0.22, jy, RH + 0.11))
+        a.tube("PtzStick", (jx + 0.22, jy, RH + 0.16), (jx + 0.22, jy - 0.02, RH + 0.42), 0.035, 0.03, "black", seg=8)
+        a.lathe("PtzKnob", [(0, 0), (0.07, 0.0), (0.08, 0.05), (0.06, 0.12), (0, 0.13)], "black", seg=10,
+                loc=(jx + 0.22, jy - 0.02, RH + 0.4))
+        # frame: two square posts into the riser top, two crossbars at the monitor rows
+        z_rows = (RH + 0.1, RH + 0.1 + 1.04 + 0.04)
+        top = z_rows[1] + 1.04
+        for s in (-1, 1):
+            px = s * 1.45
+            a.rbox(f"Post{s}", (px - 0.07, 0.3, RH - 0.03), (px + 0.07, 0.44, top - 0.1), "blk_metal", bev=0.02)
+            a.rbox(f"PostShoe{s}", (px - 0.16, 0.22, RH - 0.01), (px + 0.16, 0.52, RH + 0.05), "blk_metal", bev=0.015)
+            a.rbox(f"PostCap{s}", (px - 0.08, 0.29, top - 0.11), (px + 0.08, 0.45, top - 0.07), "black", bev=0.015)
+        for k, z0 in enumerate(z_rows):
+            zc = z0 + 0.52
+            a.rbox(f"Crossbar{k}", (-2.15, 0.25, zc - 0.07), (2.15, 0.33, zc + 0.07), "blk_metal", bev=0.02)
+        # 3 x 2 monitors
+        n = 0
+        for z0 in z_rows:
+            for cx in (-1.48, 0.0, 1.48):
+                n += 1
+                cctv_monitor(a, n, cx, z0)
+        # cable looms: one down the back of each post into the riser, the middle monitors' leads along the crossbars
+        for s in (-1, 1):
+            px = s * 1.45
+            a.tube(f"Loom{s}", (px, 0.47, RH - 0.02), (px, 0.47, top - 0.4), 0.045, 0.045, "black", seg=8)
+            for k, zt in enumerate((RH + 0.5, z_rows[0] + 0.95, z_rows[1] + 0.6)):
+                a.tube(f"Tie{s}{k}", (px, 0.47, zt), (px, 0.47, zt + 0.04), 0.058, 0.058, "plastic_g", seg=8)
+            for k, z0 in enumerate(z_rows):
+                zc = z0 + 0.52
+                a.tube(f"Lead{s}{k}", (s * 0.1, 0.345, zc), (px, 0.345, zc), 0.025, 0.025, "black", seg=6)
+        a.sweep("CablePower", [(-1.0, D1 - 0.06, 0.15), (-1.0, D1 + 0.1, 0.12), (-0.9, D1 + 0.25, 0.022)], 0.025,
+                "black", res=4)
+
+
 if __name__ == "__main__":
     lib = Library("gen_electronics")
     tv_stand(lib, "TvA", 5.0)
@@ -244,4 +347,5 @@ if __name__ == "__main__":
     soundbar(lib)
     desk_phone(lib)
     monitor_dual(lib)
+    cctv_bank(lib)
     lib.finish()

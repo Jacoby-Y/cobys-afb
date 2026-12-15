@@ -41,6 +41,17 @@ def duplicate_names(manifests):
     return {n: fams for n, fams in where.items() if len(fams) > 1}
 
 
+def swatch_colour_clashes(manifests):
+    """Swatch names that different families built with different colours (generator-local
+    PALETTE.update() calls run in separate Blender processes, so the runtime guard can't see these)."""
+    colours = defaultdict(lambda: defaultdict(set))
+    for fam, m in manifests:
+        for a in m["assets"]:
+            for p in a["parts"].values():
+                colours[p["swatch"]][(p["color"], p["material"])].add(fam)
+    return {sw: by for sw, by in colours.items() if len(by) > 1}
+
+
 def duplicate_swatches():
     """Keys repeated inside the palette's dict literals (PALETTE.update() itself refuses repeats at runtime,
     but a literal silently keeps the last one)."""
@@ -58,11 +69,17 @@ def main():
     by_cat = defaultdict(list)
     families = []
     lib = load_manifests(OUT)
+    everything = lib + load_manifests(MISC_OUT)
     errors = []
-    for n, fams in sorted(duplicate_names(lib + load_manifests(MISC_OUT)).items()):
+    for n, fams in sorted(duplicate_names(everything).items()):
         errors.append(f"asset name {n} is used by {', '.join(fams)}")
     for s in duplicate_swatches():
         errors.append(f"swatch {s} is defined twice in _core/palette.py")
+    # Warning, not error: the cinema families shipped with some of these. New families must not add more:
+    # move a shared colour into _core/palette.py, or give a family-specific colour its own name.
+    for sw, by in sorted(swatch_colour_clashes(everything).items()):
+        print(f"WARNING: swatch {sw} has different colours: " +
+              "; ".join(f"#{c} {mat} in {', '.join(sorted(f))}" for (c, mat), f in sorted(by.items())))
     for fam, m in lib:
         render = f"out/{fam}/renders/overview_front.png"
         if not os.path.isfile(os.path.join(ROOT, render)):

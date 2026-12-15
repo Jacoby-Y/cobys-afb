@@ -9,6 +9,11 @@ Contents
   LinenCabinetA
 - Living / hall / office: SideboardA, TVConsoleA, TVConsoleB, TVUnitA, ConsoleA, ConsoleB, ConsoleC,
   FilingCabinetA
+- Back of house (Big Boy Movies staff room): StaffLockerBank 22.5 x 1.8 x 8.05 (10 full-height 18" steel
+  lockers), StaffLockerBank5 11.25 x 1.8 x 8.05 (5 lockers). Powder-coated blue-grey steel on a black plinth;
+  each door has top + bottom pressed louvre vents, a brass number plate (blank, for a SurfaceGui number) and a
+  chrome lift handle + padlock plate on the right. Doors are fixed (merged into one door mesh per bank, swatch
+  locker_door); the dark recess plate behind them makes the door gaps read. Back flat against the wall (+Y).
 Sizes and colours copy the old Suburban House (reference/suburban-house/HouseFurniture.py).
 
 Brief
@@ -40,6 +45,12 @@ from mathutils import Vector
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
 from lib_common import Library, R, bbox  # noqa: E402
+from palette import PALETTE  # noqa: E402
+
+PALETTE.update({
+    "locker_body": ("6F7E8A", 0.4, 0.5, "SmoothPlastic", 0),   # StaffLockerBank powder-coated steel case
+    "locker_door": ("8494A1", 0.38, 0.5, "SmoothPlastic", 0),  # StaffLockerBank doors (a shade lighter)
+})
 
 # kitchen metrics (old house build_kitchen: zt = 3.2 cabinet top, zc = 3.6 counter top)
 K_TOP = 3.2      # carcass top / counter underside
@@ -608,6 +619,62 @@ def filing_cabinet(lib, name, W=1.8, D=2.3, H=4.4):
                 loc=(hx - 0.3, fy - 0.07 + 0.02, H - 0.25), rot=(R(90), 0, 0))
 
 
+# ------------------------------------------------------------------ staff lockers
+def louvre(a, role, x0, x1, fy, z0, n, sw, h=0.12, d=0.045):
+    """Pressed louvre vent: n hoods stacked up from z0 on a face at y = fy (front -Y). Each hood slopes out and
+    down from the face to a lip; its open underside (facing down) reads as the dark slot. Back sits 0.03 inside."""
+    prof = [(fy + 0.03, z0)]
+    for k in range(n):
+        zk = z0 + k * h
+        prof += [(fy, zk), (fy - d, zk + 0.02), (fy, zk + h)] if k == 0 else [(fy - d, zk + 0.02), (fy, zk + h)]
+    prof.append((fy + 0.03, z0 + n * h))
+    prof = prof[::-1]   # CCW seen from +X is fixed by recalc anyway; keep a consistent loop
+    bm = bmesh.new()
+    r0 = [bm.verts.new((x0, y, z)) for y, z in prof]
+    r1 = [bm.verts.new((x1, y, z)) for y, z in prof]
+    m = len(prof)
+    for i in range(m):
+        bm.faces.new((r0[i], r0[(i + 1) % m], r1[(i + 1) % m], r1[i]))
+    bm.faces.new(r0[::-1])
+    bm.faces.new(r1)
+    return a._finish(role, bm, sw)
+
+
+def locker_bank(lib, name, n=10, BW=2.25, D=1.8, H=8.05):
+    W = n * BW
+    hx, yf, yb = W / 2, -D / 2, D / 2
+    with lib.asset(name, category="Storage", collision="Box",
+                   notes=f"Bank of {n} full-height steel staff lockers ({BW} wide each), back (+Y) to the wall. "
+                         "Doors are fixed (one merged door mesh); number plates are blank brass (SurfaceGui target)."
+                   ) as a:
+        cy = yf + 0.24                             # case front face (doors + handles stay inside the depth D)
+        a.rbox("Plinth", (-hx + 0.04, cy + 0.08, 0.0), (hx - 0.04, yb - 0.04, 0.45), "black", bev=0.03)
+        a.rbox("Top", (-hx, cy - 0.04, H - 0.12), (hx, yb, H), "locker_body", bev=0.03)
+        a.rbox("Case", (-hx + 0.015, cy, 0.4), (hx - 0.015, yb, H - 0.1), "locker_body", bev=0.04)
+        a.rbox("Recess", (-hx + 0.07, cy - 0.02, 0.5), (hx - 0.07, cy + 0.03, H - 0.2), "panel_dk")
+        dy0, dy1 = cy - 0.09, cy - 0.01           # door slab (front, back): back sits into the recess plate
+        dz0, dz1 = 0.55, H - 0.25
+        for i in range(n):
+            x0 = -hx + i * BW + 0.05
+            x1 = -hx + (i + 1) * BW - 0.05
+            xc = (x0 + x1) / 2
+            a.rbox(f"Door{i}", (x0, dy0, dz0), (x1, dy1, dz1), "locker_door", bev=0.03)
+            for j, z in enumerate((dz0 + 0.3, dz1 - 0.3 - 5 * 0.12)):
+                louvre(a, f"Louvre{i}{j}", xc - 0.62, xc + 0.62, dy0, z, 5, "locker_door")
+            # blank brass number plate under the top vents
+            pz = dz1 - 0.3 - 5 * 0.12 - 0.32
+            a.rbox(f"Number{i}", (xc - 0.24, dy0 - 0.025, pz - 0.11), (xc + 0.24, dy0 + 0.01, pz + 0.11), "brass",
+                   bev=0.02)
+            # chrome lift handle on a padlock plate, right-hand side (hinges left)
+            hxp, hz = x1 - 0.3, 4.1
+            a.rbox(f"Plate{i}", (hxp - 0.1, dy0 - 0.03, hz - 0.36), (hxp + 0.1, dy0 + 0.01, hz + 0.3), "chrome",
+                   bev=0.02)
+            a.rbox(f"Lift{i}", (hxp - 0.07, dy0 - 0.15, hz - 0.08), (hxp + 0.07, dy0 - 0.02, hz + 0.06), "chrome",
+                   bev=0.03)
+            a.rbox(f"Hasp{i}", (hxp - 0.035, dy0 - 0.1, hz - 0.3), (hxp + 0.035, dy0 - 0.02, hz - 0.18), "chrome",
+                   bev=0.015)
+
+
 # ------------------------------------------------------------------ build
 if __name__ == "__main__":
     lib = Library("gen_cabinets")
@@ -655,4 +722,7 @@ if __name__ == "__main__":
     console_table(lib, "ConsoleC", 4.0, 1.3, 3.0, "oak", 2, False,
                   notes="Slim console with H-stretchers (old UpperHall_SideTable).")
     filing_cabinet(lib, "FilingCabinetA")
+    # back of house (Big Boy Movies)
+    locker_bank(lib, "StaffLockerBank", 10)
+    locker_bank(lib, "StaffLockerBank5", 5)
     lib.finish()

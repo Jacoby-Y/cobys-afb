@@ -1,6 +1,7 @@
 {
  "generator": "gen_laundry",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_gen_laundry",
  "assets": [
   {
@@ -663,6 +664,270 @@
     }
    },
    "notes": "Free-standing laundry tub 2.3 x 2.1, rim 3.5, back (+Y) to the wall: the P-trap ends at the back plane. CleanBasin = inside of the tub (scrub)."
+  },
+  {
+   "name": "MopSinkA",
+   "category": "Laundry",
+   "collision": "Box",
+   "size": [
+    3.653851270675659,
+    3.65385103225708,
+    4.640000343322754
+   ],
+   "bottomCenter": [
+    1.8269256353378296,
+    8.435925245285034,
+    0.0
+   ],
+   "tris": 3538,
+   "parts": {
+    "MopSinkA_CleanBasin": {
+     "swatch": "mopsink_terrazzo",
+     "color": "CBC5B8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.8269256353378296,
+      8.435925483703613,
+      0.7049999833106995
+     ],
+     "tris": 142,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MopSinkA_mopsink_terrazzo": {
+     "swatch": "mopsink_terrazzo",
+     "color": "CBC5B8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.8269256353378296,
+      8.435925483703613,
+      0.6050000190734863
+     ],
+     "tris": 174,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MopSinkA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.8269256353378296,
+      8.435925483703613,
+      2.437500238418579
+     ],
+     "tris": 438,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "MopSinkA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.82692551612854,
+      9.774748802185059,
+      3.6156723499298096
+     ],
+     "tris": 1888,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "MopSinkA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.1869256496429443,
+      9.875925064086914,
+      3.9549999237060547
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MopSinkA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.8043450117111206,
+      8.596062660217285,
+      1.6575595140457153
+     ],
+     "tris": 816,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MopSinkA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.5832840204238892,
+      8.986492156982422,
+      0.3499999940395355
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Floor janitor mop basin 3.6 x 3.6, curb 1.25; back (+Y) against the wall, pivot bottom centre (not a wall pivot). Wall guard + faucet sit on the back edge. CleanBasin = inside (scrub)."
+  },
+  {
+   "name": "WaterHeaterA",
+   "category": "Laundry",
+   "collision": "Box",
+   "size": [
+    2.5,
+    2.735595226287842,
+    7.0
+   ],
+   "bottomCenter": [
+    7.403851509094238,
+    8.435925722122192,
+    0.0
+   ],
+   "tris": 2584,
+   "parts": {
+    "WaterHeaterA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.403851509094238,
+      8.553723335266113,
+      3.5
+     ],
+     "tris": 792,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "WaterHeaterA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.403851509094238,
+      8.553723335266113,
+      3.6499998569488525
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WaterHeaterA_wh_jacket": {
+     "swatch": "wh_jacket",
+     "color": "D8D8D0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.403851509094238,
+      8.533723831176758,
+      3.6999998092651367
+     ],
+     "tris": 472,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WaterHeaterA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.6161956787109375,
+      7.678942680358887,
+      3.549999952316284
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "WaterHeaterA_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.608031272888184,
+      7.669875144958496,
+      3.5500001907348633
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WaterHeaterA_wh_valve_red": {
+     "swatch": "wh_valve_red",
+     "color": "C2362C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.228851318359375,
+      7.873723030090332,
+      5.62999963760376
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WaterHeaterA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.605942249298096,
+      7.867989540100098,
+      4.079999923706055
+     ],
+     "tris": 560,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "WaterHeaterA_wh_copper": {
+     "swatch": "wh_copper",
+     "color": "B4703F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.604474067687988,
+      7.984189987182617,
+      3.674999952316284
+     ],
+     "tris": 136,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Commercial electric tank water heater on a steel stand, 2.4 dia tank, 7.0 tall to the pipe stubs (cut where the ceiling run continues). T&P discharge pipe on the front right."
   }
- ]
+ ],
+ "buildHash": "8958094118ae"
 }

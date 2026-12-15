@@ -1,6 +1,7 @@
 {
  "generator": "gen_bins",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_gen_bins",
  "assets": [
   {
@@ -397,6 +398,116 @@
     }
    },
    "notes": "Lid = BinRecycleA_Lid (non-colliding, moves). Lid hinge line: runs along X at y = +1.42 (back, +Y), z = 3.56 above the pivot (x = 0). To open, rotate the Lid about that line around the X axis so the front (-Y) edge lifts, up to ~110 deg. Wheels and rear handle are on the +Y (back) side; push/pull the bin from there."
+  },
+  {
+   "name": "CinemaTrashCan",
+   "category": "Bins",
+   "collision": "Box",
+   "size": [
+    2.2444276809692383,
+    2.2444276809692383,
+    3.700000047683716
+   ],
+   "bottomCenter": [
+    1.1222138404846191,
+    7.83272123336792,
+    0.0
+   ],
+   "tris": 2444,
+   "parts": {
+    "CinemaTrashCan_Flap": {
+     "swatch": "ctc_tray",
+     "color": "4A3C2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.1222138404846191,
+      6.902767181396484,
+      2.7234132289886475
+     ],
+     "tris": 88,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaTrashCan_Tray": {
+     "swatch": "ctc_tray",
+     "color": "4A3C2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.1222138404846191,
+      7.83272123336792,
+      3.5900001525878906
+     ],
+     "tris": 348,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaTrashCan_ctc_base": {
+     "swatch": "ctc_base",
+     "color": "18191B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.1222138404846191,
+      7.832721710205078,
+      0.1599999964237213
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaTrashCan_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.1222138404846191,
+      7.83272123336792,
+      1.8899999856948853
+     ],
+     "tris": 748,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaTrashCan_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.1222138404846191,
+      7.828699111938477,
+      1.815000057220459
+     ],
+     "tris": 804,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaTrashCan_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.1222138404846191,
+      7.832721710205078,
+      1.2799999713897705
+     ],
+     "tris": 348,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Art-deco lobby trash can, drop-off bin. Opening on the front (-Y): 1.36 wide x 0.82 tall, bottom 2.30 above the pivot; only the non-colliding flap is in it. Flap = CinemaTrashCan_Flap (bronze, moves): hinge line along X at y = -1.01, z = 3.10; it rests pushed in 12 deg, rotate about that line (bottom edge towards +Y) to open further. Tray = CinemaTrashCan_Tray (flat cup tray, top 3.7)."
   }
- ]
+ ],
+ "buildHash": "ba6bd7ffd359"
 }

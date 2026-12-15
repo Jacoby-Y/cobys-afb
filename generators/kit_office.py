@@ -16,6 +16,9 @@ Brief
   Elevator = 9 x 12 stone frame around a 6 x 9 steel double door with a lit strip above.
 - Parts: glass to wipe = `<Asset>_CleanGlass` (kept, colliding for the curtain wall / partitions); door leaves are
   their own assets (OfficeDoorA, GlassDoorA, StairDoorA); elevator leaves kept as `_DoorLeft` / `_DoorRight`.
+- Big Boy Movies: CurtainWallBayTallA (4 x 18 x 0.6, the 14 bay made 18 tall for the theater lobby storefront, with
+  an extra door-head transom at 9.9 .. 10.5 splitting the glass into two _CleanGlass panes) and
+  CurtainWallBayCornerTallA (0.7 x 0.7 x 18 corner post).
 - Budget: walls / bays 300-1,200 tris, doors and elevator <= 2,500, signs and panels <= 600.
 """
 
@@ -232,6 +235,55 @@ def curtain_corner(lib):
             "cross). Covers the glass and mullion ends of both runs (they run to the corner point). As built: "
             "outside corner with the exterior on -Y and +X; rotate for the other corners. Dark reveal lines on the "
             "outer faces line up with the sill, head and top transoms.")
+
+
+# Big Boy Movies storefront: the same bay 18 tall (lobby ceiling), split by a door-head transom like a real storefront
+H_T = 18.0
+T_MID0, T_MID1 = 9.9, 10.5                              # intermediate transom (lines up with 9-tall door frames)
+T_GL1, T_HEAD1, T_TOP0 = H_T - 1.9, H_T - 1.1, H_T - 0.2  # 16.1 / 16.9 / 17.8: same head build as the 14 bay
+
+
+def cw_head_at(a, x0, x1, gl1, head1, top0, h):
+    """cw_head at any height: head transom gl1..head1, spandrel, top rail top0..h."""
+    cw_transom(a, x0, x1, gl1, head1)
+    a.rbox("Spandrel", (x0, -0.12, head1 - 0.02), (x1, 0.12, top0 + 0.02), "spandrel", bev=0.02)
+    a.rbox("TopRail", (x0, -0.26, top0), (x1, CW_D, h), "alu", bev=0.03)
+
+
+def curtain_bay_tall(lib):
+    with lib.asset("CurtainWallBayTallA", CAT, "Box") as a:
+        x0, x1 = -2.0, 2.0
+        cw_mullion(a, x0, 0.0, H_T)
+        xi = x0 + 0.28
+        cw_transom(a, xi, x1, 0.0, SILL)
+        cw_transom(a, xi, x1, T_MID0, T_MID1)
+        cw_head_at(a, xi, x1, T_GL1, T_HEAD1, T_TOP0, H_T)
+        for z0, z1 in ((GL0, T_MID0), (T_MID1, T_GL1)):
+            a.rbox("CleanGlass", (x0 + 0.22, -0.045, z0 - 0.05), (x1, 0.045, z1 + 0.05), "cw_glass", bev=0.01)
+            cw_glass_gaskets(a, xi, x1, z0, z1)
+        a.rec["notes"] = (
+            "Storefront curtain wall bay for the theater lobby: CurtainWallBayA made 18 tall. 4 wide (pivot = bay "
+            "centre on the wall line, base = floor), 0.6 deep (y -0.3 .. 0.3), exterior = -Y. Mullion on the -X edge "
+            "only: chain every 4 along +X, end a run with CurtainWallBayCornerTallA. Sill transom 0 .. 0.6, lower "
+            "glass 0.6 .. 9.9, door-head transom 9.9 .. 10.5, upper glass 10.5 .. 16.1 (both panes are "
+            "CurtainWallBayTallA_CleanGlass, colliding, wiped from both sides), head transom 16.1 .. 16.9, dark "
+            "spandrel to 17.8, top rail to 18 (lobby ceiling). Gaskets non-colliding.")
+
+
+def curtain_corner_tall(lib):
+    with lib.asset("CurtainWallBayCornerTallA", CAT, "Box") as a:
+        s = 0.35
+        a.rbox("Post", (-s + 0.05, -s + 0.05, 0), (s - 0.05, s - 0.05, H_T), "alu", bev=0.04)
+        c = s - 0.006
+        a.rbox("CapFront", (-c, -c, 0), (c, -c + 0.08, H_T), "alu", bev=0.03, seg=2)
+        a.rbox("CapSide", (c - 0.08, -c, 0), (c, c, H_T), "alu", bev=0.03, seg=2)
+        a.rbox("CapBack", (-c, c - 0.08, 0), (c - 0.06, c, H_T), "alu", bev=0.03, seg=2)
+        for z in (SILL, T_MID0, T_MID1, T_GL1, T_HEAD1, T_TOP0):
+            nc(a.rbox("Reveal", (-s, -s, z - 0.02), (s, s, z + 0.02), "gasket", bev=0))
+        a.rec["notes"] = (
+            "Corner post for CurtainWallBayTallA runs, 0.7 x 0.7 x 18, pivot = the corner point (where the two "
+            "curtain wall lines cross). As built: outside corner with the exterior on -Y and +X; rotate for the other "
+            "corners. Dark reveal lines line up with the sill, door-head, head and top transoms of the 18 bay.")
 
 
 def curtain_gate(lib):
@@ -660,4 +712,6 @@ if __name__ == "__main__":
     call_panel(lib)
     stair_door(lib)
     exit_sign(lib)
+    curtain_bay_tall(lib)
+    curtain_corner_tall(lib)
     lib.finish()
