@@ -1,0 +1,576 @@
+{
+ "generator": "gen_cinema_debris",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_cinema_debris",
+ "assets": [
+  {
+   "name": "CinemaRubbleS",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    0.7998799085617065,
+    0.34840574860572815,
+    0.2549999952316284
+   ],
+   "bottomCenter": [
+    0.39993995428085327,
+    0.0,
+    0.0
+   ],
+   "tris": 68,
+   "parts": {
+    "CinemaRubbleS_brick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.436454176902771,
+      0.0,
+      0.11500000208616257
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleS_mortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.26405391097068787,
+      8.236616849899292e-05,
+      0.1274999976158142
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "trash pickup item (TrashType = Rubble). One broken brick with its mortar head joint and a crust of bed mortar on top, chipped corners, fracture at +X. Sits flat, pivot bottom centre."
+  },
+  {
+   "name": "CinemaRubbleM",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    1.4200201034545898,
+    0.3500271439552307,
+    0.5099999904632568
+   ],
+   "bottomCenter": [
+    4.009890079498291,
+    0.0,
+    0.0
+   ],
+   "tris": 156,
+   "parts": {
+    "CinemaRubbleM_brick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.755694627761841,
+      -0.0005686581134796143,
+      0.2549999952316284
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleM_cin_brick2": {
+     "swatch": "cin_brick2",
+     "color": "9C5843",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.386425018310547,
+      0.0,
+      0.11500000208616257
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleM_mortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.011093616485596,
+      -0.00031366944313049316,
+      0.14499999582767487
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "trash pickup item (TrashType = Rubble). Two bricks end to end, still mortared, a broken half brick bedded on top over the joint. Sits flat, pivot bottom centre."
+  },
+  {
+   "name": "CinemaRubbleM2",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    1.3590712547302246,
+    0.37155818939208984,
+    0.5099999904632568
+   ],
+   "bottomCenter": [
+    7.89943528175354,
+    0.0,
+    0.0
+   ],
+   "tris": 210,
+   "parts": {
+    "CinemaRubbleM2_cin_brick2": {
+     "swatch": "cin_brick2",
+     "color": "9C5843",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.899435043334961,
+      0.00013162195682525635,
+      0.2549999952316284
+     ],
+     "tris": 86,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleM2_brick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.9301252365112305,
+      -0.00017418712377548218,
+      0.2549999952316284
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleM2_mortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.9130330085754395,
+      -0.004662707448005676,
+      0.2524999976158142
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "trash pickup item (TrashType = Rubble). Shape variant of CinemaRubbleM: a stretcher-bond corner of wall, two courses (one full brick + one broken brick below, one full brick + a broken end above). Sits flat, pivot bottom centre."
+  },
+  {
+   "name": "CinemaRubbleL",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    2.177358627319336,
+    0.35159939527511597,
+    0.5099999904632568
+   ],
+   "bottomCenter": [
+    12.16765022277832,
+    0.0,
+    0.0
+   ],
+   "tris": 212,
+   "parts": {
+    "CinemaRubbleL_brick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.16765022277832,
+      -0.001173853874206543,
+      0.11500000208616257
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleL_mortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.135141372680664,
+      -0.001262173056602478,
+      0.14499999582767487
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleL_cin_brick2": {
+     "swatch": "cin_brick2",
+     "color": "9C5843",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.07058334350586,
+      0.0,
+      0.2549999952316284
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "trash pickup item (TrashType = Rubble). Three bricks in a mortared row with a broken brick bedded on top; fracture faces at both ends. Sits flat, pivot bottom centre."
+  },
+  {
+   "name": "CinemaPlasterFlake",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    0.4760160446166992,
+    0.8902515769004822,
+    0.11500000208616257
+   ],
+   "bottomCenter": [
+    15.994337558746338,
+    0.0,
+    0.0
+   ],
+   "tris": 160,
+   "parts": {
+    "CinemaPlasterFlake_cin_plaster_raw": {
+     "swatch": "cin_plaster_raw",
+     "color": "A9A49A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.99433708190918,
+      0.0,
+      0.04500000178813934
+     ],
+     "tris": 80,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaPlasterFlake_cin_plaster_paint": {
+     "swatch": "cin_plaster_paint",
+     "color": "9FAAB5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.005327224731445,
+      0.013756290078163147,
+      0.09749999642372131
+     ],
+     "tris": 80,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "trash pickup item (TrashType = Plaster). Broken plaster, ~0.5 x 0.9: painted blue-grey face up, rough grey core and back, paint flaked back from the broken edge. Sits flat, pivot bottom centre."
+  },
+  {
+   "name": "CinemaPlasterFlake2",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    0.6381187438964844,
+    0.713003396987915,
+    0.14499999582767487
+   ],
+   "bottomCenter": [
+    19.05140495300293,
+    0.0,
+    0.0
+   ],
+   "tris": 136,
+   "parts": {
+    "CinemaPlasterFlake2_cin_plaster_raw": {
+     "swatch": "cin_plaster_raw",
+     "color": "A9A49A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.05140495300293,
+      0.0,
+      0.05999999865889549
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaPlasterFlake2_cin_plaster_paint": {
+     "swatch": "cin_plaster_paint",
+     "color": "9FAAB5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.029468536376953,
+      -0.030187517404556274,
+      0.1274999976158142
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "trash pickup item (TrashType = Plaster). Variant: chunkier, rounder broken plaster piece (~0.65 x 0.7), more paint missing. Sits flat, pivot bottom centre."
+  },
+  {
+   "name": "CinemaScreenScrap",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    1.5888042449951172,
+    0.6552333831787109,
+    0.19554710388183594
+   ],
+   "bottomCenter": [
+    22.66486644744873,
+    0.0,
+    0.0
+   ],
+   "tris": 216,
+   "parts": {
+    "CinemaScreenScrap_cin_screen": {
+     "swatch": "cin_screen",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.664867401123047,
+      0.0,
+      0.09777355194091797
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "trash pickup item (TrashType = ScreenScrap). Torn strip of white projection-screen fabric, 1.65 x 0.62, 0.025 thick (closed shell), ragged ends, both ends curl up and one long edge rolls. Pivot bottom centre (lowest point of the fabric)."
+  },
+  {
+   "name": "CinemaScreenScrap2",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    1.5661773681640625,
+    0.6759240627288818,
+    0.23951193690299988
+   ],
+   "bottomCenter": [
+    26.74235725402832,
+    0.0,
+    0.0
+   ],
+   "tris": 216,
+   "parts": {
+    "CinemaScreenScrap2_cin_screen": {
+     "swatch": "cin_screen",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.74235725402832,
+      0.0,
+      0.11975596845149994
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "trash pickup item (TrashType = ScreenScrap). Variant: tapered tear (wide end -X, narrow end +X) with the narrow end lifted in a soft fold. 0.025 thick. Pivot bottom centre."
+  },
+  {
+   "name": "CinemaDustPile",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    2.6002750396728516,
+    2.1607513427734375,
+    0.7278525829315186
+   ],
+   "bottomCenter": [
+    31.325583457946777,
+    0.0,
+    0.0
+   ],
+   "tris": 222,
+   "parts": {
+    "CinemaDustPile_CleanDust": {
+     "swatch": "cin_dust",
+     "color": "9E998F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.325584411621094,
+      0.0,
+      0.3639262914657593
+     ],
+     "tris": 222,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Brick and plaster dust mound, 2.64 x 2.11 x 0.7. VACUUM target (not a pickup): the whole mesh is CinemaDustPile_CleanDust. Pivot bottom centre."
+  },
+  {
+   "name": "CinemaDustPileSmall",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    1.4374465942382812,
+    1.0578043460845947,
+    0.36646777391433716
+   ],
+   "bottomCenter": [
+    35.844444274902344,
+    0.0,
+    0.0
+   ],
+   "tris": 222,
+   "parts": {
+    "CinemaDustPileSmall_CleanDust": {
+     "swatch": "cin_dust",
+     "color": "9E998F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.844444274902344,
+      0.0,
+      0.18323388695716858
+     ],
+     "tris": 222,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Small dust mound, 1.4 x 1.1 x 0.35. VACUUM target (not a pickup): the whole mesh is CinemaDustPileSmall_CleanDust. Pivot bottom centre."
+  },
+  {
+   "name": "CinemaRubbleHeap",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    3.8134117126464844,
+    2.875948429107666,
+    1.4700464010238647
+   ],
+   "bottomCenter": [
+    40.96987342834473,
+    0.0,
+    0.0
+   ],
+   "tris": 1088,
+   "parts": {
+    "CinemaRubbleHeap_mortar": {
+     "swatch": "mortar",
+     "color": "B8B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.969871520996094,
+      0.05772209167480469,
+      0.6222872138023376
+     ],
+     "tris": 250,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleHeap_cin_brick2": {
+     "swatch": "cin_brick2",
+     "color": "9C5843",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.967063903808594,
+      0.04937708377838135,
+      0.7174397706985474
+     ],
+     "tris": 306,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleHeap_brick": {
+     "swatch": "brick",
+     "color": "8E4B3A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.06040954589844,
+      -0.2692335546016693,
+      0.7350232005119324
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleHeap_cin_plaster_raw": {
+     "swatch": "cin_plaster_raw",
+     "color": "A9A49A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.56494140625,
+      0.815739631652832,
+      0.5061123371124268
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaRubbleHeap_cin_plaster_paint": {
+     "swatch": "cin_plaster_paint",
+     "color": "9FAAB5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.58976745605469,
+      0.852874755859375,
+      0.5402094721794128
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Static set dressing at the hole in the auditorium back wall (NOT a pickup, NOT vacuumable): a dust and mortar mound with bricks, broken bricks and plaster bedded into it. Pivot bottom centre; the long side (X) goes along the wall, front (-Y) faces into the auditorium."
+  }
+ ]
+}

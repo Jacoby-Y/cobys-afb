@@ -1,0 +1,841 @@
+{
+ "generator": "gen_cinema_lobby",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_cinema_lobby",
+ "assets": [
+  {
+   "name": "CinemaWainscotPanel",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    4.079999923706055,
+    0.4000000059604645,
+    4.599999904632568
+   ],
+   "bottomCenter": [
+    2.0399999618530273,
+    0.0,
+    0.0
+   ],
+   "tris": 428,
+   "parts": {
+    "CinemaWainscotPanel_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0399999618530273,
+      0.0,
+      2.299999952316284
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaWainscotPanel_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0399999618530273,
+      0.024999991059303284,
+      0.20999999344348907
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaWainscotPanel_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0399999618530273,
+      0.02499999850988388,
+      2.325000047683716
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Walnut wainscot bay, 4.08 wide x 4.6 tall x 0.4 deep, butt panels side by side along the wall (centres 4.08 apart). Back flat on the wall at the pivot; bottom on the floor (pivot y = floor + 2.3). Raised-and-fielded centre panel, brass bead, cap moulding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaCornice4",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    4.0,
+    1.2000000476837158,
+    1.4500000476837158
+   ],
+   "bottomCenter": [
+    8.579999923706055,
+    0.0,
+    0.0
+   ],
+   "tris": 104,
+   "parts": {
+    "CinemaCornice4_cin_cream": {
+     "swatch": "cin_cream",
+     "color": "E9DFC9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.579999923706055,
+      0.0,
+      0.7250000238418579
+     ],
+     "tris": 84,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCornice4_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.579999923706055,
+      -0.054999977350234985,
+      0.5400000214576721
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Lobby cornice run, 4.0 long x 1.45 tall x 1.2 deep, stepped deco profile with a brass band. Back on the wall, top flush with the ceiling: pivot y = ceiling - 0.725 (lobby: 0.6 + 15.8 - 0.725 = 15.675). Runs butt end to end; use CinemaCorniceCorner at inside corners.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaCornice8",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    8.0,
+    1.2000000476837158,
+    1.4500000476837158
+   ],
+   "bottomCenter": [
+    17.079999923706055,
+    0.0,
+    0.0
+   ],
+   "tris": 104,
+   "parts": {
+    "CinemaCornice8_cin_cream": {
+     "swatch": "cin_cream",
+     "color": "E9DFC9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.079999923706055,
+      0.0,
+      0.7250000238418579
+     ],
+     "tris": 84,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCornice8_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.079999923706055,
+      -0.054999977350234985,
+      0.5400000214576721
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Lobby cornice run, 8.0 long x 1.45 tall x 1.2 deep, stepped deco profile with a brass band. Back on the wall, top flush with the ceiling: pivot y = ceiling - 0.725 (lobby: 0.6 + 15.8 - 0.725 = 15.675). Runs butt end to end; use CinemaCorniceCorner at inside corners.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaCorniceCorner",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    2.0,
+    2.0,
+    1.4500000476837158
+   ],
+   "bottomCenter": [
+    24.579999923706055,
+    0.0,
+    0.0
+   ],
+   "tris": 160,
+   "parts": {
+    "CinemaCorniceCorner_cin_cream": {
+     "swatch": "cin_cream",
+     "color": "E9DFC9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.579999923706055,
+      0.0,
+      0.7250000238418579
+     ],
+     "tris": 128,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCorniceCorner_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.270000457763672,
+      -0.3100000023841858,
+      0.5400000214576721
+     ],
+     "tris": 32,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Inside-corner cornice: the same profile mitred round a 90 degree inside corner, 2 studs along each wall from the corner. Its back face (pivot) lies on the main wall; the corner itself is 1.0 to the pivot's right (Blender +X) and the second leg runs out from the wall toward the front along the side wall. Height and y placement as CinemaCornice4/8.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaPictureRail8",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    8.0,
+    0.11999999731779099,
+    0.18000000715255737
+   ],
+   "bottomCenter": [
+    32.08000183105469,
+    0.0,
+    0.0
+   ],
+   "tris": 28,
+   "parts": {
+    "CinemaPictureRail8_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.08000183105469,
+      0.0,
+      0.09000000357627869
+     ],
+     "tris": 28,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Brass picture rail 8 long x 0.18 tall x 0.12 deep, rounded front. Old lobby height: centre y = 11.2. Butt runs end to end. Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaWallPanel",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    8.0,
+    0.20000000298023224,
+    15.0
+   ],
+   "bottomCenter": [
+    42.58000183105469,
+    0.0,
+    0.0
+   ],
+   "tris": 44,
+   "parts": {
+    "CinemaWallPanel_cin_plaster_bg": {
+     "swatch": "cin_plaster_bg",
+     "color": "8F9BA8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.58000183105469,
+      0.0,
+      7.5
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Plain blue-grey plaster lining panel 8 x 15 x 0.2, butt edge to edge along the wall (centres 8 apart, pivot y = floor + 7.5). Recolour in Studio if needed.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaPilaster",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    2.5,
+    1.090000033378601,
+    15.0
+   ],
+   "bottomCenter": [
+    50.33000183105469,
+    0.0,
+    0.0
+   ],
+   "tris": 1412,
+   "parts": {
+    "CinemaPilaster_cin_limestone": {
+     "swatch": "cin_limestone",
+     "color": "D8CCB2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.33000183105469,
+      0.0,
+      7.5
+     ],
+     "tris": 700,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaPilaster_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.33000183105469,
+      5.960464477539063e-08,
+      7.789999485015869
+     ],
+     "tris": 712,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Fluted deco pilaster 2.5 wide x 15 tall x 1.09 deep (limestone, brass bands and capital fan). Back on the wall, pivot y = floor + 7.5. Old lobby: 20 copies between the wainscot bays.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaPortal",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    11.39999771118164,
+    0.7000000476837158,
+    12.850000381469727
+   ],
+   "bottomCenter": [
+    59.77999687194824,
+    0.0,
+    0.0
+   ],
+   "tris": 1236,
+   "parts": {
+    "CinemaPortal_cin_limestone": {
+     "swatch": "cin_limestone",
+     "color": "D8CCB2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      59.779998779296875,
+      0.050000011920928955,
+      6.425000190734863
+     ],
+     "tris": 600,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaPortal_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      59.779998779296875,
+      -0.20000000298023224,
+      6.300000190734863
+     ],
+     "tris": 636,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Auditorium doorway surround 11.4 wide x 12.85 tall x 0.7 deep (limestone, three stepped frames, brass band 8.4 x 0.25 over the opening, ziggurat crown with a brass sunray fan). Opening 8.0 wide x 8.4 tall at the bottom centre: line it up with the dividing-wall doorway. Back on the wall, pivot y = floor + 6.425. The flat head panel (z 8.8-10.5 on the inner frame) is where the separate 'SCREEN' sign (4.6 x 1.2) goes.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaCoffer",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    6.0,
+    6.0,
+    0.8500000238418579
+   ],
+   "bottomCenter": [
+    70.97999572753906,
+    0.0,
+    0.0
+   ],
+   "tris": 164,
+   "parts": {
+    "CinemaCoffer_Glow": {
+     "swatch": "cin_glow",
+     "color": "D9BC8A",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      70.97999572753906,
+      0.0,
+      0.7200000286102295
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCoffer_cin_cream": {
+     "swatch": "cin_cream",
+     "color": "E9DFC9",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      70.97999572753906,
+      0.0,
+      0.42500001192092896
+     ],
+     "tris": 88,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCoffer_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      70.97999572753906,
+      0.0,
+      0.1599999964237213
+     ],
+     "tris": 32,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": " Hangs from the ceiling: the library only supports bottom-centre pivots, so the top (0.85 above the pivot) is the ceiling contact; place it with pivot y = ceiling - 0.85 (lobby ceiling 15.8 above the slab top -> pivot y = 0.6 + 15.8 - 0.85). Coffered ceiling tile 6 x 6 x 0.85: cream beam frame stepping up into a recess with a 3.2 x 3.2 dim warm glow panel (Neon, kept separate as CinemaCoffer_Glow, no Light object: 48 copies). Tiles butt on a 6-stud grid (old lobby: 8 x 6 grid). Non-colliding."
+  },
+  {
+   "name": "CinemaChandelier",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    5.399993896484375,
+    5.400000095367432,
+    4.25
+   ],
+   "bottomCenter": [
+    79.18000030517578,
+    0.0,
+    0.0
+   ],
+   "tris": 3788,
+   "parts": {
+    "CinemaChandelier_frosted": {
+     "swatch": "frosted",
+     "color": "E2ECF1",
+     "material": "Glass",
+     "transparency": 0.25,
+     "center": [
+      79.18000030517578,
+      0.0,
+      1.3949999809265137
+     ],
+     "tris": 1752,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaChandelier_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.18000030517578,
+      0.0,
+      2.125
+     ],
+     "tris": 1812,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaChandelier_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      79.18000030517578,
+      0.0,
+      1.7000000476837158
+     ],
+     "tris": 224,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": " Hangs from the ceiling: the library only supports bottom-centre pivots, so the top (4.25 above the pivot) is the ceiling contact; place it with pivot y = ceiling - 4.25 (lobby ceiling 15.8 above the slab top -> pivot y = 0.6 + 15.8 - 4.25). Deco tiered chandelier 5.4 dia: three frosted glass bands stepping in toward the bottom, brass step rings, bowl and finial, glowing core holding one soft PointLight (0.36). Non-colliding.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.36,
+    "range": 22,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "CinemaChandelier_bulb"
+   }
+  },
+  {
+   "name": "CinemaBanquette",
+   "category": "CinemaLobby",
+   "collision": "Hull",
+   "size": [
+    6.5399932861328125,
+    6.539999961853027,
+    1.75
+   ],
+   "bottomCenter": [
+    87.6500015258789,
+    0.0,
+    0.0
+   ],
+   "tris": 4576,
+   "parts": {
+    "CinemaBanquette_CleanCushion": {
+     "swatch": "cin_red",
+     "color": "7C1E25",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      87.6500015258789,
+      0.0,
+      1.0149999856948853
+     ],
+     "tris": 2240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBanquette_CleanBack": {
+     "swatch": "cin_red",
+     "color": "7C1E25",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      87.6500015258789,
+      0.0,
+      1.399999976158142
+     ],
+     "tris": 896,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBanquette_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      87.6500015258789,
+      0.0,
+      0.07999999821186066
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaBanquette_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      87.6500015258789,
+      0.0,
+      0.44999998807907104
+     ],
+     "tris": 576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBanquette_cin_red_dk": {
+     "swatch": "cin_red_dk",
+     "color": "561318",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      87.6500015258789,
+      0.0,
+      1.0699999332427979
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Round lobby banquette 6.54 dia x 1.75: seat ring (CinemaBanquette_CleanCushion, steam) and channel-tufted back roll round the inside (CinemaBanquette_CleanBack, steam), walnut plinth, brass toe ring. Open centre 2.8 dia: place CinemaBanquetteColumn at the same pivot. Seat top ~1.28 above the floor."
+  },
+  {
+   "name": "CinemaBanquetteColumn",
+   "category": "CinemaLobby",
+   "collision": "Hull",
+   "size": [
+    2.6999969482421875,
+    2.700000047683716,
+    3.819999933242798
+   ],
+   "bottomCenter": [
+    94.7699966430664,
+    0.0,
+    0.0
+   ],
+   "tris": 2352,
+   "parts": {
+    "CinemaBanquetteColumn_Soil": {
+     "swatch": "soil",
+     "color": "4A3A2C",
+     "material": "Ground",
+     "transparency": 0,
+     "center": [
+      94.7699966430664,
+      0.0,
+      3.674999952316284
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBanquetteColumn_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      94.7699966430664,
+      0.0,
+      1.909999966621399
+     ],
+     "tris": 1840,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaBanquetteColumn_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      94.7699966430664,
+      0.0,
+      0.5299999713897705
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Fluted brass centre column 2.7 dia x 3.1 for CinemaBanquette (same pivot), with a brass planter bowl on top and soil (CinemaBanquetteColumn_Soil, 2.2 dia, top ~3.72). Plant: put PlantPeaceLilyA (gen_plants, pot r 0.6 x 1.5) on the same pivot at y + 2.3 so its pot hides inside the bowl and column; PlantMonsteraA (pivot y + 2.35) for a bigger spread."
+  },
+  {
+   "name": "CinemaBoxOfficeBackdrop",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    26.600006103515625,
+    0.44999998807907104,
+    10.600000381469727
+   ],
+   "bottomCenter": [
+    111.91999816894531,
+    0.0,
+    0.0
+   ],
+   "tris": 1900,
+   "parts": {
+    "CinemaBoxOfficeBackdrop_ArtFace": {
+     "swatch": "cin_board",
+     "color": "17181B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      111.91999816894531,
+      -0.13500002026557922,
+      6.800000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdrop_TextFace": {
+     "swatch": "cin_red",
+     "color": "7C1E25",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      111.91999816894531,
+      -0.13500002026557922,
+      9.600000381469727
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdrop_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      111.91999816894531,
+      0.14499999582767487,
+      5.299999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdrop_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      111.91999816894531,
+      0.025000005960464478,
+      5.299999713897705
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeBackdrop_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      111.91999816894531,
+      0.0,
+      5.300000190734863
+     ],
+     "tris": 1272,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Box office backdrop wall 26.6 x 10.6 x 0.45: walnut boards with reveals, brass perimeter frame, brass sunray inlay. CinemaBoxOfficeBackdrop_ArtFace = showtimes board (12 x 3.6, z 5.0-8.6 above the floor, front face at y -0.33): put the showtimes image / SurfaceGui on its Front face. CinemaBoxOfficeBackdrop_TextFace = sign band (16 x 1.2, z 9.0-10.2): SurfaceGui Front face, text 'BIG BOY MOVIES' / 'BOX OFFICE'. Back on the wall, pivot y = floor + 5.3; the counter (7.15 tall trim) stands in front of the centre.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaSconce",
+   "category": "CinemaLobby",
+   "collision": "Box",
+   "size": [
+    1.2999954223632812,
+    0.3500000238418579,
+    1.5499999523162842
+   ],
+   "bottomCenter": [
+    128.36999130249023,
+    7.450580596923828e-09,
+    0.0
+   ],
+   "tris": 1200,
+   "parts": {
+    "CinemaSconce_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      128.3699951171875,
+      7.450580596923828e-09,
+      0.7749999761581421
+     ],
+     "tris": 1116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaSconce_cin_glow": {
+     "swatch": "cin_glow",
+     "color": "D9BC8A",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      128.3699951171875,
+      -0.030000004917383194,
+      0.75
+     ],
+     "tris": 84,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Deco fan wall sconce: brass back plate 1.1 x 1.4, frosted glowing fan shade (dim warm Neon) with brass ribs, stepped brass cap 1.3 wide on top; 1.55 tall overall, 0.35 deep. One soft PointLight 0.3. Old lobby: 20 copies. Non-colliding.",
+   "pivot": "wall",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.3,
+    "range": 10,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "CinemaSconce_cin_glow"
+   }
+  }
+ ]
+}

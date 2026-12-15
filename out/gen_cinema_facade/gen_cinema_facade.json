@@ -1,0 +1,790 @@
+{
+ "generator": "gen_cinema_facade",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_cinema_facade",
+ "assets": [
+  {
+   "name": "CinemaCladPanel16",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    16.0,
+    0.5,
+    15.600000381469727
+   ],
+   "bottomCenter": [
+    8.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1596,
+   "parts": {
+    "CinemaCladPanel16_CleanFace": {
+     "swatch": "cin_lime",
+     "color": "E4D9C2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.0,
+      0.0,
+      7.800000190734863
+     ],
+     "tris": 1584,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCladPanel16_cin_joint": {
+     "swatch": "cin_joint",
+     "color": "A89C84",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.0,
+      0.030000001192092896,
+      7.800000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Limestone cladding panel 16 x 15.6 x 0.5: 8 courses of 4-long blocks in running bond (half blocks at alternate ends so panels butt into a continuous bond), modelled 0.06 joints over a darker mortar core. Panels sit on the slab; the plinth (CinemaPlinth*) stands in front of the lowest 1.2. Two CinemaCladPanel16 per side replace the measured 32.2 panels. CinemaCladPanel16_CleanFace = every block (pressure wash). Collides (Box). Mounting: the back face (flat, Blender y = 0) is 0.25 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.25, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.25 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaCladPanel8",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    8.0,
+    0.5,
+    15.600000381469727
+   ],
+   "bottomCenter": [
+    22.5,
+    0.0,
+    0.0
+   ],
+   "tris": 892,
+   "parts": {
+    "CinemaCladPanel8_CleanFace": {
+     "swatch": "cin_lime",
+     "color": "E4D9C2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.5,
+      0.0,
+      7.800000190734863
+     ],
+     "tris": 880,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCladPanel8_cin_joint": {
+     "swatch": "cin_joint",
+     "color": "A89C84",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.5,
+      0.030000001192092896,
+      7.800000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Limestone cladding panel 8 x 15.6 x 0.5: 8 courses of 4-long blocks in running bond (half blocks at alternate ends so panels butt into a continuous bond), modelled 0.06 joints over a darker mortar core. Panels sit on the slab; the plinth (CinemaPlinth*) stands in front of the lowest 1.2. Two CinemaCladPanel16 per side replace the measured 32.2 panels. CinemaCladPanel8_CleanFace = every block (pressure wash). Collides (Box). Mounting: the back face (flat, Blender y = 0) is 0.25 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.25, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.25 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaCladLintel",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    16.0,
+    0.5,
+    5.599999904632568
+   ],
+   "bottomCenter": [
+    37.0,
+    0.0,
+    0.0
+   ],
+   "tris": 628,
+   "parts": {
+    "CinemaCladLintel_CleanFace": {
+     "swatch": "cin_lime",
+     "color": "E4D9C2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.0,
+      0.0,
+      2.799999952316284
+     ],
+     "tris": 616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCladLintel_cin_joint": {
+     "swatch": "cin_joint",
+     "color": "A89C84",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      37.0,
+      0.030000001192092896,
+      2.799999952316284
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Limestone cladding 16 x 5.6 x 0.5 over the 16-wide entrance (3 courses, running bond, modelled 0.06 joints). Sits on the wall lintel above CinemaEntranceDoors (bottom 10.0 above the slab top if the doors are placed on the slab). CinemaCladLintel_CleanFace = every block (pressure wash). Collides (Box). Mounting: the back face (flat, Blender y = 0) is 0.25 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.25, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.25 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaFacadePilaster",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    2.0,
+    0.800000011920929,
+    15.600000381469727
+   ],
+   "bottomCenter": [
+    48.5,
+    0.0,
+    0.0
+   ],
+   "tris": 936,
+   "parts": {
+    "CinemaFacadePilaster_CleanFace": {
+     "swatch": "cin_lime",
+     "color": "E4D9C2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.5,
+      0.06000000238418579,
+      8.09000015258789
+     ],
+     "tris": 616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaFacadePilaster_CleanBase": {
+     "swatch": "cin_granite",
+     "color": "1C1D20",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.5,
+      -0.01000000536441803,
+      0.6000000238418579
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CinemaFacadePilaster_cin_lime_dk": {
+     "swatch": "cin_lime_dk",
+     "color": "D3C6AB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.5,
+      0.2150000035762787,
+      8.375
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaFacadePilaster_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C9A13F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.5,
+      0.050000011920928955,
+      15.140000343322754
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Fluted art-deco pilaster, 15.6 tall overall: black granite pedestal 2.0 x 1.2 x 0.8 (matches the plinth height and top wash; it breaks forward of the plinth), stepped limestone base 1.9 x 0.55, shaft 1.6 x 0.5 with 3 flutes (0.16 wide, 13.2 long) = 14.4 above the plinth, gold stepped cap 2.0 x 0.6 x 0.7 under the cornice. Mount with the back on the FACE of the cladding (0.5 out from the brick), standing on the slab; the cap top then meets the cornice at 15.6. 8 copies. CinemaFacadePilaster_CleanFace = shaft fillets + limestone base, CinemaFacadePilaster_CleanBase = granite pedestal (both pressure wash). Collides (Box). Mounting: the back face (flat, Blender y = 0) is 0.40 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.40, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.40 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaFacadeCornice16",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    16.0,
+    1.600000023841858,
+    1.0
+   ],
+   "bottomCenter": [
+    60.0,
+    0.0,
+    0.0
+   ],
+   "tris": 192,
+   "parts": {
+    "CinemaFacadeCornice16_cin_lime": {
+     "swatch": "cin_lime",
+     "color": "E4D9C2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.0,
+      0.0,
+      0.5
+     ],
+     "tris": 148,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaFacadeCornice16_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C9A13F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      60.0,
+      -0.38499993085861206,
+      0.42500001192092896
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Stepped art-deco cornice run 16 long, 1.0 tall x 1.6 deep, gold strip 0.25 on the middle step. Sits on top of the cladding (15.6 above the slab); runs butt end to end (81.2 across the front: five 16s + an 8 cut / overlapped at the ends). Square ends. Collides (Box). Mounting: the back face (flat, Blender y = 0) is 0.80 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.80, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.80 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaFacadeCornice8",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    8.0,
+    1.600000023841858,
+    1.0
+   ],
+   "bottomCenter": [
+    74.5,
+    0.0,
+    0.0
+   ],
+   "tris": 192,
+   "parts": {
+    "CinemaFacadeCornice8_cin_lime": {
+     "swatch": "cin_lime",
+     "color": "E4D9C2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.5,
+      0.0,
+      0.5
+     ],
+     "tris": 148,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaFacadeCornice8_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C9A13F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.5,
+      -0.38499993085861206,
+      0.42500001192092896
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Stepped art-deco cornice run 8 long, 1.0 tall x 1.6 deep, gold strip 0.25 on the middle step. Sits on top of the cladding (15.6 above the slab); runs butt end to end (81.2 across the front: five 16s + an 8 cut / overlapped at the ends). Square ends. Collides (Box). Mounting: the back face (flat, Blender y = 0) is 0.80 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.80, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.80 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaPlinth16",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    16.0,
+    0.800000011920929,
+    1.2000000476837158
+   ],
+   "bottomCenter": [
+    89.0,
+    0.0,
+    0.0
+   ],
+   "tris": 236,
+   "parts": {
+    "CinemaPlinth16_CleanFace": {
+     "swatch": "cin_granite",
+     "color": "1C1D20",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      89.0,
+      0.0,
+      0.6000000238418579
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CinemaPlinth16_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      89.0,
+      0.02000001072883606,
+      0.574999988079071
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Black polished granite plinth 16 long x 1.2 tall x 0.8 deep, 4-long slabs with fine joints and a sloped top wash. Stands on the slab in front of the cladding foot. CinemaPlinth16_CleanFace = the slabs (pressure wash). Collides (Box). Mounting: the back face (flat, Blender y = 0) is 0.40 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.40, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.40 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaPlinth8",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    8.0,
+    0.800000011920929,
+    1.2000000476837158
+   ],
+   "bottomCenter": [
+    103.5,
+    0.0,
+    0.0
+   ],
+   "tris": 124,
+   "parts": {
+    "CinemaPlinth8_CleanFace": {
+     "swatch": "cin_granite",
+     "color": "1C1D20",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.5,
+      0.0,
+      0.6000000238418579
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CinemaPlinth8_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.5,
+      0.02000001072883606,
+      0.574999988079071
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Black polished granite plinth 8 long x 1.2 tall x 0.8 deep, 4-long slabs with fine joints and a sloped top wash. Stands on the slab in front of the cladding foot. CinemaPlinth8_CleanFace = the slabs (pressure wash). Collides (Box). Mounting: the back face (flat, Blender y = 0) is 0.40 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.40, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.40 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaTower",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    26.240005493164062,
+    2.7799997329711914,
+    26.831945419311523
+   ],
+   "bottomCenter": [
+    123.12000274658203,
+    0.0,
+    0.0
+   ],
+   "tris": 3984,
+   "parts": {
+    "CinemaTower_Stone": {
+     "swatch": "cin_lime",
+     "color": "E4D9C2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      123.12001037597656,
+      0.18999981880187988,
+      9.699999809265137
+     ],
+     "tris": 1584,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaTower_SunburstNeon": {
+     "swatch": "cin_neon_amber",
+     "color": "FFB765",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      123.12000274658203,
+      -1.0600000619888306,
+      6.799999713897705
+     ],
+     "tris": 192,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaTower_StarNeon": {
+     "swatch": "cin_neon_gold",
+     "color": "FFD98C",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      123.12000274658203,
+      0.7899998426437378,
+      23.90066909790039
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaTower_cin_joint": {
+     "swatch": "cin_joint",
+     "color": "A89C84",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      123.12001037597656,
+      0.21999990940093994,
+      9.699999809265137
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaTower_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C9A13F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      123.12000274658203,
+      0.0,
+      13.415972709655762
+     ],
+     "tris": 1528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaTower_cin_lime": {
+     "swatch": "cin_lime",
+     "color": "E4D9C2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      123.12001037597656,
+      -1.1550002098083496,
+      6.399999618530273
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Art-deco centre tower crown in one piece: tier 1 26 x 12.8 x 2.4 (limestone courses, 12 ribs 0.5 x 11.5 with gold caps, gold bands), tier 2 18 x 3.5 x 2.0, tier 3 10 x 2.5 x 1.6, a gold sunburst core 2.2 dia with 12 neon rays 0.25 x 4.2 (CinemaTower_SunburstNeon, soft amber Neon) and a star topper (gold core 1.4 + 5 spikes 2.4: CinemaTower_StarNeon, warm gold Neon) on a stem. Bottom of tier 1 goes at 17.2 above the ground (on top of the cornice line); the back face goes against the front wall line. Neon parts and the star do not collide; stone collides. Mounting: the back face (flat, Blender y = 0) is 1.39 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +1.39, i.e. opposite the LookVector). To mount on a wall face, put the pivot 1.39 out from the wall, LookVector pointing away from the wall."
+  },
+  {
+   "name": "CinemaEntranceDoors",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    16.600006103515625,
+    1.7000000476837158,
+    10.0
+   ],
+   "bottomCenter": [
+    147.0399932861328,
+    0.0,
+    0.0
+   ],
+   "tris": 684,
+   "parts": {
+    "CinemaEntranceDoors_Frame": {
+     "swatch": "cin_gold",
+     "color": "C9A13F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.0399932861328,
+      0.1300000101327896,
+      5.0
+     ],
+     "tris": 616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaEntranceDoors_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      147.0399932861328,
+      0.15000000596046448,
+      9.175000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaEntranceDoors_Threshold": {
+     "swatch": "cin_granite",
+     "color": "1C1D20",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.0399932861328,
+      0.0,
+      0.05999999865889549
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Static glass entrance set 16.6 wide x 10 tall for the 16-wide front opening: gold side posts (with fluting), centre mullion, head 16 x 0.4, transom with 3 bars over CinemaEntranceDoors_CleanGlass (transom glass, window wipe both sides), black granite threshold 16.6 x 1.7 (0.12 tall). The leaf plane is Blender y = 0 = the middle of the 0.7-deep frame; centre it in the 1.0 brick wall opening. Pivot = bbox bottom centre (the threshold nose makes the bbox centre 0.15 in front of the leaf plane). Place 4 CinemaEntranceDoorLeaf (two pairs meeting in the middle of each 7.4 opening, hinges on the outer posts and the mullion), each as its own Door model (tag Door, Hinge part on the hinge axis, OpenAngle so they swing OUT to the street). Roblox model-local of this set (X = -Blender x): L1: leaf pivot at set pivot + Roblox local (+5.98, 0.15, +0.15), leaf turned 180 deg, hinge axis at set-local X +7.59, OpenAngle -90; L2: leaf pivot at set pivot + Roblox local (+2.32, 0.15, +0.15), leaf turned 0 deg, hinge axis at set-local X +0.71, OpenAngle +90; L3: leaf pivot at set pivot + Roblox local (-2.32, 0.15, +0.15), leaf turned 180 deg, hinge axis at set-local X -0.71, OpenAngle -90; L4: leaf pivot at set pivot + Roblox local (-5.98, 0.15, +0.15), leaf turned 0 deg, hinge axis at set-local X -7.59, OpenAngle +90. Frame and threshold collide; glass collides."
+  },
+  {
+   "name": "CinemaEntranceDoorLeaf",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    3.5,
+    1.130000114440918,
+    8.0
+   ],
+   "bottomCenter": [
+    159.58999633789062,
+    0.0,
+    0.0
+   ],
+   "tris": 1460,
+   "parts": {
+    "CinemaEntranceDoorLeaf_Leaf": {
+     "swatch": "cin_gold",
+     "color": "C9A13F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      159.58999633789062,
+      -2.9802322387695312e-08,
+      4.0
+     ],
+     "tris": 624,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaEntranceDoorLeaf_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      159.58999633789062,
+      -2.9802322387695312e-08,
+      4.25
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaEntranceDoorLeaf_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      159.58999633789062,
+      0.0,
+      1.8700001239776611
+     ],
+     "tris": 824,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "One glass entrance door leaf 3.5 x 8 (gold frame 0.25 x 8 x 0.35, bottom rail 0.8, glass 3.0 x 6.9), brass push bar 2.8 long and kick plate 3.5 x 0.8 on BOTH faces, so the leaf is identical turned 180 deg (that is how to get the other hand). Parts: CinemaEntranceDoorLeaf_Leaf (gold frame + beads + pivot caps, collides), CinemaEntranceDoorLeaf_CleanGlass (glass, window wipe both sides, collides), CinemaEntranceDoorLeaf_LeafHandle (push bars + kick plates, non-colliding). For the Door system (Systems/Doors.md): put all three in a Model tagged Door with an invisible Hinge part (PrimaryPart) standing on the pivot-pin axis: Blender x = +1.61, y = 0 = Roblox model-local X = -1.61, Z = 0 from the leaf pivot (bbox bottom centre), vertical, height 8. Unturned (0 deg) the hinge is on the right seen from the street side; OpenAngle +90 swings it out to the street. Turned 180 deg the hinge is on the left; use OpenAngle -90. Leaf bottom sits 0.15 above the entrance set pivot (on the threshold, 0.03 clearance). Positions for all 4 leaves: see CinemaEntranceDoors notes."
+  },
+  {
+   "name": "CinemaBoxOfficeWindow",
+   "category": "CinemaFacade",
+   "collision": "Box",
+   "size": [
+    6.0,
+    1.7000000476837158,
+    7.400000095367432
+   ],
+   "bottomCenter": [
+    166.83999633789062,
+    0.0,
+    0.0
+   ],
+   "tris": 1516,
+   "parts": {
+    "CinemaBoxOfficeWindow_Frame": {
+     "swatch": "cin_gold",
+     "color": "C9A13F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      166.83999633789062,
+      0.45500004291534424,
+      3.890000104904175
+     ],
+     "tris": 484,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaBoxOfficeWindow_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      166.83999633789062,
+      0.48000001907348633,
+      3.1000001430511475
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeWindow_TextFace": {
+     "swatch": "cin_sign",
+     "color": "17191C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      166.83999633789062,
+      0.029999971389770508,
+      6.574999809265137
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeWindow_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      166.83999633789062,
+      0.0,
+      0.20000000298023224
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeWindow_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      166.83999633789062,
+      0.7700000405311584,
+      3.0900001525878906
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBoxOfficeWindow_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      166.83999633789062,
+      0.2600000500679016,
+      0.44999998807907104
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaBoxOfficeWindow_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "C9A13F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      166.83999633789062,
+      0.3250000774860382,
+      5.190000057220459
+     ],
+     "tris": 744,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Outside box-office window: gold frame 6 x 7.4 x 0.75 with deco reeding, glass 5.2 x 5.4 (CinemaBoxOfficeWindow_CleanGlass, window wipe both sides) with a round gold speaking grille at 3.5 and a money slot (1.3 wide) over a brass deal tray at the bottom, walnut sill 6 x 0.4 x 1.7, sign plate 5.6 x 1.6 above (CinemaBoxOfficeWindow_TextFace: dark flat plate for a SurfaceGui, e.g. 'TICKETS'; its front is the MeshPart's Back face given the importer's 180-degree part orientation, check in Studio). A dark booth backing (CinemaBoxOfficeWindow_panel_dk) sits behind the glass: delete it if the window goes over a real opening. Mount on the facade with the sill bottom at counter height (about 3.6 above the slab). Frame, glass and sill collide; the sign face does not. 2 copies. Mounting: the back face (flat, Blender y = 0) is 0.85 behind the pivot (pivot = bbox bottom centre; Roblox model-local back face at Z = +0.85, i.e. opposite the LookVector). To mount on a wall face, put the pivot 0.85 out from the wall, LookVector pointing away from the wall."
+  }
+ ]
+}

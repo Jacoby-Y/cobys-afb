@@ -4,7 +4,7 @@ For AI coding agents and developers working on or with this repo. The plain-lang
 
 ## What this is
 
-A library of furniture, fixtures, yard pieces and modular building kits for Roblox, made in Blender from Python generators. **471 assets in 32 families.** Full list: [CATALOG.md](CATALOG.md).
+A library of furniture, fixtures, yard pieces and modular building kits for Roblox, made in Blender from Python generators. **599 assets in 41 families.** Full list: [CATALOG.md](CATALOG.md).
 
 Every asset follows one style (clean realistic: real proportions, small bevels, real detail) and one shared colour palette, so pieces from different families match. Rules: [CONVENTIONS.md](CONVENTIONS.md).
 
@@ -29,7 +29,8 @@ Families:
 - **Decor:** frames, plants, bins, clutter
 - **Yard and street:** trees, shrubs, landscape, fence, outbuildings, play/patio, street
 - **Office:** partitions, pods, appliances, decor
-- **Shell kits:** walls, openings (windows, doors), roof and trim, stairs/rails/porch/garage, office shell
+- **Cinema:** lobby (deco lining, chandelier, banquette), props (counter, popcorn cart, soda fountain, kiosk, queue posts), facade and entrance, signs and marquee, seats, screen and curtains, crash debris, car park
+- **Shell kits:** walls, openings (windows, doors), roof and trim, stairs/rails/porch/garage, office shell, cinema shell (brick walls, broken wall, stepped floor, stage)
 
 ## In Studio: the `Place` helper
 

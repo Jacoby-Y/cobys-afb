@@ -36,3 +36,17 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | kit_roof | — | not recorded |
 | kit_stairs | 82905627155191 | |
 | kit_walls | 134078558038704 | rev 2 |
+
+### Cinema families (2026-12-14, uploaded on the Cleaning Contracts place owner's account, user 11674443222)
+
+| Family | Asset ID | Notes |
+|---|---|---|
+| gen_cinema_debris | 90819541671362 | |
+| gen_cinema_facade | 138574953617532 | |
+| gen_cinema_lobby | 135064660889813 | |
+| gen_cinema_lot | 97263181772119 | |
+| gen_cinema_props | 79041727226395 | |
+| gen_cinema_screen | 83513480023325 | |
+| gen_cinema_seats | 116523763607478 | |
+| gen_cinema_signs | 115484674867461 | |
+| kit_cinema | 98638392665448 | |

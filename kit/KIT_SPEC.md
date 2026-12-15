@@ -78,3 +78,27 @@ centre on the wall line), but **ceiling 14** above the base (z = 0 = walkable fl
 - `CeilingGridTileA` 4 x 4 x 0.3, pivot at the ceiling height (14); walls and curtain wall stop at 14 under it.
 - `ElevatorDoorsA` (9 x 12 surround, place in front of the core wall, offset in notes), `ElevatorCallPanelA` and
   `ExitSignA` (wall pivot).
+
+## Cinema kit (`kit_cinema.py`, category `ShellCinema`)
+For the Big Boy Movies theater. Wall line y = 0, exterior / front = -Y, pivot = bottom centre on the wall line, 2-stud
+grid, lengths 4 / 8 / 16.
+- **Brick walls** `CinemaBrickWallLobby4/8/16` (15.4 tall) and `CinemaBrickWallAud4/8/16` (25.4 tall), 1.0 thick.
+  Brick module 2.0 × 1.0 (face 1.86 × 0.90, relief 0.06 proud), running bond anchored at each piece's -X end, a 0.4
+  plinth then 15 courses (lobby) / 25 (auditorium), so both heights line up. Inside face is dark plaster. Exterior
+  parts `_CleanBrick`, `_CleanMortar`, `_CleanPlinth`, `_CleanQuoin` (pressure wash).
+- **Corners** `CinemaBrickCornerLobby/Aud` (2 × 2): corner point = pivot + (+0.4, -0.4) in Blender x/y; turn -90°
+  for the left-hand corner.
+- **Broken wall** `CinemaBrickWallBroken` 24 wide (auditorium height): hole centred, ~20 wide at the floor, top at 17.4.
+  Fill the rest of an 80-long back wall with 16 + 16 + 16 + 8. `CinemaLooseBrick` 1.86 × 1 × 0.92 for scattering.
+- **Dividing wall** (black, 25.4 tall): `CinemaDivWall8/16`, `CinemaDivWallDoor12` (8.0 × 8.4 clear opening).
+- **Ceilings** `CinemaCeilingLobby8`, `CinemaCeilingAud8` and `CinemaRoofSlab8`: pivot at ceiling height (lobby 15.8,
+  auditorium 25.8).
+- **Floors** `CinemaFloorMarble8` (8 × 8 panel of 2 × 2 tiles, cream / dark-green checker that carries across panels;
+  `_CleanFloor` + `_CleanFloorDark`), `CinemaMarbleTile` 3 × 2.9 for patching, `CinemaFloorCarpet8/4`,
+  `CinemaCarpetBorder8` + `CinemaCarpetBorderCorner`.
+- **Stepped floor:** `CinemaRiserRow{A-H}{8,16}`, tread 3.8 deep, rise 0.7 per row. Tread tops A 0.2, B 0.9, C 1.6,
+  D 2.3, E 3.0, F 3.7, G 4.4, H 5.1; row k sits 3.8·k behind row A; each piece runs from z 0 up to its tread. Across
+  the 78-wide room: aisle 3 + rows 72 (16 × 4 + 8) + aisle 3. `CinemaAisleStep{A-H}`: two 0.35 steps per row, each
+  1.9 deep, gold nosings and an amber neon slot. Seats (`gen_cinema_seats`) sit 2.76 apart (2.10 seat + 0.66 armrest).
+- **Stage** 9 × `CinemaStage8` (8 × 14 × 3); `CinemaStageLip8` pivot 0.2 in front of the stage face.
+- `CinemaAcousticPanel` 8 × 17 (wall pivot), `CinemaAisleLight8` (end to end).

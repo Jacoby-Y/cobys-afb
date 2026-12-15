@@ -1,0 +1,578 @@
+{
+ "generator": "gen_cinema_screen",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_cinema_screen",
+ "assets": [
+  {
+   "name": "CinemaScreen",
+   "category": "CinemaAuditorium",
+   "collision": "Box",
+   "size": [
+    62.0,
+    3.8399999141693115,
+    19.0
+   ],
+   "bottomCenter": [
+    31.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1308,
+   "parts": {
+    "CinemaScreen_ScreenFace": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.0,
+      -1.6399998664855957,
+      9.5
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreen_cin_mask": {
+     "swatch": "cin_mask",
+     "color": "141315",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.0,
+      -1.6799999475479126,
+      9.5
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreen_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.0,
+      -1.8799998760223389,
+      9.5
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaScreen_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.0,
+      0.18000000715255737,
+      9.399999618530273
+     ],
+     "tris": 744,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    }
+   },
+   "notes": "Cinema screen: visible surface 60 x 17 (CinemaScreen_ScreenFace, matte white, perforated screen vinyl: perforations are too fine to model, add a faint SurfaceGui/Decal if wanted; also the face to put a projected-film SurfaceGui on, front face) inside a 62 x 19 black masking frame (bars 1.0 x 0.4). Pivot = bottom of the frame: the surface starts 1.0 above it. On the 3-tall stage (top y 3.6) the surface runs 4.6 to 21.6 and the frame top is 22.6, under the 25.8 ceiling. Steel truss and kick braces behind (the asset is ~3.6 deep: keep 3.6 clear behind the frame)."
+  },
+  {
+   "name": "CinemaScreenTorn",
+   "category": "CinemaAuditorium",
+   "collision": "Box",
+   "size": [
+    62.0,
+    7.036380290985107,
+    19.001510620117188
+   ],
+   "bottomCenter": [
+    95.5,
+    0.0,
+    0.0
+   ],
+   "tris": 3220,
+   "parts": {
+    "CinemaScreenTorn_ScreenFaceL": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.67500305175781,
+      -0.05180975794792175,
+      9.501510620117188
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_ScreenFaceR": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      117.82499694824219,
+      -0.05180975794792175,
+      9.501510620117188
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_ScreenFaceTop": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      102.0,
+      -0.45103180408477783,
+      14.850109100341797
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap01": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.27999877929688,
+      -1.156280517578125,
+      11.273466110229492
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap02": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      97.83999633789062,
+      -1.092893362045288,
+      12.263044357299805
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap03": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      100.39999389648438,
+      -1.0713037252426147,
+      11.311966896057129
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap04": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      102.95999908447266,
+      -1.057279348373413,
+      11.972715377807617
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap05": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      105.5199966430664,
+      -1.1325968503952026,
+      12.00973129272461
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap06": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      108.4000015258789,
+      -0.9954465627670288,
+      11.884321212768555
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap07": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      93.6141586303711,
+      -0.3768097758293152,
+      3.6311326026916504
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap08": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      93.19987487792969,
+      -0.32680976390838623,
+      6.877560615539551
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap09": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      93.06153869628906,
+      -0.3768097758293152,
+      9.993790626525879
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap10": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.76102447509766,
+      -0.32680976390838623,
+      3.6502158641815186
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap11": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.95262145996094,
+      -0.3768097758293152,
+      6.907547950744629
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_Flap12": {
+     "swatch": "cin_screen",
+     "color": "E9E8E2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.53016662597656,
+      -0.32680976390838623,
+      9.980123519897461
+     ],
+     "tris": 116,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_cin_mask": {
+     "swatch": "cin_mask",
+     "color": "141315",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.5,
+      -1.6999999284744263,
+      9.500755310058594
+     ],
+     "tris": 724,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenTorn_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.5,
+      -0.2818097472190857,
+      9.501510620117188
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaScreenTorn_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.5,
+      1.7781901359558105,
+      9.401510238647461
+     ],
+     "tris": 744,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    }
+   },
+   "notes": "Crash-torn screen, same 62 x 19 frame and pivot as CinemaScreen. Hole x -1.5..14.5 from the centre (lines up with the back-wall hole). Screen parts: CinemaScreenTorn_ScreenFaceL (28.5 x 17), _ScreenFaceR (15.5 x 17), _ScreenFaceTop (16 x 6.4, hangs from the top bar, tipped forward 7 deg). 12 hanging flaps CinemaScreenTorn_Flap01..Flap12 (non-colliding, ~1.4 x 1.8): each hangs from its top edge (the highest edge of the part) - to sway, rotate it a few degrees about a horizontal axis through that edge. Flap01-06 hang from the top section, 07-09 from the left tear, 10-12 from the right tear. Bottom bar broken: BentBarL / BentBarR pieces bent forward up to 3.4 in front of the frame."
+  },
+  {
+   "name": "CinemaCurtain",
+   "category": "CinemaAuditorium",
+   "collision": "Box",
+   "size": [
+    7.5800018310546875,
+    1.481589674949646,
+    21.899999618530273
+   ],
+   "bottomCenter": [
+    132.79000091552734,
+    0.0,
+    0.0
+   ],
+   "tris": 4732,
+   "parts": {
+    "CinemaCurtain_CleanFabric": {
+     "swatch": "cin_velvet",
+     "color": "6E1019",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      132.86000061035156,
+      3.851950168609619e-05,
+      10.875
+     ],
+     "tris": 3308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaCurtain_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      132.8300018310547,
+      0.04647988826036453,
+      21.78499984741211
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaCurtain_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "D2A444",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      130.35223388671875,
+      0.0,
+      6.482578277587891
+     ],
+     "tris": 1380,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "LEFT stage curtain (as the audience sees it), 7.5 wide x 21.9 tall: deep red velvet with sine-wave pleats, hung from a black ceiling track, tied back toward the outer (-X) side at 7.5 high by a gold rope with a wall hook and tassel. Right curtain = this asset turned 180 deg (or mirrored in X). CinemaCurtain_CleanFabric = the velvet (steam). Velvet is a double-sided solid 0.07 thick."
+  },
+  {
+   "name": "CinemaValance",
+   "category": "CinemaAuditorium",
+   "collision": "Box",
+   "size": [
+    16.1199951171875,
+    1.1999999284744263,
+    2.919999837875366
+   ],
+   "bottomCenter": [
+    147.13999938964844,
+    0.0,
+    0.0
+   ],
+   "tris": 3020,
+   "parts": {
+    "CinemaValance_CleanFabric": {
+     "swatch": "cin_velvet",
+     "color": "6E1019",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.13999938964844,
+      -0.40000003576278687,
+      1.5099999904632568
+     ],
+     "tris": 2040,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaValance_cin_velvet": {
+     "swatch": "cin_velvet",
+     "color": "6E1019",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.13999938964844,
+      0.06999999284744263,
+      1.9449999332427979
+     ],
+     "tris": 196,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaValance_cin_gold": {
+     "swatch": "cin_gold",
+     "color": "D2A444",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      147.13999938964844,
+      -0.44999998807907104,
+      1.3600000143051147
+     ],
+     "tris": 784,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Velvet valance (pelmet), 16 long x 2.7 tall x ~1.15 deep, three swags on the hem, gold braid, fringe cord and tassels. Wall pivot (back centre): hang it on the wall above the curtains / screen. CinemaValance_CleanFabric = the pleated front (steam). Non-colliding.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaAudWallLight",
+   "category": "CinemaAuditorium",
+   "collision": "Box",
+   "size": [
+    0.899993896484375,
+    0.5099999904632568,
+    1.0
+   ],
+   "bottomCenter": [
+    158.14999389648438,
+    0.0,
+    0.0
+   ],
+   "tris": 580,
+   "parts": {
+    "CinemaAudWallLight_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      158.14999389648438,
+      0.00016117095947265625,
+      0.5
+     ],
+     "tris": 328,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaAudWallLight_cin_frost": {
+     "swatch": "cin_frost",
+     "color": "F2E4CC",
+     "material": "Glass",
+     "transparency": 0.15,
+     "center": [
+      158.14999389648438,
+      -0.029999978840351105,
+      0.550000011920929
+     ],
+     "tris": 240,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaAudWallLight_cin_glow": {
+     "swatch": "cin_glow",
+     "color": "FFD9A0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      158.14999389648438,
+      -0.01749999076128006,
+      0.8399999141693115
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Art deco half-bowl wall up-light, 1.0 wide x 1.0 tall x 0.5 deep, wall pivot (back centre). Mount with the centre at y = 21.5 (12 of them round the auditorium). Glow disc = Neon; soft PointLight 0.3, range 12. Non-colliding.",
+   "pivot": "wall",
+   "light": {
+    "role": "Glow",
+    "kind": "PointLight",
+    "brightness": 0.3,
+    "range": 12,
+    "color": "FFD9A8",
+    "shadows": false,
+    "part": "CinemaAudWallLight_cin_glow"
+   }
+  }
+ ]
+}

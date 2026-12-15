@@ -1,6 +1,6 @@
 # Coby's AFB: Assets for Buildings
 
-**471 free furniture and house pieces for your Roblox game.** Sofas, beds, kitchens, plants, trees, fences, and walls, windows, doors and roofs that click together into a house. Everything is made in one matching style, so it all looks good together.
+**599 free furniture, house and movie-theater pieces for your Roblox game.** Sofas, beds, kitchens, plants, trees, fences, cinema seats, signs and popcorn carts, and walls, windows, doors and roofs that click together into a house or a theater. Everything is made in one matching style, so it all looks good together.
 
 ![A small house built from the pieces](docs/images/starter_house.jpg)
 

@@ -1,0 +1,675 @@
+{
+ "generator": "gen_cinema_signs",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_cinema_signs",
+ "assets": [
+  {
+   "name": "CinemaBladeSign",
+   "category": "CinemaSigns",
+   "collision": "Box",
+   "size": [
+    1.399999976158142,
+    5.110000133514404,
+    20.0
+   ],
+   "bottomCenter": [
+    0.699999988079071,
+    0.0,
+    0.0
+   ],
+   "tris": 3320,
+   "parts": {
+    "CinemaBladeSign_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.699999988079071,
+      0.05500006675720215,
+      9.084999084472656
+     ],
+     "tris": 436,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaBladeSign_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.6999999284744263,
+      -0.04999995231628418,
+      10.0
+     ],
+     "tris": 576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaBladeSign_neon_amber": {
+     "swatch": "neon_amber",
+     "color": "FFB547",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      0.6999999284744263,
+      -0.9749999642372131,
+      10.5600004196167
+     ],
+     "tris": 156,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBladeSign_sign_ivory": {
+     "swatch": "sign_ivory",
+     "color": "F2E6C6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.699999988079071,
+      -0.2949998378753662,
+      9.242500305175781
+     ],
+     "tris": 1768,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaBladeSign_neon_red": {
+     "swatch": "neon_red",
+     "color": "E5402F",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      0.6999999284744263,
+      -0.29499924182891846,
+      9.17175006866455
+     ],
+     "tris": 384,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Vertical art-deco blade sign: 'BIG BOY' stacked upright (1.5 tall letters) and 'MOVIES' across the bottom band, raised ivory letters on BOTH faces (+X and -X); neon red outline tubes, amber leading-edge tube, amber neon star topper on a brass star. The back (+Y) is the wall: two brackets 2.6 long with wall plates at 5.0 and 14.0 above the bottom. Studio pivot = centre of the back face, which is 10.0 above the bottom edge (so in the theater, with the bottom at y = 14, pivot the model to y = 24). Neon and letters are non-colliding. No light object: the glow comes from the Neon parts.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaMarquee",
+   "category": "CinemaSigns",
+   "collision": "Box",
+   "size": [
+    37.400001525878906,
+    7.800000190734863,
+    5.300000190734863
+   ],
+   "bottomCenter": [
+    22.600001335144043,
+    0.0,
+    0.0
+   ],
+   "tris": 5790,
+   "parts": {
+    "CinemaMarquee_TextFace": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.599998474121094,
+      -3.809999942779541,
+      1.899999976158142
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaMarquee_Bulbs": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      22.600000381469727,
+      -0.4067997932434082,
+      1.9000000953674316
+     ],
+     "tris": 2736,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaMarquee_Downlights": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      22.60000228881836,
+      0.3000001907348633,
+      0.25999999046325684
+     ],
+     "tris": 702,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaMarquee_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.599998474121094,
+      0.039999961853027344,
+      2.6500000953674316
+     ],
+     "tris": 716,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaMarquee_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.60000228881836,
+      -0.125,
+      2.6500000953674316
+     ],
+     "tris": 568,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaMarquee_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.600000381469727,
+      0.3250000476837158,
+      0.28999999165534973
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaMarquee_sign_ivory": {
+     "swatch": "sign_ivory",
+     "color": "F2E6C6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.600000381469727,
+      -3.8550000190734863,
+      4.619999885559082
+     ],
+     "tris": 884,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaMarquee_neon_red": {
+     "swatch": "neon_red",
+     "color": "E5402F",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      22.602001190185547,
+      -3.8399996757507324,
+      4.590000152587891
+     ],
+     "tris": 96,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Art-deco marquee. Studio pivot = centre of the back face (on the wall), 2.65 above the bottom edge; the bottom of the fascia (underside, theater y ~10.5) is the lowest point, the canopy mounting (Ledger) runs 0.2-1.6 above it. Letter board: CinemaMarquee_TextFace (33 x 2.8, faces -Y/front) for a SurfaceGui with film titles. Crest reads BIG BOY MOVIES (raised letters). Bulbs: ALL 114 in ONE Neon part CinemaMarquee_Bulbs (swatch bulb), so the whole set can flash but not chase; per-bulb chasing needs separate parts (or split into 3 parts taking every third bulb for a 3-phase chase). Layout (x along the front, z above the bottom edge, studs from the pivot axis): bulbs 0-49 front top row z = 3.55, x = -17.5 .. 17.5 step 0.714 (left to right as seen from the street = -X to +X); bulbs 50-99 front bottom row z = 0.25, same x; bulbs 100-106 right side face (+X), z = 1.9, from front to back y = 1.8 .. 6.8 in from the front face; bulbs 107-113 left side face (-X), same. Bulb diameter 0.36. Downlights: 39 lenses (3 rows x 13, x = -15 .. 15 step 2.5) in CinemaMarquee_Downlights with one soft PointLight (0.5, range 16).",
+   "pivot": "wall",
+   "light": {
+    "role": "Downlights",
+    "kind": "PointLight",
+    "brightness": 0.5,
+    "range": 16,
+    "color": "FFDDB0",
+    "shadows": false,
+    "part": "CinemaMarquee_Downlights"
+   }
+  },
+  {
+   "name": "CinemaConcessionsSign",
+   "category": "CinemaSigns",
+   "collision": "Box",
+   "size": [
+    14.0,
+    0.4399999976158142,
+    2.0
+   ],
+   "bottomCenter": [
+    50.80000305175781,
+    0.0,
+    0.0
+   ],
+   "tris": 1368,
+   "parts": {
+    "CinemaConcessionsSign_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.80000305175781,
+      0.01000000536441803,
+      1.0
+     ],
+     "tris": 372,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaConcessionsSign_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.80000305175781,
+      -0.01000000536441803,
+      1.0
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaConcessionsSign_sign_ivory": {
+     "swatch": "sign_ivory",
+     "color": "F2E6C6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.80000305175781,
+      -0.17499999701976776,
+      1.0
+     ],
+     "tris": 792,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaConcessionsSign_neon_red": {
+     "swatch": "neon_red",
+     "color": "E5402F",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      50.80225372314453,
+      -0.1499999612569809,
+      1.0000005960464478
+     ],
+     "tris": 96,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Wall-mounted deco sign 14.0 x 2.0 reading 'CONCESSIONS' in raised ivory letters on black, brass rim, brass speed lines and a soft red neon outline. Over the concessions counter. Studio pivot = centre of the back face (1.00 above the bottom edge). Non-colliding. Glow comes from the Neon tube, no light object.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaSelfServiceSign",
+   "category": "CinemaSigns",
+   "collision": "Box",
+   "size": [
+    7.0,
+    0.4399999976158142,
+    1.600000023841858
+   ],
+   "bottomCenter": [
+    63.80000305175781,
+    0.0,
+    0.0
+   ],
+   "tris": 932,
+   "parts": {
+    "CinemaSelfServiceSign_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      63.80000305175781,
+      0.01000000536441803,
+      0.800000011920929
+     ],
+     "tris": 372,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaSelfServiceSign_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      63.80000305175781,
+      -0.01000000536441803,
+      0.800000011920929
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaSelfServiceSign_sign_ivory": {
+     "swatch": "sign_ivory",
+     "color": "F2E6C6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      63.80000305175781,
+      -0.17499999701976776,
+      0.800000011920929
+     ],
+     "tris": 356,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaSelfServiceSign_neon_red": {
+     "swatch": "neon_red",
+     "color": "E5402F",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      63.80225372314453,
+      -0.1499999761581421,
+      0.8000003099441528
+     ],
+     "tris": 96,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Wall-mounted deco sign 7.0 x 1.6 reading 'TICKETS' in raised ivory letters on black, brass rim, brass speed lines and a soft red neon outline. Over the self-service ticket kiosk. Studio pivot = centre of the back face (0.80 above the bottom edge). Non-colliding. Glow comes from the Neon tube, no light object.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaScreenSign",
+   "category": "CinemaSigns",
+   "collision": "Box",
+   "size": [
+    4.600006103515625,
+    0.4399999976158142,
+    1.2000000476837158
+   ],
+   "bottomCenter": [
+    72.0999984741211,
+    0.0,
+    0.0
+   ],
+   "tris": 732,
+   "parts": {
+    "CinemaScreenSign_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.0999984741211,
+      0.15000000596046448,
+      0.6000000238418579
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaScreenSign_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.0999984741211,
+      -0.01000000536441803,
+      0.6000000238418579
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaScreenSign_sign_ivory": {
+     "swatch": "sign_ivory",
+     "color": "F2E6C6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.07984924316406,
+      -0.17499999701976776,
+      0.5999999642372131
+     ],
+     "tris": 420,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaScreenSign_neon_red": {
+     "swatch": "neon_red",
+     "color": "E5402F",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      72.10174560546875,
+      -0.1499999761581421,
+      0.6000001430511475
+     ],
+     "tris": 96,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Wall-mounted deco sign 4.6 x 1.2 reading 'SCREEN 1' in raised ivory letters on black, brass rim and a soft red neon outline. Over the auditorium doorway portal. Studio pivot = centre of the back face (0.60 above the bottom edge). Non-colliding. Glow comes from the Neon tube, no light object.",
+   "pivot": "wall"
+  },
+  {
+   "name": "CinemaPosterCase",
+   "category": "CinemaSigns",
+   "collision": "Box",
+   "size": [
+    5.899993896484375,
+    1.4830833673477173,
+    10.379999160766602
+   ],
+   "bottomCenter": [
+    79.8499984741211,
+    0.0,
+    0.0
+   ],
+   "tris": 1168,
+   "parts": {
+    "CinemaPosterCase_ArtFace": {
+     "swatch": "cin_poster",
+     "color": "2E2742",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.8499984741211,
+      0.5115417242050171,
+      4.900000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaPosterCase_CleanGlass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      79.8499984741211,
+      0.1615416407585144,
+      4.900000095367432
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": true,
+     "reflectance": 0
+    },
+    "CinemaPosterCase_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.8499984741211,
+      0.6415417194366455,
+      4.900000095367432
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaPosterCase_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.8499984741211,
+      -0.025000005960464478,
+      5.189999580383301
+     ],
+     "tris": 1024,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaPosterCase_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      79.8499984741211,
+      -0.04845833778381348,
+      10.069999694824219
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Lit poster case 5.9 x 9.8 x 0.75 (hood on top makes it 10.4 tall, 1.5 deep). Poster = CinemaPosterCase_ArtFace (5.2 x 9.1, faces -Y) for an image / SurfaceGui; glass in front = CinemaPosterCase_CleanGlass (wipeable, double-sided). Lamp hood with a soft PointLight (0.45). Studio pivot = centre of the back face, 5.2 above the bottom edge.",
+   "pivot": "wall",
+   "light": {
+    "role": "HoodLens",
+    "kind": "PointLight",
+    "brightness": 0.45,
+    "range": 10,
+    "color": "FFE2B8",
+    "shadows": false,
+    "part": "CinemaPosterCase_bulb"
+   }
+  },
+  {
+   "name": "CinemaLobbyPoster",
+   "category": "CinemaSigns",
+   "collision": "Box",
+   "size": [
+    13.199996948242188,
+    0.625,
+    10.199999809265137
+   ],
+   "bottomCenter": [
+    91.9000015258789,
+    0.0,
+    0.0
+   ],
+   "tris": 824,
+   "parts": {
+    "CinemaLobbyPoster_ArtFace": {
+     "swatch": "cin_poster",
+     "color": "2E2742",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      91.9000015258789,
+      0.16249999403953552,
+      5.099999904632568
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaLobbyPoster_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      91.9000015258789,
+      0.1525000035762787,
+      5.100000381469727
+     ],
+     "tris": 220,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CinemaLobbyPoster_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      91.9000015258789,
+      0.03749999403953552,
+      5.099999904632568
+     ],
+     "tris": 432,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CinemaLobbyPoster_neon_amber": {
+     "swatch": "neon_amber",
+     "color": "FFB547",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      91.9000015258789,
+      -0.23749969899654388,
+      5.099999904632568
+     ],
+     "tris": 128,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Big framed lobby poster 13.2 x 10.2: brass frame with a black inner step and an amber neon tube round the frame face. Poster = CinemaLobbyPoster_ArtFace (12.12 x 9.12, faces -Y) for an image / SurfaceGui. Studio pivot = centre of the back face (5.10 above the bottom edge). Non-colliding.",
+   "pivot": "wall"
+  }
+ ]
+}

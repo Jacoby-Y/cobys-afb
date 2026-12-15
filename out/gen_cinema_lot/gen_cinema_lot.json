@@ -1,0 +1,373 @@
+{
+ "generator": "gen_cinema_lot",
+ "libraryVersion": 1,
+ "importName": "_LibImport_gen_cinema_lot",
+ "assets": [
+  {
+   "name": "CinemaParkingBayLines",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    9.600000381469727,
+    26.0,
+    0.019999999552965164
+   ],
+   "bottomCenter": [
+    4.800000190734863,
+    0.0,
+    0.0
+   ],
+   "tris": 56,
+   "parts": {
+    "CinemaParkingBayLines_cin_line_wheat": {
+     "swatch": "cin_line_wheat",
+     "color": "E3CF96",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.800000190734863,
+      0.0,
+      0.009999999776482582
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Painted lines for one 8-wide parking bay: two 0.5 x 26 wheat lines (centres 8 apart, so 7.5 clear between them) with a T-tick at the aisle end (-Y). 0.02 thick raised paint: set the pivot on the asphalt top. Bay entrance = -Y, kerb end = +Y. For a row, place this once and add CinemaParkingBayLine every 8 after it (two copies of this side by side would stack a line on a line)."
+  },
+  {
+   "name": "CinemaParkingBayLine",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    1.6000003814697266,
+    26.0,
+    0.019999999552965164
+   ],
+   "bottomCenter": [
+    12.90000057220459,
+    0.0,
+    0.0
+   ],
+   "tris": 28,
+   "parts": {
+    "CinemaParkingBayLine_cin_line_wheat": {
+     "swatch": "cin_line_wheat",
+     "color": "E3CF96",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.90000057220459,
+      0.0,
+      0.009999999776482582
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "One bay line (0.5 x 26 + T-tick at the aisle end, -Y), wheat paint 0.02 thick. Extends a row of CinemaParkingBayLines: one more every 8 studs."
+  },
+  {
+   "name": "CinemaVanBayMarking",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    8.0,
+    2.0,
+    0.019999999552965164
+   ],
+   "bottomCenter": [
+    20.200000762939453,
+    0.0,
+    0.0
+   ],
+   "tris": 104,
+   "parts": {
+    "CinemaVanBayMarking_cin_line_wheat": {
+     "swatch": "cin_line_wheat",
+     "color": "E3CF96",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.200000762939453,
+      0.0,
+      0.009999999776482582
+     ],
+     "tris": 104,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "The word VAN painted in the van bay: wheat paint letters 0.02 thick, 8 x 2 overall. Letters stand up toward +Y, so the word reads from the aisle (-Y) looking into the bay; place it near the bay entrance, centred between the bay lines, pivot on the asphalt top."
+  },
+  {
+   "name": "CinemaKerb8",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    8.0,
+    1.0,
+    0.6000000238418579
+   ],
+   "bottomCenter": [
+    30.700000762939453,
+    0.0,
+    0.0
+   ],
+   "tris": 128,
+   "parts": {
+    "CinemaKerb8_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      30.700000762939453,
+      0.0,
+      0.30000001192092896
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Concrete kerb run 8 long (X) x 1 wide x 0.6 tall, 2 stones of 4 (bevelled ends make the joints). Road side = -Y (rounded top edge), pavement side +Y. Tiles along X every 8; turn outside corners with CinemaKerbCorner."
+  },
+  {
+   "name": "CinemaKerb16",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    16.0,
+    1.0,
+    0.6000000238418579
+   ],
+   "bottomCenter": [
+    45.20000076293945,
+    0.0,
+    0.0
+   ],
+   "tris": 256,
+   "parts": {
+    "CinemaKerb16_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      45.20000076293945,
+      0.0,
+      0.30000001192092896
+     ],
+     "tris": 256,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Concrete kerb run 16 long (X) x 1 wide x 0.6 tall, 4 stones of 4 (bevelled ends make the joints). Road side = -Y (rounded top edge), pavement side +Y. Tiles along X every 16; turn outside corners with CinemaKerbCorner."
+  },
+  {
+   "name": "CinemaKerbCorner",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    1.0,
+    1.0,
+    0.6000000238418579
+   ],
+   "bottomCenter": [
+    56.20000076293945,
+    0.0,
+    0.0
+   ],
+   "tris": 152,
+   "parts": {
+    "CinemaKerbCorner_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      56.20000076293945,
+      0.0,
+      0.30000001192092896
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Outside kerb corner, 1 x 1 x 0.6: road on the -X and -Y sides (rounded top edges, 0.6 radius on plan), pavement inside (+X +Y). Put it where a CinemaKerb run along X (road -Y) meets one along Y (road -X): rotate 90s for the other corners."
+  },
+  {
+   "name": "CinemaPavementSlab",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    7.960002899169922,
+    6.0,
+    0.6200000047683716
+   ],
+   "bottomCenter": [
+    63.180002212524414,
+    0.0,
+    0.0
+   ],
+   "tris": 396,
+   "parts": {
+    "CinemaPavementSlab_CleanSurface": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      63.18000030517578,
+      0.0,
+      0.6000000238418579
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaPavementSlab_concrete_dk": {
+     "swatch": "concrete_dk",
+     "color": "8E8A83",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      63.18000030517578,
+      0.0,
+      0.25
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaPavementSlab_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      63.18000030517578,
+      0.0,
+      0.30000001192092896
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Pavement section 8 (X) x 6 (Y) x 0.6 (top 0.6 = the theater's ground slab top), 2 x 2 flags with joint grooves; tiles along X every 8 (half joints at the ends). CinemaPavementSlab_CleanSurface = pressure-wash tops (0.02 proud, joints stay un-washed). Concrete material (ground slab)."
+  },
+  {
+   "name": "CinemaAsphaltSlab",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    16.0,
+    16.0,
+    0.30000001192092896
+   ],
+   "bottomCenter": [
+    77.66000366210938,
+    0.0,
+    0.0
+   ],
+   "tris": 44,
+   "parts": {
+    "CinemaAsphaltSlab_asphalt": {
+     "swatch": "asphalt",
+     "color": "3A3B3D",
+     "material": "Asphalt",
+     "transparency": 0,
+     "center": [
+      77.66000366210938,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Asphalt car park slab 16 x 16 x 0.3, Asphalt material, tiles both ways every 16 (the 68 x 32 car park = 4 x 2 tiles + a 4-wide strip, or scale the last column). Paint goes on top (z 0.3)."
+  },
+  {
+   "name": "CinemaDumpsterPad",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    14.0,
+    12.0,
+    0.17000001668930054
+   ],
+   "bottomCenter": [
+    95.16000366210938,
+    0.0,
+    0.0
+   ],
+   "tris": 396,
+   "parts": {
+    "CinemaDumpsterPad_CleanSurface": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      95.16000366210938,
+      -2.384185791015625e-07,
+      0.15000000596046448
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDumpsterPad_concrete_dk": {
+     "swatch": "concrete_dk",
+     "color": "8E8A83",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      95.16000366210938,
+      0.0,
+      0.02500000037252903
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CinemaDumpsterPad_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      95.16000366210938,
+      0.0,
+      0.07500000298023224
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Concrete dumpster pad 14 (X) x 12 (Y) x 0.15, 2 x 2 panels with joint grooves and bevelled edges. CinemaDumpsterPad_CleanSurface = pressure-wash tops. Concrete material (ground slab)."
+  }
+ ]
+}
