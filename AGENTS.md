@@ -21,6 +21,8 @@ Every asset follows one style (clean realistic: real proportions, small bevels, 
 | `docs/images/` | Screenshots used by the README |
 | `style_test/` | The three-style test that picked the look |
 | `reference/suburban-house/` | The original one-off house scripts the library was rebuilt from. Reference only |
+| `misc/` | Models unrelated to buildings (weapons, cars): own `generators/`, `out/` and `NEXT_MODELS.md`, kept out of CATALOG.md and the `.rbxm`. See [misc/README.md](misc/README.md) |
+| `.claude/skills/3d-modeling/` | The Claude skill used for all modelling here: process and quality bar (`SKILL.md`) and the GLB inspector (`scripts/inspect_glb.py`: floating parts, gaps, contact sheets) |
 | `tools/` | `build_all.ps1` (rebuild families), `make_catalog.py` (regenerate CATALOG.md), `compress_images.py` (shrink PNG renders; build_all runs it) |
 
 Families:
@@ -69,7 +71,10 @@ blender --background --factory-startup --python generators/gen_chairs.py
 ```
 Each run rewrites `out/<family>/` and then `CATALOG.md`; `build_all.ps1` then shrinks the renders with `tools/compress_images.py` (needs uv). After building one family by hand, run `uv run --no-project --with pillow python tools/compress_images.py out`. Scripts find `_core/` and `out/` relative to themselves, so the repo can live anywhere. Set `$env:BLENDER` if Blender isn't in `C:\Program Files\Blender Foundation\`.
 
-The inspection contact sheets mentioned in some docstrings (`inspect/`) come from the separate `3d-modeling` Claude skill and are not part of this repo (they're gitignored).
+The inspection contact sheets mentioned in some docstrings (`inspect/`) come from the `3d-modeling` Claude skill in [.claude/skills/3d-modeling/](.claude/skills/3d-modeling/SKILL.md) (gitignored, they're large). Claude Code picks the skill up automatically in this repo; to run the inspector by hand:
+```
+blender --background --factory-startup --python .claude/skills/3d-modeling/scripts/inspect_glb.py -- out/gen_chairs/gen_chairs.glb out/gen_chairs/inspect --unit 0.28 studs --ref 1.4
+```
 
 ## Install from source in Roblox Studio
 
@@ -85,7 +90,19 @@ Needed after changing or adding assets. Otherwise `dist/AssetLibrary.rbxm` is si
 **Mesh uploads:** the meshes in `dist/AssetLibrary.rbxm` and the IDs in [UPLOADS.md](UPLOADS.md) were uploaded on Coby's Roblox account. If they show up blank in another account's place, upload the `.glb` files there and install from source.
 
 ## Adding or changing assets
+- Planned models are listed in [NEXT_MODELS.md](NEXT_MODELS.md). Delete an item from it once it is built; delete a section once it is empty.
 - Add a variant: a new call in the family's generator (one line, usually).
 - New family: copy a small generator (e.g. `gen_bins.py`), keep the conventions, use existing swatches from `_core/palette.py` (add new ones there, never inline colours).
 - Check every asset against the list in [CONVENTIONS.md](CONVENTIONS.md#checking-an-asset) before committing.
 - Keep [README.md](README.md) plain-language for non-technical readers; technical detail belongs here.
+
+## Modelling many assets at once
+
+When asked for a batch (several items, a whole section of NEXT_MODELS.md, "do all the cars"), work by family, not item by item:
+
+1. **Plan first, in one pass.** Sort the items into families: an existing generator gets new variant calls; items that don't fit one get a new generator. Similar items are one generator with parameters (every sedan, SUV and pickup is `gen_cars.py` with different numbers), never one script per asset. Read the family's existing generator and CONVENTIONS.md once, up front.
+2. **Shared files first, by one agent.** Any new swatches go into `_core/palette.py`, and any new shared helper goes into `_core/lib_common.py`, before the family work starts. These are the only files families share, so after this step families can't collide.
+3. **One agent per family, in parallel.** Each family writes only its own generator and its own `out/<family>/` (or `misc/out/<family>/`), so families can be built side by side. Use the `do-all` skill (or the Agent tool) with one agent per family; the 3D work runs on Opus and must load the `3d-modeling` skill. Never split one family across agents: they would overwrite the same generator.
+4. **One Blender run per family.** Add every variant of the family, then build it once (`blender ... --python generators/gen_x.py`) and check the whole family at once (renders, contact sheet, CONVENTIONS checklist). Fix and rebuild the family, not single assets.
+5. **Finish once, at the end.** After all families are done: `python tools/make_catalog.py`, then `compress_images.py` on `out` and `misc/out` (or one `build_all.ps1 <names>` run for exactly the families touched), delete the built items from NEXT_MODELS.md, then one commit. Don't rerun `build_all.ps1` with no names for a batch: it rebuilds all 41 families.
+6. **Studio last.** Upload and install each family's `.glb` once, after its build is final, not after every fix.

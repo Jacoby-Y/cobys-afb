@@ -41,6 +41,10 @@ A furnished little house appears in your game. You can move, delete or swap any 
 
 **Yes.** It's free, even for games that make money. You can change anything. Just keep the [license](LICENSE) file if you share the files themselves.
 
+## Making your own models with Claude
+
+Everything here was modelled with [Claude Code](https://claude.com/claude-code) following one set of rules for checking each model from every side before calling it done. Those rules are included as a skill: [3d-modeling](.claude/skills/3d-modeling/SKILL.md). Open this folder in Claude Code and it uses the skill on its own; to use it in your own projects, copy the `.claude/skills/3d-modeling` folder into `~/.claude/skills/`.
+
 ## Something not working?
 
 - **The pieces look blank or grey:** the shapes are stored on Coby's Roblox account and may not load in yours yet. Please open an issue on this page and say so.

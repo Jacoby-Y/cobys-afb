@@ -3,10 +3,13 @@
     uv run --no-project --with pillow python tools/compress_images.py [folder ...]
 
 With no folders it does the whole repo (skipping .git). Images that are already
-palette PNGs are left alone, so running it again is safe and fast.
+palette PNGs are left alone, so running it again is safe and fast. PNGs written in the
+last 30 seconds are skipped (another family's Blender may still be writing them), and a
+file that can't be read is reported and skipped, so parallel builds can't break a run.
 """
 import os
 import sys
+import time
 
 from PIL import Image
 
@@ -37,7 +40,14 @@ def main(folders):
             dirs[:] = [x for x in dirs if x != ".git"]
             for f in files:
                 if f.lower().endswith(".png"):
-                    s = compress(os.path.join(d, f))
+                    path = os.path.join(d, f)
+                    try:
+                        if time.time() - os.path.getmtime(path) < 30:
+                            continue
+                        s = compress(path)
+                    except Exception as e:  # half-written or locked file: leave it for the next run
+                        print(f"skipped {path}: {e}")
+                        continue
                     saved += s
                     n += s > 0
     print(f"compressed {n} PNGs, saved {saved / 1e6:.1f} MB")

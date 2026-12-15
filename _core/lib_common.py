@@ -27,10 +27,15 @@ Rules the helpers enforce:
 - Smooth shading with edges sharper than 35 degrees kept crisp (style A).
 """
 
+import glob
+import hashlib
 import json
 import math
 import os
 import sys
+import tempfile
+import time
+from contextlib import contextmanager
 
 import bmesh
 import bpy
@@ -41,19 +46,74 @@ sys.path.insert(0, CORE)
 from palette import PALETTE, REFLECTANCE  # noqa: E402
 
 LIB_ROOT = os.path.dirname(CORE)
+MISC_ROOT = os.path.join(LIB_ROOT, "misc")
 R = math.radians
 SHARP_ANGLE = 35
-LIBRARY_VERSION = 1
+# Manifest format version. 2: grip, libraryRoot, buildHash. Bump when the manifest format changes.
+LIBRARY_VERSION = 2
 
 
 def srgb_to_lin(c):
     return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
 
 
+def write_atomic(path, text):
+    """Write via a temp file + rename, so a tool reading out/ mid-build never sees half a file."""
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        fh.write(text)
+    os.replace(tmp, path)
+
+
+def manifest_paths():
+    """Every built manifest, library and misc."""
+    return sorted(glob.glob(os.path.join(LIB_ROOT, "out", "*", "*.json")) +
+                  glob.glob(os.path.join(MISC_ROOT, "out", "*", "*.json")))
+
+
+@contextmanager
+def render_slot():
+    """Hold one of AFB_RENDER_SLOTS (default 2) machine-wide render slots, so parallel family builds
+    don't all render at once and run the GPU out of memory. The lock is freed if Blender dies."""
+    try:
+        import msvcrt
+    except ImportError:  # not Windows: no limit
+        yield
+        return
+    n = max(1, int(os.environ.get("AFB_RENDER_SLOTS", "2")))
+    lockdir = os.path.join(tempfile.gettempdir(), "afb_render_slots")
+    os.makedirs(lockdir, exist_ok=True)
+    waited = False
+    while True:
+        for k in range(n):
+            fh = open(os.path.join(lockdir, f"slot{k}"), "a+b")
+            fh.seek(0)
+            try:
+                msvcrt.locking(fh.fileno(), msvcrt.LK_NBLCK, 1)
+            except OSError:
+                fh.close()
+                continue
+            try:
+                yield
+            finally:
+                fh.seek(0)
+                msvcrt.locking(fh.fileno(), msvcrt.LK_UNLCK, 1)
+                fh.close()
+            return
+        if not waited:
+            print(f"waiting for a render slot ({n} in use; set AFB_RENDER_SLOTS to change)")
+            waited = True
+        time.sleep(2)
+
+
 class Library:
-    def __init__(self, generator):
+    def __init__(self, generator, root=LIB_ROOT):
+        # root: folder whose out/ gets the build; misc generators pass the misc/ folder.
+        # Misc families install into ServerStorage.MiscLibrary, so they stay out of AssetLibrary.rbxm.
         self.generator = generator
-        self.out = os.path.join(LIB_ROOT, "out", generator)
+        is_lib = os.path.normcase(os.path.abspath(root)) == os.path.normcase(os.path.abspath(LIB_ROOT))
+        self.library_root = "AssetLibrary" if is_lib else "MiscLibrary"
+        self.out = os.path.join(root, "out", generator)
         os.makedirs(os.path.join(self.out, "renders"), exist_ok=True)
         bpy.ops.wm.read_factory_settings(use_empty=True)
         self.scene = bpy.context.scene
@@ -91,23 +151,75 @@ class Library:
         """pivot: "bottom" (bottom centre) or "wall" (centre of the back face, back = +Y)."""
         if "_" in name:
             raise ValueError("asset names are PascalCase without underscores")
+        if any(x["name"] == name for x in self.assets):
+            raise ValueError(f"asset name '{name}' used twice in {self.generator}")
         a = Asset(self, name, category, collision, notes)
         a.rec["pivot"] = pivot
         return a
 
+    def check_names(self):
+        """Asset names are global: Place finds assets by name alone, and the installer replaces a same-named
+        model. Fail the build if another family (library or misc) already ships one of these names."""
+        mine = {a["name"] for a in self.assets}
+        clashes = []
+        for path in manifest_paths():
+            if os.path.splitext(os.path.basename(path))[0] == self.generator:
+                continue
+            try:
+                with open(path, encoding="utf-8") as fh:
+                    other = json.load(fh)
+            except (OSError, ValueError):
+                print(f"WARNING: could not read {path} for the name check (being written?)")
+                continue
+            clashes += [f"{e['name']} (also in {other.get('generator', path)})"
+                        for e in other.get("assets", []) if e["name"] in mine]
+        if clashes:
+            raise ValueError("asset names already used by another family, rename them: " + ", ".join(clashes))
+
+    def layout_rows(self, gap):
+        """Grid the assets for review: rows along +X, wrapping to a new row further back (+Y) so a big family
+        still renders readably. Returns the rows (lists of asset records)."""
+        sizes = []
+        for a in self.assets:
+            lo, hi = bbox(a["objects"])
+            sizes.append((a, lo, hi))
+        area = sum((hi.x - lo.x + gap) * (hi.y - lo.y + gap) for _a, lo, hi in sizes)
+        row_len = max(20.0, math.sqrt(area) * 1.8)
+        rows, cur, x = [], [], 0.0
+        for item in sizes:
+            w = item[2].x - item[1].x
+            if cur and x + w > row_len:
+                rows.append(cur)
+                cur, x = [], 0.0
+            cur.append(item)
+            x += w + gap
+        rows.append(cur)
+        y_prev = None
+        for row in rows:
+            depth = max(hi.y - lo.y for _a, lo, hi in row)
+            yc = 0.0 if y_prev is None else y_prev + gap * 2 + depth / 2
+            x = 0.0
+            for a, lo, hi in row:
+                w = hi.x - lo.x
+                shift = Vector((x + w / 2 - (lo.x + hi.x) / 2, yc - (lo.y + hi.y) / 2, -lo.z))
+                for ob in a["objects"]:
+                    ob.location += shift
+                if a.get("grip") is not None:
+                    a["grip"] = a["grip"] + shift
+                x += w + gap
+            y_prev = yc + depth / 2
+        bpy.context.view_layer.update()
+        return [[a for a, _lo, _hi in row] for row in rows]
+
     def finish(self, gap=2.5, render=True):
-        # lay the assets out in a row along +X, each centred on y = 0, standing on z = 0
-        x = 0.0
+        self.check_names()
+        rows = self.layout_rows(gap)
         manifest = {"generator": self.generator, "libraryVersion": LIBRARY_VERSION,
+                    "libraryRoot": self.library_root,
                     "importName": f"_LibImport_{self.generator}", "assets": []}
         for a in self.assets:
             lo, hi = bbox(a["objects"])
             w = hi.x - lo.x
-            shift = Vector((x + w / 2 - (lo.x + hi.x) / 2, -(lo.y + hi.y) / 2, -lo.z))
-            for ob in a["objects"]:
-                ob.location += shift
-            bpy.context.view_layer.update()
-            lo, hi = bbox(a["objects"])
             parts = {}
             tris = 0
             for ob in a["objects"]:
@@ -127,10 +239,11 @@ class Library:
                 entry["pivot"] = a["pivot"]
             if a["light"]:
                 entry["light"] = a["light"]
+            if a.get("grip") is not None:
+                entry["grip"] = list(a["grip"])
             manifest["assets"].append(entry)
             print(f"ASSET {a['name']}: {tris} tris, size {w:.2f} x {hi.y - lo.y:.2f} x {hi.z - lo.z:.2f}, "
                   f"{len(parts)} meshes")
-            x += w + gap
 
         # export: every library mesh, one GLB
         bpy.ops.object.select_all(action="DESELECT")
@@ -142,25 +255,31 @@ class Library:
         bpy.ops.export_scene.gltf(filepath=glb, use_selection=True, export_apply=True, export_lights=False,
                                   export_cameras=False)
         bpy.ops.object.select_all(action="DESELECT")
-        with open(os.path.join(self.out, f"{self.generator}.json"), "w", encoding="utf-8") as fh:
-            json.dump(manifest, fh, indent=1)
+        # buildHash: which build a Studio install came from (installer sets the BuildHash attribute; UPLOADS.md
+        # records it next to the upload ID)
+        with open(glb, "rb") as fh:
+            manifest["buildHash"] = hashlib.sha1(fh.read()).hexdigest()[:12]
+        write_atomic(os.path.join(self.out, f"{self.generator}.json"), json.dumps(manifest, indent=1))
         write_installer(self, manifest)
+        lo, hi = bbox(meshes)
         if render:
-            self.render_overview(x)
-        self.setup_viewport(x)
+            with render_slot():
+                self.render_overview(rows, lo, hi)
+        self.setup_viewport(lo, hi)
         bpy.context.preferences.filepaths.save_version = 0  # no .blend1 backup next to the output
         bpy.ops.wm.save_as_mainfile(filepath=os.path.join(self.out, f"{self.generator}.blend"))
-        print("DONE", glb)
+        print("DONE", glb, "build", manifest["buildHash"])
 
     # ------------------------------------------------------------- review helpers
-    def _floor_and_light(self, length):
+    def _floor_and_light(self, lo, hi):
         bm = bmesh.new()
-        bmesh.ops.create_grid(bm, x_segments=1, y_segments=1, size=max(20, length))
+        bmesh.ops.create_grid(bm, x_segments=1, y_segments=1,
+                              size=max(20, (hi.x - lo.x) * 1.2, (hi.y - lo.y) * 1.2))
         me = bpy.data.meshes.new("ReviewFloor")
         bm.to_mesh(me)
         bm.free()
         fl = bpy.data.objects.new("ReviewFloor", me)
-        fl.location = (length / 2, 0, -0.003)
+        fl.location = ((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, -0.003)
         m = bpy.data.materials.new("review_floor")
         m.diffuse_color = (0.68, 0.66, 0.62, 1)
         node = m.node_tree.nodes.get("Principled BSDF")
@@ -178,24 +297,47 @@ class Library:
         bg.inputs["Color"].default_value = (0.62, 0.66, 0.72, 1)
         bg.inputs["Strength"].default_value = 0.9
 
-    def render_overview(self, length):
-        self._floor_and_light(length)
+    def _shoot(self, cam, objs, views, folder):
+        """Render objs from each (name, direction) in views, framed on their bounds."""
+        lo, hi = bbox(objs)
+        span = max(hi.x - lo.x, (hi.y - lo.y) * 1.2, hi.z * 2.5)
+        target = Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, hi.z * 0.4))
+        for nm, d in views:
+            cam.location = target + d.normalized() * span * 1.05
+            cam.rotation_euler = (target - cam.location).to_track_quat("-Z", "Y").to_euler()
+            cam.data.lens = 35
+            self.scene.render.filepath = os.path.join(folder, nm + ".png")
+            bpy.ops.render.render(write_still=True)
+
+    def render_overview(self, rows, lo, hi):
+        """renders/overview_front|back.png: the whole family. With more than one row, also
+        renders/rows/row_NN.png per row, other rows hidden, so every asset is big enough to check
+        (rows/ is gitignored: review only)."""
+        self._floor_and_light(lo, hi)
         cam = bpy.data.objects.new("ReviewCam", bpy.data.cameras.new("ReviewCam"))
         self.scene.collection.objects.link(cam)
         self.scene.camera = cam
         self.scene.render.engine = "BLENDER_EEVEE"
         self.scene.render.resolution_x, self.scene.render.resolution_y = 1600, 900
-        hmax = max(bbox(a["objects"])[1].z for a in self.assets)
-        span = max(length, hmax * 2.5)
-        target = Vector((length / 2 - 1.25, 0, hmax * 0.4))
-        for nm, d in (("overview_front", Vector((-0.35, -1.0, 0.45))), ("overview_back", Vector((0.35, 1.0, 0.5)))):
-            cam.location = target + d.normalized() * span * 1.05
-            cam.rotation_euler = (target - cam.location).to_track_quat("-Z", "Y").to_euler()
-            cam.data.lens = 35
-            self.scene.render.filepath = os.path.join(self.out, "renders", nm + ".png")
-            bpy.ops.render.render(write_still=True)
+        meshes = [ob for a in self.assets for ob in a["objects"]]
+        self._shoot(cam, meshes, (("overview_front", Vector((-0.35, -1.0, 0.45))),
+                                  ("overview_back", Vector((0.35, 1.0, 0.5)))), os.path.join(self.out, "renders"))
+        rows_dir = os.path.join(self.out, "renders", "rows")
+        if os.path.isdir(rows_dir):
+            for old in os.listdir(rows_dir):
+                os.remove(os.path.join(rows_dir, old))
+        if len(rows) < 2:
+            return
+        os.makedirs(rows_dir, exist_ok=True)
+        for k, row in enumerate(rows, 1):
+            objs = [ob for a in row for ob in a["objects"]]
+            for ob in meshes:
+                ob.hide_render = ob not in objs
+            self._shoot(cam, objs, ((f"row_{k:02d}", Vector((-0.25, -1.0, 0.4))),), rows_dir)
+        for ob in meshes:
+            ob.hide_render = False
 
-    def setup_viewport(self, length):
+    def setup_viewport(self, lo, hi):
         for scr in bpy.data.screens:
             for area in scr.areas:
                 if area.type == "VIEW_3D":
@@ -203,8 +345,8 @@ class Library:
                         if sp.type == "VIEW_3D":
                             sp.shading.type = "MATERIAL"
                             if sp.region_3d:
-                                sp.region_3d.view_location = (length / 2, 0, 1.5)
-                                sp.region_3d.view_distance = max(12, length * 0.9)
+                                sp.region_3d.view_location = ((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, 1.5)
+                                sp.region_3d.view_distance = max(12, (hi.x - lo.x) * 0.9, (hi.y - lo.y) * 1.2)
                                 sp.region_3d.view_rotation = Euler((R(65), 0, R(-25))).to_quaternion()
 
 
@@ -214,8 +356,14 @@ class Asset:
         self.col = bpy.data.collections.new(name)
         lib.scene.collection.children.link(self.col)
         self.rec = {"name": name, "category": category, "collision": collision, "objects": [], "light": None,
-                    "notes": notes}
+                    "notes": notes, "grip": None}
         self.parts = []
+
+    def grip(self, pos):
+        """Held items (weapons, tools): the hand's grip point, in final asset coordinates (studs, after any
+        scaling). The pivot stays at the bottom centre; in Studio the Model gets a 'Grip' Attachment there
+        (oriented like the pivot: LookVector = front) and a GripOffset attribute (grip in pivot space)."""
+        self.rec["grip"] = Vector(pos)
 
     def __enter__(self):
         return self
@@ -236,6 +384,10 @@ class Asset:
         if recalc:
             bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
         name = f"{self.name}_{role}"
+        if (keep or role.startswith("Clean")) and any(p.name == name for p in self.parts):
+            # kept parts are exported under their own name: a repeat becomes '<name>.001' in Blender
+            print(f"WARNING: {self.name} has two separate parts with role '{role}': give each its own role "
+                  "(e.g. WheelFL, WheelFR) so they stay distinct in Studio")
         me = bpy.data.meshes.new(name)
         bm.to_mesh(me)
         bm.free()
@@ -417,8 +569,7 @@ def write_installer(lib, manifest):
     """One-line Studio call to the InstallAsset ModuleScript (source: _core/install_asset.luau)."""
     code = ("return require(game.ServerStorage.AssetLibraryTools.InstallAsset:Clone())([==["
             + json.dumps(manifest, separators=(",", ":")) + "]==])\n")
-    with open(os.path.join(lib.out, f"{lib.generator}.install.luau"), "w", encoding="utf-8") as fh:
-        fh.write(code)
+    write_atomic(os.path.join(lib.out, f"{lib.generator}.install.luau"), code)
     # Big manifests do not fit in one execute_luau call: also write numbered parts. Run part1..N in order;
     # each stores a piece in a StringValue, the last one joins them and runs the installer.
     js = json.dumps(manifest, separators=(",", ":"))

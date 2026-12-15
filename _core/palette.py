@@ -9,7 +9,19 @@ Add swatches here (main session only) instead of inventing colours in a generato
 Colours come from the Suburban House palettes so the library matches the current house.
 """
 
-PALETTE = {
+class _Swatches(dict):
+    """PALETTE.update() refuses to redefine a swatch: two families picking the same name would otherwise
+    silently recolour each other. Pick a more specific name (scope_lens, not lens)."""
+
+    def update(self, other=(), **kw):
+        other = dict(other, **kw)
+        dup = sorted(set(other) & set(self))
+        if dup:
+            raise KeyError(f"swatch already defined in _core/palette.py: {', '.join(dup)}")
+        super().update(other)
+
+
+PALETTE = _Swatches({
     # --- wood
     "oak": ("C49A6C", 0.55, 0.0, "SmoothPlastic", 0),
     "walnut": ("7A5235", 0.5, 0.0, "SmoothPlastic", 0),
@@ -79,7 +91,7 @@ PALETTE = {
     # --- misc
     "cardboard": ("B58B5A", 0.9, 0.0, "SmoothPlastic", 0),
     "rubber": ("1A1A1C", 0.9, 0.0, "SmoothPlastic", 0),
-}
+})
 
 # slab-only swatches: the only ones allowed a textured Roblox material
 PALETTE.update({
@@ -223,3 +235,16 @@ PALETTE.update({
     "cabbage_dk": ("6F9A5E", 0.85, 0.0, "SmoothPlastic", 0),
     "twine": ("CDB68A", 0.9, 0.0, "SmoothPlastic", 0),
 })
+
+# weapons (misc/generators/gen_weapons)
+PALETTE.update({
+    "gun_blued": ("2A2C31", 0.35, 0.75, "SmoothPlastic", 0),   # blued / black-nitride steel
+    "poly_olive": ("545A45", 0.7, 0.0, "SmoothPlastic", 0),    # synthetic stock, limbs
+    "lens": ("1F3242", 0.05, 0.3, "Glass", 0.15),             # coated scope glass, blue-black
+    "germanium": ("4A4652", 0.15, 0.7, "SmoothPlastic", 0),    # thermal objective lens
+})
+REFLECTANCE.update({"gun_blued": 0.06, "germanium": 0.12})
+
+_unknown = sorted(set(REFLECTANCE) - set(PALETTE))
+if _unknown:
+    raise KeyError(f"REFLECTANCE names unknown swatches: {', '.join(_unknown)}")

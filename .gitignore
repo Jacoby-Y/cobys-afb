@@ -5,3 +5,4 @@ out/*/inspect*/
 style_test/inspect/
 # Python bytecode
 __pycache__/
+misc/out/*/inspect*/

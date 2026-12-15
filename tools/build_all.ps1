@@ -12,7 +12,9 @@ if (-not $blender) {
 }
 if (-not $blender) { throw "Blender not found: set `$env:BLENDER to blender.exe" }
 
-$gens = Get-ChildItem "$root\generators\*.py" | Sort-Object Name
+# Library families, then misc/ (vehicles, weapons: built to misc/out, kept out of CATALOG.md)
+$gens = @(Get-ChildItem "$root\generators\*.py" | Sort-Object Name) +
+        @(Get-ChildItem "$root\misc\generators\*.py" -ErrorAction SilentlyContinue | Sort-Object Name)
 if ($Only) { $gens = $gens | Where-Object { $Only -contains $_.BaseName } }
 
 $failed = @()
@@ -26,6 +28,6 @@ $hasPy = $false; try { & python --version *> $null; $hasPy = ($LASTEXITCODE -eq 
 if ($hasPy) { & python "$root\tools\make_catalog.py" }
 else { & uv run --no-project python "$root\tools\make_catalog.py" }
 # Shrink the new renders to palette PNGs (about 3x smaller) so the repo stays small.
-& uv run --no-project --with pillow python "$root\tools\compress_images.py" "$root\out"
+& uv run --no-project --with pillow python "$root\tools\compress_images.py" "$root\out" "$root\misc\out"
 if ($failed) { Write-Host "FAILED: $($failed -join ', ')"; exit 1 }
 Write-Host "All $($gens.Count) built."

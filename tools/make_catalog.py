@@ -1,24 +1,69 @@
-"""Build CATALOG.md from every out/<family>/<family>.json manifest.
+"""Build CATALOG.md from every out/<family>/<family>.json manifest, and check the library:
+- asset names are unique across out/ and misc/out/ (Place finds assets by name alone)
+- no swatch is defined twice in _core/palette.py
+Exits 1 when a check fails (CATALOG.md is still written).
 
 Run from anywhere:  python tools/make_catalog.py
 """
+import ast
 import json
 import os
+import sys
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "out")
+MISC_OUT = os.path.join(ROOT, "misc", "out")
+
+
+def load_manifests(folder):
+    """(family, manifest) for each built family; a manifest that can't be read (mid-build) is skipped."""
+    if not os.path.isdir(folder):
+        return []
+    found = []
+    for fam in sorted(os.listdir(folder)):
+        path = os.path.join(folder, fam, fam + ".json")
+        if not os.path.isfile(path):
+            continue
+        try:
+            with open(path, encoding="utf-8") as f:
+                found.append((fam, json.load(f)))
+        except (OSError, ValueError) as e:
+            print(f"WARNING: skipped {path}: {e}")
+    return found
+
+
+def duplicate_names(manifests):
+    where = defaultdict(list)
+    for fam, m in manifests:
+        for a in m["assets"]:
+            where[a["name"]].append(fam)
+    return {n: fams for n, fams in where.items() if len(fams) > 1}
+
+
+def duplicate_swatches():
+    """Keys repeated inside the palette's dict literals (PALETTE.update() itself refuses repeats at runtime,
+    but a literal silently keeps the last one)."""
+    tree = ast.parse(open(os.path.join(ROOT, "_core", "palette.py"), encoding="utf-8").read())
+    seen, dup = set(), set()
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Dict) and any(isinstance(v, ast.Tuple) for v in node.values):
+            for k in node.keys:
+                if isinstance(k, ast.Constant):
+                    (dup if k.value in seen else seen).add(k.value)
+    return sorted(dup)
 
 
 def main():
     by_cat = defaultdict(list)
     families = []
-    for fam in sorted(os.listdir(OUT)):
-        path = os.path.join(OUT, fam, fam + ".json")
-        if not os.path.isfile(path):
-            continue
-        with open(path, encoding="utf-8") as f:
-            m = json.load(f)
+    lib = load_manifests(OUT)
+    errors = []
+    for n, fams in sorted(duplicate_names(lib + load_manifests(MISC_OUT)).items()):
+        errors.append(f"asset name {n} is used by {', '.join(fams)}")
+    for s in duplicate_swatches():
+        errors.append(f"swatch {s} is defined twice in _core/palette.py")
+    for fam, m in lib:
         render = f"out/{fam}/renders/overview_front.png"
         if not os.path.isfile(os.path.join(ROOT, render)):
             render = None
@@ -49,6 +94,10 @@ def main():
     with open(os.path.join(ROOT, "CATALOG.md"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
     print(f"CATALOG.md: {total} assets, {len(families)} families")
+    for e in errors:
+        print("ERROR:", e)
+    if errors:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
