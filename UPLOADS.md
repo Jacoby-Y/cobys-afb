@@ -63,3 +63,5 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | gen_hq_props | 84737226556861 | buildHash 478cdb3a5467 |
 | gen_vehicles | 125274049732816 | buildHash 908fe10862c4 |
 | kit_shop | 119626197576249 | buildHash 89bb776f9983 |
+| kit_town_facades | 102612007657500 | buildHash 4d5af2fca4c6 (account 11674443222) |
+| gen_town_houses | 89469993366174 | buildHash 326e398f9d45 (account 11674443222) |
