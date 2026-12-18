@@ -33,6 +33,17 @@ from mathutils import Vector
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
 from lib_common import Library, R, bbox  # noqa: E402
+from palette import PALETTE  # noqa: E402
+
+PALETTE.update({
+    "st3f_paint": ("27342C", 0.35, 0.25, "SmoothPlastic", 0),     # prewar stair: dark green enamel steel
+    "st3f_nosing": ("5C6061", 0.5, 0.6, "SmoothPlastic", 0),      # worn cast nosing / pan lip
+    "st3f_terrazzo": ("CEC9BE", 0.45, 0.0, "SmoothPlastic", 0),   # worn grey-white tread insert
+    "st3f_terrazzo_dk": ("9C978D", 0.45, 0.0, "SmoothPlastic", 0),  # landing border band
+    "st3f_wood": ("3D281B", 0.3, 0.0, "SmoothPlastic", 0),        # dark varnished handrail
+    "st3f_terrazzo_w": ("BDB7AB", 0.5, 0.0, "SmoothPlastic", 0),  # worn walking path down the treads
+    "st3f_soffit": ("E0D8C6", 0.8, 0.0, "SmoothPlastic", 0),      # old painted plaster soffit, yellowed
+})
 
 RISE, RUN, SW = 0.95, 21 / 16, 4.7        # old house stair
 PCD = "PreciseConvexDecomposition"
@@ -304,6 +315,248 @@ def exposed_beam(lib, name, L):
                       for y, z in ((s * 0.38, 1.2), (s * 0.56, 1.2), (s * 0.38, 1.02))], "trim", "Body")
             acc.box((-L / 2 + 0.02, min(s * 0.36, s * 0.42), 0.1), (L / 2 - 0.02, max(s * 0.36, s * 0.42), 0.16),
                     "trim", "Body", bev=0.02)   # bead line on each face
+        acc.finish()
+
+
+# ================================================================== prewar walk-up stair (Apt 3F, 1.5 studs/ft)
+# Switchback: each 16-stud storey = two flights of 8 rise with a half landing. Each flight: 12 risers of 2/3
+# (8"), 12 runs of 1.4375 (11.5") = 17.25 long, the 12th run being the top tread flush with the landing / floor
+# (same convention as StairStraight16). 5.85 wide over the stringer flanges, 5.41 clear between the webs.
+# Flight frame: rises toward +X from the bottom riser line x = 0; open (well) side = -Y, wall side = +Y.
+PW_N, PW_H, PW_L, PW_W = 12, 8.0, 17.25, 5.85
+PW_R, PW_T = PW_H / PW_N, PW_L / PW_N
+PW_FL = 0.22                              # stringer channel flange depth (toes out)
+PW_WC = PW_W - 2 * PW_FL                  # clear width between stringer webs
+PW_WELL = 1.8                             # gap between the two flights' flange toes
+PW_YB = -(PW_WC / 2 + PW_FL / 2)          # baluster / post line: centre of the well-side top flange
+PW_RH = 4.25                              # handrail top above the nosing line (34")
+PW_PX = 0.3                               # post centres: x = -0.3 (bottom newel) and L + 0.3 (top post)
+PW_LR = PW_WELL + PW_FL                   # landing rail: post centre to post centre across the well
+PW_LH = 4.5                               # landing guard rail top (36")
+PW_LT = 1.0                               # landing depth: top of finish above the bottom of the header
+PW_PIVOT = {}                             # asset name -> pivot (bbox bottom centre) in the build frame
+HAND = sym([(0.15, 0.0), (0.15, 0.07), (0.13, 0.17), (0.08, 0.235), (0.0, 0.26)])   # rounded wood handrail
+CORE = sym([(0.1, -0.06), (0.1, 0.01)])                                              # steel core bar under it
+
+
+def pw_zn(x):
+    """Nosing line (through every nosing) of the prewar flight."""
+    return (x / PW_T + 1) * PW_R
+
+
+def pivot_of(a):
+    lo, hi = bbox(a.rec["objects"])
+    return Vector(((lo.x + hi.x) / 2, (lo.y + hi.y) / 2, lo.z))
+
+
+def stair_prewar(lib, name):
+    n, r, t, L, H, Wc = PW_N, PW_R, PW_T, PW_L, PW_H, PW_WC
+
+    def zt(x):                 # stringer top edge: 0.3 over the nosing line, level 0.3 over the top floor
+        return min(pw_zn(x) + 0.3, H + 0.3)
+
+    def zb(x):                 # stringer bottom edge: under the step blocks' sawtooth soffit
+        return (x / t) * r - r - 0.25
+
+    with lib.asset(name, category="ShellStairs", collision="Box",
+                   notes=(f"Prewar walk-up stair flight (Apt 3F, 1.5 studs/ft): {n} risers of {r:.4f} (8\"), {n} "
+                          f"runs of {t:.4f} (11.5\") = {L:g} long, total rise {H:g}; the top tread is flush with "
+                          f"the landing / floor (finish to finish), which starts at x = {L:g} from the bottom "
+                          f"riser. {PW_W:g} wide over the stringer flanges ({Wc:.2f} clear). Steel-pan treads with "
+                          f"a worn terrazzo insert and cast nosing, dark green enamel risers, closed C-channel "
+                          f"stringers both sides (toes out), painted plaster soffit. Rises toward +X; open/well side = -Y (front), wall "
+                          f"side = +Y. Each step is a kept solid block {name}_StepNN (Box collision, clean "
+                          f"stepping); inserts, nosings and stringers don't collide. Pair with StairPrewarRail8 "
+                          f"(offset below), StairPrewarLanding, StairPrewarLandingRail.")) as a:
+        acc = Acc(a)
+        for i in range(1, n + 1):
+            x0, x1, top = (i - 1) * t, i * t, i * r
+            xb = x1 + 0.05 if i < n else L
+            acc.box((x0 + 0.05, -Wc / 2 - 0.02, max(0.0, top - r - 0.15)), (xb, Wc / 2 + 0.02, top - 0.03),
+                    "st3f_paint", role=f"Step{i:02d}", keep=True, bev=0.0)
+            # cast nosing / pan lip (slightly proud of the worn insert), then the terrazzo-look insert
+            acc.box((x0 - 0.07, -Wc / 2 - 0.01, top - 0.16), (x0 + 0.16, Wc / 2 + 0.01, top), "st3f_nosing",
+                    "Nosing", bev=0.03, collide=False)
+            xe = xb + (0.02 if i < n else 0.0)
+            wp = Wc * 0.3                            # worn path: middle 60 %, a hair lower and greyer
+            for ya, yb_ in ((-Wc / 2 + 0.005, -wp), (wp, Wc / 2 - 0.005)):
+                acc.box((x0 + 0.15, ya, top - 0.1), (xe, yb_, top - 0.015), "st3f_terrazzo", "Tread", bev=0.02,
+                        collide=False)
+            acc.box((x0 + 0.15, -wp - 0.01, top - 0.1), (xe, wp + 0.01, top - 0.025), "st3f_terrazzo_w",
+                    "TreadWorn", bev=0.0, collide=False)
+        # closed C-channel stringers: web against the step ends, flanges pointing away from the stair
+        xs = -0.1
+        poly = [(xs, zt(xs)), (L, pw_zn(L) + 0.3), (L, zb(L)), (xs, zb(xs))]
+        poly = clip(clip(poly, 1, 0.0, True), 1, H + 0.3, False)
+        xk = L - t                                   # stringer top turns level here
+        xg = t * (1 + 0.25 / r)                      # bottom edge meets the floor here
+        # painted plaster soffit under the pans, between the stringer webs
+        zsf = lambda x: (x / t) * r - r - 0.15  # noqa: E731  (back-bottom corners of the step blocks)
+        sf = clip(clip([(0.0, zsf(0.0)), (L, zsf(L)), (L, zsf(L) - 0.06), (0.0, zsf(0.0) - 0.06)], 1, 0.0, True),
+                  0, L, False)
+        acc.hull([(x, y, z) for x, z in sf for y in (-Wc / 2, Wc / 2)], "st3f_soffit", "Soffit", collide=False)
+        for s in (-1, 1):
+            w0, w1 = sorted((s * (Wc / 2 - 0.01), s * (Wc / 2 + 0.07)))
+            acc.hull([(x, y, z) for x, z in poly for y in (w0, w1)], "st3f_paint", "Stringer", bev=0.02,
+                     collide=False)
+            f0, f1 = sorted((s * Wc / 2, s * PW_W / 2))
+            for (xa, za), (xb_, zb_) in (((xs, zt(xs)), (xk + 0.04, H + 0.3)), ((xk - 0.04, H + 0.3), (L, H + 0.3))):
+                acc.hull([(x, y, z) for x, z_ in ((xa, za), (xb_, zb_)) for z in (z_ - 0.08, z_) for y in (f0, f1)],
+                         "st3f_paint", "Stringer", bev=0.02, collide=False)
+            acc.hull([(x, y, z) for x, z_ in ((xg, 0.0), (L, zb(L))) for z in (z_, z_ + 0.08) for y in (f0, f1)],
+                     "st3f_paint", "Stringer", bev=0.02, collide=False)
+            acc.box((xs, f0, 0.0), (xs + 0.08, f1, zt(xs) - 0.04), "st3f_paint", "Stringer", bev=0.02,
+                    collide=False)                    # plumb-cut end plate at the foot
+            acc.box((xs - 0.02, f0, 0.0), (xg - 0.1, f1, 0.06), "st3f_paint", "Stringer", bev=0.02,
+                    collide=False)                    # base angle bolted to the floor
+            for k in range(1, 6):                    # rivet / bolt heads along the web
+                x = k * L / 6
+                zc = (zt(x) + zb(x)) / 2
+                yo0, yo1 = sorted((s * (Wc / 2 + 0.06), s * (Wc / 2 + 0.1)))
+                acc.box((x - 0.06, yo0, zc - 0.06), (x + 0.06, yo1, zc + 0.06), "st3f_paint", "Stringer",
+                        bev=0.015, collide=False)
+        acc.finish()
+    PW_PIVOT[name] = pivot_of(a)
+    note_refs(a, [("bottom riser line, flight centre line, floor (reference point R)", (0, 0, 0)),
+                  ("top: landing / floor edge at the flight centre line", (L, 0, H))],
+              axes="x along the rise, y toward the wall side, z up")
+
+
+def cast_newel(acc, cx, cy, z0, top):
+    """Cast-iron newel: plinth, base moulding, tapered panelled shaft, necking, cap and ball finial."""
+    def sq(h, za, zb_, bev, h2=None):
+        h2 = h if h2 is None else h2
+        acc.hull([(cx + sx * hh, cy + sy * hh, z) for hh, z in ((h, za), (h2, zb_)) for sx in (-1, 1)
+                  for sy in (-1, 1)], "st3f_paint", "Newel", bev=bev)
+    sq(0.31, z0, z0 + 0.3, 0.03)
+    sq(0.28, z0 + 0.28, z0 + 0.4, 0.03, 0.24)
+    sq(0.22, z0 + 0.38, top - 0.62, 0.025, 0.19)
+    for sx, sy in ((1, 0), (-1, 0), (0, 1), (0, -1)):        # raised panel on each face
+        za, zb_ = z0 + 0.75, top - 1.15
+        if sx:
+            x0, x1 = sorted((cx + sx * 0.18, cx + sx * 0.235))
+            acc.box((x0, cy - 0.13, za), (x1, cy + 0.13, zb_), "st3f_paint", "Newel", bev=0.015)
+        else:
+            y0, y1 = sorted((cy + sy * 0.18, cy + sy * 0.235))
+            acc.box((cx - 0.13, y0, za), (cx + 0.13, y1, zb_), "st3f_paint", "Newel", bev=0.015)
+    sq(0.23, top - 0.64, top - 0.54, 0.02)
+    sq(0.27, top - 0.56, top - 0.4, 0.03, 0.3)
+    sq(0.3, top - 0.42, top - 0.3, 0.03)
+    acc.hull([(cx + 0.13 * math.cos(u) * math.cos(v), cy + 0.13 * math.sin(u) * math.cos(v),
+               top - 0.17 + 0.13 * math.sin(v)) for u in (k * math.tau / 10 for k in range(10))
+              for v in (-1.2, -0.6, 0.0, 0.6, 1.2)], "st3f_paint", "Newel")
+    sq(0.1, top - 0.32, top - 0.27, 0.01, 0.06)
+
+
+def square_post(acc, cx, cy, z0, top):
+    """Plain square steel landing post with a base plate and a moulded cap."""
+    def sq(h, za, zb_, bev, h2=None):
+        h2 = h if h2 is None else h2
+        acc.hull([(cx + sx * hh, cy + sy * hh, z) for hh, z in ((h, za), (h2, zb_)) for sx in (-1, 1)
+                  for sy in (-1, 1)], "st3f_paint", "Newel", bev=bev)
+    sq(0.26, z0, z0 + 0.06, 0.02)
+    sq(0.18, z0 + 0.04, top - 0.2, 0.025)
+    sq(0.23, top - 0.22, top - 0.1, 0.03)
+    sq(0.21, top - 0.12, top, 0.03, 0.08)
+
+
+def stair_prewar_rail(lib, name, flight):
+    L, H = PW_L, PW_H
+    y = PW_YB
+
+    def hb(x):                 # handrail bottom (wood) line
+        return pw_zn(x) + PW_RH - 0.26
+
+    def zst(x):                # top of the well-side stringer flange the balusters stand on
+        return min(pw_zn(x) + 0.3, H + 0.3)
+
+    with lib.asset(name, category="ShellStairs", collision=PCD,
+                   notes=(f"Railing for the open (well) side of {flight}: square painted steel balusters welded "
+                          f"onto the stringer's top flange, steel core bar and a rounded dark varnished wood "
+                          f"handrail {PW_RH:g} (34\") above the nosing line, cast-iron newel on the floor at the "
+                          f"bottom, plain square steel post on the landing at the top. Built in the flight's "
+                          f"frame: post centres at x = -{PW_PX:g} and {L:g} + {PW_PX:g} from the bottom riser, "
+                          f"on the line y = {PW_YB:.3f} (well side).")) as a:
+        acc = Acc(a)
+        xa, xb = -PW_PX, L + PW_PX
+        top_a = hb(xa) + 0.26 + 0.75
+        cast_newel(acc, xa, y, 0.0, top_a)
+        square_post(acc, xb, y, H, hb(xb) + 0.26 + 0.3)
+        acc.run(xa, xb, hb(xa), hb(xb), HAND, "st3f_wood", "Handrail", bev=0.02, y0=y)
+        acc.run(xa, xb, hb(xa), hb(xb), CORE, "st3f_paint", "Baluster", y0=y)
+        x0, x1 = xa + 0.42, xb - 0.32
+        m = math.ceil((x1 - x0) / 0.62)
+        for j in range(m + 1):
+            x = x0 + j * (x1 - x0) / m
+            zb_ = zst(x) - 0.03
+            acc.box((x - 0.05, y - 0.05, zb_), (x + 0.05, y + 0.05, hb(x) - 0.03), "st3f_paint", "Baluster",
+                    bev=0.0)
+            acc.box((x - 0.08, y - 0.08, zb_ + 0.02), (x + 0.08, y + 0.08, zb_ + 0.12), "st3f_paint", "Baluster",
+                    bev=0.015)
+        acc.finish()
+    off = pivot_of(a) - PW_PIVOT[flight]
+    a.rec["notes"] += (f" Place at the {flight} pivot + ({off.x:+.3f}, {off.y:+.3f}, {off.z:+.3f}) in the flight's "
+                       f"axes (x along the rise, y toward the wall side), same turn.")
+    note_refs(a, [("flight reference point R (bottom riser line, flight centre line, floor)", (0, 0, 0))],
+              axes="x along the rise, y toward the wall side, z up")
+    return off
+
+
+def stair_prewar_landing(lib, name):
+    W = 2 * PW_W + PW_WELL        # spans both flights and the well
+    D = PW_W
+    T = PW_LT
+    with lib.asset(name, category="ShellStairs", collision="Box",
+                   notes=(f"Half landing for the prewar switchback stair: {W:g} wide (two {PW_W:g} flights + the "
+                          f"{PW_WELL:g} well) x {D:g} deep, finish top {T:g} above the bottom of the steel header. "
+                          f"Front (-Y) = the nosing edge the flights meet: cast nosing, C-channel header, "
+                          f"terrazzo finish ({name}_CleanFloor, darker border {name}_CleanFloorBorder), channel joists underneath. "
+                          f"Back and sides go against the stair hall walls.")) as a:
+        acc = Acc(a)
+        hw, y0, y1 = W / 2, -D / 2, D / 2
+        # pan / slab body (collides)
+        acc.box((-hw, y0 + 0.06, 0.45), (hw, y1, T - 0.03), "st3f_paint", "Body", bev=0.02)
+        # front header channel, flanges toward the back (under the landing)
+        acc.box((-hw, y0, 0.0), (hw, y0 + 0.08, T - 0.15), "st3f_paint", "Body", bev=0.02)
+        acc.box((-hw, y0, 0.0), (hw, y0 + 0.3, 0.08), "st3f_paint", "Body", bev=0.02)
+        # back channel and joists (front to back) under the pan
+        acc.box((-hw, y1 - 0.3, 0.0), (hw, y1, 0.47), "st3f_paint", "Body", bev=0.02)
+        for x in (-hw + 0.15, -PW_WELL / 2 - 0.1, PW_WELL / 2 + 0.1, hw - 0.15,
+                  -hw + PW_W / 2, hw - PW_W / 2):
+            acc.box((x - 0.1, y0 + 0.06, 0.08), (x + 0.1, y1 - 0.28, 0.47), "st3f_paint", "Body", bev=0.02)
+        # cast nosing along the front edge, then terrazzo: dark border band + light field
+        acc.box((-hw, y0 - 0.07, T - 0.16), (hw, y0 + 0.16, T), "st3f_nosing", "Nosing", bev=0.03, collide=False)
+        bw = 0.45
+        zf0, zf1 = T - 0.1, T - 0.015
+        for lo, hi in (((-hw, y0 + 0.15, zf0), (hw, y0 + 0.15 + bw, zf1)), ((-hw, y1 - bw, zf0), (hw, y1, zf1)),
+                       ((-hw, y0 + 0.15 + bw, zf0), (-hw + bw, y1 - bw, zf1)),
+                       ((hw - bw, y0 + 0.15 + bw, zf0), (hw, y1 - bw, zf1))):
+            acc.box(lo, hi, "st3f_terrazzo_dk", "CleanFloorBorder", bev=0.0, collide=False)
+        acc.box((-hw + bw, y0 + 0.15 + bw, zf0), (hw - bw, y1 - bw, zf1 + 0.0), "st3f_terrazzo", "CleanFloor",
+                bev=0.0, collide=False)
+        acc.finish()
+    note_refs(a, [("front nosing edge centre at the finish top (meets the flights' x = L line)", (0, y0, T))],
+              axes="x along the edge, y back (away from the flights), z up")
+
+
+def stair_prewar_landing_rail(lib, name):
+    C = PW_LR
+    with lib.asset(name, category="ShellStairs", collision="Box",
+                   notes=(f"Short guard rail across the stair well at a landing or floor edge: {C:.2f} post centre "
+                          f"to post centre (between one flight's top post and the next flight's newel, both on the "
+                          f"line {PW_PX:g} in from the nosing edge), top {PW_LH:g} (36\"). No posts of its own: the "
+                          f"ends run into the flight rails' posts. Same balusters, core bar and wood handrail as "
+                          f"StairPrewarRail8.")) as a:
+        acc = Acc(a)
+        e = C / 2 - 0.12
+        hb = PW_LH - 0.26
+        acc.run(-e, e, hb, hb, HAND, "st3f_wood", "Handrail", bev=0.02)
+        acc.run(-e, e, hb, hb, CORE, "st3f_paint", "Baluster")
+        acc.box((-e, -0.07, 0.0), (e, 0.07, 0.08), "st3f_paint", "Baluster", bev=0.02)
+        m = 3
+        for j in range(m):
+            x = -e + (j + 0.5) * 2 * e / m
+            acc.box((x - 0.05, -0.05, 0.06), (x + 0.05, 0.05, hb - 0.03), "st3f_paint", "Baluster", bev=0.0)
         acc.finish()
 
 
@@ -739,4 +992,8 @@ if __name__ == "__main__":
     garage_slab(lib, "GarageSlabA")
     balcony_rail(lib, "BalconyRail15", 15)
     balcony_rail(lib, "BalconyRail7p5", 7.5)
+    stair_prewar(lib, "StairPrewarFlight8")
+    stair_prewar_rail(lib, "StairPrewarRail8", "StairPrewarFlight8")
+    stair_prewar_landing(lib, "StairPrewarLanding")
+    stair_prewar_landing_rail(lib, "StairPrewarLandingRail")
     lib.finish()

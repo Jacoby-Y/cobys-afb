@@ -1150,6 +1150,238 @@ def restroom_sign(lib, name, kind):
                           "(or on the door), centre ~6.0 above the floor. Non-colliding.")
 
 
+# ------------------------------------------------------------------ Apt 3F (prewar NYC walk-up bathroom, ASSET_LIB.md 15)
+# Built at 1.5 studs/ft (the Apt 3F map scale), real sizes. Old but clean: white enamel, chrome, painted steel.
+#
+# Brief
+# - BathtubApronShower 7.5 L x 2.25 H x 3.75 D (5 ft x 18 in x 30 in) built-in enamel alcove tub, apron front (-Y),
+#   back and both ends against walls (x = +-3.75, y = +1.875). Silhouette: long low white box with a rolled rim, a
+#   chrome pipe climbing the -X end wall to a showerhead at ~9.5, and a straight rod across the front at 10.
+#   Parts: Shell (apron, rim), CleanTub (dish: steep drain end, sloped back at +X), Drain, Overflow, wall spout with
+#   diverter knob, two cross handles (porcelain index buttons) on escutcheons, exposed riser with wall clamps,
+#   gooseneck arm + head, curtain rod + 2 flanges. Budget <= 4,000 tris.
+# - MedicineCabinetA 2.4 W x 3.3 H x 0.3 out from the wall (wall pivot): white painted steel tray body with two
+#   shelves, a steel door (moving) with a mirror inset (CleanMirror, moves with the door), piano hinge on the left,
+#   small chrome knob on the right. <= 1,500 tris.
+# - TowelBarA 2.7 L (wall pivot): chrome bar on two posts 0.38 off the wall with round rosettes, a pale blue bath
+#   towel folded in thirds hung over it (shaped cloth: wraps the bar, two leaves of different length, thickness,
+#   rounded side edges, slight ripple, darker dobby band near each hem). <= 1,500 tris.
+PALETTE.update({
+    "b3f_towel": ("B9CCD8", 0.95, 0.0, "SmoothPlastic", 0),       # faded pale blue bath towel
+    "b3f_towel_band": ("8FA7B8", 0.95, 0.0, "SmoothPlastic", 0),  # dobby band near the hems
+    "b3f_cab_paint": ("ECE8DE", 0.4, 0.0, "SmoothPlastic", 0),    # many-coats white enamel paint on old steel
+})
+
+
+def chrome_no_collide(a):
+    for ob in a.parts:
+        if ob["swatch"] == "chrome":
+            ob["collide"] = False
+
+
+def cross_handle(a, sfx, p, d):
+    """Old four-arm chrome cross handle on an escutcheon: wall point p, pointing out along d (unit, horizontal)."""
+    d = Vector(d).normalized()
+    p = Vector(p)
+    disc(a, f"Escutcheon{sfx}", p, d, [(0.19, 0), (0.19, 0.025), (0.15, 0.06), (0.09, 0.1), (0.075, 0.13)],
+         "chrome", k=4)
+    hub = p + d * 0.3
+    a.tube(f"Stem{sfx}", p + d * 0.1, hub, 0.045, 0.05, "chrome", seg=10)
+    disc(a, f"Hub{sfx}", hub - d * 0.04, d, [(0.075, 0), (0.08, 0.04), (0.07, 0.08), (0.045, 0.1)], "chrome", k=3)
+    up = Vector((0, 0, 1))
+    side = d.cross(up).normalized()
+    for i, v in enumerate((up, -up, side, -side)):
+        a.tube(f"Arm{sfx}{i}", hub + d * 0.04 + v * 0.03, hub + d * 0.06 + v * 0.19, 0.034, 0.028, "chrome", seg=6,
+               cap_round=0.7)
+    disc(a, f"Button{sfx}", hub + d * 0.05, d, [(0.045, 0), (0.045, 0.015), (0.03, 0.03)], "porcelain", k=2)
+
+
+def tub_apron_shower(lib, name="BathtubApronShower", W=7.5, D=3.75, H=2.25):
+    hx, hy = W / 2, D / 2
+    with lib.asset(name, category="Bath", collision="Default") as a:
+        # cavity: narrow rim all round, drain at the -X (wall-faucet) end, long sloped back toward +X
+        x0, x1 = -hx + 0.35, hx - 0.30
+        y0, y1 = -hy + 0.34, hy - 0.28
+        chx, cx = (x1 - x0) / 2, (x0 + x1) / 2
+        chy, cyy = (y1 - y0) / 2, (y0 + y1) / 2
+        shell = [RR(hx - 0.06, hy - 0.06, 0.04, 0.0), RR(hx - 0.06, hy - 0.06, 0.04, 0.12),   # toe kick
+                 RR(hx, hy, 0.07, 0.18), RR(hx, hy, 0.07, H - 0.12),
+                 RR(hx - 0.005, hy - 0.005, 0.08, H - 0.04), RR(hx - 0.04, hy - 0.04, 0.10, H),
+                 RR(chx + 0.07, chy + 0.07, 0.62, H, cx, cyy), RR(chx + 0.01, chy + 0.01, 0.6, H - 0.035, cx, cyy),
+                 RR(chx - 0.01, chy - 0.01, 0.59, H - 0.11, cx, cyy)]
+        loft(a, "Shell", shell, "porcelain", k=6, cap0=True, wn=True)
+        z0 = 0.5                                                     # tub floor
+        fhx, fcx = chx - 0.75, cx - 0.32
+        inside = [RR(chx - 0.01, chy - 0.01, 0.59, H - 0.11, cx, cyy),
+                  RR(chx - 0.06, chy - 0.06, 0.57, H - 0.5, cx - 0.01, cyy),
+                  RR(chx - 0.20, chy - 0.17, 0.53, 1.25, cx - 0.07, cyy),
+                  RR(chx - 0.45, chy - 0.30, 0.48, 0.80, fcx + 0.10, cyy),
+                  RR(fhx + 0.05, chy - 0.36, 0.45, z0 + 0.05, fcx, cyy), RR(fhx, chy - 0.38, 0.42, z0, fcx, cyy)]
+        loft(a, "CleanTub", smooth(inside, 2), "porcelain", k=6, cap1=True, wn=True)
+        dx = fcx - fhx + 0.42
+        disc(a, "Drain", (dx, cyy, z0), (0, 0, 1), [(0.14, -0.01), (0.14, 0.012), (0.11, 0.024)], "chrome")
+        wx = (cx - 0.07 - (chx - 0.20) + cx - 0.01 - (chx - 0.06)) / 2 - 0.02   # end wall x near z 1.55
+        disc(a, "Overflow", (wx - 0.06, cyy, 1.55), (1, 0, 0), [(0.16, 0), (0.16, 0.08), (0.13, 0.1)], "chrome")
+        # wall fittings on the -X end wall (x = -hx): spout, two cross handles, diverter riser in the middle
+        ew = -hx
+        sz = H + 0.5
+        disc(a, "SpoutRose", (ew, cyy, sz), (1, 0, 0), [(0.15, 0), (0.15, 0.025), (0.11, 0.06), (0.08, 0.09)],
+             "chrome", k=4)
+        bent_pipe(a, "Spout", [(ew + 0.05, cyy, sz), (ew + 0.5, cyy, sz), (ew + 0.62, cyy, sz - 0.2)], 0.068, 0.12,
+                  "chrome", seg=10, nb=4)
+        a.tube("Diverter", (ew + 0.36, cyy, sz + 0.04), (ew + 0.36, cyy, sz + 0.2), 0.022, 0.022, "chrome", seg=8)
+        disc(a, "DiverterKnob", (ew + 0.36, cyy, sz + 0.18), (0, 0, 1), [(0.04, 0), (0.045, 0.04), (0.03, 0.06)],
+             "chrome", k=2)
+        hz = H + 1.15
+        for s, sy in (("H", -1), ("C", 1)):
+            cross_handle(a, s, (ew, cyy + sy * 0.6, hz), (1, 0, 0))
+        # exposed shower riser: out of a centre escutcheon, up the end wall, gooseneck arm, head at ~9.5
+        rx, rr = ew + 0.24, 0.055
+        disc(a, "RiserRose", (ew, cyy, hz), (1, 0, 0), [(0.16, 0), (0.16, 0.025), (0.12, 0.06), (0.08, 0.09)],
+             "chrome", k=4)
+        top = 9.85
+        arm_end = Vector((ew + 0.72, cyy, top - 0.22))
+        bent_pipe(a, "Riser", [(ew + 0.05, cyy, hz), (rx, cyy, hz), (rx, cyy, top), (ew + 0.62, cyy, top),
+                               tuple(arm_end)], rr, 0.14, "chrome", seg=8, nb=4)
+        for i, z in enumerate((6.1, 8.6)):          # wall clamps
+            disc(a, f"ClampRose{i}", (ew, cyy, z), (1, 0, 0), [(0.1, 0), (0.1, 0.02), (0.06, 0.05)], "chrome", k=3)
+            a.tube(f"ClampArm{i}", (ew + 0.03, cyy, z), (rx - 0.02, cyy, z), 0.03, 0.03, "chrome", seg=6)
+            a.tube(f"ClampRing{i}", (rx, cyy, z - 0.06), (rx, cyy, z + 0.06), rr + 0.022, rr + 0.022, "chrome",
+                   seg=8)
+        hd = Vector((0.45, 0, -0.89)).normalized()
+        loft(a, "Head", [C(0.06, -0.06), C(0.07, 0.04), C(0.13, 0.11), C(0.19, 0.17), C(0.205, 0.21),
+                         C(0.2, 0.24), C(0.18, 0.255)], "chrome", k=4, cap0=True, cap1=True, M=aim(arm_end, hd))
+        # straight curtain rod across the front at 10, between the end walls, flanges on both walls
+        ry, rz = -hy + 0.24, 10.0
+        a.tube("Rod", (-hx + 0.03, ry, rz), (hx - 0.03, ry, rz), 0.065, 0.065, "chrome", seg=10)
+        for sx in (-1, 1):
+            disc(a, f"RodFlange{'L' if sx < 0 else 'R'}", (sx * hx, ry, rz), (-sx, 0, 0),
+                 [(0.15, 0), (0.15, 0.025), (0.12, 0.05), (0.09, 0.1), (0.085, 0.13)], "chrome", k=4)
+        chrome_no_collide(a)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (
+            f"1.5 studs/ft (Apt 3F). Built-in 5 ft enamel alcove tub {W} x {H} x {D} with an apron front (-Y); back "
+            f"(+Y) and both ends go against walls (end walls at x = +-{hx} from the pivot, back wall at y = +{hy}). "
+            f"Wall-mounted spout, two cross handles and an exposed chrome shower riser on the -X end wall, head ~9.5 "
+            f"above the floor; straight curtain rod (r 0.065, centre {rz} above the floor, {ry + hy:.2f} in from the "
+            f"apron face) with end flanges on both walls. CleanTub = the whole inside (scrub). Chrome fittings are "
+            f"non-colliding. Overall height {hi.z - lo.z:.2f} (rod flanges).")
+
+
+def medicine_cabinet(lib, name="MedicineCabinetA", W=2.4, H=3.3):
+    hx = W / 2
+    bd = 0.165                                 # body (tray) depth out from the wall
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        body = a.rbox("Body", (-hx, -bd, 0.0), (hx, 0.0, H), "b3f_cab_paint", bev=0.035, seg=2)
+        cut = a.rbox("Cut", (-hx + 0.07, -bd - 0.1, 0.07), (hx - 0.07, -0.03, H - 0.07), "b3f_cab_paint", bev=0.02,
+                     seg=1)
+        bool_cut(a, body, cut)
+        for i, z in enumerate((1.15, 2.2)):     # two steel shelves inside
+            a.rbox(f"Shelf{i}", (-hx + 0.065, -bd + 0.02, z), (hx - 0.065, -0.025, z + 0.035), "b3f_cab_paint",
+                   bev=0.01, seg=1)
+        # door (moving): painted steel frame, mirror inset proud of it, knob on the right edge
+        dy0, dy1 = -0.245, -bd + 0.004
+        a.rbox("Door", (-hx + 0.045, dy0, 0.045), (hx - 0.045, dy1, H - 0.045), "b3f_cab_paint", bev=0.03, seg=2,
+               keep=True)
+        a.rbox("CleanMirror", (-hx + 0.15, dy0 - 0.008, 0.15), (hx - 0.15, dy0 + 0.02, H - 0.15), "mirror",
+               bev=0.012, seg=1)
+        disc(a, "DoorPull", (hx - 0.1, dy0 + 0.005, H * 0.5), (0, -1, 0),
+             [(0.03, 0), (0.03, 0.02), (0.05, 0.04), (0.05, 0.05), (0.03, 0.055)], "chrome", k=3, keep=True)
+        # piano hinge along the left edge (stays with the body)
+        a.tube("Hinge", (-hx + 0.05, dy1 - 0.01, 0.07), (-hx + 0.05, dy1 - 0.01, H - 0.07), 0.026, 0.026,
+               "chrome", seg=8)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (
+            f"1.5 studs/ft (Apt 3F). Old medicine cabinet, white painted steel, wall pivot (back centre, wall = +Y); "
+            f"{W} W x {H} H, {hi.y - lo.y:.2f} out from the wall (surface-mounted look, nothing behind the wall). "
+            f"MedicineCabinetA_Door is a moving part (hinge axis vertical at x = {-hx + 0.05:.3f}, y = "
+            f"{dy1 - 0.01 - (lo.y + hi.y) / 2:.3f} from the pivot, swings out to -Y); CleanMirror (mirror glass, "
+            f"wipe) and DoorPull move with it. Two shelves inside. Mount the bottom ~6.6 above the floor over the "
+            f"sink: pivot at floor + {6.6 + H / 2:.2f}.")
+
+
+def cloth_strip(a, role, cl, t, xs, swatch, ripple=0.0, end_in=0.03, zt=None):
+    """Cloth slab: centreline cl = [(y, z), ...] in the YZ plane, thickness t, extruded through stations xs.
+    The two end stations are pulled in by end_in and thinned (rounded side edges); ripple pushes the slab
+    out along its normal in a soft wave across x (scaled by how far down the leaf the point hangs)."""
+    n = len(cl)
+    nrm = []
+    for i in range(n):
+        p0, p1 = Vector(cl[max(i - 1, 0)]), Vector(cl[min(i + 1, n - 1)])
+        tg = (p1 - p0).normalized()
+        nrm.append(Vector((-tg.y, tg.x)))
+    bm = bmesh.new()
+    rings = []
+    zt = max(z for _y, z in cl) if zt is None else zt
+    for j, x in enumerate(xs):
+        end = j in (0, len(xs) - 1)
+        th = t * (0.55 if end else 1.0)
+        xx = x + (end_in if j == 0 else -end_in if end else 0.0)
+        u = (x - xs[0]) / (xs[-1] - xs[0])
+        ring = []
+        side = []
+        for i, (y, z) in enumerate(cl):
+            hang = min(1.0, max(0.0, (zt - z) / 1.2))
+            w = ripple * hang * math.sin(u * math.tau * 1.5 + 0.7)
+            p = Vector((y, z)) + nrm[i] * w
+            side.append(p)
+        outer = [bm.verts.new((xx, p.x + nrm[i].x * th / 2, p.y + nrm[i].y * th / 2)) for i, p in enumerate(side)]
+        inner = [bm.verts.new((xx, p.x - nrm[i].x * th / 2, p.y - nrm[i].y * th / 2)) for i, p in enumerate(side)]
+        rings.append(outer + inner[::-1])
+    m = len(rings[0])
+    for j in range(len(rings) - 1):
+        A, B = rings[j], rings[j + 1]
+        for i in range(m):
+            i2 = (i + 1) % m
+            bm.faces.new((A[i], A[i2], B[i2], B[i]))
+    for ring in (rings[0], rings[-1]):           # end caps as quad strips between the two faces
+        for i in range(n - 1):
+            bm.faces.new((ring[i], ring[i + 1], ring[m - 2 - i], ring[m - 1 - i]))
+    return a._finish(role, bm, swatch, recalc=True, sharp=70)
+
+
+def towel_bar(lib, name="TowelBarA", L=2.7, OUT=0.38):
+    fr = 0.15                                  # rosette radius
+    px = L / 2 - fr                            # post x
+    by, br = -(OUT - 0.07), 0.035              # bar centre y / bar radius
+    with lib.asset(name, category="Bath", collision="Box", pivot="wall") as a:
+        for sx in (-1, 1):
+            s = "L" if sx < 0 else "R"
+            disc(a, f"Rose{s}", (sx * px, 0, 0), (0, -1, 0), [(fr, 0), (fr, 0.025), (0.12, 0.055), (0.07, 0.085)],
+                 "chrome", k=4)
+            a.tube(f"Post{s}", (sx * px, -0.06, 0), (sx * px, by + 0.02, 0), 0.045, 0.038, "chrome", seg=10)
+            a.tube(f"Knob{s}", (sx * px, by + 0.025, 0), (sx * px, -OUT + 0.045, 0), 0.062, 0.062, "chrome", seg=10,
+                   cap_round=0.7)
+        a.tube("Bar", (-px, by, 0), (px, by, 0), br, br, "chrome", seg=10)
+        # towel folded in thirds lengthwise, hung over the bar: front leaf longer than the back one
+        t = 0.1
+        rc = br + t / 2 - 0.006                # centreline radius round the bar (inner face bites the bar)
+        fb, bb = -1.55, -1.3                   # leaf bottoms
+        front = [(by - rc - 0.035 * ((-z) / -fb) ** 2, z) for z in (fb, -1.2, -0.85, -0.5, -0.22, -0.06)]
+        arc = [(by + rc * math.cos(R(a_)), rc * math.sin(R(a_))) for a_ in (180, 150, 120, 90, 60, 30, 0)]
+        back = [(by + rc + 0.02 * ((-z) / -bb) ** 2, z) for z in (-0.06, -0.3, -0.7, -1.0, bb)]
+        cl = front + arc + back
+        xs = [-0.78 + 1.56 * i / 7 for i in range(8)]
+        cloth_strip(a, "Towel", cl, t, xs, "b3f_towel", ripple=0.022, zt=0.085)
+        # dobby band near each hem (a touch thicker so it shows on both faces; same direction as the leaf it sits on)
+        cloth_strip(a, "BandF", [(by - rc - 0.035 * (1.42 / 1.55) ** 2, -1.42), (by - rc - 0.035 * (1.31 / 1.55) ** 2, -1.31),
+                                 (by - rc - 0.035 * (1.2 / 1.55) ** 2, -1.2)], t + 0.014, xs, "b3f_towel_band",
+                    ripple=0.022, zt=0.085)
+        cloth_strip(a, "BandB", [(by + rc + 0.02 * (1.02 / 1.3) ** 2, -1.02), (by + rc + 0.02 * (1.1 / 1.3) ** 2, -1.1),
+                                 (by + rc + 0.02 * (1.18 / 1.3) ** 2, -1.18)], t + 0.014, xs, "b3f_towel_band",
+                    ripple=0.022, zt=0.085)
+        chrome_no_collide(a)
+        bpy.context.view_layer.update()
+        lo, hi = bbox(a.parts)
+        a.rec["notes"] = (
+            f"1.5 studs/ft (Apt 3F). Chrome towel bar {L} long on two posts {OUT} off the wall, with a folded pale blue "
+            f"bath towel hung over it; wall pivot (back centre, wall = +Y). The bar is {0 - (lo.z + hi.z) / 2:.2f} above "
+            f"the pivot: mount the bar ~5.4 above the floor -> pivot at floor + {5.4 - (0 - (lo.z + hi.z) / 2):.2f}. "
+            f"Chrome is non-colliding.")
+
+
 if __name__ == "__main__":
     lib = Library("gen_bath")
     toilet(lib)
@@ -1177,4 +1409,7 @@ if __name__ == "__main__":
     restroom_sign(lib, "RestroomSignMen", "men")
     restroom_sign(lib, "RestroomSignWomen", "women")
     restroom_sign(lib, "RestroomSignStaff", "staff")
+    tub_apron_shower(lib)
+    medicine_cabinet(lib)
+    towel_bar(lib)
     lib.finish()

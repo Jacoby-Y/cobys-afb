@@ -1,6 +1,7 @@
 {
  "generator": "kit_stairs",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_kit_stairs",
  "assets": [
   {
@@ -733,12 +734,12 @@
    "collision": "Box",
    "size": [
     12.0,
-    1.1200000047683716,
+    1.1200008392333984,
     1.2000000476837158
    ],
    "bottomCenter": [
-    126.91000366210938,
-    0.0,
+    6.0,
+    13.585000038146973,
     0.0
    ],
    "tris": 148,
@@ -749,8 +750,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      126.91000366210938,
-      0.0,
+      6.0,
+      13.585000038146973,
       0.6000000238418579
      ],
      "tris": 148,
@@ -766,13 +767,13 @@
    "category": "ShellStairs",
    "collision": "Box",
    "size": [
-    21.20001220703125,
-    1.1200000047683716,
+    21.200000762939453,
+    1.1200008392333984,
     1.2000000476837158
    ],
    "bottomCenter": [
-    146.00999450683594,
-    0.0,
+    25.100000381469727,
+    13.585000038146973,
     0.0
    ],
    "tris": 148,
@@ -783,8 +784,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      146.00999450683594,
-      0.0,
+      25.100000381469727,
+      13.585000038146973,
       0.6000000238418579
      ],
      "tris": 148,
@@ -800,13 +801,13 @@
    "category": "ShellPorch",
    "collision": "PreciseConvexDecomposition",
    "size": [
-    30.32000732421875,
-    12.029999732971191,
+    30.320003509521484,
+    12.029998779296875,
     15.300000190734863
    ],
    "bottomCenter": [
-    174.27000427246094,
-    0.0,
+    53.360002517700195,
+    13.584999084472656,
     0.0
    ],
    "tris": 4700,
@@ -817,8 +818,8 @@
      "material": "Concrete",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      1.2299995422363281,
+      53.36000061035156,
+      14.814998626708984,
       0.7599999904632568
      ],
      "tris": 132,
@@ -832,8 +833,8 @@
      "material": "Concrete",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      1.2149996757507324,
+      53.36000061035156,
+      14.799999237060547,
       0.5799999833106995
      ],
      "tris": 132,
@@ -847,8 +848,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      0.6449995040893555,
+      53.36000061035156,
+      14.229999542236328,
       8.146657943725586
      ],
      "tris": 1144,
@@ -862,8 +863,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      0.7149996757507324,
+      53.36000061035156,
+      14.299999237060547,
       13.5
      ],
      "tris": 12,
@@ -877,8 +878,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      0.7299997806549072,
+      53.36000061035156,
+      14.314998626708984,
       13.180929183959961
      ],
      "tris": 312,
@@ -892,8 +893,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      0.0,
+      53.36000061035156,
+      13.584999084472656,
       7.656041145324707
      ],
      "tris": 340,
@@ -907,8 +908,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      0.5275423526763916,
+      53.36000061035156,
+      14.112542152404785,
       13.776464462280273
      ],
      "tris": 12,
@@ -922,8 +923,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      0.5432238578796387,
+      53.36000061035156,
+      14.128223419189453,
       13.795682907104492
      ],
      "tris": 2604,
@@ -937,8 +938,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      174.27000427246094,
-      -4.935000419616699,
+      53.36000061035156,
+      8.649999618530273,
       12.050000190734863
      ],
      "tris": 12,
@@ -955,12 +956,12 @@
    "collision": "Box",
    "size": [
     1.399993896484375,
-    1.399999976158142,
+    1.3999996185302734,
     10.600000381469727
    ],
    "bottomCenter": [
-    192.6300048828125,
-    0.0,
+    71.72000122070312,
+    13.585000038146973,
     0.0
    ],
    "tris": 440,
@@ -971,8 +972,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      192.6300048828125,
-      0.0,
+      71.72000122070312,
+      13.585000038146973,
       5.300000190734863
      ],
      "tris": 440,
@@ -989,12 +990,12 @@
    "collision": "Box",
    "size": [
     30.5,
-    7.769999980926514,
+    7.770000457763672,
     16.399999618530273
    ],
    "bottomCenter": [
-    211.0800018310547,
-    0.0,
+    90.16999816894531,
+    13.584999084472656,
     0.0
    ],
    "tris": 2036,
@@ -1005,8 +1006,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      196.48001098632812,
-      -3.234999895095825,
+      75.56999969482422,
+      10.349998474121094,
       7.5
      ],
      "tris": 44,
@@ -1020,8 +1021,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      211.0800018310547,
-      -3.234999895095825,
+      90.16999816894531,
+      10.349998474121094,
       7.5
      ],
      "tris": 44,
@@ -1035,8 +1036,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      225.67999267578125,
-      -3.234999895095825,
+      104.7699966430664,
+      10.349998474121094,
       7.5
      ],
      "tris": 44,
@@ -1050,8 +1051,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      211.0800018310547,
-      0.11500000953674316,
+      90.16999816894531,
+      13.69999885559082,
       16.299999237060547
      ],
      "tris": 1144,
@@ -1065,8 +1066,8 @@
      "material": "Concrete",
      "transparency": 0,
      "center": [
-      211.0800018310547,
-      -3.234999895095825,
+      90.16999816894531,
+      10.349998474121094,
       0.22499999403953552
      ],
      "tris": 132,
@@ -1080,8 +1081,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      211.0800018310547,
-      -3.2350001335144043,
+      90.16999816894531,
+      10.349998474121094,
       0.5149999856948853
      ],
      "tris": 132,
@@ -1095,8 +1096,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      211.0800018310547,
-      0.04999995231628418,
+      90.16999816894531,
+      13.63499927520752,
       15.324999809265137
      ],
      "tris": 220,
@@ -1110,8 +1111,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      211.0800018310547,
-      0.09999990463256836,
+      90.16999816894531,
+      13.684999465942383,
       15.700000762939453
      ],
      "tris": 276,
@@ -1128,12 +1129,12 @@
    "collision": "Box",
    "size": [
     8.6199951171875,
-    0.6200000047683716,
+    0.6200008392333984,
     3.819999933242798
    ],
    "bottomCenter": [
-    233.13999938964844,
-    0.0,
+    112.2300033569336,
+    13.585000038146973,
     0.0
    ],
    "tris": 1056,
@@ -1144,8 +1145,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      233.13999938964844,
-      0.0,
+      112.2300033569336,
+      13.585000038146973,
       1.909999966621399
      ],
      "tris": 1056,
@@ -1161,13 +1162,13 @@
    "category": "ShellPorch",
    "collision": "Box",
    "size": [
-    12.6199951171875,
-    0.6200000047683716,
+    12.619999885559082,
+    0.6200027465820312,
     3.819999933242798
    ],
    "bottomCenter": [
-    246.25999450683594,
-    0.0,
+    6.309999942779541,
+    32.345001220703125,
     0.0
    ],
    "tris": 1408,
@@ -1178,8 +1179,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      246.25999450683594,
-      0.0,
+      6.309999942779541,
+      32.345001220703125,
       1.909999966621399
      ],
      "tris": 1408,
@@ -1195,13 +1196,13 @@
    "category": "ShellGarage",
    "collision": "Box",
    "size": [
-    27.900009155273438,
-    13.369999885559082,
+    27.900001525878906,
+    13.369998931884766,
     13.0
    ],
    "bottomCenter": [
-    269.0199966430664,
-    0.0,
+    29.070000171661377,
+    32.34499931335449,
     0.0
    ],
    "tris": 3700,
@@ -1212,8 +1213,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      -5.284999847412109,
+      29.06999969482422,
+      27.059999465942383,
       5.59250020980835
      ],
      "tris": 1384,
@@ -1227,8 +1228,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      -5.259999752044678,
+      29.06999969482422,
+      27.084999084472656,
       5.574999809265137
      ],
      "tris": 36,
@@ -1242,8 +1243,8 @@
      "material": "Glass",
      "transparency": 0.6,
      "center": [
-      269.0199890136719,
-      -5.259999752044678,
+      29.06999969482422,
+      27.084999084472656,
       9.78125
      ],
      "tris": 96,
@@ -1257,8 +1258,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      -5.259999752044678,
+      29.06999969482422,
+      27.084999084472656,
       0.04500000178813934
      ],
      "tris": 44,
@@ -1272,8 +1273,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      -5.2699995040893555,
+      29.06999969482422,
+      27.07499885559082,
       5.574999809265137
      ],
      "tris": 500,
@@ -1287,8 +1288,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      -5.045000076293945,
+      29.06999969482422,
+      27.299999237060547,
       5.574999809265137
      ],
      "tris": 280,
@@ -1302,8 +1303,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      0.739586353302002,
+      29.06999969482422,
+      33.08458709716797,
       6.200001239776611
      ],
      "tris": 464,
@@ -1317,8 +1318,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      0.5450000762939453,
+      29.06999969482422,
+      32.88999938964844,
       7.099999904632568
      ],
      "tris": 552,
@@ -1332,8 +1333,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      -4.934999942779541,
+      29.06999969482422,
+      27.40999984741211,
       12.350000381469727
      ],
      "tris": 96,
@@ -1347,8 +1348,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      -6.034999847412109,
+      29.06999969482422,
+      26.309999465942383,
       5.78000020980835
      ],
      "tris": 212,
@@ -1362,8 +1363,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      269.0199890136719,
-      -5.3949995040893555,
+      29.06999969482422,
+      26.94999885559082,
       5.434999942779541
      ],
      "tris": 36,
@@ -1379,13 +1380,13 @@
    "category": "ShellGarage",
    "collision": "Box",
    "size": [
-    27.9000244140625,
-    13.369999885559082,
+    27.89999771118164,
+    13.369998931884766,
     13.0
    ],
    "bottomCenter": [
-    299.4200134277344,
-    0.0,
+    59.46999931335449,
+    32.34499931335449,
     0.0
    ],
    "tris": 3700,
@@ -1396,8 +1397,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      0.6075000762939453,
+      59.470001220703125,
+      32.95249938964844,
       11.460000038146973
      ],
      "tris": 1384,
@@ -1411,8 +1412,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      0.5900003910064697,
+      59.470001220703125,
+      32.935001373291016,
       11.484999656677246
      ],
      "tris": 36,
@@ -1426,8 +1427,8 @@
      "material": "Glass",
      "transparency": 0.6,
      "center": [
-      299.4200134277344,
-      4.796250343322754,
+      59.470001220703125,
+      37.14125061035156,
       11.485000610351562
      ],
      "tris": 96,
@@ -1441,8 +1442,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      -4.939999580383301,
+      59.470001220703125,
+      27.404998779296875,
       11.485000610351562
      ],
      "tris": 44,
@@ -1456,8 +1457,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      0.5900003910064697,
+      59.470001220703125,
+      32.93499755859375,
       11.475000381469727
      ],
      "tris": 500,
@@ -1471,8 +1472,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      0.5900003910064697,
+      59.470001220703125,
+      32.93499755859375,
       11.699999809265137
      ],
      "tris": 280,
@@ -1486,8 +1487,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      0.739586353302002,
+      59.470001220703125,
+      33.08458709716797,
       6.200001239776611
      ],
      "tris": 464,
@@ -1501,8 +1502,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      0.5450000762939453,
+      59.470001220703125,
+      32.88999938964844,
       7.099999904632568
      ],
      "tris": 552,
@@ -1516,8 +1517,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      -4.934999942779541,
+      59.470001220703125,
+      27.40999984741211,
       12.350000381469727
      ],
      "tris": 96,
@@ -1531,8 +1532,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      -6.034999847412109,
+      59.470001220703125,
+      26.309999465942383,
       5.78000020980835
      ],
      "tris": 212,
@@ -1546,8 +1547,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      299.4200134277344,
-      -5.3949995040893555,
+      59.470001220703125,
+      26.94999885559082,
       5.434999942779541
      ],
      "tris": 36,
@@ -1563,13 +1564,13 @@
    "category": "ShellGarage",
    "collision": "Box",
    "size": [
-    2.5999755859375,
-    15.489999771118164,
+    2.600006103515625,
+    15.490001678466797,
     1.3948545455932617
    ],
    "bottomCenter": [
-    317.1700134277344,
-    0.0,
+    77.22000122070312,
+    32.34499931335449,
     0.0
    ],
    "tris": 544,
@@ -1580,8 +1581,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      317.1700134277344,
-      -0.6399998664855957,
+      77.22000122070312,
+      31.704998016357422,
       0.9698543548583984
      ],
      "tris": 80,
@@ -1595,8 +1596,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      317.1700134277344,
-      -1.2050001621246338,
+      77.22000122070312,
+      31.139999389648438,
       0.879854679107666
      ],
      "tris": 24,
@@ -1610,8 +1611,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      317.1700134277344,
-      -6.819999694824219,
+      77.22000122070312,
+      25.52499771118164,
       0.5898547172546387
      ],
      "tris": 132,
@@ -1625,8 +1626,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      317.1700134277344,
-      -0.13499999046325684,
+      77.22000122070312,
+      32.209999084472656,
       0.5698542594909668
      ],
      "tris": 132,
@@ -1640,8 +1641,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      317.1700134277344,
-      -6.5592875480651855,
+      77.22000122070312,
+      25.78571319580078,
       0.08742713928222656
      ],
      "tris": 32,
@@ -1655,8 +1656,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      317.1700134277344,
-      6.394999980926514,
+      77.22000122070312,
+      38.73999786376953,
       0.5548548698425293
      ],
      "tris": 44,
@@ -1670,8 +1671,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      317.1700134277344,
-      6.394999980926514,
+      77.22000122070312,
+      38.73999786376953,
       1.014854907989502
      ],
      "tris": 44,
@@ -1685,8 +1686,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      317.1700134277344,
-      6.394999980926514,
+      77.22000122070312,
+      38.73999786376953,
       0.0848546028137207
      ],
      "tris": 44,
@@ -1700,8 +1701,8 @@
      "material": "Neon",
      "transparency": 0,
      "center": [
-      317.69500732421875,
-      5.090000152587891,
+      77.7449951171875,
+      37.43499755859375,
       0.5848541259765625
      ],
      "tris": 12,
@@ -1718,12 +1719,12 @@
    "collision": "Box",
    "size": [
     26.0,
-    1.350000023841858,
+    1.3499984741210938,
     0.6600000262260437
    ],
    "bottomCenter": [
-    333.9700012207031,
-    0.0,
+    94.02000427246094,
+    32.34499740600586,
     0.0
    ],
    "tris": 56,
@@ -1734,8 +1735,8 @@
      "material": "Concrete",
      "transparency": 0,
      "center": [
-      333.9700012207031,
-      0.0,
+      94.02000427246094,
+      32.34499740600586,
       0.30000001192092896
      ],
      "tris": 44,
@@ -1749,8 +1750,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      333.9700012207031,
-      0.4749999940395355,
+      94.02000427246094,
+      32.81999969482422,
       0.6200000047683716
      ],
      "tris": 12,
@@ -1766,13 +1767,13 @@
    "category": "ShellGarage",
    "collision": "Box",
    "size": [
-    7.20001220703125,
-    1.600000023841858,
+    7.1999969482421875,
+    1.6000003814697266,
     0.30000001192092896
    ],
    "bottomCenter": [
-    353.07000732421875,
-    0.0,
+    113.12000274658203,
+    32.34500026702881,
     0.0
    ],
    "tris": 44,
@@ -1783,8 +1784,8 @@
      "material": "Concrete",
      "transparency": 0,
      "center": [
-      353.07000732421875,
-      0.0,
+      113.12000274658203,
+      32.345001220703125,
       0.15000000596046448
      ],
      "tris": 44,
@@ -1805,8 +1806,8 @@
     0.6000000238418579
    ],
    "bottomCenter": [
-    376.1700134277344,
-    0.0,
+    17.0,
+    65.08999633789062,
     0.0
    ],
    "tris": 572,
@@ -1817,8 +1818,8 @@
      "material": "Concrete",
      "transparency": 0,
      "center": [
-      376.1700134277344,
-      0.0,
+      17.0,
+      65.08999633789062,
       0.550000011920929
      ],
      "tris": 528,
@@ -1832,8 +1833,8 @@
      "material": "Concrete",
      "transparency": 0,
      "center": [
-      376.1700134277344,
-      0.0,
+      17.0,
+      65.08999633789062,
       0.2800000011920929
      ],
      "tris": 44,
@@ -1849,13 +1850,13 @@
    "category": "ShellPorch",
    "collision": "Box",
    "size": [
-    15.6199951171875,
-    0.6200000047683716,
+    15.620002746582031,
+    0.6199951171875,
     3.819999933242798
    ],
    "bottomCenter": [
-    403.4800109863281,
-    0.0,
+    44.310001373291016,
+    65.08999633789062,
     0.0
    ],
    "tris": 1672,
@@ -1866,8 +1867,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      403.4800109863281,
-      0.0,
+      44.310001373291016,
+      65.08999633789062,
       1.909999966621399
      ],
      "tris": 1672,
@@ -1883,13 +1884,13 @@
    "category": "ShellPorch",
    "collision": "Box",
    "size": [
-    8.1199951171875,
-    0.6200000047683716,
+    8.120002746582031,
+    0.6199951171875,
     3.819999933242798
    ],
    "bottomCenter": [
-    417.8500061035156,
-    0.0,
+    58.68000030517578,
+    65.08999633789062,
     0.0
    ],
    "tris": 1012,
@@ -1900,8 +1901,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      417.8500061035156,
-      0.0,
+      58.68000030517578,
+      65.08999633789062,
       1.909999966621399
      ],
      "tris": 1012,
@@ -1911,6 +1912,458 @@
     }
    },
    "notes": "Exterior balcony / deck railing, 7.5 long post centre to post centre, top 3.6. Stands on the deck top."
+  },
+  {
+   "name": "StairPrewarFlight8",
+   "category": "ShellStairs",
+   "collision": "Box",
+   "size": [
+    17.37000274658203,
+    5.850002288818359,
+    8.300000190734863
+   ],
+   "bottomCenter": [
+    73.92499923706055,
+    65.08999824523926,
+    0.0
+   ],
+   "tris": 2884,
+   "parts": {
+    "StairPrewarFlight8_Step01": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.12875366210938,
+      65.08999633789062,
+      0.31833332777023315
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step02": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      67.56625366210938,
+      65.08999633789062,
+      0.9099999666213989
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step03": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.00375366210938,
+      65.08999633789062,
+      1.5766665935516357
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step04": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      70.44125366210938,
+      65.08999633789062,
+      2.243333339691162
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step05": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      71.87875366210938,
+      65.08999633789062,
+      2.9099998474121094
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step06": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      73.31625366210938,
+      65.08999633789062,
+      3.576666831970215
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step07": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.75375366210938,
+      65.08999633789062,
+      4.243333339691162
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step08": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      76.19125366210938,
+      65.08999633789062,
+      4.909999847412109
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step09": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      77.62875366210938,
+      65.08999633789062,
+      5.576666831970215
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step10": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.06625366210938,
+      65.08999633789062,
+      6.243333339691162
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step11": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      80.50375366210938,
+      65.08999633789062,
+      6.909999847412109
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_Step12": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      81.91625213623047,
+      65.08999633789062,
+      7.576666831970215
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_st3f_nosing": {
+     "swatch": "st3f_nosing",
+     "color": "5C6061",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      73.31124877929688,
+      65.08999633789062,
+      4.25333309173584
+     ],
+     "tris": 528,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_st3f_terrazzo": {
+     "swatch": "st3f_terrazzo",
+     "color": "CEC9BE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.05999755859375,
+      65.08999633789062,
+      4.275833606719971
+     ],
+     "tris": 1056,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_st3f_terrazzo_w": {
+     "swatch": "st3f_terrazzo_w",
+     "color": "BDB7AB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.05999755859375,
+      65.08999633789062,
+      4.270833492279053
+     ],
+     "tris": 144,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_st3f_soffit": {
+     "swatch": "st3f_soffit",
+     "color": "E0D8C6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.86547088623047,
+      65.08999633789062,
+      3.5916666984558105
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarFlight8_st3f_paint": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      73.92500305175781,
+      65.08999633789062,
+      4.150000095367432
+     ],
+     "tris": 1000,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Prewar walk-up stair flight (Apt 3F, 1.5 studs/ft): 12 risers of 0.6667 (8\"), 12 runs of 1.4375 (11.5\") = 17.25 long, total rise 8; the top tread is flush with the landing / floor (finish to finish), which starts at x = 17.25 from the bottom riser. 5.85 wide over the stringer flanges (5.41 clear). Steel-pan treads with a worn terrazzo insert and cast nosing, dark green enamel risers, closed C-channel stringers both sides (toes out), painted plaster soffit. Rises toward +X; open/well side = -Y (front), wall side = +Y. Each step is a kept solid block StairPrewarFlight8_StepNN (Box collision, clean stepping); inserts, nosings and stringers don't collide. Pair with StairPrewarRail8 (offset below), StairPrewarLanding, StairPrewarLandingRail. Offsets (x along the rise, y toward the wall side, z up): bottom riser line, flight centre line, floor (reference point R) at pivot + (-8.56, +0.00, +0.00); top: landing / floor edge at the flight centre line at pivot + (+8.69, +0.00, +8.00)."
+  },
+  {
+   "name": "StairPrewarRail8",
+   "category": "ShellStairs",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    18.419998168945312,
+    0.6200027465820312,
+    13.355796813964844
+   ],
+   "bottomCenter": [
+    94.31999969482422,
+    65.09000015258789,
+    0.0
+   ],
+   "tris": 2480,
+   "parts": {
+    "StairPrewarRail8_st3f_paint": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      94.31999969482422,
+      65.08999633789062,
+      6.677898406982422
+     ],
+     "tris": 2392,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarRail8_st3f_wood": {
+     "swatch": "st3f_wood",
+     "color": "3D281B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      94.34500122070312,
+      65.08999633789062,
+      8.783626556396484
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Railing for the open (well) side of StairPrewarFlight8: square painted steel balusters welded onto the stringer's top flange, steel core bar and a rounded dark varnished wood handrail 4.25 (34\") above the nosing line, cast-iron newel on the floor at the bottom, plain square steel post on the landing at the top. Built in the flight's frame: post centres at x = -0.3 and 17.25 + 0.3 from the bottom riser, on the line y = -2.815 (well side). Place at the StairPrewarFlight8 pivot + (+0.035, -2.815, +0.000) in the flight's axes (x along the rise, y toward the wall side), same turn. Offsets (x along the rise, y toward the wall side, z up): flight reference point R (bottom riser line, flight centre line, floor) at pivot + (-8.60, +2.82, +0.00)."
+  },
+  {
+   "name": "StairPrewarLanding",
+   "category": "ShellStairs",
+   "collision": "Box",
+   "size": [
+    13.5,
+    5.920001983642578,
+    1.0
+   ],
+   "bottomCenter": [
+    112.77999877929688,
+    65.09000205993652,
+    0.0
+   ],
+   "tris": 544,
+   "parts": {
+    "StairPrewarLanding_CleanFloorBorder": {
+     "swatch": "st3f_terrazzo_dk",
+     "color": "9C978D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      112.77999877929688,
+      65.19999694824219,
+      0.9424999952316284
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarLanding_CleanFloor": {
+     "swatch": "st3f_terrazzo",
+     "color": "CEC9BE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      112.77999877929688,
+      65.19999694824219,
+      0.9424999952316284
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarLanding_st3f_paint": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      112.77999877929688,
+      65.125,
+      0.48500001430511475
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarLanding_st3f_nosing": {
+     "swatch": "st3f_nosing",
+     "color": "5C6061",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      112.77999877929688,
+      62.24500274658203,
+      0.9199999570846558
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Half landing for the prewar switchback stair: 13.5 wide (two 5.85 flights + the 1.8 well) x 5.85 deep, finish top 1 above the bottom of the steel header. Front (-Y) = the nosing edge the flights meet: cast nosing, C-channel header, terrazzo finish (StairPrewarLanding_CleanFloor, darker border StairPrewarLanding_CleanFloorBorder), channel joists underneath. Back and sides go against the stair hall walls. Offsets (x along the edge, y back (away from the flights), z up): front nosing edge centre at the finish top (meets the flights' x = L line) at pivot + (+0.00, -2.89, +1.00)."
+  },
+  {
+   "name": "StairPrewarLandingRail",
+   "category": "ShellStairs",
+   "collision": "Box",
+   "size": [
+    1.779998779296875,
+    0.3000030517578125,
+    4.494034290313721
+   ],
+   "bottomCenter": [
+    122.91999816894531,
+    65.08999633789062,
+    0.0
+   ],
+   "tris": 180,
+   "parts": {
+    "StairPrewarLandingRail_st3f_wood": {
+     "swatch": "st3f_wood",
+     "color": "3D281B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      122.91999816894531,
+      65.08999633789062,
+      4.367016792297363
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StairPrewarLandingRail_st3f_paint": {
+     "swatch": "st3f_paint",
+     "color": "27342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      122.91999816894531,
+      65.08999633789062,
+      2.125
+     ],
+     "tris": 92,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Short guard rail across the stair well at a landing or floor edge: 2.02 post centre to post centre (between one flight's top post and the next flight's newel, both on the line 0.3 in from the nosing edge), top 4.5 (36\"). No posts of its own: the ends run into the flight rails' posts. Same balusters, core bar and wood handrail as StairPrewarRail8."
   }
- ]
+ ],
+ "buildHash": "31b4850f507a"
 }

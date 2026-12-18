@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib_common import Library, R, smooth_profile  # noqa: E402
 from palette import PALETTE  # noqa: E402
 from gen_cabinets import rrect, slab  # noqa: E402
+from gen_chairs import bar  # noqa: E402
 
 # swatches from the old house that the main palette does not have (yet); main session moves these to palette.py
 for _k, _v in {
@@ -654,6 +655,185 @@ def wet_floor_sign(lib, name="WetFloorSignA", W=1.0, H=2.0, tilt=12.0, T=0.05):
             a.tube(f"Pin{s}", (s * (tw - 0.1), 0, zt), (s * (tw + 0.01), 0, zt), 0.04, 0.04, "black", seg=6)
 
 
+# ------------------------------------------------------------------ Apt 3F (1.5 studs/ft)
+PALETTE.update({
+    "c3f_enamel_cr": ("E8DDBF", 0.3, 0.0, "SmoothPlastic", 0),    # cream enamelware, slightly yellowed
+    "c3f_enamel_trim": ("2F3B33", 0.35, 0.0, "SmoothPlastic", 0),  # dark green enamel rim trim
+    "c3f_bakelite": ("1C1B1A", 0.45, 0.0, "SmoothPlastic", 0),     # black bakelite handle / knob
+    "c3f_basket": ("D6DAD6", 0.55, 0.0, "SmoothPlastic", 0),       # white plastic laundry basket, gone grey
+    "c3f_denim": ("4D6584", 0.9, 0.0, "SmoothPlastic", 0),         # faded jeans
+    "c3f_tee": ("A9ABA8", 0.9, 0.0, "SmoothPlastic", 0),           # heather grey tee
+    "c3f_towel": ("A65A55", 0.92, 0.0, "SmoothPlastic", 0),        # faded maroon towel
+    "c3f_shirt": ("D8CFA9", 0.9, 0.0, "SmoothPlastic", 0),         # yellowed white button shirt
+})
+
+
+def loft(a, role, rings, sw, cap0=True, cap1=True, smooth=True, sharp=None):
+    """Bridge equal-length closed rings of 3D points (bottom to top), capped."""
+    bm = bmesh.new()
+    vs = [[bm.verts.new(p) for p in r] for r in rings]
+    n = len(rings[0])
+    for l1, l2 in zip(vs, vs[1:]):
+        for k in range(n):
+            bm.faces.new((l1[k], l1[(k + 1) % n], l2[(k + 1) % n], l2[k]))
+    if cap0:
+        bm.faces.new(vs[0][::-1])
+    if cap1:
+        bm.faces.new(vs[-1])
+    kw = {"sharp": sharp} if sharp is not None else {}
+    return a._finish(role, bm, sw, smooth=smooth, **kw)
+
+
+def rr_ring(w, d, r, z, segs=2):
+    return [(x, y, z) for x, y in _rr(w, d, r, segs)]
+
+
+def _rr(w, d, r, segs):
+    r = max(0.004, min(r, 0.49 * w, 0.49 * d))
+    pts = []
+    for cx, cy, a0 in ((w / 2 - r, d / 2 - r, 0), (-w / 2 + r, d / 2 - r, 90), (-w / 2 + r, -d / 2 + r, 180),
+                       (w / 2 - r, -d / 2 + r, 270)):
+        for k in range(segs + 1):
+            ang = R(a0 + 90 * k / segs)
+            pts.append((cx + r * math.cos(ang), cy + r * math.sin(ang)))
+    return pts
+
+
+def stovetop_kettle(lib, name="KettleStovetopA"):
+    """Old cream enamel stovetop kettle with dark green rim trim, a low swan spout and a fixed black bakelite
+    handle over the lid. ~0.95 dia body, 0.9 tall to the top of the handle. Spout -X, handle along X."""
+    with lib.asset(name, CAT, "Hull",
+                   notes="Apt 3F, 1.5 studs/ft: cream enamel stovetop kettle (dark green trim), black bakelite handle "
+                         "and lid knob, spout toward -X. ~1.3 long x 0.95 x 0.9 tall. Sits on a range grate (pivot = "
+                         "bottom centre).") as a:
+        body = [(0, 0.0), (0.4, 0.0), (0.455, 0.025), (0.47, 0.1), (0.455, 0.22), (0.4, 0.35), (0.3, 0.45),
+                (0.19, 0.5), (0.0, 0.5)]
+        a.lathe("Body", body, "c3f_enamel_cr", seg=12)
+        a.lathe("BaseRim", [(0.4, -0.0), (0.462, 0.0), (0.472, 0.07)], "c3f_enamel_trim", seg=12, closed=True)
+        # lid: domed enamel, trim ring, bakelite knob
+        a.lathe("Lid", [(0, 0.5), (0.215, 0.49), (0.22, 0.515), (0.15, 0.555), (0.0, 0.57)], "c3f_enamel_cr", seg=10)
+        a.lathe("LidRim", [(0.205, 0.482), (0.236, 0.49), (0.226, 0.522)], "c3f_enamel_trim", seg=10, closed=True)
+        a.lathe("Knob", [(0, 0.55), (0.055, 0.55), (0.07, 0.6), (0.06, 0.65), (0.0, 0.66)], "c3f_bakelite", seg=6)
+        # spout: tapered tube from low on the body angled up, a steeper tip, dark trim ring at the mouth
+        a.tube("Spout", (-0.3, 0, 0.16), (-0.58, 0, 0.42), 0.085, 0.055, "c3f_enamel_cr", seg=8)
+        a.tube("SpoutTip", (-0.57, 0, 0.41), (-0.66, 0, 0.53), 0.056, 0.045, "c3f_enamel_cr", seg=6)
+        a.lathe("SpoutLip", [(0.034, 0.0), (0.054, 0.0), (0.044, 0.03)], "c3f_enamel_trim", seg=6,
+                closed=True, loc=(-0.655, 0, 0.522), rot=(0, R(-36.9), 0))
+        # fixed handle: two steel posts rising from the shoulder, bakelite grip arching over the lid
+        for s in (-1, 1):
+            a.tube(f"Post{s}", (s * 0.29, 0, 0.43), (s * 0.245, 0, 0.82), 0.034, 0.026, "steel_dk", seg=6)
+        bar(a, "Grip", [(-0.27, 0, 0.8), (-0.12, 0, 0.88), (0.12, 0, 0.88), (0.27, 0, 0.8)],
+            [(0.085, 0.08), (0.095, 0.085), (0.095, 0.085), (0.085, 0.08)], "c3f_bakelite", hint=(0, 0, 1),
+            corner=0.035, cseg=1, cap=0.0)
+
+
+def _garment_slab(a, role, w, d, t, sw, loc, yaw=0.0, wav=0.0, surf=None):
+    """A folded garment: rounded-rect slab with soft rolled sides and a wavy (crumpled) top, draped over the
+    surface surf(x, y) -> z (sunk 0.04 into it) when given, else flat at loc z."""
+    c, s = math.cos(R(yaw)), math.sin(R(yaw))
+    out = []
+    for ins, z in ((0.0, -0.07), (0.0, t * 0.35), (0.03, t * 0.85), (0.08, t)):
+        ring = []
+        for k, (x, y) in enumerate(_rr(w - 2 * ins, d - 2 * ins, min(0.08, d * 0.3), 1)):
+            wx, wy = loc[0] + c * x - s * y, loc[1] + s * x + c * y
+            zz = z + wav * math.sin(3.1 * x + 2.3 * y + k) * max(z, 0) / t
+            zz += surf(wx, wy) if surf else loc[2]
+            ring.append((wx, wy, zz))
+        out.append(ring)
+    return loft(a, role, out, sw, sharp=80)
+
+
+def laundry_basket(lib, name="LaundryBasketA"):
+    """Cheap white plastic laundry basket (tapered, slotted walls = vertical ribs between a solid base band and a
+    rolled rim, hand-hold slots under the rim on the short ends) heaped with laundry: a crumpled pile of jeans,
+    a folded tee and a folded towel on top, and a shirt sleeve hanging over the front rim."""
+    L, D, H = 2.4, 1.6, 1.4
+    bl, bd = 2.1, 1.32           # outer footprint at the bottom
+    rim_lo = 1.22
+    with lib.asset(name, CAT, "Hull",
+                   notes="Apt 3F, 1.5 studs/ft: white plastic laundry basket 2.4 x 1.6 x 1.4 (rim), slotted walls and "
+                         "hand-hold slots on the short ends, heaped with clothes rising ~0.5 above the rim (overall "
+                         "~1.9 tall). Bedroom / bathroom floor. Pivot bottom centre.") as a:
+        def wall_wh(z):
+            f = z / H
+            return bl + (L - bl) * f, bd + (D - bd) * f
+
+        # base: solid tapered tray band 0..0.32 with a rolled bottom edge, floor inside
+        rings = []
+        for z, ins in ((0.0, 0.04), (0.035, 0.0), (0.32, 0.0), (0.32, 0.05), (0.08, 0.05)):
+            w, d = wall_wh(z)
+            rings.append(rr_ring(w - 2 * ins, d - 2 * ins, 0.22, z))
+        loft(a, "Base", rings, "c3f_basket")
+        # mid band and rim: rings of wall section (outer / inner) so they read as moulded bands
+        def band(role, z0, z1, out=0.0, t=0.05):
+            w0, d0 = wall_wh(z0)
+            w1, d1 = wall_wh(z1)
+            rs = [rr_ring(w0 + out, d0 + out, 0.24, z0), rr_ring(w1 + out, d1 + out, 0.24, z1),
+                  rr_ring(w1 - 2 * t, d1 - 2 * t, 0.22, z1), rr_ring(w0 - 2 * t, d0 - 2 * t, 0.22, z0)]
+            return loft(a, role, rs + [rs[0]], "c3f_basket", cap0=False, cap1=False)
+        band("Mid", 0.74, 0.84)
+        # rim: rolled lip, a little proud of the wall
+        w0, d0 = wall_wh(rim_lo)
+        rs = [rr_ring(w0 + 0.02, d0 + 0.02, 0.25, rim_lo), rr_ring(L + 0.06, D + 0.06, 0.27, H - 0.06),
+              rr_ring(L + 0.04, D + 0.04, 0.27, H), rr_ring(L - 0.1, D - 0.1, 0.24, H),
+              rr_ring(w0 - 0.1, d0 - 0.1, 0.22, rim_lo)]
+        loft(a, "Rim", rs + [rs[0]], "c3f_basket", cap0=False, cap1=False)
+        # ribs: slim posts on the tapered wall between base, mid band and rim (the gaps are the slots)
+        def rib(role, x, y, nx, ny, z0, z1):
+            pts = []
+            for z in (z0, z1):
+                w, d = wall_wh(z)
+                px = x * w / L if nx == 0 else nx * w / 2
+                py = y * d / D if ny == 0 else ny * d / 2
+                tx, ty = (0.045, 0.0) if nx == 0 else (0.0, 0.045)
+                ix, iy = -nx * 0.05, -ny * 0.05
+                pts.append([(px - tx, py - ty, z), (px + tx, py + ty, z), (px + tx + ix, py + ty + iy, z),
+                            (px - tx + ix, py - ty + iy, z)])
+            return loft(a, role, pts, "c3f_basket", smooth=False)
+        for z0, z1, tag in ((0.3, 0.76, "Lo"), (0.82, rim_lo + 0.02, "Hi")):
+            for i in range(9):
+                x = -0.9 + i * 0.225
+                for s in (-1, 1):
+                    rib(f"Rib{tag}L{i}{s}", x, 0, 0, s, z0, z1)
+            for i in range(5):
+                y = -0.5 + i * 0.25
+                for s in (-1, 1):
+                    if tag == "Hi" and abs(y) < 0.3:
+                        continue                         # hand-hold slot under the rim on the short ends
+                    rib(f"Rib{tag}S{i}{s}", 0, y, s, 0, z0, z1)
+        # laundry heap: crumpled mound filling the basket, peaking above the rim (one height field, so the
+        # garments on top can follow it)
+        hw, hd = wall_wh(1.1)
+        hw, hd = hw / 2 - 0.05, hd / 2 - 0.05
+
+        def heap_z(x, y):
+            X = x + 0.1
+            f = min(1.0, math.hypot(X / hw, y / hd))
+            th = math.atan2(y, X)
+            bump = (0.06 * math.sin(3 * th + 8.5 * (1 - f)) + 0.04 * f * math.sin(5 * th - 5 * (1 - f))) * min(1, 3 * f)
+            return 1.05 + 0.6 * (1 - f * f) ** 0.8 + bump * (0.4 + f)
+
+        heap = []
+        nr = 5
+        for j in range(nr):
+            f = 1 - j / nr
+            heap.append([(x, y, heap_z(x, y)) for x, y in _rr(2 * hw * f, 2 * hd * f, 0.3 * f, 3)])
+        heap.append([(x * 0.02 - 0.1, y * 0.02, heap_z(-0.1, 0) + 0.01) for x, y in _rr(2 * hw, 2 * hd, 0.3, 3)])
+        bw, bdd = wall_wh(0.4)
+        heap.insert(0, [(x, y, 0.4) for x, y in _rr(bw - 0.12, bdd - 0.12, 0.25, 3)])
+        loft(a, "Heap", heap, "c3f_denim", sharp=55)
+        # folded tee and towel on top, a shirt slumped over the front rim with a hanging sleeve
+        _garment_slab(a, "Tee", 0.95, 0.7, 0.08, "c3f_tee", (0.45, 0.1, 0), yaw=-14, wav=0.02, surf=heap_z)
+        _garment_slab(a, "Towel", 1.05, 0.55, 0.11, "c3f_towel", (-0.25, 0.2, 0), yaw=22, wav=0.02, surf=heap_z)
+        sl = [(-0.55, -0.35, 1.5), (-0.62, -0.72, 1.44), (-0.66, -0.86, 1.3), (-0.7, -0.9, 1.02), (-0.74, -0.86, 0.82)]
+        sl[0] = (sl[0][0], sl[0][1], heap_z(sl[0][0], sl[0][1]))
+        bar(a, "Sleeve", sl, [(0.26, 0.08), (0.24, 0.08), (0.21, 0.075), (0.18, 0.07), (0.17, 0.07)], "c3f_shirt",
+            hint=(0, -1, 1), corner=0.034, cseg=2, cap=0.0)
+        bar(a, "Cuff", [sl[-1], (sl[-1][0] - 0.01, sl[-1][1] + 0.01, sl[-1][2] - 0.12)], (0.19, 0.085), "c3f_shirt",
+            hint=(0, -1, 1), corner=0.035, cseg=2, cap=0.015)
+        _garment_slab(a, "Shirt", 0.75, 0.55, 0.08, "c3f_shirt", (-0.5, -0.3, 0), yaw=-8, wav=0.03, surf=heap_z)
+
+
 # ------------------------------------------------------------------ main
 if __name__ == "__main__":
     lib = Library("gen_clutter")
@@ -696,4 +876,6 @@ if __name__ == "__main__":
     coffee_cup(lib)
     desk_tray(lib)
     wet_floor_sign(lib)
+    stovetop_kettle(lib)
+    laundry_basket(lib)
     lib.finish()

@@ -4,16 +4,16 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 
 | Family | Asset ID | Notes |
 |---|---|---|
-| gen_bath | 73708055313801 | buildHash 3a57cf735fbe · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
-| gen_beds | 126992142918364 | |
+| gen_bath | 73708055313801 | buildHash e2a013dd4d78 · Apt 3F revision, 2026-12-18, account 11674443222 |
+| gen_beds | 126992142918364 | buildHash eb4e5e492116 · Apt 3F revision, 2026-12-18, account 11674443222 |
 | gen_bins | 101178406724170 | buildHash ba6bd7ffd359 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_cabinets | 108345657947308 | buildHash 9e63a3a042a8 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_chairs | 93459284568355 | rev 2 since (ID not recorded) |
-| gen_clutter | 101055761193253 | buildHash 588f759e6cc7 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
+| gen_clutter | 101055761193253 | buildHash 9d338f50ed8d · Apt 3F revision, 2026-12-18, account 11674443222 |
 | gen_electronics | 108732552823769 | buildHash 1fcd7d49ee98 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_fence | 122396536491425 | |
 | gen_frames | 133829776294972 | |
-| gen_kitchen_appliances | 133409274447356 | |
+| gen_kitchen_appliances | 133409274447356 | buildHash 85888dd3ddc9 · Apt 3F revision, 2026-12-18, account 11674443222 |
 | gen_landscape | 127533983932181 | |
 | gen_laundry | 73464077074765 | buildHash 8958094118ae · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | gen_lighting | 106190800194799 | rev 3 since (ID not recorded) |
@@ -26,16 +26,19 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | gen_play_patio | 117420542010136 | |
 | gen_shelving | 76287020516144 | |
 | gen_shrubs | 76887933811985 | |
-| gen_soft | 94507238220324 | buildHash d4806d293695 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
+| gen_soft | 94507238220324 | buildHash b308418fe08b · Apt 3F revision, 2026-12-18, account 11674443222 |
 | gen_street | 116678079238997 | |
-| gen_tables | 93899112046256 | rev 2 since (ID not recorded) |
+| gen_tables | 93899112046256 | buildHash 167596657331 · Apt 3F revision, 2026-12-18, account 11674443222 |
 | gen_trees | 75712663451711 | revised in place |
 | gen_upholstery | 79464326819124 | |
 | kit_office | 110851943432317 | buildHash 62c66e6f80b5 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
 | kit_openings | 128859736068675 | |
 | kit_roof | — | not recorded |
-| kit_stairs | 82905627155191 | |
+| kit_stairs | 82905627155191 | buildHash 31b4850f507a · Apt 3F revision, 2026-12-18, account 11674443222 |
 | kit_walls | 127940839976715 | buildHash dba7948b8698 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
+| gen_walkup_fixtures | 107270573512831 | buildHash 0faeea17ab83 · new, Apt 3F, 2026-12-18, account 11674443222 |
+| kit_walkup | 113386076548853 | buildHash f66244d98254 · new, Apt 3F, 2026-12-18, account 11674443222 |
+| kit_walkup_doors | 114851414547237 | buildHash ba67c2ef3145 · revision 2 (keyholes/key slot move with the leaf, chain hangs unhooked, rounder 3 on the 3F plate), 2026-12-18, account 11674443222 |
 
 ### Cinema families (2026-12-14, uploaded on the Cleaning Contracts place owner's account, user 11674443222)
 

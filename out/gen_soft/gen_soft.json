@@ -971,7 +971,72 @@
     }
    },
    "notes": "Commercial walk-off entrance mat 24 x 9 x 0.06: black rubber border with a ramped edge, charcoal ribbed carpet (ribs run along Y, the walking direction: lay it with Y through the doors). Carpet = EntryMatA_CleanRug (vacuum area). Pivot bottom centre, sits on the floor finish."
+  },
+  {
+   "name": "CurtainPanelA",
+   "category": "Soft",
+   "collision": "Box",
+   "size": [
+    6.299999237060547,
+    0.4282493591308594,
+    6.619999885559082
+   ],
+   "bottomCenter": [
+    29.649999618530273,
+    36.49999809265137,
+    0.0
+   ],
+   "tris": 2168,
+   "parts": {
+    "CurtainPanelA_s3f_cotton": {
+     "swatch": "s3f_cotton",
+     "color": "EAE2CF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.649999618530273,
+      36.5,
+      3.309999942779541
+     ],
+     "tris": 1976,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainPanelA_s3f_rod_w": {
+     "swatch": "s3f_rod_w",
+     "color": "EFEDE6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.649999618530273,
+      36.52263259887695,
+      6.450000286102295
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CurtainPanelA_s3f_rod_tip": {
+     "swatch": "s3f_rod_tip",
+     "color": "C9C7C0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.649999618530273,
+      36.52263259887695,
+      6.449999809265137
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Apt 3F, 1.5 studs/ft: pair of cream cotton curtain panels (rod pocket, ~2.4 flat width each, gathered to ~1.4 at the sides so the glass stays clear) on a white tension rod 6.3 long. 6.62 tall (hem to header): inside a sill 3.75 / head 10.5 reveal put the bottom at ~3.85. Pivot 'wall' = centre of the back face of the bounding box (back = +Y, mid-height, rod centred in X; rod centre is 3.14 above the pivot). Mount inside the reveal with the back ~0.15 off the glass; rod caps sit 0.15 into each jamb of a 6.0 opening. For the 5.25 bedroom window scale X by 0.875.",
+   "pivot": "wall"
   }
  ],
- "buildHash": "d4806d293695"
+ "buildHash": "b308418fe08b"
 }

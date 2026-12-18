@@ -242,6 +242,80 @@ def entry_mat(lib, name="EntryMatA", W=24.0, D=9.0):
         a._finish("CleanRug", bm, "mat_char")
 
 
+# ------------------------------------------------------------------ Apt 3F (1.5 studs/ft)
+PALETTE.update({
+    "s3f_cotton": ("EAE2CF", 0.92, 0.0, "SmoothPlastic", 0),    # cheap cream cotton curtain, a bit sun-faded
+    "s3f_rod_w": ("EFEDE6", 0.4, 0.1, "SmoothPlastic", 0),     # white enamelled tension rod
+    "s3f_rod_tip": ("C9C7C0", 0.7, 0.0, "SmoothPlastic", 0),   # grey rubber tension-rod end caps
+})
+
+
+def curtain_panel(a, role, xo, xi_top, xi_hem, folds, sw):
+    """One rod-pocket cotton panel gathered on the rod: outer edge at xo, inner (leading) edge at xi_top on the rod
+    flaring to xi_hem at the hem. Section = rounded wave (folds deepen toward the hem), real thickness, a
+    double-thick hem band and a fat rod pocket with a little header ruffle above the rod (rod centre at y = 0).
+    Rows: (z, fold amplitude, half thickness)."""
+    rows = [(0.0, 0.16, 0.036), (0.3, 0.155, 0.04), (0.34, 0.15, 0.024), (2.6, 0.125, 0.024),
+            (5.75, 0.075, 0.024), (6.25, 0.03, 0.08), (6.48, 0.03, 0.085), (6.62, 0.045, 0.03)]
+    per = 6
+    N = folds * per
+    bm = bmesh.new()
+    F, B = [], []
+    for z, amp, t in rows:
+        f = max(0.0, min(1.0, (6.25 - z) / 6.25))       # 0 at the rod, 1 at the hem
+        xi = xi_top + (xi_hem - xi_top) * f
+        fr, bk = [], []
+        for i in range(N + 1):
+            u = i / N
+            x = xo + (xi - xo) * u
+            ph = math.tau * i / per
+            # rounded wave: flattened sine reads as soft cloth folds rather than a zigzag
+            w = math.sin(ph)
+            w = math.copysign(abs(w) ** 0.7, w)
+            e = min(1.0, 4 * min(u, 1 - u) + 0.25)      # edges fold less (hemmed side turns)
+            k = 1.0 + 0.22 * math.sin(2.3 * (i // per) + 1.1 * xo)   # folds not all the same depth
+            y = amp * w * e * k
+            if z < 0.4:                                   # hem sways a touch
+                y += 0.025 * math.sin(math.tau * u * 1.3 + 0.6)
+            fr.append(bm.verts.new((x, y - t, z)))
+            bk.append(bm.verts.new((x, y + t, z)))
+        F.append(fr)
+        B.append(bk)
+    n = len(rows)
+    for j in range(n - 1):
+        for i in range(N):
+            bm.faces.new((F[j][i], F[j][i + 1], F[j + 1][i + 1], F[j + 1][i]))
+            bm.faces.new((B[j][i + 1], B[j][i], B[j + 1][i], B[j + 1][i + 1]))
+        bm.faces.new((F[j][0], F[j + 1][0], B[j + 1][0], B[j][0]))
+        bm.faces.new((F[j + 1][N], F[j][N], B[j][N], B[j + 1][N]))
+    for i in range(N):
+        bm.faces.new((F[-1][i], F[-1][i + 1], B[-1][i + 1], B[-1][i]))
+        bm.faces.new((F[0][i + 1], F[0][i], B[0][i], B[0][i + 1]))
+    return a._finish(role, bm, sw, sharp=70)
+
+
+def curtain_pair(lib, name="CurtainPanelA"):
+    """Pair of cheap cream cotton rod-pocket panels on a white tension rod, gathered to the sides so the glass is
+    clear. Sized for the 6.0-wide living-room window reveal (rod 6.3 incl. rubber caps pressed into the jambs);
+    scale X 0.875 for the 5.25 bedroom window. Each panel ~2.4 flat width gathered to ~1.4."""
+    rod_z, L = 6.45, 6.3
+    with lib.asset(name, category="Soft", collision="Box", pivot="wall",
+                   notes="Apt 3F, 1.5 studs/ft: pair of cream cotton curtain panels (rod pocket, ~2.4 flat width each, "
+                         "gathered to ~1.4 at the sides so the glass stays clear) on a white tension rod 6.3 long. "
+                         "6.62 tall (hem to header): inside a sill 3.75 / head 10.5 reveal put the bottom at ~3.85. "
+                         "Pivot 'wall' = centre of the back face of the bounding box (back = +Y, mid-height, rod centred "
+                         "in X; rod centre is 3.14 above the pivot). Mount inside the reveal with the back ~0.15 off the "
+                         "glass; rod caps sit 0.15 into each jamb of a 6.0 opening. For the 5.25 bedroom window scale "
+                         "X by 0.875.") as a:
+        for s, tag in ((-1, "L"), (1, "R")):
+            curtain_panel(a, f"Panel{tag}", s * 2.97, s * 1.55, s * 1.38, 5, "s3f_cotton")
+        a.tube("Rod", (-L / 2 + 0.12, 0, rod_z), (L / 2 - 0.12, 0, rod_z), 0.045, 0.045, "s3f_rod_w", seg=8)
+        a.tube("RodInner", (-1.2, 0, rod_z), (1.2, 0, rod_z), 0.052, 0.052, "s3f_rod_w", seg=8)   # telescoping sleeve
+        for s in (-1, 1):
+            a.lathe(f"Cap{s}", [(0, 0), (0.075, 0), (0.085, 0.03), (0.085, 0.1), (0.06, 0.15), (0, 0.15)], "s3f_rod_tip",
+                    seg=8, loc=(s * L / 2, 0, rod_z), rot=(0, -s * math.pi / 2, 0))
+
+
 if __name__ == "__main__":
     lib = Library("gen_soft")
     # bordered: border + thin inset line (field, border, line)
@@ -262,4 +336,5 @@ if __name__ == "__main__":
     towel_stool(lib)
     curtain(lib)
     entry_mat(lib)
+    curtain_pair(lib)
     lib.finish()

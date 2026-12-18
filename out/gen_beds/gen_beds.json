@@ -1,6 +1,7 @@
 {
  "generator": "gen_beds",
- "libraryVersion": 1,
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
  "importName": "_LibImport_gen_beds",
  "assets": [
   {
@@ -208,13 +209,13 @@
    "category": "Beds",
    "collision": "Box",
    "size": [
-    5.3600006103515625,
+    5.360000133514404,
     7.159999847412109,
     1.1499998569488525
    ],
    "bottomCenter": [
-    47.79317092895508,
-    0.0,
+    2.680000066757202,
+    14.40788459777832,
     0.0
    ],
    "tris": 596,
@@ -225,8 +226,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      47.79317092895508,
-      0.0,
+      2.680000066757202,
+      14.40788459777832,
       0.5749999284744263
      ],
      "tris": 596,
@@ -242,13 +243,13 @@
    "category": "Beds",
    "collision": "Box",
    "size": [
-    2.4000015258789062,
+    2.3999996185302734,
     1.25,
     0.5732851028442383
    ],
    "bottomCenter": [
-    54.17317199707031,
-    0.0,
+    9.0600004196167,
+    14.40788459777832,
     0.0
    ],
    "tris": 640,
@@ -259,8 +260,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      54.17317199707031,
-      0.0,
+      9.0600004196167,
+      14.40788459777832,
       0.28664255142211914
      ],
      "tris": 640,
@@ -276,13 +277,13 @@
    "category": "Beds",
    "collision": "Box",
    "size": [
-    5.933815002441406,
+    5.933816909790039,
     5.375530242919922,
     1.0147417783737183
    ],
    "bottomCenter": [
-    60.84008026123047,
-    0.0,
+    15.726908683776855,
+    14.40788459777832,
     0.0
    ],
    "tris": 1676,
@@ -293,8 +294,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      60.84008026123047,
-      0.0,
+      15.726908683776855,
+      14.40788459777832,
       0.5073708891868591
      ],
      "tris": 1676,
@@ -304,6 +305,131 @@
     }
    },
    "notes": "Place on BedSingleA: bottom centre at [-0.0, -1.37, 1.784] from the frame pivot (studs, frame facing -Y)."
+  },
+  {
+   "name": "BedQueenMetal",
+   "category": "Beds",
+   "collision": "Box",
+   "size": [
+    8.317489624023438,
+    10.265769958496094,
+    3.292715549468994
+   ],
+   "bottomCenter": [
+    25.352561950683594,
+    14.40788459777832,
+    0.0
+   ],
+   "tris": 5816,
+   "parts": {
+    "BedQueenMetal_CleanMattress": {
+     "swatch": "bd3f_mattress",
+     "color": "E4DECF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.352561950683594,
+      14.540769577026367,
+      2.3550000190734863
+     ],
+     "tris": 476,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BedQueenMetal_CleanDuvet": {
+     "swatch": "bd3f_duvet",
+     "color": "8396AA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.352561950683594,
+      13.140042304992676,
+      2.6722307205200195
+     ],
+     "tris": 3132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BedQueenMetal_CleanPillowL": {
+     "swatch": "bd3f_pillow",
+     "color": "EEEBE3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.63256072998047,
+      18.160770416259766,
+      3.0432639122009277
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BedQueenMetal_CleanPillowR": {
+     "swatch": "bd3f_pillow",
+     "color": "EEEBE3",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.052562713623047,
+      18.040769577026367,
+      3.0467758178710938
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BedQueenMetal_bd3f_steel": {
+     "swatch": "bd3f_steel",
+     "color": "2B2C2F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.352561950683594,
+      14.540769577026367,
+      0.8600000143051147
+     ],
+     "tris": 964,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BedQueenMetal_bd3f_glide": {
+     "swatch": "bd3f_glide",
+     "color": "161618",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.352561950683594,
+      14.540769577026367,
+      0.06499999761581421
+     ],
+     "tris": 368,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BedQueenMetal_bd3f_boxspring": {
+     "swatch": "bd3f_boxspring",
+     "color": "BEB6A5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.352561950683594,
+      14.540769577026367,
+      1.3799999952316284
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.5 studs/ft (Apt 3F). Queen 60 x 80 in on a black angle-iron frame, no headboard; foot (front) -Y, head +Y. Mattress top 2.85. Clean parts: CleanMattress, CleanDuvet, CleanPillowL, CleanPillowR (steam targets)."
   }
- ]
+ ],
+ "buildHash": "eb4e5e492116"
 }

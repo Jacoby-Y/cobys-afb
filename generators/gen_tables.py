@@ -597,6 +597,54 @@ def cafe_table(lib, name):
         a.lathe("Collar", [(0.0, 1.4), (0.14, 1.4), (0.14, 1.5), (0.0, 1.5)], "chrome", seg=20)
 
 
+# ------------------------------------------------------------------ Apt 3F (1.5 studs/ft)
+PALETTE.update({
+    "t3f_marble": ("E8E4DA", 0.35, 0.0, "SmoothPlastic", 0),     # white-marble-look laminate, slightly yellowed
+    "t3f_band": ("A9ACAB", 0.4, 0.75, "SmoothPlastic", 0),       # dull aluminium edge band
+    "t3f_iron": ("262628", 0.6, 0.3, "SmoothPlastic", 0),        # black cast iron
+})
+
+
+def bistro_table(lib, name):
+    """Thrift-store cafe/bistro table: 2'6" round marble-look laminate top in a ribbed aluminium edge band, on a
+    black cast-iron pedestal (turned column, 4-prong cross base with glides). 3.75 dia x 3.6 tall (29")."""
+    Rt, H = 1.875, 3.6
+    t = 0.12
+    zt = H - t
+    with lib.asset(name, CAT, collision="Box",
+                   notes="Apt 3F, 1.5 studs/ft: round bistro table, 2'6\" top (3.75 dia) x 29\" (3.6). White-marble-look "
+                         "laminate top in a dull aluminium edge band, black cast-iron pedestal on a 4-prong base "
+                         "(prongs on the diagonals) with rubber glides. Pivot bottom centre.") as a:
+        # laminate top (inside the band) and the band: a channel wrapping the edge, lip just proud of the top
+        ri = Rt - 0.045
+        a.lathe("Top", [(0, zt + 0.005), (ri, zt + 0.005), (ri, H - 0.008), (0, H - 0.008)], "t3f_marble", seg=32)
+        a.lathe("Band", [(ri - 0.02, H + 0.004), (Rt - 0.012, H + 0.004), (Rt, H - 0.012), (Rt, zt + 0.01),
+                         (ri - 0.02, zt)], "t3f_band", seg=36, closed=True)
+        # cast-iron spider under the top: hub plate + 4 flat arms screwed to the underside
+        a.lathe("Spider", [(0, zt - 0.1), (0.3, zt - 0.1), (0.36, zt - 0.05), (0.36, zt + 0.01), (0, zt + 0.01)],
+                "t3f_iron", seg=12)
+        for k in range(4):
+            ang = R(45 + 90 * k)
+            c, s = math.cos(ang), math.sin(ang)
+            bar(a, f"Arm{k}", [(0.25 * c, 0.25 * s, zt - 0.035), (1.15 * c, 1.15 * s, zt - 0.02)], [(0.14, 0.07), (0.1, 0.04)],
+                "t3f_iron", hint=(0, 0, 1), corner=0.012, cseg=1, cap=0.0)
+        # turned column: neck under the spider, slim shaft, ring mouldings, flared foot into the base hub
+        col = [(0.0, 0.3), (0.27, 0.3), (0.27, 0.42), (0.2, 0.5), (0.15, 0.66), (0.12, 0.9), (0.105, 1.4),
+               (0.155, 1.47), (0.105, 1.54), (0.095, 2.6), (0.105, 3.05), (0.145, 3.12), (0.11, 3.2), (0.14, zt - 0.08),
+               (0.0, zt - 0.08)]
+        a.lathe("Column", col, "t3f_iron", seg=12)
+        # 4-prong cross base on the diagonals: tapered cast legs arcing down from the hub to the glides
+        for k in range(4):
+            ang = R(45 + 90 * k)
+            c, s = math.cos(ang), math.sin(ang)
+            P = [(0.12, 0.3), (0.6, 0.26), (1.05, 0.13), (1.3, 0.085)]
+            bar(a, f"Prong{k}", [(r * c, r * s, z) for r, z in P],
+                [(0.2, 0.17), (0.16, 0.13), (0.125, 0.095), (0.12, 0.09)], "t3f_iron", hint=(0, 0, 1),
+                corner=0.03, cseg=1, cap=0.015)
+            a.lathe(f"Glide{k}", [(0, 0), (0.085, 0), (0.095, 0.025), (0.06, 0.1), (0, 0.1)], "rubber", seg=6,
+                    loc=(1.27 * c, 1.27 * s, 0))
+
+
 def crisp(lib):
     """Large flat faces must shade flat: mark every edge touching an axis-aligned face (within 0.5 degrees) as
     sharp when the other face turns by more than 5 degrees, so rolled edges don't smear a gradient across tops."""
@@ -636,5 +684,6 @@ if __name__ == "__main__":
     conference_table(lib, "ConferenceTableA")
     reception_desk(lib, "ReceptionDeskA")
     cafe_table(lib, "CafeTableA")
+    bistro_table(lib, "BistroTableA")
     crisp(lib)
     lib.finish()

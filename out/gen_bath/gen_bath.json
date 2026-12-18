@@ -568,13 +568,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    3.4100000858306885,
-    0.6062588691711426,
+    3.410003662109375,
+    0.6062592267990112,
     6.400000095367432
    ],
    "bottomCenter": [
-    1.7050000429153442,
-    8.262499570846558,
+    43.76102066040039,
+    0.0,
     0.0
    ],
    "tris": 1842,
@@ -585,8 +585,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      1.7050001621246338,
-      8.184370040893555,
+      43.76102066040039,
+      -0.07812961935997009,
       3.5
      ],
      "tris": 108,
@@ -600,8 +600,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      2.793750047683716,
-      8.24856948852539,
+      44.849769592285156,
+      -0.013930097222328186,
       3.5999999046325684
      ],
      "tris": 442,
@@ -615,8 +615,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      1.7050000429153442,
-      8.397499084472656,
+      43.76102066040039,
+      0.13499999046325684,
       5.3708648681640625
      ],
      "tris": 288,
@@ -630,8 +630,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      1.7049999237060547,
-      8.184370040893555,
+      43.76102066040039,
+      -0.07812961935997009,
       3.2100000381469727
      ],
      "tris": 216,
@@ -645,8 +645,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      1.7050000429153442,
-      8.226869583129883,
+      43.76102066040039,
+      -0.035629622638225555,
       2.7820000648498535
      ],
      "tris": 636,
@@ -660,8 +660,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      1.7050000429153442,
-      8.031869888305664,
+      43.76102066040039,
+      -0.23062962293624878,
       6.170000076293945
      ],
      "tris": 152,
@@ -682,8 +682,8 @@
     1.781385064125061
    ],
    "bottomCenter": [
-    9.90999984741211,
-    8.262499809265137,
+    4.0,
+    9.012499809265137,
     0.0
    ],
    "tris": 3904,
@@ -694,8 +694,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      7.909999847412109,
-      8.16249942779541,
+      2.0,
+      8.912500381469727,
       0.8810001611709595
      ],
      "tris": 502,
@@ -709,8 +709,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      11.90999984741211,
-      8.16249942779541,
+      6.0,
+      8.912500381469727,
       0.8810001611709595
      ],
      "tris": 502,
@@ -724,8 +724,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      9.90999984741211,
-      8.262499809265137,
+      4.0,
+      9.012499809265137,
       0.9500001668930054
      ],
      "tris": 728,
@@ -739,8 +739,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      9.90999984741211,
-      8.162500381469727,
+      4.0,
+      8.912500381469727,
       0.8410000801086426
      ],
      "tris": 620,
@@ -754,8 +754,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      9.990668296813965,
-      8.471490859985352,
+      4.0806684494018555,
+      9.221490859985352,
       1.2181925773620605
      ],
      "tris": 1192,
@@ -769,8 +769,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      9.90999984741211,
-      8.322500228881836,
+      4.0,
+      9.072500228881836,
       0.5549998879432678
      ],
      "tris": 360,
@@ -786,13 +786,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    1.0999984741210938,
+    1.1000003814697266,
     0.38500022888183594,
     1.7572219371795654
    ],
    "bottomCenter": [
-    16.96000099182129,
-    8.262499809265137,
+    11.050000190734863,
+    9.012499809265137,
     0.0
    ],
    "tris": 600,
@@ -803,8 +803,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      16.96000099182129,
-      8.295000076293945,
+      11.050000190734863,
+      9.045000076293945,
       1.0572220087051392
      ],
      "tris": 108,
@@ -818,8 +818,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      16.96000099182129,
-      8.135000228881836,
+      11.050000190734863,
+      8.885000228881836,
       1.1372220516204834
      ],
      "tris": 108,
@@ -833,8 +833,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      16.96000099182129,
-      8.207500457763672,
+      11.050000190734863,
+      8.957500457763672,
       0.9422221183776855
      ],
      "tris": 152,
@@ -848,8 +848,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      16.96000099182129,
-      8.128499984741211,
+      11.050000190734863,
+      8.878499984741211,
       0.9782897233963013
      ],
      "tris": 188,
@@ -863,8 +863,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      16.96000099182129,
-      8.257499694824219,
+      11.050000190734863,
+      9.007499694824219,
       0.1972220242023468
      ],
      "tris": 44,
@@ -881,13 +881,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    0.9399986267089844,
+    0.9400005340576172,
     0.6149997711181641,
     1.1265078783035278
    ],
    "bottomCenter": [
-    20.479999542236328,
-    8.262499809265137,
+    14.569999694824219,
+    9.012499809265137,
     0.0
    ],
    "tris": 948,
@@ -898,8 +898,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      20.479999542236328,
-      8.270513534545898,
+      14.569999694824219,
+      9.020513534545898,
       0.6265078783035278
      ],
      "tris": 620,
@@ -913,8 +913,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      20.479999542236328,
-      8.189746856689453,
+      14.569999694824219,
+      8.939746856689453,
       0.1301635503768921
      ],
      "tris": 156,
@@ -928,8 +928,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      20.479999542236328,
-      8.262499809265137,
+      14.569999694824219,
+      9.012499809265137,
       0.5551143884658813
      ],
      "tris": 172,
@@ -951,8 +951,8 @@
     0.7288000583648682
    ],
    "bottomCenter": [
-    23.670000076293945,
-    8.262499809265137,
+    17.760000228881836,
+    9.012499809265137,
     0.0
    ],
    "tris": 524,
@@ -963,8 +963,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      23.670000076293945,
-      8.282499313354492,
+      17.760000228881836,
+      9.032499313354492,
       0.3988000154495239
      ],
      "tris": 188,
@@ -978,8 +978,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      23.670000076293945,
-      8.144999504089355,
+      17.760000228881836,
+      8.894999504089355,
       0.5088000297546387
      ],
      "tris": 108,
@@ -993,8 +993,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      23.670000076293945,
-      8.192499160766602,
+      17.760000228881836,
+      8.942499160766602,
       0.16439999639987946
      ],
      "tris": 228,
@@ -1012,12 +1012,12 @@
    "collision": "Box",
    "size": [
     4.549999237060547,
-    0.6662554740905762,
+    0.6662559509277344,
     6.400000095367432
    ],
    "bottomCenter": [
-    28.665000915527344,
-    8.262500047683716,
+    22.7549991607666,
+    9.012499809265137,
     0.0
    ],
    "tris": 2154,
@@ -1028,8 +1028,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      28.4950008392334,
-      8.21436882019043,
+      22.584999084472656,
+      8.96436882019043,
       3.5
      ],
      "tris": 108,
@@ -1043,8 +1043,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      29.983749389648438,
-      8.21436882019043,
+      24.073749542236328,
+      8.96436882019043,
       3.112499713897705
      ],
      "tris": 754,
@@ -1058,8 +1058,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      28.4950008392334,
-      8.427497863769531,
+      22.584999084472656,
+      9.177497863769531,
       5.3708648681640625
      ],
      "tris": 288,
@@ -1073,8 +1073,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      28.665000915527344,
-      8.21436882019043,
+      22.7549991607666,
+      8.96436882019043,
       3.2100000381469727
      ],
      "tris": 216,
@@ -1088,8 +1088,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      28.665000915527344,
-      8.256868362426758,
+      22.7549991607666,
+      9.006868362426758,
       2.7820000648498535
      ],
      "tris": 636,
@@ -1103,8 +1103,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      28.665000915527344,
-      8.061868667602539,
+      22.7549991607666,
+      8.811868667602539,
       6.170000076293945
      ],
      "tris": 152,
@@ -1121,12 +1121,12 @@
    "collision": "Box",
    "size": [
     15.0,
-    2.6999998092651367,
+    2.700000286102295,
     2.1619958877563477
    ],
    "bottomCenter": [
-    7.5,
-    15.512499332427979,
+    35.029998779296875,
+    9.012500047683716,
     0.0
    ],
    "tris": 3948,
@@ -1137,8 +1137,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      2.5,
-      15.362499237060547,
+      30.029998779296875,
+      8.862499237060547,
       1.0809999704360962
      ],
      "tris": 218,
@@ -1152,8 +1152,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      7.5,
-      15.362499237060547,
+      35.029998779296875,
+      8.862499237060547,
       1.0809999704360962
      ],
      "tris": 218,
@@ -1167,8 +1167,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      12.5,
-      15.362499237060547,
+      40.029998779296875,
+      8.862499237060547,
       1.0809999704360962
      ],
      "tris": 218,
@@ -1182,8 +1182,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      7.5,
-      15.51249885559082,
+      35.029998779296875,
+      9.012499809265137,
       1.375
      ],
      "tris": 920,
@@ -1197,8 +1197,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      7.5,
-      15.362500190734863,
+      35.029998779296875,
+      8.862499237060547,
       1.0410000085830688
      ],
      "tris": 618,
@@ -1212,8 +1212,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      7.5,
-      15.916319847106934,
+      35.029998779296875,
+      9.416319847106934,
       1.508497953414917
      ],
      "tris": 1092,
@@ -1227,8 +1227,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      7.5,
-      15.966712951660156,
+      35.029998779296875,
+      9.466712951660156,
       1.838832139968872
      ],
      "tris": 216,
@@ -1242,8 +1242,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      7.5,
-      15.57249927520752,
+      35.029998779296875,
+      9.07249927520752,
       0.6549999713897705
      ],
      "tris": 448,
@@ -1264,8 +1264,8 @@
     5.5
    ],
    "bottomCenter": [
-    17.812999725341797,
-    15.512500762939453,
+    45.34299850463867,
+    9.012499809265137,
     0.0
    ],
    "tris": 744,
@@ -1276,8 +1276,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      17.812999725341797,
-      15.512500762939453,
+      45.34299850463867,
+      9.012499809265137,
       3.25
      ],
      "tris": 108,
@@ -1291,8 +1291,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      17.812999725341797,
-      15.687500953674316,
+      45.34299850463867,
+      9.1875,
       2.5
      ],
      "tris": 636,
@@ -1309,13 +1309,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    2.9926986694335938,
+    2.9926981925964355,
     0.3899993896484375,
     0.3726983964443207
    ],
    "bottomCenter": [
-    22.12234878540039,
-    15.512499809265137,
+    1.4963490962982178,
+    16.407499313354492,
     0.0
    ],
    "tris": 548,
@@ -1326,8 +1326,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      22.12234878540039,
-      15.512499809265137,
+      1.4963490962982178,
+      16.407499313354492,
       0.18634919822216034
      ],
      "tris": 548,
@@ -1349,8 +1349,8 @@
     0.3726983964443207
    ],
    "bottomCenter": [
-    28.365047454833984,
-    15.512499809265137,
+    7.739047050476074,
+    16.407499313354492,
     0.0
    ],
    "tris": 548,
@@ -1361,8 +1361,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      28.365047454833984,
-      15.512499809265137,
+      7.739047050476074,
+      16.407499313354492,
       0.18634919822216034
      ],
      "tris": 548,
@@ -1379,13 +1379,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    1.2690505981445312,
-    0.5850000381469727,
+    1.2690486907958984,
+    0.5849990844726562,
     1.5845247507095337
    ],
    "bottomCenter": [
-    33.74592208862305,
-    15.512500286102295,
+    13.11992073059082,
+    16.407501220703125,
     0.0
    ],
    "tris": 996,
@@ -1396,8 +1396,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      33.74592208862305,
-      15.522500038146973,
+      13.11992073059082,
+      16.417499542236328,
       0.9500000476837158
      ],
      "tris": 460,
@@ -1411,8 +1411,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      33.74592208862305,
-      15.545000076293945,
+      13.11992073059082,
+      16.440000534057617,
       0.7599999904632568
      ],
      "tris": 284,
@@ -1426,8 +1426,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      33.74592208862305,
-      15.545000076293945,
+      13.11992073059082,
+      16.440000534057617,
       0.949999988079071
      ],
      "tris": 96,
@@ -1441,8 +1441,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      33.74592208862305,
-      15.295000076293945,
+      13.11992073059082,
+      16.190000534057617,
       0.44999998807907104
      ],
      "tris": 44,
@@ -1456,8 +1456,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      33.74592208862305,
-      15.237500190734863,
+      13.11992073059082,
+      16.13250160217285,
       1.3499999046325684
      ],
      "tris": 68,
@@ -1471,8 +1471,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      33.74592208862305,
-      15.255001068115234,
+      13.11992073059082,
+      16.150001525878906,
       0.9900000095367432
      ],
      "tris": 44,
@@ -1494,8 +1494,8 @@
     2.7921204566955566
    ],
    "bottomCenter": [
-    39.11044692993164,
-    15.512499809265137,
+    18.484445571899414,
+    16.40750026702881,
     0.0
    ],
    "tris": 926,
@@ -1506,8 +1506,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      39.11044692993164,
-      15.412500381469727,
+      18.484445571899414,
+      16.307498931884766,
       1.3960602283477783
      ],
      "tris": 554,
@@ -1521,8 +1521,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      39.11044692993164,
-      15.65250015258789,
+      18.484445571899414,
+      16.547500610351562,
       1.3960602283477783
      ],
      "tris": 156,
@@ -1536,8 +1536,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      39.11044692993164,
-      15.467499732971191,
+      18.484445571899414,
+      16.362499237060547,
       0.19606025516986847
      ],
      "tris": 216,
@@ -1554,13 +1554,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    1.8921293020248413,
-    1.789999008178711,
+    1.8921279907226562,
+    1.7899999618530273,
     1.272515892982483
    ],
    "bottomCenter": [
-    0.9460646510124207,
-    22.90750026702881,
+    24.160511016845703,
+    16.40749979019165,
     0.0
    ],
    "tris": 1156,
@@ -1571,8 +1571,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      0.9460646510124207,
-      23.012500762939453,
+      24.160511016845703,
+      16.512500762939453,
       1.059999942779541
      ],
      "tris": 214,
@@ -1586,8 +1586,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      0.9460646510124207,
-      22.922969818115234,
+      24.160511016845703,
+      16.422969818115234,
       0.7749999761581421
      ],
      "tris": 310,
@@ -1601,8 +1601,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      0.9460646510124207,
-      22.897499084472656,
+      24.160511016845703,
+      16.397499084472656,
       0.681257963180542
      ],
      "tris": 588,
@@ -1616,8 +1616,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      0.9460646510124207,
-      23.77750015258789,
+      24.160511016845703,
+      17.27750015258789,
       0.574999988079071
      ],
      "tris": 44,
@@ -1634,13 +1634,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    3.892129421234131,
-    1.789999008178711,
+    3.8921279907226562,
+    1.7899999618530273,
     1.9725159406661987
    ],
    "bottomCenter": [
-    6.338194131851196,
-    22.90750026702881,
+    29.55263900756836,
+    16.40749979019165,
     0.0
    ],
    "tris": 2268,
@@ -1651,8 +1651,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      5.338193893432617,
-      23.012500762939453,
+      28.55263900756836,
+      16.512500762939453,
       1.059999942779541
      ],
      "tris": 214,
@@ -1666,8 +1666,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      7.338193893432617,
-      23.012500762939453,
+      30.55263900756836,
+      16.512500762939453,
       1.7599999904632568
      ],
      "tris": 214,
@@ -1681,8 +1681,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      6.338193893432617,
-      22.922969818115234,
+      29.55263900756836,
+      16.422969818115234,
       1.125
      ],
      "tris": 620,
@@ -1696,8 +1696,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      6.338193893432617,
-      22.897499084472656,
+      29.55263900756836,
+      16.397499084472656,
       1.0312579870224
      ],
      "tris": 1176,
@@ -1711,8 +1711,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      6.338193893432617,
-      23.77750015258789,
+      29.55263900756836,
+      17.27750015258789,
       0.8999999761581421
      ],
      "tris": 44,
@@ -1729,13 +1729,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    0.7999992370605469,
+    0.8000030517578125,
     0.07559967041015625,
     0.800000011920929
    ],
    "bottomCenter": [
-    11.184258460998535,
-    22.907499313354492,
+    34.398704528808594,
+    16.407499313354492,
     0.0
    ],
    "tris": 350,
@@ -1746,8 +1746,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      11.184258460998535,
-      22.915298461914062,
+      34.398704528808594,
+      16.415298461914062,
       0.4000000059604645
      ],
      "tris": 44,
@@ -1761,8 +1761,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      11.184258460998535,
-      22.879499435424805,
+      34.398704528808594,
+      16.379499435424805,
       0.4061223864555359
      ],
      "tris": 306,
@@ -1779,13 +1779,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    0.7999992370605469,
+    0.8000030517578125,
     0.07559967041015625,
     0.800000011920929
    ],
    "bottomCenter": [
-    14.484258651733398,
-    22.907499313354492,
+    37.69870376586914,
+    16.407499313354492,
     0.0
    ],
    "tris": 402,
@@ -1796,8 +1796,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      14.484258651733398,
-      22.915298461914062,
+      37.69870376586914,
+      16.415298461914062,
       0.4000000059604645
      ],
      "tris": 44,
@@ -1811,8 +1811,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      14.484258651733398,
-      22.879499435424805,
+      37.69870376586914,
+      16.379499435424805,
       0.4061223864555359
      ],
      "tris": 358,
@@ -1829,13 +1829,13 @@
    "category": "Bath",
    "collision": "Box",
    "size": [
-    0.7999992370605469,
+    0.8000030517578125,
     0.07559967041015625,
     0.800000011920929
    ],
    "bottomCenter": [
-    17.784257888793945,
-    22.907499313354492,
+    40.99870300292969,
+    16.407499313354492,
     0.0
    ],
    "tris": 560,
@@ -1846,8 +1846,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      17.784257888793945,
-      22.915298461914062,
+      40.99870300292969,
+      16.415298461914062,
       0.4000000059604645
      ],
      "tris": 44,
@@ -1861,8 +1861,8 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      17.794170379638672,
-      22.879499435424805,
+      41.00861358642578,
+      16.379499435424805,
       0.42632633447647095
      ],
      "tris": 516,
@@ -1873,7 +1873,231 @@
    },
    "notes": "Restroom door sign plate, wall pivot (back centre). Put it on the latch side of the door (or on the door), centre ~6.0 above the floor. Non-colliding.",
    "pivot": "wall"
+  },
+  {
+   "name": "BathtubApronShower",
+   "category": "Bath",
+   "collision": "Default",
+   "size": [
+    7.5,
+    3.7488021850585938,
+    10.147117614746094
+   ],
+   "bottomCenter": [
+    3.75,
+    24.17690086364746,
+    0.0
+   ],
+   "tris": 3880,
+   "parts": {
+    "BathtubApronShower_CleanTub": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.7750000953674316,
+      24.20690155029297,
+      1.3200000524520874
+     ],
+     "tris": 502,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "BathtubApronShower_porcelain": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.75,
+      24.17690086364746,
+      1.7207872867584229
+     ],
+     "tris": 494,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "BathtubApronShower_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.75,
+      23.70556640625,
+      5.318558692932129
+     ],
+     "tris": 2884,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "1.5 studs/ft (Apt 3F). Built-in 5 ft enamel alcove tub 7.5 x 2.25 x 3.75 with an apron front (-Y); back (+Y) and both ends go against walls (end walls at x = +-3.75 from the pivot, back wall at y = +1.875). Wall-mounted spout, two cross handles and an exposed chrome shower riser on the -X end wall, head ~9.5 above the floor; straight curtain rod (r 0.065, centre 10.0 above the floor, 0.24 in from the apron face) with end flanges on both walls. CleanTub = the whole inside (scrub). Chrome fittings are non-colliding. Overall height 10.15 (rod flanges)."
+  },
+  {
+   "name": "MedicineCabinetA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    2.3999996185302734,
+    0.2950000762939453,
+    3.299999952316284
+   ],
+   "bottomCenter": [
+    11.199999809265137,
+    24.176901817321777,
+    0.0
+   ],
+   "tris": 540,
+   "parts": {
+    "MedicineCabinetA_Door": {
+     "swatch": "b3f_cab_paint",
+     "color": "ECE8DE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.199999809265137,
+      24.121402740478516,
+      1.6500000953674316
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MedicineCabinetA_CleanMirror": {
+     "swatch": "mirror",
+     "color": "BFD3DC",
+     "material": "Glass",
+     "transparency": 0.1,
+     "center": [
+      11.199999809265137,
+      24.08540153503418,
+      1.6500000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MedicineCabinetA_DoorPull": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.299999237060547,
+      24.056901931762695,
+      1.649999976158142
+     ],
+     "tris": 116,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "MedicineCabinetA_b3f_cab_paint": {
+     "swatch": "b3f_cab_paint",
+     "color": "ECE8DE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.199999809265137,
+      24.241901397705078,
+      1.649999976158142
+     ],
+     "tris": 240,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MedicineCabinetA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.050000190734863,
+      24.153400421142578,
+      1.649999976158142
+     ],
+     "tris": 32,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "1.5 studs/ft (Apt 3F). Old medicine cabinet, white painted steel, wall pivot (back centre, wall = +Y); 2.4 W x 3.3 H, 0.29 out from the wall (surface-mounted look, nothing behind the wall). MedicineCabinetA_Door is a moving part (hinge axis vertical at x = -1.150, y = -0.024 from the pivot, swings out to -Y); CleanMirror (mirror glass, wipe) and DoorPull move with it. Two shelves inside. Mount the bottom ~6.6 above the floor over the sink: pivot at floor + 8.25.",
+   "pivot": "wall"
+  },
+  {
+   "name": "TowelBarA",
+   "category": "Bath",
+   "collision": "Box",
+   "size": [
+    2.6942367553710938,
+    0.49538421630859375,
+    1.6999995708465576
+   ],
+   "bottomCenter": [
+    16.24711799621582,
+    24.17690086364746,
+    0.0
+   ],
+   "tris": 1364,
+   "parts": {
+    "TowelBarA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.24711799621582,
+      24.235393524169922,
+      1.5528818368911743
+     ],
+     "tris": 608,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "TowelBarA_b3f_towel": {
+     "swatch": "b3f_towel",
+     "color": "B9CCD8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.24711799621582,
+      24.107107162475586,
+      0.8409910798072815
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TowelBarA_b3f_towel_band": {
+     "swatch": "b3f_towel_band",
+     "color": "8FA7B8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.24711799621582,
+      24.10816192626953,
+      0.3322588801383972
+     ],
+     "tris": 184,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.5 studs/ft (Apt 3F). Chrome towel bar 2.7 long on two posts 0.38 off the wall, with a folded pale blue bath towel hung over it; wall pivot (back centre, wall = +Y). The bar is 0.70 above the pivot: mount the bar ~5.4 above the floor -> pivot at floor + 4.70. Chrome is non-colliding.",
+   "pivot": "wall"
   }
  ],
- "buildHash": "3a57cf735fbe"
+ "buildHash": "e2a013dd4d78"
 }

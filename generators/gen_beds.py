@@ -1,7 +1,7 @@
 """F5 beds: bed frames and their soft goods (ASSET_LIB.md 4.1).
 
 Contents: BedQueenA, BedSingleA (frames), MattressQueenA, MattressSingleA, PillowQueenA, PillowSingleA,
-BlanketQueenA, BlanketSingleA. Sizes and heights copy the old Suburban House beds (HouseFurniture.py bed()).
+BlanketQueenA, BlanketSingleA, BedQueenMetal (Apt 3F, one asset: frame + bedding). Sizes and heights copy the old Suburban House beds (HouseFurniture.py bed()).
 
 Brief
 - Seen from standing height while steam-cleaning pillows and blankets and vacuuming round the bed.
@@ -31,6 +31,17 @@ import bmesh
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
 from lib_common import Library, R, bbox  # noqa: E402
+from mathutils import Matrix  # noqa: E402
+from palette import PALETTE  # noqa: E402
+
+PALETTE.update({
+    "bd3f_steel": ("2B2C2F", 0.5, 0.45, "SmoothPlastic", 0),     # black painted angle-iron frame
+    "bd3f_glide": ("161618", 0.6, 0.0, "SmoothPlastic", 0),      # black plastic glide cups
+    "bd3f_boxspring": ("BEB6A5", 0.92, 0.0, "SmoothPlastic", 0), # greyed beige fabric box spring
+    "bd3f_mattress": ("E4DECF", 0.9, 0.0, "SmoothPlastic", 0),   # aged off-white mattress ticking
+    "bd3f_duvet": ("8396AA", 0.92, 0.0, "SmoothPlastic", 0),     # faded blue duvet
+    "bd3f_pillow": ("EEEBE3", 0.9, 0.0, "SmoothPlastic", 0),     # white pillowcases
+})
 
 MATTRESS_Z = 1.45   # mattress bottom (deck top), old layout
 MATTRESS_T = 1.15   # mattress thickness -> top at 2.6
@@ -303,11 +314,114 @@ def bed_set(lib, size, W, L, head_h, fabric, blanket_sw, pil_w, nch, layout):
     layout.append(placed(lib, frame, fc))
 
 
+# ------------------------------------------------------------------ Apt 3F: BedQueenMetal
+# Brief: cheap NYC walk-up bedroom, seen from standing height while steam-cleaning. 1.5 studs/ft (Apt 3F).
+# Queen 60" x 80" -> 7.5 x 10. Plain black angle-iron frame on glides (no headboard, bare headboard brackets
+# at the head corners), fabric box spring, mattress top at ~2.85, rumpled faded-blue duvet turned back at the
+# head, two squashed white pillows. Head at +Y, foot (front) at -Y, like BedQueenA. Budget <= 6,000 tris.
+M_RAIL = 0.80         # angle-iron horizontal flange bottom
+M_BS0 = 0.88          # box spring bottom (on the flange)
+M_BS1 = 1.88          # box spring top
+M_MT = 0.97           # mattress thickness -> top 2.85
+
+
+def _xform(ob, M):
+    ob.data.transform(M)
+    ob.data.update()
+
+
+def duvet_bump(x, y, fx, y_foot):
+    """Rumpled top: two soft diagonal folds and a slow swell, faded to zero at the drape edges."""
+    def ridge(x0, y0, x1, y1, amp, w):
+        dx, dy = x1 - x0, y1 - y0
+        L2 = dx * dx + dy * dy
+        t = max(0.0, min(1.0, ((x - x0) * dx + (y - y0) * dy) / L2))
+        px, py = x0 + t * dx, y0 + t * dy
+        d2 = (x - px) ** 2 + (y - py) ** 2
+        env = math.sin(math.pi * t) ** 0.6
+        return amp * env * math.exp(-d2 / (w * w))
+    h = (ridge(-2.8, -2.6, 0.8, 1.5, 0.3, 0.65) + ridge(0.2, -4.4, 3.0, -1.2, 0.22, 0.55)
+         + ridge(-3.0, 2.0, -0.4, 0.7, 0.14, 0.5) + ridge(1.2, 1.9, 3.2, 0.2, 0.12, 0.45)
+         + 0.05 * math.sin(1.1 * x + 0.4) * math.sin(0.7 * y + 1.1))
+    wx = max(0.0, min(1.0, (fx - abs(x)) / 0.7))
+    wy = max(0.0, min(1.0, (y - y_foot) / 0.7))
+    w = (wx * wx * (3 - 2 * wx)) * (wy * wy * (3 - 2 * wy))
+    return h * w
+
+
+def bed_queen_metal(lib):
+    hx, hy = 3.75, 5.0
+    notes = ("1.5 studs/ft (Apt 3F). Queen 60 x 80 in on a black angle-iron frame, no headboard; foot (front) "
+             "-Y, head +Y. Mattress top 2.85. Clean parts: CleanMattress, CleanDuvet, CleanPillowL, CleanPillowR "
+             "(steam targets).")
+    with lib.asset("BedQueenMetal", category="Beds", collision="Box", notes=notes) as a:
+        st = "bd3f_steel"
+        # side rails: angle iron, horizontal flange under the box spring edge, vertical flange outside it
+        for sx in (-1, 1):
+            side = "L" if sx < 0 else "R"
+            x0, x1 = sorted((sx * (hx - 0.2), sx * (hx + 0.07)))
+            a.rbox(f"RailFlange{side}", (x0, -hy + 0.02, M_RAIL), (x1, hy - 0.02, M_BS0 + 0.005), st, bev=0.015)
+            x0, x1 = sorted((sx * (hx + 0.005), sx * (hx + 0.07)))
+            a.rbox(f"RailWeb{side}", (x0, -hy + 0.02, M_RAIL), (x1, hy - 0.02, M_BS0 + 0.24), st, bev=0.02)
+            # bare headboard bracket plate at the head corner, bolted to the rail web
+            x0, x1 = sorted((sx * (hx + 0.06), sx * (hx + 0.11)))
+            a.rbox(f"Bracket{side}", (x0, hy - 0.42, 0.55), (x1, hy - 0.04, 1.62), st, bev=0.02)
+            for bz in (0.78, 1.38):
+                a.tube(f"Bolt{side}{int(bz * 100)}", (sx * (hx + 0.1), hy - 0.23, bz), (sx * (hx + 0.15), hy - 0.23, bz),
+                       0.045, 0.04, st, seg=6)
+        # cross rails (vertical leg down, under the box spring) at the foot, middle and head
+        for i, yc in enumerate((-hy + 0.16, 0.0, hy - 0.16)):
+            a.rbox(f"Cross{i}", (-hx + 0.05, yc - 0.13, M_RAIL - 0.005), (hx - 0.05, yc + 0.13, M_RAIL + 0.07), st,
+                   bev=0.015)
+            a.rbox(f"CrossWeb{i}", (-hx + 0.05, yc + 0.07, M_RAIL - 0.2), (hx - 0.05, yc + 0.13, M_RAIL + 0.03), st,
+                   bev=0.015)
+        # telescoping sleeve where the two middle cross arms meet
+        a.rbox("Sleeve", (-0.45, -0.17, M_RAIL - 0.24), (0.45, 0.17, M_RAIL + 0.08), st, bev=0.02)
+        # legs: square tube under each corner and the middle of each side, on black glide cups
+        for sx in (-1, 1):
+            for sy, ly in (("F", -hy + 0.16), ("M", 0.0), ("H", hy - 0.16)):
+                lx = sx * (hx - 0.06)
+                side = f"{sy}{'L' if sx < 0 else 'R'}"
+                a.rbox(f"Leg{side}", (lx - 0.07, ly - 0.07, 0.1), (lx + 0.07, ly + 0.07, M_RAIL + 0.02), st, bev=0.02)
+                a.lathe(f"Glide{side}", [(0, 0), (0.125, 0), (0.125, 0.08), (0.08, 0.13), (0, 0.13)], "bd3f_glide",
+                        seg=8, loc=(lx, ly, 0))
+        # centre support: round adjustable post with a pad, under the sleeve
+        a.tube("CenterPost", (0, 0, 0.1), (0, 0, M_RAIL - 0.2), 0.055, 0.055, st, seg=8)
+        a.lathe("CenterPad", [(0, 0), (0.16, 0), (0.18, 0.03), (0.17, 0.09), (0.07, 0.13), (0, 0.13)], "bd3f_glide",
+                seg=10)
+        # box spring: plain fabric-covered box
+        a.rbox("BoxSpring", (-hx, -hy, M_BS0), (hx, hy, M_BS1), "bd3f_boxspring", bev=0.07, seg=2)
+        # mattress (piped edges, BedQueenA profile at this thickness)
+        T = M_MT
+        prof = [(-0.2, 0), (-0.09, 0.0), (-0.035, 0.025), (-0.01, 0.065), (0, 0.1), (-0.01, 0.135), (-0.03, 0.17),
+                (-0.02, T / 2), (-0.03, T - 0.17), (-0.01, T - 0.135), (0, T - 0.1), (-0.012, T - 0.065),
+                (-0.045, T - 0.03), (-0.1, T - 0.006), (-0.17, T)]
+        loft(a, "CleanMattress", "bd3f_mattress", prof, hx, hy, 0.2, 3, c=(0, 0, M_BS1 - 0.01), keep=True)
+        top = M_BS1 - 0.01 + T
+        # duvet: rumpled, turned back at the head, hanging part way down the mattress sides and foot
+        d = blanket_mesh(a, "CleanDuvet", "bd3f_duvet", hx, 2.35, -hy, top, t=0.12, rr=0.2, drop=0.62, fold=1.05,
+                         flat_a=17, flat_b=17, waves_a=2, waves_b=2.75)
+        fx = hx - 0.2
+        for v in d.data.vertices:
+            v.co.z += duvet_bump(v.co.x, v.co.y, fx, -hy + 0.2)
+        d.data.update()
+        # pillows: white, slightly squashed, a little askew
+        for role, cx, cy, ang, sq in (("CleanPillowL", -1.72, 3.62, 4.0, 0.13), ("CleanPillowR", 1.7, 3.5, -6.0, 0.09)):
+            p = pillow_mesh(a, role, "bd3f_pillow", 0, 0, 0, 3.2, 2.15, 0.5, ns=12, nt=8)
+            for v in p.data.vertices:
+                h0 = 0.5 * 0.34
+                if v.co.z > h0:  # head dent pressed into the top panel, off centre
+                    f = math.exp(-((v.co.x - 0.3) ** 2 / 1.1 + (v.co.y + 0.15) ** 2 / 0.5))
+                    v.co.z -= sq * f * (v.co.z - h0) / (0.5 * 0.66)
+            _xform(p, Matrix.Translation((cx, cy, top - 0.02)) @ Matrix.Rotation(R(ang), 4, "Z"))
+
+
 if __name__ == "__main__":
     lib = Library("gen_beds")
     layout = []
     bed_set(lib, "Queen", 7.6, 8.5, 5.0, "fab_linen", "blanket_m", 3.4, 8, layout)
     bed_set(lib, "Single", 5.6, 7.9, 4.6, "fab_grey", "blanket_2", 2.4, 6, layout)
+    bed_queen_metal(lib)
     with open(os.path.join(lib.out, "gen_beds.layout.json"), "w", encoding="utf-8") as fh:
         json.dump(layout, fh, indent=1)
     lib.finish()
