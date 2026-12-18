@@ -1081,15 +1081,15 @@
    "collision": "Box",
    "size": [
     3.319999933242798,
-    1.5200004577636719,
-    2.2507164478302
+    1.665085792541504,
+    2.441040515899658
    ],
    "bottomCenter": [
     1.659999966621399,
-    13.635000228881836,
+    13.707542896270752,
     0.0
    ],
-   "tris": 2464,
+   "tris": 8232,
    "parts": {
     "ShoeRack2Tier_blk_metal": {
      "swatch": "blk_metal",
@@ -1098,7 +1098,7 @@
      "transparency": 0,
      "center": [
       1.659999966621399,
-      13.635000228881836,
+      13.780085563659668,
       0.7649999856948853
      ],
      "tris": 392,
@@ -1113,55 +1113,70 @@
      "transparency": 0,
      "center": [
       1.659999966621399,
-      13.635000228881836,
-      0.7774999737739563
+      13.707559585571289,
+      0.7875738143920898
      ],
-     "tris": 320,
+     "tris": 664,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
     },
     "ShoeRack2Tier_wf_sneaker": {
      "swatch": "wf_sneaker",
-     "color": "4A5A78",
+     "color": "3F4C69",
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      0.6249999403953552,
-      13.604999542236328,
-      0.5705642700195312
+      0.7991034984588623,
+      13.748716354370117,
+      0.6770397424697876
      ],
-     "tris": 376,
+     "tris": 1140,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
     },
-    "ShoeRack2Tier_paint_w": {
-     "swatch": "paint_w",
-     "color": "F1EEE7",
+    "ShoeRack2Tier_wf_insole_grey": {
+     "swatch": "wf_insole_grey",
+     "color": "6A6763",
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      0.625,
-      13.605000495910645,
-      0.398000031709671
+      0.761992871761322,
+      14.17819881439209,
+      0.5185103416442871
      ],
-     "tris": 120,
+     "tris": 184,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
     },
-    "ShoeRack2Tier_wf_gap_dk": {
-     "swatch": "wf_gap_dk",
-     "color": "2B2C2E",
+    "ShoeRack2Tier_wf_outsole": {
+     "swatch": "wf_outsole",
+     "color": "2B2E36",
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      1.315999984741211,
-      14.00374984741211,
-      1.3819999694824219
+      0.8001255989074707,
+      13.734079360961914,
+      0.4129999876022339
      ],
-     "tris": 264,
+     "tris": 312,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShoeRack2Tier_wf_sole_cream": {
+     "swatch": "wf_sole_cream",
+     "color": "E3DCC8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.8001302480697632,
+      13.734085083007812,
+      0.6299304962158203
+     ],
+     "tris": 828,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
@@ -1172,11 +1187,26 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      2.049999952316284,
-      13.5600004196167,
-      0.47151726484298706
+      2.281468391418457,
+      13.774869918823242,
+      0.4722156822681427
      ],
-     "tris": 376,
+     "tris": 832,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShoeRack2Tier_fab_oat": {
+     "swatch": "fab_oat",
+     "color": "BFB29B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.280150890350342,
+      13.992500305175781,
+      0.4361172914505005
+     ],
+     "tris": 184,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
@@ -1187,11 +1217,11 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      1.7594000101089478,
-      13.610000610351562,
-      0.8980000019073486
+      2.45072603225708,
+      13.77486801147461,
+      0.9633728265762329
      ],
-     "tris": 240,
+     "tris": 928,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
@@ -1202,18 +1232,93 @@
      "material": "SmoothPlastic",
      "transparency": 0,
      "center": [
-      1.5449999570846558,
-      13.610000610351562,
-      1.8014860153198242
+      1.141381025314331,
+      13.712032318115234,
+      1.9141839742660522
      ],
-     "tris": 376,
+     "tris": 1200,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShoeRack2Tier_canvas": {
+     "swatch": "canvas",
+     "color": "C9BC9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.176844596862793,
+      14.16855239868164,
+      1.6147083044052124
+     ],
+     "tris": 184,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShoeRack2Tier_wf_boot_welt": {
+     "swatch": "wf_boot_welt",
+     "color": "3A281B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.140300989151001,
+      13.690011978149414,
+      1.5140738487243652
+     ],
+     "tris": 344,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShoeRack2Tier_wf_boot_dk": {
+     "swatch": "wf_boot_dk",
+     "color": "54392A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.138770580291748,
+      13.709020614624023,
+      1.9432744979858398
+     ],
+     "tris": 504,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShoeRack2Tier_kraft": {
+     "swatch": "kraft",
+     "color": "A88355",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.1618753671646118,
+      13.806190490722656,
+      2.0986297130584717
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShoeRack2Tier_fab_grey": {
+     "swatch": "fab_grey",
+     "color": "7C8088",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.520611524581909,
+      13.768537521362305,
+      1.405500054359436
+     ],
+     "tris": 312,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
     }
    },
-   "notes": "2-tier shoe rack 3.32 x 2.25 x 1.52: black tube frame, slatted shelves at 0.32 and 1.32, with sneakers, flats and boots on it (part of the model). Toes face the front (-Y). 1.5 studs/ft (Apt 3F)."
+   "notes": "2-tier shoe rack 3.32 x 2.44 x 1.67: black tube frame, slatted shelves at 0.32 and 1.32, with canvas sneakers and ballet flats below, work boots and pool slides on top (part of the model, paired and a little askew). Toes face the front (-Y). 1.5 studs/ft (Apt 3F)."
   }
  ],
- "buildHash": "0faeea17ab83"
+ "buildHash": "8c47fcb38c8b"
 }

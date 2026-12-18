@@ -1,0 +1,725 @@
+{
+ "generator": "gen_walkup_exterior",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_walkup_exterior",
+ "assets": [
+  {
+   "name": "WalkupExtMainGround",
+   "category": "KitWalkupExterior",
+   "collision": "Box",
+   "size": [
+    42.91999816894531,
+    4.199999809265137,
+    16.5
+   ],
+   "bottomCenter": [
+    21.459999084472656,
+    0.0,
+    0.0
+   ],
+   "tris": 1850,
+   "parts": {
+    "WalkupExtMainGround_Trim": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.459999084472656,
+      1.0999999046325684,
+      7.5
+     ],
+     "tris": 280,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainGround_Wall": {
+     "swatch": "tf_brick_red",
+     "color": "8E4634",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.23999786376953,
+      1.3499999046325684,
+      8.25
+     ],
+     "tris": 190,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainGround_Sign": {
+     "swatch": "tf_sign",
+     "color": "33423C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.98999786376953,
+      1.0649998188018799,
+      12.25
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainGround_Frame": {
+     "swatch": "tf_storefront_dk",
+     "color": "2C3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.98999786376953,
+      1.4499999284744263,
+      5.474999904632568
+     ],
+     "tris": 724,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainGround_Glass": {
+     "swatch": "tf_glass_shop",
+     "color": "2C3A45",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      19.98999786376953,
+      1.3899998664855957,
+      6.0
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "WalkupExtMainGround_Door": {
+     "swatch": "tf_door_wood",
+     "color": "5B3B28",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.919998168945312,
+      1.7999999523162842,
+      4.470000267028809
+     ],
+     "tris": 48,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainGround_Metal": {
+     "swatch": "tf_metal",
+     "color": "2F3236",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.98999786376953,
+      -0.1577165126800537,
+      7.135000228881836
+     ],
+     "tris": 480,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "WalkupExtMainGround_Awning": {
+     "swatch": "tf_awning",
+     "color": "2F5D4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.98999786376953,
+      -0.6000000238418579,
+      9.649999618530273
+     ],
+     "tris": 36,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Apt 3F walk-up, Main St face (front = Main St, u = 0 at the Oak Ave corner = Blender x 0, x = -u). Ground storey 16.5: bodega storefront, recessed shop door, awning, belt course. Blender bbox x -40.920..2.000, y -4.200..0.000, z 0.000..16.500 (corner at x 0, wall plane y 0)."
+  },
+  {
+   "name": "WalkupExtMainUpper",
+   "category": "KitWalkupExterior",
+   "collision": "Box",
+   "size": [
+    41.55000305175781,
+    0.9200000166893005,
+    16.0
+   ],
+   "bottomCenter": [
+    67.69499969482422,
+    0.0,
+    0.0
+   ],
+   "tris": 1126,
+   "parts": {
+    "WalkupExtMainUpper_Wall": {
+     "swatch": "tf_brick_red",
+     "color": "8E4634",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      67.69499969482422,
+      0.11500000953674316,
+      8.0
+     ],
+     "tris": 214,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainUpper_Frame": {
+     "swatch": "we_sash",
+     "color": "ECE4CF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      68.83000183105469,
+      0.3100000023841858,
+      7.125
+     ],
+     "tris": 480,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainUpper_Glass": {
+     "swatch": "tf_glass_up",
+     "color": "232E38",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      68.83000183105469,
+      0.3100000023841858,
+      7.099999904632568
+     ],
+     "tris": 36,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "WalkupExtMainUpper_Trim": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      68.83000183105469,
+      -0.04999999701976776,
+      7.590000152587891
+     ],
+     "tris": 396,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Apt 3F walk-up, Main St face (front = Main St, u = 0 at the Oak Ave corner = Blender x 0, x = -u). One 16-stud storey, 3 windows (floors 2, 4, 5; floor 3 in stand-ins). Blender bbox x -40.860..0.690, y -0.920..0.000, z 0.000..16.000 (corner at x 0, wall plane y 0)."
+  },
+  {
+   "name": "WalkupExtMainUpper3F",
+   "category": "KitWalkupExterior",
+   "collision": "Box",
+   "size": [
+    41.54999923706055,
+    0.9200000762939453,
+    16.0
+   ],
+   "bottomCenter": [
+    20.774999618530273,
+    10.739999771118164,
+    0.0
+   ],
+   "tris": 782,
+   "parts": {
+    "WalkupExtMainUpper3F_Wall": {
+     "swatch": "tf_brick_red",
+     "color": "8E4634",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.774999618530273,
+      10.854999542236328,
+      8.0
+     ],
+     "tris": 214,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainUpper3F_Trim": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.910001754760742,
+      10.6899995803833,
+      7.590000152587891
+     ],
+     "tris": 396,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainUpper3F_Frame": {
+     "swatch": "we_sash",
+     "color": "ECE4CF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.110000610351562,
+      11.049999237060547,
+      7.125
+     ],
+     "tris": 160,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainUpper3F_Glass": {
+     "swatch": "tf_glass_up",
+     "color": "232E38",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      22.110000610351562,
+      11.049999237060547,
+      7.099999904632568
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Apt 3F walk-up, Main St face (front = Main St, u = 0 at the Oak Ave corner = Blender x 0, x = -u). Floor 3 of the real map: columns A and C are open, the apartment's own windows sit behind. Blender bbox x -40.860..0.690, y -0.920..0.000, z 0.000..16.000 (corner at x 0, wall plane y 0)."
+  },
+  {
+   "name": "WalkupExtMainCornice",
+   "category": "KitWalkupExterior",
+   "collision": "Box",
+   "size": [
+    42.13999938964844,
+    1.2799997329711914,
+    3.5799999237060547
+   ],
+   "bottomCenter": [
+    66.62000274658203,
+    10.740000247955322,
+    0.0
+   ],
+   "tris": 898,
+   "parts": {
+    "WalkupExtMainCornice_Wall": {
+     "swatch": "tf_brick_red",
+     "color": "8E4634",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.52000427246094,
+      10.84000015258789,
+      1.524999976158142
+     ],
+     "tris": 872,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtMainCornice_Trim": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.62000274658203,
+      10.739999771118164,
+      3.2899999618530273
+     ],
+     "tris": 26,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Apt 3F walk-up, Main St face (front = Main St, u = 0 at the Oak Ave corner = Blender x 0, x = -u). Corbelled parapet and coping on the roof line. Blender bbox x -40.860..1.280, y -1.280..0.000, z 0.000..3.580 (corner at x 0, wall plane y 0)."
+  },
+  {
+   "name": "WalkupExtOakGround",
+   "category": "KitWalkupExterior",
+   "collision": "Box",
+   "size": [
+    111.69000244140625,
+    6.0,
+    16.5
+   ],
+   "bottomCenter": [
+    55.845001220703125,
+    22.3799991607666,
+    0.0
+   ],
+   "tris": 4764,
+   "parts": {
+    "WalkupExtOakGround_Trim": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.845001220703125,
+      22.3799991607666,
+      7.5
+     ],
+     "tris": 1379,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakGround_Wall": {
+     "swatch": "tf_brick_red",
+     "color": "8E4634",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      56.845001220703125,
+      24.6299991607666,
+      8.25
+     ],
+     "tris": 685,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakGround_Sign": {
+     "swatch": "tf_sign",
+     "color": "33423C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.0,
+      24.34499740600586,
+      12.25
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakGround_Frame": {
+     "swatch": "tf_storefront_dk",
+     "color": "2C3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.0,
+      24.290000915527344,
+      6.474999904632568
+     ],
+     "tris": 308,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakGround_Glass": {
+     "swatch": "tf_glass_shop",
+     "color": "2C3A45",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      13.0,
+      24.270000457763672,
+      6.474999904632568
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.1
+    },
+    "WalkupExtOakGround_Awning": {
+     "swatch": "tf_awning",
+     "color": "2F5D4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.0,
+      22.68000030517578,
+      9.649999618530273
+     ],
+     "tris": 36,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakGround_Metal": {
+     "swatch": "tf_metal",
+     "color": "2F3236",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.56324768066406,
+      23.197280883789062,
+      8.03499984741211
+     ],
+     "tris": 308,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "WalkupExtOakGround_Sash": {
+     "swatch": "we_sash",
+     "color": "ECE4CF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      67.81399536132812,
+      25.229999542236328,
+      8.5
+     ],
+     "tris": 1120,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakGround_WinGlass": {
+     "swatch": "tf_glass_up",
+     "color": "232E38",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      67.81399536132812,
+      25.244998931884766,
+      7.974999904632568
+     ],
+     "tris": 108,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "WalkupExtOakGround_Door": {
+     "swatch": "tf_door_wood",
+     "color": "5B3B28",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.23649597167969,
+      25.229999542236328,
+      7.300000190734863
+     ],
+     "tris": 128,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakGround_Iron": {
+     "swatch": "we_iron",
+     "color": "26282B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.77618408203125,
+      22.014053344726562,
+      5.550000190734863
+     ],
+     "tris": 576,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakGround_Lamp": {
+     "swatch": "we_lamp",
+     "color": "FFE6B5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      98.9365005493164,
+      23.729999542236328,
+      9.40999984741211
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Apt 3F walk-up, Oak Ave face (front = Oak Ave, u = 0 at the Main St corner = Blender x 0, x = +u). Ground storey 16.5: corner storefront, brick base with windows, stoop entrance with lamp. Blender bbox x -2.000..109.690, y -6.000..0.000, z 0.000..16.500 (corner at x 0, wall plane y 0).",
+   "light": {
+    "role": "Lamp",
+    "kind": "PointLight",
+    "brightness": 0.4,
+    "range": 14,
+    "color": "FFE2B8",
+    "shadows": false,
+    "part": "WalkupExtOakGround_Lamp"
+   }
+  },
+  {
+   "name": "WalkupExtOakUpper",
+   "category": "KitWalkupExterior",
+   "collision": "Box",
+   "size": [
+    110.3800048828125,
+    0.9199981689453125,
+    16.0
+   ],
+   "bottomCenter": [
+    55.19000244140625,
+    33.84000015258789,
+    0.0
+   ],
+   "tris": 3595,
+   "parts": {
+    "WalkupExtOakUpper_Wall": {
+     "swatch": "tf_brick_red",
+     "color": "8E4634",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.19000244140625,
+      33.95500183105469,
+      8.0
+     ],
+     "tris": 555,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakUpper_Frame": {
+     "swatch": "we_sash",
+     "color": "ECE4CF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.53499984741211,
+      34.150001525878906,
+      7.125
+     ],
+     "tris": 1600,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakUpper_Glass": {
+     "swatch": "tf_glass_up",
+     "color": "232E38",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      55.53499984741211,
+      34.150001525878906,
+      7.099999904632568
+     ],
+     "tris": 120,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "WalkupExtOakUpper_Trim": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.53499984741211,
+      33.790000915527344,
+      7.590000152587891
+     ],
+     "tris": 1320,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Apt 3F walk-up, Oak Ave face (front = Oak Ave, u = 0 at the Main St corner = Blender x 0, x = +u). One 16-stud storey, 10 windows (floors 2-5). Blender bbox x -0.690..109.690, y -0.920..0.000, z 0.000..16.000 (corner at x 0, wall plane y 0)."
+  },
+  {
+   "name": "WalkupExtOakCornice",
+   "category": "KitWalkupExterior",
+   "collision": "Box",
+   "size": [
+    110.97000122070312,
+    1.279998779296875,
+    3.5799999237060547
+   ],
+   "bottomCenter": [
+    55.48500061035156,
+    42.939998626708984,
+    0.0
+   ],
+   "tris": 2438,
+   "parts": {
+    "WalkupExtOakCornice_Wall": {
+     "swatch": "tf_brick_red",
+     "color": "8E4634",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.584999084472656,
+      43.03999710083008,
+      1.524999976158142
+     ],
+     "tris": 2412,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "WalkupExtOakCornice_Trim": {
+     "swatch": "limestone",
+     "color": "D4CCBB",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.48500061035156,
+      42.939998626708984,
+      3.2899999618530273
+     ],
+     "tris": 26,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Apt 3F walk-up, Oak Ave face (front = Oak Ave, u = 0 at the Main St corner = Blender x 0, x = +u). Corbelled parapet and coping on the roof line. Blender bbox x -1.280..109.690, y -1.280..0.000, z 0.000..3.580 (corner at x 0, wall plane y 0)."
+  },
+  {
+   "name": "WalkupFireEscape",
+   "category": "KitWalkupExterior",
+   "collision": "Box",
+   "size": [
+    22.0,
+    4.430000305175781,
+    55.499996185302734
+   ],
+   "bottomCenter": [
+    11.0,
+    53.79499816894531,
+    0.0
+   ],
+   "tris": 5612,
+   "parts": {
+    "WalkupFireEscape_Iron": {
+     "swatch": "we_iron",
+     "color": "26282B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.0,
+      53.79499816894531,
+      27.749998092651367
+     ],
+     "tris": 5612,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Apt 3F walk-up, Main St face (front = Main St, u = 0 at the Oak Ave corner = Blender x 0, x = -u). Fire escape over columns B-C, decks at 16.5 / 32.5 / 48.5 / 64.5 above the sidewalk (Blender z is height above the sidewalk), stowed drop ladder to 12.6 (clears the awning). y 0 = the body's wall plane. Blender bbox x -35.200..-13.200, y -4.930..-0.500, z 12.200..67.700 (corner at x 0, wall plane y 0)."
+  }
+ ],
+ "buildHash": "7101094e9953"
+}

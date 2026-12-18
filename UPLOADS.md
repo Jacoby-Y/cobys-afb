@@ -36,7 +36,8 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | kit_roof | — | not recorded |
 | kit_stairs | 82905627155191 | buildHash 31b4850f507a · Apt 3F revision, 2026-12-18, account 11674443222 |
 | kit_walls | 127940839976715 | buildHash dba7948b8698 · Big Boy Movies v2 revision, 2026-12-15, account 11674443222 |
-| gen_walkup_fixtures | 107270573512831 | buildHash 0faeea17ab83 · new, Apt 3F, 2026-12-18, account 11674443222 |
+| gen_walkup_fixtures | 107270573512831 | buildHash 8c47fcb38c8b · ShoeRack2Tier shoes remodelled (sneakers, boots, flats, slides), 2026-12-18, account 11674443222 |
+| gen_walkup_exterior | 78428673995190 | buildHash 7101094e9953 · new, Apt 3F exterior, 2026-12-18, account 11674443222 |
 | kit_walkup | 113386076548853 | buildHash f66244d98254 · new, Apt 3F, 2026-12-18, account 11674443222 |
 | kit_walkup_doors | 114851414547237 | buildHash ba67c2ef3145 · revision 2 (keyholes/key slot move with the leaf, chain hangs unhooked, rounder 3 on the 3F plate), 2026-12-18, account 11674443222 |
 

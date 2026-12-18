@@ -24,7 +24,12 @@ Brief
 - CoatHooksJacket (wall): oak rail, 3 cast-iron hooks, an olive work jacket hung by its collar (lofted cloth with
   drape folds, sleeves, placket, pocket flaps) and a canvas tote hung by its handles. <= 2,500.
 - IntercomHandsetA (wall): beige box with a speaker grille, 3 buttons, a handset in a side cradle, coiled cord.
-- ShoeRack2Tier (3.3 x 2.25 x 1.5): black tube frame, two slatted shelves, sneakers, boots and flats on it.
+- ShoeRack2Tier (3.3 x 1.5 deep, ~2.4 tall with the boots): black tube frame, two slatted shelves. Shoes are lofted
+  along the foot from profile tables (plan outline with a medial/lateral split, sole with toe spring, upper top line),
+  left and right mirrored, each pair a little askew. Navy canvas sneakers (cream vulcanised midsole, toe cap, dark
+  outsole line, tongue, criss-cross laces, real collar opening with insole), maroon ballet flats (bound top line,
+  thin sole), brown work boots (lug sole with heel block, welt, cap toe, laces up the shaft, pull loop), grey pool
+  slides with a black strap. ~1,000-1,300 tris a shoe.
 """
 
 import math
@@ -55,9 +60,14 @@ PALETTE.update({
     "wf_canvas": ("D6C9AB", 0.92, 0.0, "SmoothPlastic", 0),             # tote bag
     "wf_canvas_dk": ("2F3A4F", 0.9, 0.0, "SmoothPlastic", 0),           # tote handles (navy webbing)
     "wf_intercom": ("D9CDB0", 0.45, 0.0, "SmoothPlastic", 0),           # yellowed beige intercom plastic
-    "wf_sneaker": ("4A5A78", 0.8, 0.0, "SmoothPlastic", 0),             # faded navy sneaker upper
+    "wf_sneaker": ("3F4C69", 0.8, 0.0, "SmoothPlastic", 0),             # faded navy canvas sneaker upper
     "wf_boot": ("6B4A30", 0.6, 0.0, "SmoothPlastic", 0),                # brown leather boots
     "wf_flat_red": ("8E3434", 0.6, 0.0, "SmoothPlastic", 0),            # faded maroon flats
+    "wf_sole_cream": ("E3DCC8", 0.7, 0.0, "SmoothPlastic", 0),          # aged vulcanised sneaker rubber, laces
+    "wf_outsole": ("2B2E36", 0.8, 0.0, "SmoothPlastic", 0),             # sneaker outsole line, heel stripe
+    "wf_insole_grey": ("6A6763", 0.9, 0.0, "SmoothPlastic", 0),         # worn sneaker insole
+    "wf_boot_welt": ("3A281B", 0.6, 0.0, "SmoothPlastic", 0),           # boot welt
+    "wf_boot_dk": ("54392A", 0.55, 0.0, "SmoothPlastic", 0),            # boot cap toe + pull loop
     "wf_led_red": ("E0402F", 0.3, 0.0, "Neon", 0),
 })
 
@@ -721,31 +731,356 @@ def intercom(lib, name="IntercomHandsetA"):
 
 
 # ------------------------------------------------------------------ ShoeRack2Tier
-def shoe(a, role, x, y0, z, L, w, h, upper, sole, boot=0.0, toe_y=-1):
-    """One shoe on its sole at height z, heel at y0, toes toward -Y. boot > 0 adds a shaft of that height.
-    Side profile (u along the foot, top height, half width): low heel counter, collar, tongue, toe box."""
-    M = aim((x, y0, z), (0, toe_y, 0))     # local z -> along the foot, local y -> up
-    if boot:
-        prof = [(0.0, h + boot, 0.3), (0.06, h + boot, 0.36), (0.3, h + boot * 0.97, 0.38), (0.42, h * 0.95, 0.46),
-                (0.6, h * 0.62, 0.5), (0.8, h * 0.45, 0.48), (0.94, h * 0.3, 0.38), (1.0, h * 0.14, 0.22)]
+# Shoes are lofted along the foot: t = 0 at the heel, 1 at the toe. Each shoe kind is a table of profiles
+# (plan half-widths on the lateral / medial side, sole bottom with toe spring and heel, sole top, upper top) read
+# with a monotone cubic, so the shapes stay smooth without overshoot. The upper's cross-section is a superellipse
+# (boxy low, rounder on top); across the collar its top dips into a cup (wall, insole floor), so the opening is
+# real geometry, not a dark patch. Built for the wearer's left foot, mirrored for the right.
+def pchip(keys, t):
+    xs, ys = [k[0] for k in keys], [k[1] for k in keys]
+    n = len(xs)
+    if t <= xs[0]:
+        return ys[0]
+    if t >= xs[-1]:
+        return ys[-1]
+    d = [(ys[i + 1] - ys[i]) / (xs[i + 1] - xs[i]) for i in range(n - 1)]
+    m = [d[0]] + [0.0 if d[i - 1] * d[i] <= 0 else 2.0 / (1.0 / d[i - 1] + 1.0 / d[i]) for i in range(1, n - 1)] + [d[-1]]
+    i = max(j for j in range(n - 1) if xs[j] <= t)
+    h = xs[i + 1] - xs[i]
+    s = (t - xs[i]) / h
+    return ((2 * s ** 3 - 3 * s ** 2 + 1) * ys[i] + (s ** 3 - 2 * s ** 2 + s) * h * m[i] +
+            (-2 * s ** 3 + 3 * s ** 2) * ys[i + 1] + (s ** 3 - s ** 2) * h * m[i + 1])
+
+
+def smoothstep(e0, e1, x):
+    u = max(0.0, min(1.0, (x - e0) / (e1 - e0)))
+    return u * u * (3 - 2 * u)
+
+
+SHOES = {
+    # canvas low-top (navy canvas, cream rubber midsole + toe cap, thin dark outsole line)
+    "sneaker": dict(
+        L=1.48, W=0.5, flare=0.028, rh=0.13, rt=0.2, open=(0.03, 0.35), phi=54, wall=0.03,
+        warp=[(0.0, 0.0), (0.24, -0.03), (0.4, -0.01), (0.52, 0.01)],
+        lat=[(0, 0.31), (0.18, 0.34), (0.4, 0.4), (0.6, 0.48), (0.74, 0.5), (0.88, 0.46), (1, 0.4)],
+        med=[(0, 0.31), (0.18, 0.31), (0.4, 0.3), (0.6, 0.44), (0.74, 0.5), (0.88, 0.5), (1, 0.46)],
+        bot=[(0, 0.016), (0.06, 0.0), (0.64, 0.0), (0.82, 0.018), (1, 0.07)],
+        sole=[(0, 0.135), (0.4, 0.118), (0.72, 0.1), (1, 0.098)],
+        top=[(0, 0.54), (0.06, 0.555), (0.18, 0.5), (0.3, 0.5), (0.4, 0.46), (0.52, 0.405), (0.65, 0.345),
+             (0.78, 0.3), (0.86, 0.28), (0.93, 0.255), (0.98, 0.22), (1, 0.19)],
+        nt=[(0, 2.4), (0.3, 2.7), (0.5, 2.8), (0.7, 2.5), (1, 2.3)],
+        tv=(0, 0.012, 0.03, 0.08, 0.18, 0.28, 0.35, 0.39, 0.47, 0.58, 0.7, 0.82, 0.91, 0.96, 1.0),
+        ts=(0, 0.02, 0.07, 0.2, 0.45, 0.66, 0.8, 0.9, 0.96, 1.0)),
+    # brown leather lace-up work boot: lug sole with a heel block, welt, cap toe, pull loop
+    "boot": dict(
+        L=1.52, W=0.52, flare=0.035, rh=0.13, rt=0.19, open=(0.03, 0.32), phi=42, wall=0.035,
+        warp=[(0.0, -0.01), (0.28, -0.045), (0.5, 0.0), (0.68, 0.035), (0.9, 0.02), (1.05, -0.01)],
+        lat=[(0, 0.32), (0.18, 0.35), (0.4, 0.41), (0.6, 0.48), (0.74, 0.5), (0.88, 0.47), (1, 0.42)],
+        med=[(0, 0.32), (0.18, 0.32), (0.4, 0.31), (0.6, 0.45), (0.74, 0.5), (0.88, 0.5), (1, 0.47)],
+        bot=[(0, 0.004), (0.04, 0.0), (0.25, 0.0), (0.285, 0.06), (0.5, 0.068), (0.565, 0.0), (0.76, 0.0),
+             (0.88, 0.016), (1, 0.06)],
+        sole=[(0, 0.2), (0.25, 0.2), (0.4, 0.18), (0.55, 0.12), (0.62, 0.1), (1, 0.1)],
+        top=[(0, 1.02), (0.12, 1.0), (0.3, 1.0), (0.36, 0.86), (0.42, 0.66), (0.5, 0.52), (0.6, 0.44),
+             (0.72, 0.39), (0.86, 0.345), (0.95, 0.3), (1, 0.24)],
+        nt=[(0, 5.0), (0.3, 4.6), (0.45, 3.2), (0.7, 2.5), (1, 2.3)],
+        tv=(0, 0.012, 0.03, 0.08, 0.17, 0.26, 0.32, 0.36, 0.42, 0.5, 0.6, 0.72, 0.84, 0.92, 0.97, 1.0),
+        ts=(0, 0.02, 0.07, 0.25, 0.285, 0.52, 0.565, 0.74, 0.88, 0.96, 1.0)),
+    # ballet flat: shallow vamp, wide opening, thin sole with a low heel
+    "flat": dict(
+        L=1.32, W=0.43, flare=0.012, rh=0.13, rt=0.2, open=(0.03, 0.62), phi=72, wall=0.022,
+        lat=[(0, 0.3), (0.18, 0.33), (0.4, 0.39), (0.6, 0.47), (0.74, 0.5), (0.88, 0.45), (1, 0.37)],
+        med=[(0, 0.3), (0.18, 0.3), (0.4, 0.3), (0.6, 0.44), (0.74, 0.5), (0.88, 0.49), (1, 0.43)],
+        bot=[(0, 0.0), (0.8, 0.0), (1, 0.035)],
+        sole=[(0, 0.065), (0.2, 0.065), (0.3, 0.04), (1, 0.034)],
+        top=[(0, 0.2), (0.1, 0.215), (0.45, 0.2), (0.62, 0.2), (0.7, 0.2), (0.84, 0.165), (0.95, 0.12),
+             (1, 0.095)],
+        nt=[(0, 2.6), (1, 2.3)],
+        tv=(0, 0.012, 0.03, 0.1, 0.25, 0.42, 0.55, 0.62, 0.67, 0.76, 0.86, 0.94, 0.98, 1.0),
+        ts=(0, 0.02, 0.07, 0.2, 0.3, 0.6, 0.8, 0.9, 0.96, 1.0)),
+    # rubber pool slide: contoured footbed, one wide strap over the forefoot (no upper)
+    "slide": dict(
+        L=1.42, W=0.5, flare=0.0, rh=0.14, rt=0.2, open=(0.0, 0.0), phi=60, wall=0.03,
+        lat=[(0, 0.33), (0.18, 0.36), (0.4, 0.41), (0.6, 0.49), (0.74, 0.5), (0.88, 0.47), (1, 0.42)],
+        med=[(0, 0.33), (0.18, 0.33), (0.4, 0.32), (0.6, 0.45), (0.74, 0.5), (0.88, 0.5), (1, 0.46)],
+        bot=[(0, 0.0), (0.86, 0.0), (1, 0.03)],
+        sole=[(0, 0.085), (0.2, 0.08), (0.5, 0.06), (1, 0.05)],
+        top=[(0, 0.1), (1, 0.1)], nt=[(0, 2.5), (1, 2.5)], tv=(0, 1),
+        ts=(0, 0.02, 0.07, 0.2, 0.4, 0.6, 0.8, 0.9, 0.96, 1.0)),
+}
+
+
+class ShoeShape:
+    """Profiles of one shoe kind, in foot space: x across (+ = lateral), f along (0 heel .. L toe), z up."""
+
+    def __init__(self, kind):
+        self.k = SHOES[kind]
+        self.L, self.W = self.k["L"], self.k["W"]
+
+    def end(self, t, ext=0.0):
+        """Plan rounding of heel and toe (ellipse), ext = how far (in t) the outline is grown past the ends."""
+        k = self.k
+        rh, rt = k["rh"] + ext, k["rt"] + ext
+        e = 1.0
+        if t < rh - ext:
+            u = (rh - ext - t) / rh
+            e = math.sqrt(max(0.0, 1 - u * u))
+        if t > 1 - rt + ext:
+            u = (t - (1 - rt + ext)) / rt          # superellipse: a rounded, slightly square toe
+            e = max(0.0, 1 - u ** 2.6) ** (1 / 2.6)
+        return max(e, 0.06)
+
+    def plan(self, t, grow=0.0, ext=0.0):
+        """(centre x, half width) of the outline at t, grown by `grow` studs."""
+        tc = max(0.0, min(1.0, t))
+        hl = pchip(self.k["lat"], tc) * self.W + grow
+        hm = pchip(self.k["med"], tc) * self.W + grow
+        e = self.end(t, ext)
+        return (hl - hm) / 2, (hl + hm) / 2 * e
+
+    def bot(self, t):
+        return pchip(self.k["bot"], t)
+
+    def sole_top(self, t):
+        return self.bot(t) + pchip(self.k["sole"], t)
+
+    def top(self, t):
+        return pchip(self.k["top"], t)
+
+    def depth(self, t):
+        o0, o1 = self.k["open"]
+        return smoothstep(o0 - 0.018, o0, t) * (1 - smoothstep(o1, o1 + 0.04, t))
+
+    def warp(self, t, z):
+        """Back-of-heel shaping: the heel counter bulges back low, the ankle pulls in above it (boots)."""
+        wk = self.k.get("warp")
+        if not wk:
+            return 0.0
+        return pchip(wk, z) * (1 - smoothstep(0.0, 0.3, t))
+
+    def section(self, t, grow=0.0, ztop=None, P=8, Q=7, cup=True, zclamp=None):
+        """Upper cross-section loop at t: P points from the left rim down round the bottom to the right rim,
+        then Q across the top: the outer arc, or (in the opening) the cup down to the insole and back up."""
+        k = self.k
+        cx, hw = self.plan(t, grow)
+        zb = self.sole_top(t) - 0.02
+        zt = (ztop if ztop is not None else self.top(t)) + grow
+        zc = zb + (zt - zb) * 0.32
+        nt, nb = pchip(k["nt"], t), 5.0
+        phi = R(k["phi"])
+
+        def sp(th):
+            c, s = math.cos(th), math.sin(th)
+            n, hz = (nt, zt - zc) if s > 0 else (nb, zc - zb)
+            return (cx + hw * math.copysign(abs(c) ** (2 / n), c), zc + hz * math.copysign(abs(s) ** (2 / n), s))
+
+        a0, a1 = math.pi / 2 + phi, 2 * math.pi + math.pi / 2 - phi
+        outer = [sp(a0 + (a1 - a0) * i / (P - 1)) for i in range(P)]
+        arc = [sp(a1 + 2 * phi * (i + 1) / (Q + 1)) for i in range(Q)]
+        d = self.depth(t) if cup else 0.0
+        if d > 0:
+            (xl, zl), (xr, zr) = outer[0], outer[-1]
+            w = k["wall"]
+            zf = self.sole_top(t) + 0.02
+            xi_r, xi_l = xr - w, xl + w
+            cupp = [(xi_r, zr), (xi_r - 0.006, zf + 0.02)]
+            fl = [(xi_r - 0.03 + (xi_l + 0.03 - (xi_r - 0.03)) * j / 2, zf) for j in range(3)]
+            cupp += fl + [(xi_l + 0.006, zf + 0.02), (xi_l, zl)]
+            arc = [(ax + (bx - ax) * d, az + (bz - az) * d) for (ax, az), (bx, bz) in zip(arc, cupp)]
+        f = t * self.L
+        pts = outer + arc
+        if t > 0.965:                        # pull the toe end in vertically too, so the nose rounds off
+            zm, q = (zb + zt) / 2 - 0.02, 1 - 0.7 * smoothstep(0.965, 1.0, t)
+            pts = [(x, zm + (z - zm) * q) for x, z in pts]
+        if zclamp is not None:
+            pts = [(x, min(z, zclamp)) for x, z in pts]
+        return [(x, f + self.warp(t, z), z) for x, z in pts]
+
+    def top_at(self, t, x):
+        """Height of the upper's top surface at t, x (closed part)."""
+        cx, hw = self.plan(t)
+        zb = self.sole_top(t) - 0.02
+        zt = self.top(t)
+        zc = zb + (zt - zb) * 0.32
+        n = pchip(self.k["nt"], t)
+        u = min(1.0, abs(x - cx) / hw)
+        return zc + (zt - zc) * (1 - u ** n) ** (1 / n)
+
+    def sole_loop(self, t, z0, z1, grow, r=0.022, k=1, ext=0.0):
+        cx, hw = self.plan(t, grow, ext)
+        r = min(r, hw * 0.9, (z1 - z0) * 0.45)
+        pts = []
+        for sx, sz, a0 in ((1, 1, 0), (-1, 1, 90), (-1, -1, 180), (1, -1, 270)):
+            ccx, ccz = cx + sx * (hw - r), (z0 + z1) / 2 + sz * ((z1 - z0) / 2 - r)
+            for m in range(k + 1):
+                a = R(a0) + (math.pi / 2) * m / k
+                pts.append((ccx + r * math.cos(a), t * self.L, ccz + r * math.sin(a)))
+        return pts
+
+
+class ShoePlacer:
+    """Foot space -> asset space: mirror (left foot s=1, right s=-1), toes toward -Y, yaw, then move."""
+
+    def __init__(self, sh, pos, yaw, side):
+        self.sh, self.s = sh, side
+        self.M = Matrix.Translation(Vector(pos)) @ Matrix.Rotation(R(yaw), 4, "Z")
+
+    def __call__(self, p):
+        x, f, z = p
+        return tuple(self.M @ Vector((self.s * x, self.sh.L / 2 - f, z)))
+
+    def loops(self, a, role, loops, swatch, sharp=50):
+        return loops_solid(a, role, [[self(p) for p in lp] for lp in loops], swatch, sharp=sharp)
+
+    def tube(self, a, role, pts, r, swatch, seg=5):
+        return path_tube(a, role, [self(p) for p in pts], r, swatch, seg=seg, sharp=70)
+
+
+def ts_between(t0, t1, n):
+    return [t0 + (t1 - t0) * i / (n - 1) for i in range(n)]
+
+
+def shoe(a, role, kind, pos, yaw, side, sw):
+    """One shoe standing on its sole at pos (asset space, sole bottom), toes toward -Y turned by yaw.
+    sw: swatches for 'upper', 'sole', 'outsole', 'insole', 'lace', 'trim'."""
+    sh = ShoeShape(kind)
+    k = sh.k
+    P = ShoePlacer(sh, pos, yaw, side)
+    L = sh.L
+    o0, o1 = k["open"]
+    if kind == "slide":
+        ts = [t for t in k["ts"]]
+        P.loops(a, role + "Sole", [sh.sole_loop(t, sh.bot(t), sh.sole_top(t), 0.0, r=0.018) for t in ts], sw["sole"])
+        # strap: an arched band across the forefoot, its ends sunk into the sole edges
+        band = []
+        for t in (0.44, 0.48, 0.55, 0.62, 0.66):
+            cx, hw = sh.plan(t)
+            z0 = sh.sole_top(t) - 0.03
+            hz = 0.17
+            e = 1.0 if 0.47 < t < 0.63 else 0.55
+            lp = []
+            for i in range(9):                       # outer arch, right to left
+                th = math.pi * i / 8
+                lp.append((cx + (hw + 0.012) * math.cos(th), L * t, z0 + hz * e * math.sin(th) ** 0.8))
+            for i in range(9):                       # inner arch, left to right
+                th = math.pi * (8 - i) / 8
+                lp.append((cx + (hw - 0.02) * math.cos(th), L * t, z0 + (hz * e - 0.035) * math.sin(th) ** 0.8))
+            band.append(lp)
+        P.loops(a, role + "Strap", band, sw["upper"], sharp=60)
+        return sh
+    # --- upper (with the real collar opening)
+    P.loops(a, role + "Upper", [sh.section(t) for t in k["tv"]], sw["upper"], sharp=85)
+    # --- insole: a thin plate on the cup floor, visible through the opening
+    ins = []
+    for t in ts_between(o0 - 0.02, o1 + 0.04, 6):
+        cx, hw = sh.plan(t)
+        zf = sh.sole_top(t) + 0.02
+        u = (t - (o0 - 0.02)) / (o1 + 0.06 - o0)
+        e = max(0.15, math.sqrt(max(0.0, 1 - (2 * u - 1) ** 8)))
+        lp = sh.sole_loop(t, zf - 0.006, zf + 0.011, -k["wall"] - 0.005, r=0.006, k=1)
+        ins.append([(cx + (x - cx) * e, f, z) for x, f, z in lp])
+    P.loops(a, role + "Insole", ins, sw["insole"], sharp=60)
+    fl = k["flare"]
+    ext = fl / L
+    tsole = [-ext + (1 + 2 * ext) * u for u in k["ts"]]
+
+    def zb(t):
+        return sh.bot(max(0.0, min(1.0, t)))
+
+    def zs(t):
+        return sh.sole_top(max(0.0, min(1.0, t)))
+
+    if kind == "sneaker":
+        # thin dark outsole line, cream vulcanised midsole wall, rubber toe cap, tongue, laces, heel stripe
+        P.loops(a, role + "Outsole", [sh.sole_loop(t, zb(t), zb(t) + 0.03, fl - 0.006, ext=ext) for t in tsole],
+                sw["outsole"])
+        P.loops(a, role + "Midsole", [sh.sole_loop(t, zb(t) + 0.018, zs(t), fl, ext=ext) for t in tsole],
+                sw["sole"])
+        # rubber toe cap: the upper grown a little, cut off by a line that rises toward the toe
+        cap = []
+        for t in [0.79] + [t for t in k["tv"] if t > 0.79]:      # the upper's stations, so it can't poke out
+            zs0 = sh.sole_top(t)
+            zcl = zs0 + (sh.top(t) - zs0) * (0.3 + 0.85 * smoothstep(0.79, 1.0, t))
+            cap.append(sh.section(t, grow=0.02, cup=False, zclamp=zcl))
+        P.loops(a, role + "ToeCap", cap, sw["sole"], sharp=60)
+    elif kind == "boot":
+        P.loops(a, role + "Sole", [sh.sole_loop(t, zb(t), zs(t) - 0.035, fl - 0.008, r=0.02, ext=ext)
+                                   for t in tsole], sw["outsole"])
+        P.loops(a, role + "Welt", [sh.sole_loop(t, zs(t) - 0.045, zs(t), fl, r=0.012, ext=ext) for t in tsole],
+                sw["sole"])
+        cap = [sh.section(t, grow=0.013, cup=False) for t in [0.77] + [t for t in k["tv"] if t > 0.77]]
+        P.loops(a, role + "CapToe", cap, sw["trim"], sharp=55)
+        # pull loop at the back of the shaft
+        zt0 = sh.top(0.0)
+        wb = sh.warp(0.0, zt0 - 0.1)
+        P.tube(a, role + "PullLoop", bend_path([(0.0, wb + 0.03, zt0 - 0.16), (0.0, wb - 0.035, zt0 - 0.07),
+                                                (0.0, wb - 0.04, zt0 + 0.035), (0.0, wb + 0.01, zt0 + 0.045),
+                                                (0.0, wb + 0.04, zt0 - 0.03)], 0.025, nb=2), 0.018, sw["trim"],
+               seg=5)
     else:
-        prof = [(0.0, h * 0.82, 0.32), (0.08, h * 0.9, 0.4), (0.3, h, 0.44), (0.45, h * 0.82, 0.48),
-                (0.62, h * 0.58, 0.5), (0.8, h * 0.44, 0.48), (0.94, h * 0.3, 0.38), (1.0, h * 0.14, 0.22)]
-    secs = []
-    for u, top, hw in prof:
-        hx, hy = w * hw, top / 2
-        secs.append(RR(hx, hy, min(hx, hy) * 0.92, L * u, 0, hy))
-    rr_solid(a, role, secs, upper, k=3, M=M, sharp=70)
-    so = [RR(w * 0.36, 0.04, 0.035, -0.015, 0, 0.035), RR(w * 0.48, 0.045, 0.04, L * 0.3, 0, 0.035),
-          RR(w * 0.52, 0.045, 0.04, L * 0.68, 0, 0.035), RR(w * 0.25, 0.04, 0.035, L + 0.015, 0, 0.035)]
-    rr_solid(a, role + "Sole", so, sole, k=2, M=M, sharp=70)
-    # dark opening on top of the heel end (collar or boot shaft)
-    top = prof[1][1]
-    u0, u1 = (0.05, 0.28) if boot else (0.06, 0.3)
-    rr_solid(a, role + "Opening", [RR(w * 0.26, 0.03, 0.1, L * u0, 0, top - 0.02),
-                                   RR(w * 0.3, 0.03, 0.12, L * (u0 + u1) / 2, 0, top - 0.02),
-                                   RR(w * 0.2, 0.03, 0.08, L * u1, 0, top - 0.02)],
-             "wf_gap_dk", k=2, M=M)
+        P.loops(a, role + "Sole", [sh.sole_loop(t, zb(t), zs(t), fl, r=0.012, ext=ext) for t in tsole],
+                sw["sole"])
+        # bound top line round the opening (the read of a ballet flat)
+        tr = ts_between(o0 + 0.015, o1, 7)
+        Pn = 8
+        wl = k["wall"]
+
+        def rim(t, idx, sx):
+            x, f, z = sh.section(t)[idx]
+            return (x - sx * wl / 2, f, z + 0.004)
+        tb0 = 0.012
+        back = (sh.plan(tb0)[0], tb0 * L, sh.top(tb0) - 0.006)
+        tf = o1 + 0.03
+        front = (sh.plan(tf)[0], tf * L, sh.top_at(tf, sh.plan(tf)[0]) + 0.002)
+        path = ([back] + [rim(t, Pn - 1, 1) for t in tr] + [front] + [rim(t, 0, -1) for t in reversed(tr)] +
+                [back])
+        P.tube(a, role + "Binding", path, 0.017, sw["trim"], seg=4)
+    if kind in ("sneaker", "boot"):
+        # tongue: lies on the throat in front, rises out of the opening behind
+        rise = 0.55 if kind == "sneaker" else 0.45
+        tf0 = o1 + 0.02
+
+        def tongue_c(t):
+            cx = sh.plan(t)[0]
+            if t >= tf0:
+                return cx, sh.top_at(t, cx) - 0.006
+            return cx, sh.top_at(tf0, cx) - 0.006 + (tf0 - t) * rise
+        tl = []
+        for t in ts_between(o1 + 0.27, o1 - 0.05, 8):
+            cx, zc = tongue_c(t)
+            tw = sh.plan(t)[1] * (0.56 if t < o1 + 0.2 else 0.42)
+            tl.append([(cx + x, L * t, zc + z) for x, z in
+                       [(tw, 0.0), (tw * 0.75, 0.024), (0, 0.03), (-tw * 0.75, 0.024), (-tw, 0.0),
+                        (-tw * 0.75, -0.012), (0, -0.016), (tw * 0.75, -0.012)]])
+        P.loops(a, role + "Tongue", tl, sw["upper"], sharp=70)
+
+        def lace_z(t, x):
+            cx, zc = tongue_c(t)
+            hw = sh.plan(t)[1] * 0.56
+            u = min(1.0, abs(x - cx) / hw)
+            return zc + 0.03 * (1 - u * u) + 0.012
+        # laces: criss-cross between eyelet rows over the tongue
+        n_rows, t_end = (5, o1 + 0.22) if kind == "sneaker" else (5, o1 + 0.19)
+        ey = []
+        for t in ts_between(o1 + 0.012, t_end, n_rows):
+            cx, hw = sh.plan(t)
+            ey.append((t, cx, hw * 0.5))
+        for i in range(len(ey) - 1):
+            (t0, c0, a0_), (t1, c1, a1_) = ey[i], ey[i + 1]
+            tm, cm = (t0 + t1) / 2, (c0 + c1) / 2
+            for sgn in (-1, 1):
+                x0, x1 = c0 + sgn * a0_, c1 - sgn * a1_
+                p0 = (x0, L * t0, max(lace_z(t0, x0), sh.top_at(t0, x0) + 0.01))
+                p1 = (x1, L * t1, max(lace_z(t1, x1), sh.top_at(t1, x1) + 0.01))
+                pm = (cm, L * tm, lace_z(tm, cm) + 0.004 * sgn)
+                P.tube(a, role + "Lace", [p0, pm, p1], 0.012, sw["lace"], seg=3)
+    return sh
+
+
+def shoe_pair(a, role, kind, x, y, z, gap, sw, yaw=(0.0, 0.0), dy=(0.0, 0.0)):
+    """A pair, left shoe on +X (as seen from the front the pair reads right/left like a person standing)."""
+    W = SHOES[kind]["W"]
+    for side, sx, yw, d in ((1, 1, yaw[0], dy[0]), (-1, -1, yaw[1], dy[1])):
+        shoe(a, f"{role}{'L' if side > 0 else 'R'}", kind, (x + sx * (W / 2 + gap / 2), y + d, z), yw, side, sw)
 
 
 def shoe_rack(lib, name="ShoeRack2Tier"):
@@ -771,19 +1106,25 @@ def shoe_rack(lib, name="ShoeRack2Tier"):
             for k, y in enumerate(slat_y):
                 path_tube(a, f"Slat{t}{k}", [(-hx, y, z + 0.02), (hx, y, z + 0.02)], 0.035, bm, seg=6, sharp=80)
         st = 0.02 + 0.035 - 0.012              # slat top above the tier line (shoes sit a hair into it)
-        # bottom shelf: sneakers (navy) and maroon flats; top shelf: brown boots
+        # bottom shelf: navy canvas sneakers and maroon flats; top shelf: brown work boots. Pairs sit a little
+        # unevenly (toed in/out, one shoe pushed back), the way they get kicked off at the door.
         zb = tiers[0] + st
-        for k, x in enumerate((-1.25, -0.82)):
-            shoe(a, f"Sneaker{k}", x, 0.62, zb, 1.3, 0.42, 0.42, "wf_sneaker", "paint_w")
-        for k, x in enumerate((0.2, 0.58)):
-            shoe(a, f"Flat{k}", x, 0.5, zb, 1.15, 0.36, 0.22, "wf_flat_red", "black")
+        sneaker = dict(upper="wf_sneaker", sole="wf_sole_cream", outsole="wf_outsole", insole="wf_insole_grey",
+                       lace="wf_sole_cream", trim="wf_outsole")
+        flat = dict(upper="wf_flat_red", sole="black", insole="fab_oat", trim="black")
+        boot = dict(upper="wf_boot", sole="wf_boot_welt", outsole="rubber", insole="canvas", lace="kraft",
+                    trim="wf_boot_dk")
+        shoe_pair(a, "Sneaker", "sneaker", -0.88, -0.07, zb, 0.09, sneaker, yaw=(3.0, 4.5), dy=(0.0, 0.05))
+        shoe_pair(a, "Flat", "flat", 0.62, 0.0, zb, 0.05, flat, yaw=(2.0, -1.5), dy=(-0.03, 0.02))
         zt = tiers[1] + st
-        for k, x in enumerate((-0.35, 0.12)):
-            shoe(a, f"Boot{k}", x, 0.65, zt, 1.35, 0.42, 0.42, "wf_boot", "black", boot=0.46)
+        shoe_pair(a, "Boot", "boot", -0.5, -0.09, zt, 0.08, boot, yaw=(-2.0, -4.0), dy=(0.02, -0.02))
+        slide = dict(upper="black", sole="fab_grey")
+        shoe_pair(a, "Slide", "slide", 0.85, -0.02, zt, 0.1, slide, yaw=(6.0, -3.0), dy=(0.06, -0.04))
         lo, hi = size_of(a)
         a.rec["notes"] = (f"2-tier shoe rack {hi.x - lo.x:.2f} x {hi.z - lo.z:.2f} x {hi.y - lo.y:.2f}: black tube "
-                          f"frame, slatted shelves at {tiers[0]:.2f} and {tiers[1]:.2f}, with sneakers, flats and "
-                          f"boots on it (part of the model). Toes face the front (-Y). {SCALE}")
+                          f"frame, slatted shelves at {tiers[0]:.2f} and {tiers[1]:.2f}, with canvas sneakers and "
+                          f"ballet flats below, work boots and pool slides on top (part of the model, paired and "
+                          f"a little askew). Toes face the front (-Y). {SCALE}")
 
 
 if __name__ == "__main__":
