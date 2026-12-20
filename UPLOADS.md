@@ -69,3 +69,9 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | kit_shop | 119626197576249 | buildHash 89bb776f9983 |
 | kit_town_facades | 102612007657500 | buildHash 4d5af2fca4c6 (account 11674443222) |
 | gen_town_houses | 89469993366174 | buildHash 326e398f9d45 (account 11674443222) |
+
+### Subway (2026-12-20, place owner's account, user 11674443222)
+
+| Family | Asset ID | Notes |
+|---|---|---|
+| gen_subway_tunnel | 87657465549924 | buildHash c114e73c731b · new, Market Street Station running tunnels (revision 2), account 11674443222 |
