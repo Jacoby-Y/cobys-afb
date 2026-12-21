@@ -1,0 +1,558 @@
+{
+ "generator": "gen_playground",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_playground",
+ "assets": [
+  {
+   "name": "PlayGroundSurface",
+   "category": "Yard",
+   "collision": "Box",
+   "size": [
+    96.0,
+    33.0,
+    0.3799999952316284
+   ],
+   "bottomCenter": [
+    48.0,
+    0.0,
+    0.0
+   ],
+   "tris": 800,
+   "parts": {
+    "PlayGroundSurface_plg_base": {
+     "swatch": "plg_base",
+     "color": "A99A7E",
+     "material": "Rubber",
+     "transparency": 0,
+     "center": [
+      48.0,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayGroundSurface_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      48.0,
+      0.0,
+      0.1899999976158142
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayGroundSurface_plg_zone": {
+     "swatch": "plg_zone",
+     "color": "94634F",
+     "material": "Rubber",
+     "transparency": 0,
+     "center": [
+      50.5,
+      -0.75,
+      0.3009999990463257
+     ],
+     "tris": 324,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "96 x 33 poured rubber (top 0.3) in a 0.6 concrete curb (top 0.38), brick-coloured fall zones under the swings, climber and tower (0.012 proud)."
+  },
+  {
+   "name": "PlaySwing3",
+   "category": "Yard",
+   "collision": "Default",
+   "size": [
+    23.199996948242188,
+    9.0,
+    11.361425399780273
+   ],
+   "bottomCenter": [
+    110.0999984741211,
+    0.0,
+    0.0
+   ],
+   "tris": 3260,
+   "parts": {
+    "PlaySwing3_Seat1": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.0999984741211,
+      -1.4901161193847656e-08,
+      6.551424980163574
+     ],
+     "tris": 764,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlaySwing3_Seat2": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.0999984741211,
+      -1.4901161193847656e-08,
+      6.551425457000732
+     ],
+     "tris": 764,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlaySwing3_Seat3": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      117.0999984741211,
+      0.0,
+      6.586425304412842
+     ],
+     "tris": 932,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlaySwing3_pkp_green": {
+     "swatch": "pkp_green",
+     "color": "27392E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.09999084472656,
+      0.0,
+      5.6557135581970215
+     ],
+     "tris": 272,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "PlaySwing3_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.0999984741211,
+      0.0,
+      5.711425304412842
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PlaySwing3_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.09999084472656,
+      0.0,
+      10.711424827575684
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Three-bay swing: two belt seats and one toddler bucket seat, A-frame ends. Seats = kept parts PlaySwing3_Seat1..3 (non-colliding; swing about X at z 10.55)."
+  },
+  {
+   "name": "PlayDomeClimber",
+   "category": "Yard",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    10.600000381469727,
+    10.599998474121094,
+    5.461482524871826
+   ],
+   "bottomCenter": [
+    5.300000190734863,
+    28.549999237060547,
+    0.0
+   ],
+   "tris": 4112,
+   "parts": {
+    "PlayDomeClimber_pkp_green": {
+     "swatch": "pkp_green",
+     "color": "27392E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.300000190734863,
+      28.549999237060547,
+      2.681572198867798
+     ],
+     "tris": 3328,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "PlayDomeClimber_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.300000190734863,
+      28.549999237060547,
+      0.06148263067007065
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PlayDomeClimber_pkp_sand": {
+     "swatch": "pkp_sand",
+     "color": "BBA883",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.300000190734863,
+      28.549999237060547,
+      3.3422677516937256
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayDomeClimber_pkp_olive": {
+     "swatch": "pkp_olive",
+     "color": "5F6F4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.300000190734863,
+      28.549999237060547,
+      5.236482620239258
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Climbing dome 10 across, 5.3 tall: eight arched ribs, two rung rings and a top hub."
+  },
+  {
+   "name": "PlayTowerB",
+   "category": "Yard",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    32.51499938964844,
+    9.679241180419922,
+    15.06289291381836
+   ],
+   "bottomCenter": [
+    29.357498168945312,
+    28.55000114440918,
+    0.0
+   ],
+   "tris": 4256,
+   "parts": {
+    "PlayTowerB_pkp_deck": {
+     "swatch": "pkp_deck",
+     "color": "4E4237",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.35749816894531,
+      28.78961944580078,
+      3.29789400100708
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayTowerB_pkp_green": {
+     "swatch": "pkp_green",
+     "color": "27392E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.639997482299805,
+      28.400001525878906,
+      7.53144645690918
+     ],
+     "tris": 2040,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "PlayTowerB_pkp_olive": {
+     "swatch": "pkp_olive",
+     "color": "5F6F4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.81999969482422,
+      28.789621353149414,
+      9.468570709228516
+     ],
+     "tris": 416,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayTowerB_pkp_sand": {
+     "swatch": "pkp_sand",
+     "color": "BBA883",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.0049991607666,
+      28.837419509887695,
+      5.222894668579102
+     ],
+     "tris": 1036,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayTowerB_pkp_stone": {
+     "swatch": "pkp_stone",
+     "color": "8B857A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.099998474121094,
+      24.325153350830078,
+      3.0228941440582275
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayTowerB_pkp_slate": {
+     "swatch": "pkp_slate",
+     "color": "4D5F6B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.109901428222656,
+      24.05722427368164,
+      2.6107399463653564
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayTowerB_pkp_terra": {
+     "swatch": "pkp_terra",
+     "color": "9C5B44",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.591882705688477,
+      24.085756301879883,
+      3.010740041732788
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlayTowerB_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.989999771118164,
+      28.789621353149414,
+      5.562893867492676
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Straight slide, 21.11 wide, 17.08 long. Entry bed top 6.0 (high deck height) on the -Y face of the bbox, 8.54 from the pivot; ~30 deg run down +Y, flat run-out at ~0.95. Pivot = bottom centre of the footprint: put the pivot 8.54 south (+Y) of the deck edge, centred on the opening (PlayStructureA: pivot at (-9.75, 15.0)). Collision PreciseConvexDecomposition (so the bed is slidable, not a box)."
+  },
+  {
+   "name": "PlaySandbox",
+   "category": "Yard",
+   "collision": "Default",
+   "size": [
+    11.400001525878906,
+    11.399999618530273,
+    1.2200000286102295
+   ],
+   "bottomCenter": [
+    53.814998626708984,
+    28.550000190734863,
+    0.0
+   ],
+   "tris": 1036,
+   "parts": {
+    "PlaySandbox_plg_timber": {
+     "swatch": "plg_timber",
+     "color": "8B6A48",
+     "material": "WoodPlanks",
+     "transparency": 0,
+     "center": [
+      53.814998626708984,
+      28.549999237060547,
+      0.5649999976158142
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlaySandbox_plg_sand": {
+     "swatch": "plg_sand",
+     "color": "D8C69A",
+     "material": "Sand",
+     "transparency": 0,
+     "center": [
+      53.814998626708984,
+      28.549999237060547,
+      0.6108813285827637
+     ],
+     "tris": 200,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlaySandbox_pkp_terra": {
+     "swatch": "pkp_terra",
+     "color": "9C5B44",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.415000915527344,
+      27.149999618530273,
+      0.8199999928474426
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PlaySandbox_plg_pail": {
+     "swatch": "plg_pail",
+     "color": "4D5F6B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      52.08203125,
+      29.530338287353516,
+      0.7349998950958252
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Timber-edged sandbox 11 x 11, sand top ~0.6, corner seats, pail and spade."
+  },
+  {
+   "name": "PlayShadeSail",
+   "category": "Yard",
+   "collision": "Default",
+   "size": [
+    14.10000228881836,
+    14.099998474121094,
+    10.61400032043457
+   ],
+   "bottomCenter": [
+    69.06500434875488,
+    28.549999237060547,
+    0.0
+   ],
+   "tris": 1040,
+   "parts": {
+    "PlayShadeSail_pkp_green": {
+     "swatch": "pkp_green",
+     "color": "27392E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.06500244140625,
+      28.549999237060547,
+      5.307000160217285
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "PlayShadeSail_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.06500244140625,
+      28.549999237060547,
+      0.20399999618530273
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "PlayShadeSail_plg_sail": {
+     "swatch": "plg_sail",
+     "color": "C9B98F",
+     "material": "Fabric",
+     "transparency": 0,
+     "center": [
+      69.06500244140625,
+      28.549999237060547,
+      9.343999862670898
+     ],
+     "tris": 288,
+     "collide": false,
+     "doubleSided": true,
+     "reflectance": 0
+    },
+    "PlayShadeSail_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      69.06500244140625,
+      28.549999237060547,
+      9.419000625610352
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": "Square shade sail 13 x 13 on four posts, corners at alternating heights."
+  }
+ ],
+ "buildHash": "b4df9f3d4186"
+}

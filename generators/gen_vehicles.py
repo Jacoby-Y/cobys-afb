@@ -8,9 +8,9 @@ ray-cast onto the body and given a little thickness, so they follow the curved p
 (no floating, no sinking).
 
 Scale: 1 ft = 1.5 studs. Front faces -Y, pivot bottom centre, tyres on z = 0.
-- SedanA: mid-size 4-door sedan, 15.5 x 6 x 4.8 ft (23.2 x 9.0 x 7.2 studs, 10.1 wide over the mirrors).
+- SedanA: mid-size 4-door sedan (sedan()), 23.2 x 9.0 x 7.6 studs, separate wheels and indicators for Traffic.
 - HatchbackA: compact 5-door hatchback, 13.5 x 5.8 x 4.9 ft (20.2 x 8.7 x 7.3 studs).
-Body colour is one swatch (veh_paint): recolour that MeshPart in Studio. Parked and static: wheels are merged.
+Body colour is one swatch (veh_paint): recolour that MeshPart in Studio. HatchbackA (car()) has merged wheels.
 """
 
 import math
@@ -25,6 +25,8 @@ from mathutils.bvhtree import BVHTree
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_core"))
 from lib_common import Library, R, smooth_profile  # noqa: E402
 from palette import PALETTE  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from gen_bath import join_parts  # noqa: E402
 
 PALETTE.update({
     "veh_paint": ("3E5C7E", 0.3, 0.15, "SmoothPlastic", 0),    # body paint (recolour in Studio)
@@ -533,19 +535,6 @@ def car(lib, name, sp, notes):
                        seg=6)
 
 
-SEDAN = dict(
-    L=23.2, W=9.0, R=1.6, tw=1.05, rim=1.06, roof_hw=3.35, axles=(-7.2, 6.6),
-    top=[(-11.6, 3.05), (-11.4, 3.45), (-10.8, 3.68), (-8.6, 3.92), (-5.7, 4.22), (-3.7, 5.7), (-1.7, 6.88),
-         (0.6, 7.2), (2.8, 7.06), (4.5, 6.45), (6.7, 4.88), (9.6, 4.78), (11.1, 4.64), (11.5, 4.45), (11.6, 4.2)],
-    belt=[(-11.6, 2.9), (-8.6, 3.62), (-5.7, 4.02), (0.0, 4.32), (6.7, 4.52), (11.6, 4.22)],
-    bottom=[(-11.6, 1.55), (-10.3, 1.02), (-8.9, 0.82), (8.4, 0.82), (10.2, 1.05), (11.6, 1.75)],
-    ws=(-5.55, -1.75), rw=(4.35, 6.75), dlo=(-4.85, 4.4), pillars=[(-0.25, 0.42)], doors=(-5.05, -0.25, 4.2),
-    mirror_y=-4.55, fuel_y=8.7, hood_front=-10.15, hood_x=3.45,
-    boot_lines=[("top", (-3.3, 6.95), (3.3, 6.95)), ("rear", (-3.5, 3.4), (3.5, 3.4))],
-    head_x=(2.0, 3.85), head_z=(2.45, 3.0), grille_x=1.55, grille_z=(2.1, 2.85), intake_x=2.45,
-    intake_z=(1.6, 2.0), tail_x=(1.6, 3.85), tail_z=(3.55, 4.05), plate_z=(2.65, 3.2), diff_z=(1.85, 2.2),
-)
-
 HATCH = dict(rw_frame="rear",
     L=20.2, W=8.7, R=1.55, tw=1.0, rim=1.02, roof_hw=3.3, axles=(-6.3, 6.3), end_round=1.4,
     top=[(-10.1, 3.0), (-9.9, 3.42), (-9.3, 3.66), (-7.3, 3.92), (-4.9, 4.3), (-3.0, 5.85), (-1.1, 7.05),
@@ -560,12 +549,266 @@ HATCH = dict(rw_frame="rear",
 )
 
 
+# ------------------------------------------------------------------ SedanA (two-volume body, separate wheels)
+SD_HW = Curve([(-11.6, 3.5), (-11.35, 3.95), (-10.6, 4.3), (-8.0, 4.5), (8.0, 4.5), (10.6, 4.3), (11.35, 4.0),
+               (11.6, 3.55)])
+SD_TOP = Curve([(-11.6, 3.25), (-11.35, 3.55), (-10.4, 3.76), (-8.0, 4.22), (-5.4, 4.45), (0.0, 4.55), (6.5, 4.8),
+                (10.4, 4.82), (11.25, 4.66), (11.6, 4.2)])
+SD_BOT = Curve([(-11.6, 1.3), (-11.1, 0.92), (-9.6, 0.75), (9.6, 0.75), (11.0, 1.05), (11.6, 1.6)])
+SD_ROOF = Curve([(-5.6, 4.46), (-3.9, 6.05), (-2.5, 7.15), (-1.1, 7.58), (1.1, 7.74), (3.2, 7.52), (4.5, 6.95),
+                 (6.0, 5.9), (7.5, 4.82)])
+SD_L, SD_R, SD_TW, SD_RIM, SD_AXLES = 23.2, 1.85, 1.35, 1.3, (-7.0, 6.8)
+SD_XW = 4.5 - SD_TW / 2 - 0.04           # wheel centre |x|
+
+
+def sd_ring(y):
+    hw, zt, zb = SD_HW(y), SD_TOP(y), SD_BOT(y)
+    zm = zb + (zt - zb) * 0.55
+    half = [(0.0, zb), (hw - 0.55, zb), (hw - 0.2, zb + 0.12), (hw - 0.14, zb + 0.62), (hw, zb + 0.8),
+            (hw + 0.03, zm), (hw - 0.02, zt - 0.72), (hw - 0.14, zt - 0.22), (hw - 0.44, zt),
+            ((hw - 0.44) * 0.55, zt + 0.1), (0.0, zt + 0.14)]
+    full = half + [(-x, z) for x, z in reversed(half[1:-1])]
+    return [Vector((x, y, z)) for x, z in full]
+
+
+def loft_rings(rings, cap=True):
+    bm = bmesh.new()
+    vr = [[bm.verts.new(p) for p in r] for r in rings]
+    for A, B in zip(vr, vr[1:]):
+        n = len(A)
+        for j in range(n):
+            bm.faces.new((A[j], A[(j + 1) % n], B[(j + 1) % n], B[j]))
+    if cap:
+        bm.faces.new(vr[0][::-1])
+        bm.faces.new(vr[-1])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+    return bm
+
+
+def sd_rod(a, role, pts, r, swatch, n=5):
+    """Low-poly rod along a polyline (a.sweep costs ~10x the triangles)."""
+    pts = [Vector(p) for p in pts]
+    bm = bmesh.new()
+    rings = []
+    for i, p in enumerate(pts):
+        d = (pts[min(i + 1, len(pts) - 1)] - pts[max(i - 1, 0)]).normalized()
+        u = d.orthogonal().normalized() if i == 0 else (u - d * u.dot(d)).normalized()
+        v = d.cross(u)
+        rings.append([bm.verts.new(p + (u * math.cos(math.tau * k / n) + v * math.sin(math.tau * k / n)) * r)
+                      for k in range(n)])
+    for A, B in zip(rings, rings[1:]):
+        for k in range(n):
+            bm.faces.new((A[k], A[(k + 1) % n], B[(k + 1) % n], B[k]))
+    bm.faces.new(rings[0][::-1])
+    bm.faces.new(rings[-1])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces[:])
+    a._finish(role, bm, swatch)
+
+
+def sd_cabin(a):
+    """Greenhouse: one loft whose faces are sorted into glass / paint / black by position, so windows and
+    pillars are crisp and flush."""
+    ys = {-5.6, -5.4, -4.9, -1.75, -0.3, 0.2, 4.2, 4.3, 7.1, 7.5}
+    ys |= {round(-5.6 + 0.65 * k, 3) for k in range(21)}
+    ys = sorted(ys)
+    ys = [ys[0]] + [b for p, b in zip(ys, ys[1:]) if b - p > 0.04]
+
+    def half(y):
+        zc = SD_ROOF(y)
+        z0 = min(SD_TOP(y) - 0.3, zc - 0.12)
+        z1 = min(SD_TOP(y) + 0.2, zc - 0.05)
+        rr = min(0.55, (zc - z1) * 0.5)
+        z2 = max(z1 + 0.01, zc - rr)
+        f = clamp((z2 - z1) / 2.3)
+        xs = lerp(3.96, 3.22, f)
+        return [(4.08, z0), (4.05, z1), (xs, z2), (xs - 0.17, z2 + (zc - z2) * 0.65), (xs - 0.55, zc),
+                ((xs - 0.55) * 0.55, zc + 0.08), (0.0, zc + 0.11)]
+
+    sets = {"veh_paint": bmesh.new(), "veh_glass": bmesh.new(), "black": bmesh.new()}
+    for ya, yb in zip(ys, ys[1:]):
+        A, B, ym = half(ya), half(yb), (ya + yb) / 2
+        for s in (1, -1):
+            for j in range(len(A) - 1):
+                if j == 0:
+                    sw = "veh_paint"
+                elif j == 1:
+                    sw = "black" if -0.3 < ym < 0.2 else ("veh_glass" if -4.9 < ym < 4.2 else "veh_paint")
+                elif j <= 3:
+                    sw = "veh_paint"
+                else:
+                    sw = "veh_glass" if (-5.4 < ym < -1.75 or 4.3 < ym < 7.1) else "veh_paint"
+                q = [Vector((s * A[j][0], ya, A[j][1])), Vector((s * A[j + 1][0], ya, A[j + 1][1])),
+                     Vector((s * B[j + 1][0], yb, B[j + 1][1])), Vector((s * B[j][0], yb, B[j][1]))]
+                if s > 0:          # this order faces inward on the +X side; Roblox culls back faces
+                    q = q[::-1]
+                bm = sets[sw]
+                bm.faces.new([bm.verts.new(p) for p in q])
+    for sw, bm in sets.items():
+        bmesh.ops.remove_doubles(bm, verts=bm.verts[:], dist=1e-4)
+        a._finish("Cabin" + sw, bm, sw, recalc=False)
+    for x0, x1 in ((-3.0, -0.2), (0.0, 2.6)):
+        a.tube(f"Wiper{x0}", (x0, -5.12, SD_ROOF(-5.12) + 0.14), (x1, -4.9, SD_ROOF(-4.9) + 0.14), 0.05, 0.05,
+               "black", seg=6)
+
+
+def sd_wheel(a, tag, c, side):
+    """Separate meshes per wheel (Tyre / Rim / Disc + tag) so the game can spin and steer them."""
+    Rt, hw, Rr = SD_R, SD_TW / 2, SD_RIM
+    rot = (0, R(90) * side, 0)
+    a.lathe("Tyre" + tag, [(Rr, -hw + 0.04), (Rt - 0.3, -hw), (Rt - 0.08, -hw + 0.1), (Rt, -hw + 0.28),
+                           (Rt, hw - 0.28), (Rt - 0.08, hw - 0.1), (Rt - 0.3, hw), (Rr, hw - 0.04)],
+            "rubber", seg=20, loc=c, rot=rot, closed=True, keep=True)
+    a.lathe("Disc" + tag, [(0, hw - 0.42), (Rr + 0.02, hw - 0.42), (Rr + 0.02, -hw + 0.12), (0, -hw + 0.12)],
+            "black", seg=20, loc=c, rot=rot, keep=True)
+    obs = []
+
+    def add(role, fn):
+        fn(role)
+        obs.append(a.parts[-1])
+
+    add("Rim" + tag, lambda n: a.lathe(n, [(Rr - 0.2, hw - 0.16), (Rr - 0.16, hw - 0.02), (Rr + 0.03, hw - 0.04),
+                                           (Rr + 0.03, hw - 0.44), (Rr - 0.2, hw - 0.44)], "steel", seg=20, loc=c,
+                                       rot=rot, closed=True, keep=True))
+    add("Cap" + tag, lambda n: a.lathe(n, [(0, hw - 0.02), (0.22, hw - 0.04), (0.42, hw - 0.16), (0.42, hw - 0.44),
+                                           (0, hw - 0.44)], "steel", seg=10, loc=c, rot=rot, keep=True))
+    for k in range(5):
+        ang = math.tau * k / 5 + R(90)
+        u = Vector((0, math.cos(ang), math.sin(ang)))
+        v = Vector((0, -math.sin(ang), math.cos(ang)))
+        bm = bmesh.new()
+        pts = []
+        for x in (hw - 0.34, hw - 0.12):
+            for r, w in ((0.3, 0.17), (Rr - 0.12, 0.27)):
+                for sg in (-1, 1):
+                    pts.append(bm.verts.new(Vector((c[0] + side * x, c[1], c[2])) + u * r + v * sg * w))
+        bmesh.ops.convex_hull(bm, input=pts)
+        add(f"Spoke{tag}{k}", lambda n: a._finish(n, bm, "steel", keep=True))
+    join_parts(a, obs)
+
+
+def sedan(lib, name, notes):
+    with lib.asset(name, category=CAT, collision="Box", notes=notes) as a:
+        ys = stations(SD_L, 1.2)
+        sh = type("S", (), {"sp": {"R": SD_R}})()
+        ra, x_in = SD_R + 0.26, 4.5 - 1.6
+        bm = cut_arches(loft_rings([sd_ring(y) for y in ys]), sh, SD_AXLES, ra, x_in)
+        bm.normal_update()
+        bvh = BVHTree.FromBMesh(bm)
+
+        def dark(f):
+            c = f.calc_center_median()
+            if f.normal.z < -0.5 or c.z < SD_BOT(c.y) + 0.66:
+                return True
+            return abs(c.x) >= x_in - 0.01 and any(math.hypot(c.y - ay, c.z - SD_R) <= ra + 0.03
+                                                    for ay in SD_AXLES)
+
+        a._finish("Body", split_faces(bm, lambda f: not dark(f)), "veh_paint")
+        a._finish("Liners", split_faces(bm, dark), "black")
+        bm.free()
+        sd_cabin(a)
+
+        # ---- wheel-arch trim and wheels
+        for fb, ay in zip("FR", SD_AXLES):
+            for lr, s in (("L", 1), ("R", -1)):
+                pts = []
+                for k in range(13):
+                    t = R(-14 + 208 * k / 12)
+                    y, z = ay + (ra + 0.04) * math.cos(t), SD_R + (ra + 0.04) * math.sin(t)
+                    pts.append((s * (SD_HW(y) - 0.06), y, z))
+                sd_rod(a, f"Arch{fb}{lr}", pts, 0.13, "black")
+                sd_wheel(a, fb + lr, (s * SD_XW, ay, SD_R), s)
+                a.tube(f"Axle{fb}{lr}", (s * (x_in - 0.2), ay, SD_R), (s * (SD_XW - 0.3), ay, SD_R), 0.34, 0.34, "black",
+                       seg=8)
+
+        # ---- side details
+        for s, fr in ((1, "+X"), (-1, "-X")):
+            doors = (-4.9, -0.05, 4.25)
+            zsill = 1.62
+            for yd in doors:
+                conform(a, f"Seam{s}{yd}", strip((yd, zsill), (yd, SD_TOP(yd) - 0.08), 0.05), fr, 0.014, 0.06,
+                        "black", bvh, step=(0.8, 1.0))
+            for yd in doors[1:]:
+                yh = yd - 0.95
+                zh = SD_TOP(yh) - 0.55
+                conform(a, f"Handle{s}{yd}", rrect(yh - 0.5, zh - 0.11, yh + 0.5, zh + 0.11, 0.1, 2), fr, 0.09, 0.1,
+                        "chrome", bvh, step=0.4)
+            # belt-line chrome strip under the side glass
+            sd_rod(a, f"Belt{s}", [(s * 4.03, y, SD_TOP(y) + 0.2) for y in (-4.6, -3.0, -1.0, 1.0, 3.0, 4.25)], 0.05,
+                   "chrome", n=4)
+            ym, zm = -4.35, SD_TOP(-4.35)
+            x0, x1 = sorted((s * 3.9, s * 4.75))
+            a.rbox(f"MirStalk{s}", (x0, ym - 0.16, zm + 0.2), (x1, ym + 0.16, zm + 0.42), "black", bev=0.05)
+            x0, x1 = sorted((s * 4.55, s * 5.3))
+            a.rbox(f"MirHouse{s}", (x0, ym - 0.3, zm + 0.34), (x1, ym + 0.2, zm + 0.94), "veh_paint", bev=0.2,
+                   seg=2)
+            x0, x1 = sorted((s * 4.64, s * 5.21))
+            a.rbox(f"MirGlass{s}", (x0, ym + 0.14, zm + 0.42), (x1, ym + 0.23, zm + 0.86), "mirror", bev=0.03)
+        conform(a, "Fuel", rrect(8.6, 3.72, 9.25, 4.37, 0.2, 2), "+X", 0.012, 0.05, "black", bvh, step=0.4)
+        conform(a, "FuelLid", rrect(8.65, 3.77, 9.2, 4.32, 0.17, 2), "+X", 0.022, 0.05, "veh_paint", bvh, step=0.4)
+
+        # ---- hood and boot shut lines
+        for s in (1, -1):
+            conform(a, f"HoodS{s}", strip((s * 3.2, -10.7), (s * 3.55, -5.6), 0.05), "top", 0.014, 0.06, "black", bvh,
+                    step=(0.4, 0.7))
+        conform(a, "HoodF", strip((-3.2, -10.7), (3.2, -10.7), 0.05), "top", 0.014, 0.06, "black", bvh,
+                step=(0.7, 0.4))
+        conform(a, "BootF", strip((-3.4, 7.7), (3.4, 7.7), 0.05), "top", 0.014, 0.06, "black", bvh, step=(0.7, 0.4))
+        for s in (1, -1):
+            conform(a, f"BootS{s}", strip((s * 3.4, 7.7), (s * 3.4, 11.0), 0.05), "top", 0.014, 0.06, "black", bvh,
+                    step=(0.4, 0.6))
+
+        # ---- nose: grille, headlamps, lower intake, plate
+        grille = [(-1.35, 2.15), (1.35, 2.15), (1.8, 3.05), (-1.8, 3.05)]
+        conform(a, "GrilleRim", grow(grille, 0.1), "front", 0.04, 0.12, "chrome", bvh, step=0.4)
+        conform(a, "Grille", grille, "front", 0.07, 0.12, "black", bvh, step=0.4)
+        for z in (2.45, 2.75):
+            conform(a, f"GrilleBar{z}", strip((-1.4, z), (1.4, z), 0.09), "front", 0.11, 0.1, "chrome", bvh,
+                    step=(0.6, 0.3))
+        for s in (1, -1):
+            lamp = [(s * u, v) for u, v in ((2.05, 2.72), (3.6, 2.8), (3.98, 3.22), (3.7, 3.34), (2.15, 3.14))]
+            conform(a, f"HeadRim{s}", grow(lamp, 0.11), "front", 0.04, 0.12, "black", bvh, step=0.35)
+            conform(a, f"Head{s}", lamp, "front", 0.09, 0.12, "veh_head", bvh, step=0.35)
+            conform(a, f"Fog{s}", rrect(s * 3.15 - 0.34, 1.55, s * 3.15 + 0.34, 1.82, 0.12, 2), "front", 0.07, 0.1,
+                    "veh_head", bvh, step=0.3)
+        conform(a, "Intake", [(-2.45, 1.3), (2.45, 1.3), (2.05, 1.85), (-2.05, 1.85)], "front", 0.035, 0.12, "black",
+                bvh, step=0.45)
+        conform(a, "PlateF", rrect(-0.9, 1.4, 0.9, 1.86, 0.05, 1), "front", 0.08, 0.1, "paint_w", bvh, step=0.4)
+
+        # ---- tail: lamps joined by a dark bar, plate, lower valance
+        conform(a, "TailBar", rrect(-2.2, 3.82, 2.2, 4.22, 0.08, 1), "rear", 0.04, 0.12, "black", bvh, step=0.45)
+        for s in (1, -1):
+            lamp = [(s * u, v) for u, v in ((2.1, 3.7), (3.55, 3.66), (3.75, 4.35), (2.1, 4.3))]
+            conform(a, f"TailRim{s}", grow(lamp, 0.1), "rear", 0.04, 0.12, "black", bvh, step=0.3)
+            conform(a, f"Tail{s}", lamp, "rear", 0.09, 0.12, "veh_tail", bvh, step=0.3)
+            conform(a, f"Reverse{s}", rrect(s * 2.55 - 0.25, 3.78, s * 2.55 + 0.25, 3.94, 0.05, 1), "rear", 0.12,
+                    0.1, "paint_w", bvh, step=0.3)
+            # indicators: one mesh per side (front corner, mirror-line repeater, rear corner)
+            ind = []
+            conform(a, f"Blinker{s}", rrect(s * 3.85 - 0.22, 2.3, s * 3.85 + 0.22, 2.58, 0.08, 2), "front", 0.09, 0.1,
+                    "veh_amber", bvh, step=0.25)
+            ind.append(a.parts[-1])
+            conform(a, f"BlinkerRear{s}", rrect(s * 3.3 - 0.28, 3.92, s * 3.3 + 0.28, 4.16, 0.08, 2), "rear", 0.13,
+                    0.1, "veh_amber", bvh, step=0.25)
+            ind.append(a.parts[-1])
+            conform(a, f"BlinkerSide{s}", rrect(-9.55, 3.3, -9.0, 3.52, 0.08, 2), "+X" if s > 0 else "-X", 0.06, 0.08,
+                    "veh_amber", bvh, step=0.3)
+            ind.append(a.parts[-1])
+            for o in ind:
+                o["keep"] = True
+            join_parts(a, ind)
+        conform(a, "PlateR", rrect(-0.95, 2.75, 0.95, 3.35, 0.06, 1), "rear", 0.06, 0.1, "paint_w", bvh, step=0.4)
+        conform(a, "ValanceR", [(-3.0, 1.45), (3.0, 1.45), (3.45, 2.2), (-3.45, 2.2)], "rear", 0.04, 0.12, "black",
+                bvh, step=0.5)
+        for s in (1, -1):
+            a.tube(f"Exhaust{s}", (s * 2.5, 10.9, 1.45), (s * 2.5, 11.75, 1.45), 0.24, 0.24, "chrome", seg=10)
+
+
 if __name__ == "__main__":
     lib = Library("gen_vehicles")
-    car(lib, "SedanA", SEDAN,
-        "Generic mid-size 4-door sedan, no brand. 15.5 x 6 x 4.8 ft at 1 ft = 1.5 studs: 23.2 long (Y) x 9.0 wide "
-        "(10.1 over the mirrors) x 7.2 tall. Front = -Y (pivot LookVector), pivot bottom centre, tyres on the ground. "
-        "Body colour = the SedanA_veh_paint MeshPart: recolour it for variety. Parked prop: no moving parts.")
+    sedan(lib, "SedanA",
+          "Generic mid-size 4-door sedan, no brand: 23.2 long (Y) x 9.0 wide (10.6 over the mirrors) x 7.6 tall. "
+          "Front = -Y, pivot bottom centre, tyres on the ground. Body colour = the SedanA_veh_paint MeshPart. "
+          "Separate meshes for the game: Tyre/Rim/Disc + FL FR RL RR (spin, steer) and Blinker1 / Blinker-1.")
     car(lib, "HatchbackA", HATCH,
         "Generic compact 5-door hatchback, no brand. 13.5 x 5.8 x 4.9 ft: 20.2 long (Y) x 8.7 wide (9.8 over the "
         "mirrors) x 7.3 tall. Front = -Y, pivot bottom centre. Body colour = the HatchbackA_veh_paint MeshPart. "

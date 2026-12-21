@@ -1,0 +1,1019 @@
+{
+ "generator": "gen_park_furniture",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_park_furniture",
+ "assets": [
+  {
+   "name": "ParkBench",
+   "category": "Street",
+   "collision": "Hull",
+   "size": [
+    9.0,
+    3.1397252082824707,
+    4.269580841064453
+   ],
+   "bottomCenter": [
+    4.5,
+    0.0,
+    0.0
+   ],
+   "tris": 2444,
+   "parts": {
+    "ParkBench_pkf_iron": {
+     "swatch": "pkf_iron",
+     "color": "1E2A23",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.5,
+      0.0,
+      2.129727602005005
+     ],
+     "tris": 1480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "ParkBench_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.5,
+      -0.05508297681808472,
+      2.3094980716705322
+     ],
+     "tris": 504,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ParkBench_pkf_oak": {
+     "swatch": "pkf_oak",
+     "color": "A07A50",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.5,
+      -0.05122947692871094,
+      3.172497034072876
+     ],
+     "tris": 460,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Park bench 9 long: five oak seat slats (seat top ~2.25) and four oak back slats (top ~4.2) on two scrolled green-black cast-iron ends with armrests and a centre support, tie rod low between the ends, carriage bolts. Finished underside (can be laid on its side). Front = -Y. Hull collision."
+  },
+  {
+   "name": "ParkLampAcorn12",
+   "category": "Lighting",
+   "collision": "Default",
+   "size": [
+    1.6399993896484375,
+    1.6399999856948853,
+    18.0
+   ],
+   "bottomCenter": [
+    12.319999694824219,
+    0.0,
+    0.0
+   ],
+   "tris": 3268,
+   "parts": {
+    "ParkLampAcorn12_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.319999694824219,
+      0.0,
+      9.0
+     ],
+     "tris": 2452,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "ParkLampAcorn12_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      12.319999694824219,
+      0.0,
+      16.204999923706055
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkLampAcorn12_pkf_globe": {
+     "swatch": "pkf_globe",
+     "color": "F2EEE2",
+     "material": "Glass",
+     "transparency": 0.2,
+     "center": [
+      12.319999694824219,
+      0.0,
+      16.459999084472656
+     ],
+     "tris": 720,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Acorn park lamp 18 tall: black fluted cast post (fluted foot, access door on the front), collar, frosted acorn globe (Glass) with a glowing bulb inside (PointLight 0.5, range 30, warm white) and a finial. Pivot bottom centre, centred on the post.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.5,
+    "range": 30,
+    "color": "FFE2B8",
+    "shadows": true,
+    "part": "ParkLampAcorn12_bulb"
+   }
+  },
+  {
+   "name": "ParkTrashCan",
+   "category": "Bins",
+   "collision": "Hull",
+   "size": [
+    3.119999885559082,
+    3.119999885559082,
+    4.5
+   ],
+   "bottomCenter": [
+    17.200000286102295,
+    0.0,
+    0.0
+   ],
+   "tris": 2400,
+   "parts": {
+    "ParkTrashCan_Liner": {
+     "swatch": "pkf_bag",
+     "color": "141517",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.200000762939453,
+      0.0,
+      2.5
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkTrashCan_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.200000762939453,
+      0.0,
+      2.2249999046325684
+     ],
+     "tris": 1872,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "ParkTrashCan_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.200000762939453,
+      0.0,
+      0.04500001668930054
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Open-top park trash can, 3 across x 4.5 tall: 22 black steel slats between a base ring, mid band and rolled top ring on four short legs. Liner = ParkTrashCan_Liner (kept, black bag, its rim rolled over the top ring at 4.5); empty trash in from the top. Hull collision."
+  },
+  {
+   "name": "ParkRecycleBin",
+   "category": "Bins",
+   "collision": "Hull",
+   "size": [
+    3.1800003051757812,
+    3.147632122039795,
+    4.514999866485596
+   ],
+   "bottomCenter": [
+    22.850000381469727,
+    0.0,
+    0.0
+   ],
+   "tris": 2484,
+   "parts": {
+    "ParkRecycleBin_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.850000381469727,
+      0.0,
+      2.1599998474121094
+     ],
+     "tris": 1536,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "ParkRecycleBin_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.850000381469727,
+      0.0,
+      0.04500001668930054
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkRecycleBin_pkf_bag": {
+     "swatch": "pkf_bag",
+     "color": "141517",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.850000381469727,
+      1.1920928955078125e-07,
+      2.2899999618530273
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkRecycleBin_pkf_rec_blue": {
+     "swatch": "pkf_rec_blue",
+     "color": "2A5C9C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.850000381469727,
+      0.0,
+      4.299999713897705
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkRecycleBin_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.853866577148438,
+      0.06995746493339539,
+      4.482500076293945
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Park recycling bin, 3.2 across x 4.5 tall: the ParkTrashCan slatted body under a blue lid with a round 1.0 opening (drop recyclables through it) and a white three-arrow mark on the lid. Hull collision."
+  },
+  {
+   "name": "ParkNameSign",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    9.19999885559082,
+    1.2000000476837158,
+    7.4662089347839355
+   ],
+   "bottomCenter": [
+    31.539999961853027,
+    0.0,
+    0.0
+   ],
+   "tris": 3400,
+   "parts": {
+    "ParkNameSign_pkf_concrete": {
+     "swatch": "pkf_concrete",
+     "color": "ABA79F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.540000915527344,
+      0.0,
+      0.17499999701976776
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkNameSign_pkf_oak": {
+     "swatch": "pkf_oak",
+     "color": "A07A50",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.540000915527344,
+      0.0,
+      3.8831045627593994
+     ],
+     "tris": 712,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkNameSign_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.540000915527344,
+      0.0,
+      4.625
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkNameSign_pkf_letter": {
+     "swatch": "pkf_letter",
+     "color": "E6D9B4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.540000915527344,
+      0.0,
+      5.199999809265137
+     ],
+     "tris": 2320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Park entrance sign 9 wide x 7.5 tall: dark stained board with raised cream BIG BOY PARK letters and an oak border on both faces (front -Y and back +Y), a lower rail, two 0.75 oak posts with pyramid caps on concrete footings. Box collision."
+  },
+  {
+   "name": "BikeRackHoop4",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    12.0,
+    2.8999996185302734,
+    3.999922752380371
+   ],
+   "bottomCenter": [
+    6.0,
+    8.023816108703613,
+    0.0
+   ],
+   "tris": 2240,
+   "parts": {
+    "BikeRackHoop4_pkf_galv": {
+     "swatch": "pkf_galv",
+     "color": "A3A8AA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      8.023816108703613,
+      1.9999613761901855
+     ],
+     "tris": 1832,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "BikeRackHoop4_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      8.023816108703613,
+      0.06000000238418579
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Bike rack 12 long: four galvanised inverted-U hoops (2.4 wide, 4 tall, 3 apart) welded to two ground rails, bolted down at the ends and middle. Bikes park along Y either side of a hoop. Box collision."
+  },
+  {
+   "name": "ParkMapBoard",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    9.180000305175781,
+    2.041995048522949,
+    9.155500411987305
+   ],
+   "bottomCenter": [
+    19.09000015258789,
+    8.023815631866455,
+    0.0
+   ],
+   "tris": 1696,
+   "parts": {
+    "ParkMapBoard_Face": {
+     "swatch": "pkf_map",
+     "color": "E5DFCC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.09000015258789,
+      7.9538164138793945,
+      4.699999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkMapBoard_pkf_concrete": {
+     "swatch": "pkf_concrete",
+     "color": "ABA79F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.09000015258789,
+      8.023816108703613,
+      0.15000000596046448
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkMapBoard_pkf_green": {
+     "swatch": "pkf_green",
+     "color": "2D4636",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.09000015258789,
+      8.023816108703613,
+      4.634510517120361
+     ],
+     "tris": 636,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkMapBoard_pkf_roof": {
+     "swatch": "pkf_roof",
+     "color": "3A443E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.09000015258789,
+      8.023815155029297,
+      8.616823196411133
+     ],
+     "tris": 800,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Park map / notice board 9 wide x 9 tall under a gabled standing-seam roof on two green posts with concrete footings. Map face = ParkMapBoard_Face (kept, flat 6.9 x 4.8 panel, front face at y -0.10 facing -Y, bottom 2.3 above the pivot): put a map image (SurfaceGui / Decal) on its Front face. Box collision."
+  },
+  {
+   "name": "DrinkingFountainPedestal",
+   "category": "Street",
+   "collision": "Hull",
+   "size": [
+    1.9000015258789062,
+    2.0949997901916504,
+    4.621891975402832
+   ],
+   "bottomCenter": [
+    27.130001068115234,
+    8.023815870285034,
+    0.0
+   ],
+   "tris": 2360,
+   "parts": {
+    "DrinkingFountainPedestal_pkf_iron": {
+     "swatch": "pkf_iron",
+     "color": "1E2A23",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.130001068115234,
+      8.121315956115723,
+      1.975000023841858
+     ],
+     "tris": 960,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "DrinkingFountainPedestal_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.130001068115234,
+      8.061315536499023,
+      4.1796875
+     ],
+     "tris": 1004,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "DrinkingFountainPedestal_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.130001068115234,
+      8.121315956115723,
+      4.125
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "DrinkingFountainPedestal_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.130001068115234,
+      8.111316680908203,
+      4.147500038146973
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DrinkingFountainPedestal_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.130001068115234,
+      8.392282485961914,
+      4.366817474365234
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "DrinkingFountainPedestal_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.130001068115234,
+      7.023816108703613,
+      4.300000190734863
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Outdoor drinking fountain 4.5 tall (bowl rim at 4.5): fluted green-black cast post on a moulded plinth, steel bowl with a drain, chrome bubbler with a guard at the back, brass push button on the front (-Y). Hull collision."
+  },
+  {
+   "name": "ParkRailing14",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    21.420001983642578,
+    0.720001220703125,
+    5.25
+   ],
+   "bottomCenter": [
+    10.710000991821289,
+    18.52381706237793,
+    0.0
+   ],
+   "tris": 2424,
+   "parts": {
+    "ParkRailing14_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.710000991821289,
+      18.52381706237793,
+      2.625
+     ],
+     "tris": 2424,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    }
+   },
+   "notes": "Black steel railing run 21 long x 5.25 tall: top rail (4.88), mid rail, bottom rail, square pickets ~0.55 apart, three posts with ball finials on bolted base plates. Pivot at the centre of the run on the rail line (centre post). Runs along X; chain runs 20.7 apart (post to post) or share end posts. Box collision."
+  },
+  {
+   "name": "ParkSignPost",
+   "category": "Street",
+   "collision": "Box",
+   "size": [
+    2.5999984741210938,
+    0.4799995422363281,
+    7.5
+   ],
+   "bottomCenter": [
+    25.220001220703125,
+    18.52381706237793,
+    0.0
+   ],
+   "tris": 991,
+   "parts": {
+    "ParkSignPost_Face": {
+     "swatch": "post_white",
+     "color": "F2F1EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.220001220703125,
+      18.318817138671875,
+      6.300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkSignPost_pkf_concrete": {
+     "swatch": "pkf_concrete",
+     "color": "ABA79F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.220001220703125,
+      18.52381706237793,
+      0.07999999821186066
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkSignPost_pkf_galv": {
+     "swatch": "pkf_galv",
+     "color": "A3A8AA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.220001220703125,
+      18.52381706237793,
+      3.7899999618530273
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ParkSignPost_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.220001220703125,
+      18.353816986083984,
+      6.300000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ParkSignPost_post_red": {
+     "swatch": "post_red",
+     "color": "B8322F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.220001220703125,
+      18.306316375732422,
+      6.300000190734863
+     ],
+     "tris": 575,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkSignPost_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.220001220703125,
+      18.518817901611328,
+      6.300000190734863
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Pond sign post 7.5 tall: galvanised pipe post in a small concrete collar, 2.6 x 1.6 sign (top 7.1) reading NO SWIMMING in red with a red border. Face = ParkSignPost_Face (kept, white, flat, front face at y -0.215 facing -Y) for a decal or recolour; the red letters and border sit on top of it. Box collision."
+  },
+  {
+   "name": "PicnicTable6",
+   "category": "Yard",
+   "collision": "Hull",
+   "size": [
+    9.0,
+    8.100001335144043,
+    3.7849998474121094
+   ],
+   "bottomCenter": [
+    33.52000045776367,
+    18.523817539215088,
+    0.0
+   ],
+   "tris": 2032,
+   "parts": {
+    "PicnicTable6_pkf_oak": {
+     "swatch": "pkf_oak",
+     "color": "A07A50",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.52000045776367,
+      18.52381706237793,
+      2.9175000190734863
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PicnicTable6_pkf_galv": {
+     "swatch": "pkf_galv",
+     "color": "A3A8AA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.52000045776367,
+      18.52381706237793,
+      1.7999999523162842
+     ],
+     "tris": 1204,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PicnicTable6_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.52000045776367,
+      18.52381706237793,
+      3.0124998092651367
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Park picnic table 9 x 8.3: five oak top slats (top 3.75), two oak seat slats each side (seat top 2.25), galvanised pipe A-frames with seat bearers, spine and braces, carriage bolts. Seats run along X on both sides (-Y and +Y). Hull collision."
+  },
+  {
+   "name": "ParkGrillPost",
+   "category": "Yard",
+   "collision": "Hull",
+   "size": [
+    3.129974365234375,
+    1.8699989318847656,
+    5.099999904632568
+   ],
+   "bottomCenter": [
+    42.08498764038086,
+    18.52381706237793,
+    0.0
+   ],
+   "tris": 1612,
+   "parts": {
+    "ParkGrillPost_CleanGrate": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.08498764038086,
+      18.53140640258789,
+      4.50649356842041
+     ],
+     "tris": 564,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ParkGrillPost_pkf_concrete": {
+     "swatch": "pkf_concrete",
+     "color": "ABA79F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.08498764038086,
+      18.55881690979004,
+      0.1899999976158142
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkGrillPost_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.08498764038086,
+      18.52381706237793,
+      2.700000047683716
+     ],
+     "tris": 344,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "ParkGrillPost_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.08498764038086,
+      18.742141723632812,
+      3.8874998092651367
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ParkGrillPost_pkf_ash": {
+     "swatch": "pkf_ash",
+     "color": "2A2725",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      42.08498764038086,
+      18.5178165435791,
+      3.9050002098083496
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Park charcoal grill 2.8 x 1.9 box on one steel post (swivel collar) in a concrete footing; cooking grate at 4.45. CleanGrate = ParkGrillPost_CleanGrate (kept, the cleaning surface, non-colliding): it hinges along X at the back, y +0.80, z 4.45 above the pivot; rotate the front edge up to open. Raised wind guard at the back, front lip, side grips, ash bed. Hull collision."
+  },
+  {
+   "name": "ChessTableConcrete",
+   "category": "Yard",
+   "collision": "Box",
+   "size": [
+    3.75,
+    3.75,
+    3.75
+   ],
+   "bottomCenter": [
+    1.875,
+    29.448816299438477,
+    0.0
+   ],
+   "tris": 568,
+   "parts": {
+    "ChessTableConcrete_pkf_concrete": {
+     "swatch": "pkf_concrete",
+     "color": "ABA79F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.875,
+      29.448816299438477,
+      1.8675000667572021
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ChessTableConcrete_pkf_chess_lt": {
+     "swatch": "pkf_chess_lt",
+     "color": "D9D2C0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.875,
+      29.448816299438477,
+      3.7350001335144043
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ChessTableConcrete_granite_dk": {
+     "swatch": "granite_dk",
+     "color": "3E3F42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.875,
+      29.448816299438477,
+      3.75
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.06
+    }
+   },
+   "notes": "Precast concrete chess table: 3.75 square top at 3.75 with an inlaid 8 x 8 board (2.64 square, light / dark stone squares), tapered pedestal on a plinth. Pair with four StoolConcrete. Box collision."
+  },
+  {
+   "name": "StoolConcrete",
+   "category": "Yard",
+   "collision": "Hull",
+   "size": [
+    1.8000001907348633,
+    1.7999992370605469,
+    2.25
+   ],
+   "bottomCenter": [
+    7.150000095367432,
+    29.448816299438477,
+    0.0
+   ],
+   "tris": 896,
+   "parts": {
+    "StoolConcrete_pkf_concrete": {
+     "swatch": "pkf_concrete",
+     "color": "ABA79F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.150000095367432,
+      29.448816299438477,
+      1.125
+     ],
+     "tris": 896,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Round precast concrete stool 1.8 across, seat 2.25 high, slightly flared foot. Hull collision."
+  }
+ ],
+ "buildHash": "c54ed4ccee60"
+}

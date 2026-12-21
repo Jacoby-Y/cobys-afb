@@ -1,0 +1,298 @@
+{
+ "generator": "gen_hq_door",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_hq_door",
+ "assets": [
+  {
+   "name": "ShopSectionDoor15",
+   "category": "KitShop",
+   "collision": "Box",
+   "size": [
+    16.62000274658203,
+    12.152308464050293,
+    27.020000457763672
+   ],
+   "bottomCenter": [
+    8.310001373291016,
+    0.0,
+    0.0
+   ],
+   "tris": 13084,
+   "parts": {
+    "ShopSectionDoor15_Panel1": {
+     "swatch": "shop_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.310001373291016,
+      -5.691346168518066,
+      1.6124999523162842
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Hardware1": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.309999465942383,
+      -5.563846111297607,
+      1.6124999523162842
+     ],
+     "tris": 760,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ShopSectionDoor15_Panel2": {
+     "swatch": "shop_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.310001373291016,
+      -5.691346168518066,
+      4.637499809265137
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Hardware2": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.309999465942383,
+      -5.563846111297607,
+      4.637499809265137
+     ],
+     "tris": 760,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ShopSectionDoor15_Panel3": {
+     "swatch": "shop_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.310001373291016,
+      -5.691346168518066,
+      7.662500381469727
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Hardware3": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.309999465942383,
+      -5.563846111297607,
+      7.662500858306885
+     ],
+     "tris": 760,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ShopSectionDoor15_Panel4": {
+     "swatch": "shop_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.310001373291016,
+      -5.6213459968566895,
+      10.6875
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Hardware4": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.309999465942383,
+      -5.563846111297607,
+      10.6875
+     ],
+     "tris": 760,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ShopSectionDoor15_Panel5": {
+     "swatch": "shop_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.310001373291016,
+      -5.608846187591553,
+      13.71250057220459
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Trim5": {
+     "swatch": "shop_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.3100004196167,
+      -5.828845977783203,
+      13.725000381469727
+     ],
+     "tris": 1056,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Glass5": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      8.3100004196167,
+      -5.67884635925293,
+      13.725000381469727
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Hardware5": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.309999465942383,
+      -5.563846111297607,
+      13.712499618530273
+     ],
+     "tris": 760,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ShopSectionDoor15_Panel6": {
+     "swatch": "shop_white",
+     "color": "F6F5EF",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.310001373291016,
+      -5.6213459968566895,
+      16.73750114440918
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Hardware6": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.309999465942383,
+      -5.563846111297607,
+      16.737499237060547
+     ],
+     "tris": 760,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ShopSectionDoor15_Trim1": {
+     "swatch": "shop_navy",
+     "color": "14233F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.310001373291016,
+      -5.800000190734863,
+      0.877500057220459
+     ],
+     "tris": 228,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_Seal1": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.3100004196167,
+      -5.67884635925293,
+      0.07000000029802322
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ShopSectionDoor15_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.3100004196167,
+      0.04328107833862305,
+      25.690000534057617
+     ],
+     "tris": 1128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "ShopSectionDoor15_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.310001373291016,
+      0.10615396499633789,
+      25.65999984741211
+     ],
+     "tris": 4616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Animated sectional door for ShopOverheadDoor15's vertical tracks. Sections 1 (bottom) to 6: parts Panel<n>, Trim<n>, Glass<n>, Hardware<n>, Seal1. Track path in opening space: straight up at y 1.04 to z 24.8, quarter circle r 1.6 into the shop, level at z 26.400000000000002. Section edges z = 0.1 + n * 3.0250. Build origin inside the bbox: y offset -6.604."
+  }
+ ],
+ "buildHash": "4e0ddf7fa004"
+}

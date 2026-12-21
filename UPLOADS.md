@@ -65,7 +65,9 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | gen_cleaning_equipment | 117550861444946 | buildHash acc8e1cb68fe |
 | gen_hq_lobby | 136763902589455 | buildHash 7058975de38f |
 | gen_hq_props | 84737226556861 | buildHash 478cdb3a5467 |
-| gen_vehicles | 125274049732816 | buildHash 908fe10862c4 |
+| gen_vehicles | 78800598215511 | buildHash acc72e6bb23e · 2026-12-21 sedan remade (separate wheels and indicators), account 11674443222 |
+| gen_hq_door | 138201132041451 | buildHash 4e0ddf7fa004 · sectional HQ garage door, account 11674443222 |
+| gen_playground | 122184400134767 | buildHash 21274dd2a934 · rebuilt as b4df9f3d4186 (sandbox pail 0.14 lower, moved by hand in Studio, not re-uploaded) |
 | kit_shop | 119626197576249 | buildHash 89bb776f9983 |
 | kit_town_facades | 102612007657500 | buildHash 4d5af2fca4c6 (account 11674443222) |
 | gen_town_houses | 89469993366174 | buildHash 326e398f9d45 (account 11674443222) |
@@ -75,3 +77,12 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | Family | Asset ID | Notes |
 |---|---|---|
 | gen_subway_tunnel | 87657465549924 | buildHash c114e73c731b · new, Market Street Station running tunnels (revision 2), account 11674443222 |
+
+### Linden Park (2026-12-21, place owner's account, user 11674443222)
+
+| Family | Asset ID | Notes |
+|---|---|---|
+| kit_park | 139109471886622 | buildHash 48c56aa05cab (rev 2, 2026-12-21: turf tiles square-edged, one green; only the 5 turf assets reinstalled, the other 30 in Studio are still acf61d3b644e) · 35 assets: turf tiles, asphalt paths + 22.5° curve, edging, plaza/pads, play rubber, dog-run gravel, service pad, ParkPondNatural · pond rev 3: asset 129717994600255 (buildHash e0b1e7db5994), only ParkPondNatural reinstalled |
+| gen_park_furniture | 102003028838478 | buildHash c54ed4ccee60 (rev 3, 2026-12-21: sign reads BIG BOY PARK, letter normals fixed) · 14 assets: bench, acorn lamp, trash can, recycle bin, name sign, bike rack, map board, drinking fountain, railing, sign post, picnic table, grill, chess table, stool |
+| gen_park_features | 132831700480960 | buildHash cc3b31e5740f · 11 assets: fountain basin, boulders A/B/C, cattails, lily pads, duck house, tyre ruts, dumpsters, leaf bags · rocks + ducks: asset 98862232198989 (buildHash 8f6aa08033ab), only BoulderA/B/C, DuckA/B installed |
+| gen_park_play | 126375035551684 | buildHash 69f8ba9f2484 · 21 assets: picket + chain-link fences/posts/gates, swing set, play structure, slide, spring riders, dog fountain, bag station |
