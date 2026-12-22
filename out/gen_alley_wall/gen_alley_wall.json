@@ -1,0 +1,2426 @@
+{
+ "generator": "gen_alley_wall",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_alley_wall",
+ "assets": [
+  {
+   "name": "AlleyBrickWall1p5",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    1.5,
+    1.5,
+    42.0
+   ],
+   "bottomCenter": [
+    0.75,
+    0.0,
+    0.0
+   ],
+   "tris": 678,
+   "parts": {
+    "AlleyBrickWall1p5_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.75,
+      0.0,
+      21.75
+     ],
+     "tris": 512,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall1p5_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.75,
+      0.0,
+      21.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall1p5_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.75,
+      -0.011000007390975952,
+      21.0
+     ],
+     "tris": 130,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 1.5 long, 1.5 thick, 42 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Dark base and soldier courses on the alley face, plain bond on the back. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyBrickWall3",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    3.0,
+    1.5,
+    42.0
+   ],
+   "bottomCenter": [
+    5.5,
+    0.0,
+    0.0
+   ],
+   "tris": 800,
+   "parts": {
+    "AlleyBrickWall3_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.5,
+      0.0,
+      21.75
+     ],
+     "tris": 602,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall3_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.5,
+      0.0,
+      21.0
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall3_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.5,
+      -0.011000007390975952,
+      21.0
+     ],
+     "tris": 136,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall3_alw_brick_dk": {
+     "swatch": "alw_brick_dk",
+     "color": "613A32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.5,
+      0.0,
+      19.125
+     ],
+     "tris": 14,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 3 long, 1.5 thick, 42 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Dark base and soldier courses on the alley face, plain bond on the back. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyBrickWall6",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    6.0,
+    1.5,
+    42.0
+   ],
+   "bottomCenter": [
+    12.5,
+    0.0,
+    0.0
+   ],
+   "tris": 1052,
+   "parts": {
+    "AlleyBrickWall6_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      0.0,
+      21.75
+     ],
+     "tris": 756,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall6_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      0.0,
+      21.0
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall6_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      -0.011000007390975952,
+      21.0
+     ],
+     "tris": 148,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall6_alw_brick_dk": {
+     "swatch": "alw_brick_dk",
+     "color": "613A32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.5,
+      0.0,
+      22.875
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall6_alw_brick_patch": {
+     "swatch": "alw_brick_patch",
+     "color": "835749",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.856249809265137,
+      -0.7279999852180481,
+      9.75
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 6 long, 1.5 thick, 42 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Dark base and soldier courses on the alley face, plain bond on the back. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyBrickWall12",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    12.0,
+    1.5,
+    42.0
+   ],
+   "bottomCenter": [
+    24.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1544,
+   "parts": {
+    "AlleyBrickWall12_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.0,
+      0.0,
+      21.75
+     ],
+     "tris": 1108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall12_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.0,
+      0.0,
+      21.0
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall12_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.0,
+      -0.011000007390975952,
+      21.0
+     ],
+     "tris": 172,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall12_alw_brick_dk": {
+     "swatch": "alw_brick_dk",
+     "color": "613A32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.0,
+      0.0,
+      21.375
+     ],
+     "tris": 122,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall12_alw_brick_patch": {
+     "swatch": "alw_brick_patch",
+     "color": "835749",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      22.106250762939453,
+      -0.7279999852180481,
+      10.125
+     ],
+     "tris": 22,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 12 long, 1.5 thick, 42 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Dark base and soldier courses on the alley face, plain bond on the back. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyBrickWall24",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    24.0,
+    1.5,
+    42.0
+   ],
+   "bottomCenter": [
+    44.5,
+    0.0,
+    0.0
+   ],
+   "tris": 2520,
+   "parts": {
+    "AlleyBrickWall24_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.5,
+      0.0,
+      21.75
+     ],
+     "tris": 1782,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall24_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.5,
+      0.0,
+      21.0
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall24_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.5,
+      -0.011000007390975952,
+      21.0
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall24_alw_brick_dk": {
+     "swatch": "alw_brick_dk",
+     "color": "613A32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.5,
+      0.0,
+      22.125
+     ],
+     "tris": 280,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWall24_alw_brick_patch": {
+     "swatch": "alw_brick_patch",
+     "color": "835749",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.10625076293945,
+      -0.7279999852180481,
+      8.625
+     ],
+     "tris": 22,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 24 long, 1.5 thick, 42 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Dark base and soldier courses on the alley face, plain bond on the back. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyBrickWallDoor7p5",
+   "category": "Alley",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    7.5,
+    1.5,
+    42.0
+   ],
+   "bottomCenter": [
+    62.75,
+    0.0,
+    0.0
+   ],
+   "tris": 1338,
+   "parts": {
+    "AlleyBrickWallDoor7p5_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.75,
+      0.0,
+      21.75
+     ],
+     "tris": 868,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWallDoor7p5_Corealwmortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.75,
+      0.004999995231628418,
+      21.0
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWallDoor7p5_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.75,
+      0.0,
+      21.0
+     ],
+     "tris": 80,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWallDoor7p5_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.75,
+      -0.011000007390975952,
+      21.0
+     ],
+     "tris": 184,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWallDoor7p5_alw_brick_dk": {
+     "swatch": "alw_brick_dk",
+     "color": "613A32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.75,
+      0.0,
+      22.125
+     ],
+     "tris": 78,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWallDoor7p5_alw_steel_frame": {
+     "swatch": "alw_steel_frame",
+     "color": "434D4A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.75,
+      0.0,
+      9.375
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickWallDoor7p5_alw_rust": {
+     "swatch": "alw_rust",
+     "color": "6E4630",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      62.25,
+      0.0,
+      9.235000610351562
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 7.5 long, 1.5 thick, 42 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Dark base and soldier courses on the alley face, plain bond on the back. Opening 4.5 x 9 centred (AlleySteelDoor, pivot at the wall pivot), steel lintel; only the core and lintel collide. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyBrickUpper6",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    6.0,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    72.0,
+    0.0,
+    0.0
+   ],
+   "tris": 468,
+   "parts": {
+    "AlleyBrickUpper6_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.0,
+      0.0,
+      9.0
+     ],
+     "tris": 326,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper6_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.0,
+      -0.011000007390975952,
+      9.0
+     ],
+     "tris": 76,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper6_alw_brick_dk": {
+     "swatch": "alw_brick_dk",
+     "color": "613A32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.0,
+      0.0,
+      9.375
+     ],
+     "tris": 34,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper6_alw_brick_patch": {
+     "swatch": "alw_brick_patch",
+     "color": "835749",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.35624694824219,
+      -0.7279999852180481,
+      9.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper6_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.0,
+      -0.022000014781951904,
+      17.25
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 6 long, 1.5 thick, 18 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Stack on a 42 wall for a 4-storey back. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyBrickUpper12",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    12.0,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    6.0,
+    6.699999809265137,
+    0.0
+   ],
+   "tris": 684,
+   "parts": {
+    "AlleyBrickUpper12_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      6.699999809265137,
+      9.0
+     ],
+     "tris": 470,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper12_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      6.689000129699707,
+      9.0
+     ],
+     "tris": 92,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper12_alw_brick_dk": {
+     "swatch": "alw_brick_dk",
+     "color": "613A32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      6.699999809265137,
+      10.125
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper12_alw_brick_patch": {
+     "swatch": "alw_brick_patch",
+     "color": "835749",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.106249809265137,
+      5.9720001220703125,
+      11.625
+     ],
+     "tris": 22,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper12_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      6.677999496459961,
+      17.25
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 12 long, 1.5 thick, 18 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Stack on a 42 wall for a 4-storey back. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyBrickUpper24",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    24.0,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    26.5,
+    6.699999809265137,
+    0.0
+   ],
+   "tris": 1132,
+   "parts": {
+    "AlleyBrickUpper24_CleanWall": {
+     "swatch": "alw_brick",
+     "color": "74453A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.5,
+      6.699999809265137,
+      9.0
+     ],
+     "tris": 762,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper24_alw_brick_dk": {
+     "swatch": "alw_brick_dk",
+     "color": "613A32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.5,
+      6.699999809265137,
+      9.0
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper24_alw_mortar": {
+     "swatch": "alw_mortar",
+     "color": "7B7268",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.5,
+      6.689000129699707,
+      9.0
+     ],
+     "tris": 124,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper24_alw_brick_patch": {
+     "swatch": "alw_brick_patch",
+     "color": "835749",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.10625076293945,
+      5.9720001220703125,
+      9.375
+     ],
+     "tris": 18,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBrickUpper24_alw_brick_base": {
+     "swatch": "alw_brick_base",
+     "color": "4A3430",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.5,
+      6.677999496459961,
+      17.25
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stained brick alley wall 24 long, 1.5 thick, 18 tall, alley face = -Y, both faces and ends finished; pivot on the wall line at the base. Chain on the 1.5 grid (the bond carries across). Stack on a 42 wall for a 4-storey back. CleanWall = main brick mesh (pressure washing)."
+  },
+  {
+   "name": "AlleyCoping6",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    6.0,
+    1.8999996185302734,
+    0.6000000238418579
+   ],
+   "bottomCenter": [
+    44.0,
+    6.699999809265137,
+    0.0
+   ],
+   "tris": 248,
+   "parts": {
+    "AlleyCoping6_alw_stone": {
+     "swatch": "alw_stone",
+     "color": "A09A8D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.0,
+      6.699999809265137,
+      0.30000001192092896
+     ],
+     "tris": 232,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyCoping6_alw_stone_jt": {
+     "swatch": "alw_stone_jt",
+     "color": "6F6A60",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.0,
+      6.699999809265137,
+      0.2849999964237213
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Weathered stone coping 6 x 1.9 x 0.6 in 3-stud lengths; sits on any 1.5 thick alley wall (42, 60 or 18) on the same wall line. Joints line up when chained."
+  },
+  {
+   "name": "AlleyCoping12",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    12.0,
+    1.8999996185302734,
+    0.6000000238418579
+   ],
+   "bottomCenter": [
+    55.5,
+    6.699999809265137,
+    0.0
+   ],
+   "tris": 480,
+   "parts": {
+    "AlleyCoping12_alw_stone": {
+     "swatch": "alw_stone",
+     "color": "A09A8D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.5,
+      6.699999809265137,
+      0.30000001192092896
+     ],
+     "tris": 464,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyCoping12_alw_stone_jt": {
+     "swatch": "alw_stone_jt",
+     "color": "6F6A60",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.5,
+      6.699999809265137,
+      0.2849999964237213
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Weathered stone coping 12 x 1.9 x 0.6 in 3-stud lengths; sits on any 1.5 thick alley wall (42, 60 or 18) on the same wall line. Joints line up when chained."
+  },
+  {
+   "name": "AlleyCoping24",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    24.0,
+    1.8999996185302734,
+    0.6000000238418579
+   ],
+   "bottomCenter": [
+    12.0,
+    13.600000381469727,
+    0.0
+   ],
+   "tris": 944,
+   "parts": {
+    "AlleyCoping24_alw_stone": {
+     "swatch": "alw_stone",
+     "color": "A09A8D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.0,
+      13.600000381469727,
+      0.30000001192092896
+     ],
+     "tris": 928,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyCoping24_alw_stone_jt": {
+     "swatch": "alw_stone_jt",
+     "color": "6F6A60",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.0,
+      13.600000381469727,
+      0.2849999964237213
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Weathered stone coping 24 x 1.9 x 0.6 in 3-stud lengths; sits on any 1.5 thick alley wall (42, 60 or 18) on the same wall line. Joints line up when chained."
+  },
+  {
+   "name": "AlleyBlockWall1p5",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    1.5,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    27.25,
+    13.600000381469727,
+    0.0
+   ],
+   "tris": 340,
+   "parts": {
+    "AlleyBlockWall1p5_CleanWall": {
+     "swatch": "alw_block",
+     "color": "B3AF9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.25,
+      13.600000381469727,
+      11.25
+     ],
+     "tris": 234,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall1p5_alw_dado": {
+     "swatch": "alw_dado",
+     "color": "5B6A66",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.25,
+      13.600000381469727,
+      2.25
+     ],
+     "tris": 78,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall1p5_alw_block_jt": {
+     "swatch": "alw_block_jt",
+     "color": "918D7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.25,
+      13.609000205993652,
+      9.0
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall1p5_alw_dado_jt": {
+     "swatch": "alw_dado_jt",
+     "color": "47534F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.25,
+      13.585000991821289,
+      2.25
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Painted concrete block wall 1.5 long, 1.5 thick, 18 tall: grey-green band to 4.5, faded paint above, alley face = -Y, both faces and ends finished. Same grid and pivot as the AlleyBrickWall pieces. CleanWall = main painted-block mesh."
+  },
+  {
+   "name": "AlleyBlockWall3",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    3.0,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    32.0,
+    13.600000381469727,
+    0.0
+   ],
+   "tris": 462,
+   "parts": {
+    "AlleyBlockWall3_CleanWall": {
+     "swatch": "alw_block",
+     "color": "B3AF9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.0,
+      13.600000381469727,
+      11.25
+     ],
+     "tris": 324,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall3_alw_dado": {
+     "swatch": "alw_dado",
+     "color": "5B6A66",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.0,
+      13.600000381469727,
+      2.25
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall3_alw_block_jt": {
+     "swatch": "alw_block_jt",
+     "color": "918D7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.0,
+      13.609000205993652,
+      9.0
+     ],
+     "tris": 18,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall3_alw_dado_jt": {
+     "swatch": "alw_dado_jt",
+     "color": "47534F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.0,
+      13.585000991821289,
+      2.25
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Painted concrete block wall 3 long, 1.5 thick, 18 tall: grey-green band to 4.5, faded paint above, alley face = -Y, both faces and ends finished. Same grid and pivot as the AlleyBrickWall pieces. CleanWall = main painted-block mesh."
+  },
+  {
+   "name": "AlleyBlockWall6",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    6.0,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    39.0,
+    13.600000381469727,
+    0.0
+   ],
+   "tris": 706,
+   "parts": {
+    "AlleyBlockWall6_CleanWall": {
+     "swatch": "alw_block",
+     "color": "B3AF9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.0,
+      13.600000381469727,
+      11.25
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall6_alw_dado": {
+     "swatch": "alw_dado",
+     "color": "5B6A66",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.0,
+      13.600000381469727,
+      2.25
+     ],
+     "tris": 164,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall6_alw_block_patch": {
+     "swatch": "alw_block_patch",
+     "color": "9EA09B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.25,
+      12.870000839233398,
+      5.25
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall6_alw_block_jt": {
+     "swatch": "alw_block_jt",
+     "color": "918D7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.0,
+      13.609000205993652,
+      9.0
+     ],
+     "tris": 22,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall6_alw_dado_jt": {
+     "swatch": "alw_dado_jt",
+     "color": "47534F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.0,
+      13.585000991821289,
+      2.25
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Painted concrete block wall 6 long, 1.5 thick, 18 tall: grey-green band to 4.5, faded paint above, alley face = -Y, both faces and ends finished. Same grid and pivot as the AlleyBrickWall pieces. CleanWall = main painted-block mesh."
+  },
+  {
+   "name": "AlleyBlockWall12",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    12.0,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    50.5,
+    13.600000381469727,
+    0.0
+   ],
+   "tris": 1194,
+   "parts": {
+    "AlleyBlockWall12_CleanWall": {
+     "swatch": "alw_block",
+     "color": "B3AF9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.5,
+      13.600000381469727,
+      11.25
+     ],
+     "tris": 816,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall12_alw_dado": {
+     "swatch": "alw_dado",
+     "color": "5B6A66",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.5,
+      13.600000381469727,
+      2.25
+     ],
+     "tris": 284,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall12_alw_block_patch": {
+     "swatch": "alw_block_patch",
+     "color": "9EA09B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.625,
+      12.870000839233398,
+      5.625
+     ],
+     "tris": 52,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall12_alw_block_jt": {
+     "swatch": "alw_block_jt",
+     "color": "918D7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.5,
+      13.609000205993652,
+      9.0
+     ],
+     "tris": 30,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall12_alw_dado_jt": {
+     "swatch": "alw_dado_jt",
+     "color": "47534F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      50.5,
+      13.585000991821289,
+      2.25
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Painted concrete block wall 12 long, 1.5 thick, 18 tall: grey-green band to 4.5, faded paint above, alley face = -Y, both faces and ends finished. Same grid and pivot as the AlleyBrickWall pieces. CleanWall = main painted-block mesh."
+  },
+  {
+   "name": "AlleyBlockWall24",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    24.0,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    12.0,
+    34.54999923706055,
+    0.0
+   ],
+   "tris": 2170,
+   "parts": {
+    "AlleyBlockWall24_CleanWall": {
+     "swatch": "alw_block",
+     "color": "B3AF9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.0,
+      34.54999923706055,
+      11.25
+     ],
+     "tris": 1496,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall24_alw_dado": {
+     "swatch": "alw_dado",
+     "color": "5B6A66",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.0,
+      34.54999923706055,
+      2.25
+     ],
+     "tris": 512,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall24_alw_block_patch": {
+     "swatch": "alw_block_patch",
+     "color": "9EA09B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.25,
+      33.81999969482422,
+      4.125
+     ],
+     "tris": 104,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall24_alw_block_jt": {
+     "swatch": "alw_block_jt",
+     "color": "918D7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.0,
+      34.558998107910156,
+      9.0
+     ],
+     "tris": 46,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWall24_alw_dado_jt": {
+     "swatch": "alw_dado_jt",
+     "color": "47534F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.0,
+      34.53499984741211,
+      2.25
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Painted concrete block wall 24 long, 1.5 thick, 18 tall: grey-green band to 4.5, faded paint above, alley face = -Y, both faces and ends finished. Same grid and pivot as the AlleyBrickWall pieces. CleanWall = main painted-block mesh."
+  },
+  {
+   "name": "AlleyBlockWallDoor7p5",
+   "category": "Alley",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    7.5,
+    1.5,
+    18.0
+   ],
+   "bottomCenter": [
+    30.25,
+    34.54999923706055,
+    0.0
+   ],
+   "tris": 870,
+   "parts": {
+    "AlleyBlockWallDoor7p5_CleanWall": {
+     "swatch": "alw_block",
+     "color": "B3AF9E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.25,
+      34.54999923706055,
+      11.25
+     ],
+     "tris": 542,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWallDoor7p5_Corealwdadojt": {
+     "swatch": "alw_dado_jt",
+     "color": "47534F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.25,
+      34.53499984741211,
+      2.25
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWallDoor7p5_Corealwblockjt": {
+     "swatch": "alw_block_jt",
+     "color": "918D7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.25,
+      34.53499984741211,
+      11.25
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWallDoor7p5_alw_dado": {
+     "swatch": "alw_dado",
+     "color": "5B6A66",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.25,
+      34.54999923706055,
+      2.25
+     ],
+     "tris": 156,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWallDoor7p5_alw_block_jt": {
+     "swatch": "alw_block_jt",
+     "color": "918D7E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.25,
+      35.27799987792969,
+      9.0
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWallDoor7p5_alw_steel_frame": {
+     "swatch": "alw_steel_frame",
+     "color": "434D4A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.25,
+      34.54999923706055,
+      9.375
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyBlockWallDoor7p5_alw_rust": {
+     "swatch": "alw_rust",
+     "color": "6E4630",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.75,
+      34.54999923706055,
+      9.235000610351562
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Painted concrete block wall 7.5 long, 1.5 thick, 18 tall: grey-green band to 4.5, faded paint above, alley face = -Y, both faces and ends finished. Same grid and pivot as the AlleyBrickWall pieces. Opening 4.5 x 9 centred with a steel lintel; only the core and lintel collide. CleanWall = main painted-block mesh."
+  },
+  {
+   "name": "AlleySteelDoor",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    4.5,
+    0.40000152587890625,
+    9.0
+   ],
+   "bottomCenter": [
+    38.75,
+    34.54999923706055,
+    0.0
+   ],
+   "tris": 1336,
+   "parts": {
+    "AlleySteelDoor_alw_steel_frame": {
+     "swatch": "alw_steel_frame",
+     "color": "434D4A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.75,
+      34.619998931884766,
+      4.5
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleySteelDoor_alw_slab_jt": {
+     "swatch": "alw_slab_jt",
+     "color": "4A4844",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      38.75,
+      34.70499801635742,
+      4.425000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleySteelDoor_alw_galv": {
+     "swatch": "alw_galv",
+     "color": "9CA1A2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.75,
+      34.584999084472656,
+      4.349999904632568
+     ],
+     "tris": 124,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "AlleySteelDoor_alw_steel_paint": {
+     "swatch": "alw_steel_paint",
+     "color": "586660",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.75,
+      34.625,
+      4.420000076293945
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleySteelDoor_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.56749725341797,
+      34.459999084472656,
+      4.179844379425049
+     ],
+     "tris": 660,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "AlleySteelDoor_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.404998779296875,
+      34.50499725341797,
+      5.213531494140625
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "AlleySteelDoor_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      39.375999450683594,
+      34.49199676513672,
+      5.22499942779541
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleySteelDoor_alw_rust": {
+     "swatch": "alw_rust",
+     "color": "6E4630",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.75,
+      34.5364990234375,
+      0.3100000023841858
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Painted steel back door in its frame, 4.5 x 9, closed (fixed: do not hinge). Fills the opening of AlleyBrickWallDoor7p5 / AlleyBlockWallDoor7p5. Kick plate, latch guard, lever, deadbolt, peephole. Dressed on the alley side (-Y), plain steel at the back."
+  },
+  {
+   "name": "BarredWindowA",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    6.0,
+    0.5999984741210938,
+    4.5
+   ],
+   "bottomCenter": [
+    46.5,
+    34.54999923706055,
+    0.0
+   ],
+   "tris": 2120,
+   "parts": {
+    "BarredWindowA_alw_stone": {
+     "swatch": "alw_stone",
+     "color": "A09A8D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.5,
+      34.54999923706055,
+      2.25
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BarredWindowA_alw_steel_frame": {
+     "swatch": "alw_steel_frame",
+     "color": "434D4A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.5,
+      34.709999084472656,
+      2.2250003814697266
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BarredWindowA_alw_steel_paint": {
+     "swatch": "alw_steel_paint",
+     "color": "586660",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.5,
+      34.75,
+      2.200000047683716
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BarredWindowA_alw_pane": {
+     "swatch": "alw_pane",
+     "color": "1B2328",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      46.5,
+      34.7599983215332,
+      2.200000047683716
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "BarredWindowA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.5,
+      34.467498779296875,
+      2.2249999046325684
+     ],
+     "tris": 1188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "BarredWindowA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.5,
+      34.33899688720703,
+      2.2200000286102295
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "BarredWindowA_alw_rust": {
+     "swatch": "alw_rust",
+     "color": "6E4630",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.51000213623047,
+      34.60599899291992,
+      0.5800000429153442
+     ],
+     "tris": 16,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Barred back window 6 x 4.5, stands 0.6 off the wall (no opening needed): stone sill and lintel, steel double-hung sash with dark glass, black bar grille on stand-offs. Pivot = centre of the back face.",
+   "pivot": "wall"
+  },
+  {
+   "name": "AlleyGround15",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    15.0,
+    30.0,
+    1.0
+   ],
+   "bottomCenter": [
+    59.5,
+    34.54999923706055,
+    0.0
+   ],
+   "tris": 440,
+   "parts": {
+    "AlleyGround15_CleanSlab": {
+     "swatch": "alw_slab",
+     "color": "99958C",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      59.5,
+      34.54999923706055,
+      0.9750000238418579
+     ],
+     "tris": 230,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyGround15_alw_slab_st1": {
+     "swatch": "alw_slab_st1",
+     "color": "918D84",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      59.36748504638672,
+      30.553531646728516,
+      1.0
+     ],
+     "tris": 100,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyGround15_alw_slab_st2": {
+     "swatch": "alw_slab_st2",
+     "color": "85817A",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      59.449668884277344,
+      34.45047378540039,
+      1.0
+     ],
+     "tris": 78,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyGround15_alw_gutter": {
+     "swatch": "alw_gutter",
+     "color": "6F6C65",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      59.5,
+      34.54999923706055,
+      0.9750000238418579
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AlleyGround15_alw_slab_jt": {
+     "swatch": "alw_slab_jt",
+     "color": "4A4844",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      59.5,
+      34.54999923706055,
+      0.47749999165534973
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Alley ground tile 15 (along the alley, X) x 30 x 1, top at 1.0 and flat: stained concrete panels, flush darker centre gutter 1.8 wide, joints 0.08 wide x 0.045 deep. Tiles join end to end along X (half a joint on each end); turn every other tile 180 so the stains don't repeat. CleanSlab = main surface."
+  },
+  {
+   "name": "ElectricMeterBankA",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    6.0,
+    1.2000007629394531,
+    4.5
+   ],
+   "bottomCenter": [
+    3.0,
+    57.17500114440918,
+    0.0
+   ],
+   "tris": 3552,
+   "parts": {
+    "ElectricMeterBankA_alw_galv": {
+     "swatch": "alw_galv",
+     "color": "9CA1A2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      57.45500183105469,
+      2.25
+     ],
+     "tris": 1808,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ElectricMeterBankA_alw_meter": {
+     "swatch": "alw_meter",
+     "color": "8B9290",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0250000953674316,
+      57.400001525878906,
+      2.3499999046325684
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElectricMeterBankA_line_y": {
+     "swatch": "line_y",
+     "color": "F0C02E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.75,
+      57.125,
+      3.0749998092651367
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElectricMeterBankA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.054999828338623,
+      56.99250030517578,
+      3.1000001430511475
+     ],
+     "tris": 60,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElectricMeterBankA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.3550000190734863,
+      57.20106506347656,
+      2.509999990463257
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ElectricMeterBankA_alw_red": {
+     "swatch": "alw_red",
+     "color": "A3271F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.875,
+      57.36000061035156,
+      2.8899998664855957
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElectricMeterBankA_alw_dial": {
+     "swatch": "alw_dial",
+     "color": "E4E2D8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.754999876022339,
+      57.08000183105469,
+      2.5799999237060547
+     ],
+     "tris": 304,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElectricMeterBankA_alw_dome": {
+     "swatch": "alw_dome",
+     "color": "D5E0E2",
+     "material": "Glass",
+     "transparency": 0.55,
+     "center": [
+      3.755000114440918,
+      56.86000061035156,
+      2.9000000953674316
+     ],
+     "tris": 640,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ElectricMeterBankA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.5499998331069946,
+      57.57500076293945,
+      0.5
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Electric meter bank 6 x 4.5: main disconnect with a red side lever, four glass-domed meters on sockets, wire trough, conduits running out of the top (4.5) and bottom (0). Pivot = centre of the back face.",
+   "pivot": "wall"
+  },
+  {
+   "name": "GasMeterA",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    2.25,
+    1.4939994812011719,
+    3.75
+   ],
+   "bottomCenter": [
+    9.625,
+    57.17500114440918,
+    0.0
+   ],
+   "tris": 2348,
+   "parts": {
+    "GasMeterA_alw_gas": {
+     "swatch": "alw_gas",
+     "color": "B98F30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.53499984741211,
+      57.397003173828125,
+      1.875
+     ],
+     "tris": 716,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GasMeterA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.575000762939453,
+      57.21099853515625,
+      1.7072421312332153
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "GasMeterA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.704999923706055,
+      56.98699951171875,
+      1.25
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "GasMeterA_alw_meter": {
+     "swatch": "alw_meter",
+     "color": "8B9290",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.625,
+      57.00200271606445,
+      1.8274999856948853
+     ],
+     "tris": 804,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GasMeterA_alw_dial": {
+     "swatch": "alw_dial",
+     "color": "E4E2D8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.96500015258789,
+      56.535003662109375,
+      2.1500000953674316
+     ],
+     "tris": 92,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GasMeterA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.96500015258789,
+      56.44300079345703,
+      2.1549999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GasMeterA_alw_galv": {
+     "swatch": "alw_galv",
+     "color": "9CA1A2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.539999961853027,
+      57.236000061035156,
+      1.649999976158142
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "GasMeterA_alw_red": {
+     "swatch": "alw_red",
+     "color": "A3271F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      8.704999923706055,
+      56.68199920654297,
+      1.059999942779541
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Gas meter in its pipe loop, stands on the ground against a wall (back = +Y): yellow riser with a shut-off valve and regulator, meter body on a wall bracket, outlet into the wall at 3.2."
+  },
+  {
+   "name": "DryerVentHoodA",
+   "category": "Alley",
+   "collision": "Box",
+   "size": [
+    1.7999992370605469,
+    0.5999984741210938,
+    1.5
+   ],
+   "bottomCenter": [
+    14.149999618530273,
+    57.17499923706055,
+    0.0
+   ],
+   "tris": 684,
+   "parts": {
+    "DryerVentHoodA_alw_galv": {
+     "swatch": "alw_galv",
+     "color": "9CA1A2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.149999618530273,
+      57.17499923706055,
+      0.75
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "DryerVentHoodA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.149999618530273,
+      57.409996032714844,
+      0.6500000357627869
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DryerVentHoodA_alw_meter": {
+     "swatch": "alw_meter",
+     "color": "8B9290",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.149999618530273,
+      57.101688385009766,
+      0.559999942779541
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "DryerVentHoodA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.149999618530273,
+      57.19770050048828,
+      0.75
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "DryerVentHoodA_alw_dial": {
+     "swatch": "alw_dial",
+     "color": "E4E2D8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.137670516967773,
+      57.280128479003906,
+      0.18000000715255737
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Laundry dryer vent hood 1.8 x 1.5: galvanised flange and hood, three gravity louvres, lint. Pivot = centre of the back face.",
+   "pivot": "wall"
+  },
+  {
+   "name": "StandpipeSiameseA",
+   "category": "Alley",
+   "collision": "Hull",
+   "size": [
+    1.4930915832519531,
+    1.4969711303710938,
+    3.75
+   ],
+   "bottomCenter": [
+    18.296545028686523,
+    57.17499923706055,
+    0.0
+   ],
+   "tris": 2408,
+   "parts": {
+    "StandpipeSiameseA_alw_red": {
+     "swatch": "alw_red",
+     "color": "A3271F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.296545028686523,
+      57.17499923706055,
+      1.875
+     ],
+     "tris": 1560,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "StandpipeSiameseA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.295658111572266,
+      57.23046112060547,
+      1.4340319633483887
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "StandpipeSiameseA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.296545028686523,
+      56.83660125732422,
+      2.5322275161743164
+     ],
+     "tris": 476,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "StandpipeSiameseA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.296545028686523,
+      57.097984313964844,
+      1.9474999904632568
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Free-standing fire department siamese connection, 3.75 tall, red with brass swivels, two capped inlets angled out to the front (-Y). Hull collision."
+  },
+  {
+   "name": "ConcreteStoop3A",
+   "category": "Alley",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    7.5,
+    5.25,
+    2.700000047683716
+   ],
+   "bottomCenter": [
+    25.2930908203125,
+    57.17499923706055,
+    0.0
+   ],
+   "tris": 276,
+   "parts": {
+    "ConcreteStoop3A_CleanSteps": {
+     "swatch": "alw_step",
+     "color": "98948B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.2930908203125,
+      57.180999755859375,
+      1.343999981880188
+     ],
+     "tris": 204,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ConcreteStoop3A_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.2930908203125,
+      56.44999694824219,
+      1.7000000476837158
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Three worn concrete steps, 0.9 rise, 1.75 tread, 7.5 wide; top step (2.7) against the wall at +Y, steel nosings, broken corners. CleanSteps = concrete (pressure washing)."
+  }
+ ],
+ "buildHash": "5c568ea1390e"
+}

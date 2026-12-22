@@ -86,3 +86,11 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | gen_park_furniture | 102003028838478 | buildHash c54ed4ccee60 (rev 3, 2026-12-21: sign reads BIG BOY PARK, letter normals fixed) · 14 assets: bench, acorn lamp, trash can, recycle bin, name sign, bike rack, map board, drinking fountain, railing, sign post, picnic table, grill, chess table, stool |
 | gen_park_features | 132831700480960 | buildHash cc3b31e5740f · 11 assets: fountain basin, boulders A/B/C, cattails, lily pads, duck house, tyre ruts, dumpsters, leaf bags · rocks + ducks: asset 98862232198989 (buildHash 8f6aa08033ab), only BoulderA/B/C, DuckA/B installed |
 | gen_park_play | 126375035551684 | buildHash 69f8ba9f2484 · 21 assets: picket + chain-link fences/posts/gates, swing set, play structure, slide, spring riders, dog fountain, bag station |
+
+### Alleyway (2026-12-21, place owner's account, user 11674443222)
+
+| Family | Asset ID | Notes |
+|---|---|---|
+| gen_alley_wall | 75580374397856 | buildHash 5c568ea1390e · 26 assets: brick/painted-block wall kit, doors, barred windows, ground, drain, downspouts, account 11674443222 |
+| gen_alley_props | 128564558628878 | buildHash c6725d330d45 · 9 assets: kegs, crates, pallets and other alley clutter, account 11674443222 |
+| gen_crime_scene | 125885370000161 | buildHash a72bb920d218 · 17 assets: police tape, barricades, evidence markers, chalk outlines, cruiser, forensics van, account 11674443222 |

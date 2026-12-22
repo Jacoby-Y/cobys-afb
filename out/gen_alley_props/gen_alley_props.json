@@ -1,0 +1,870 @@
+{
+ "generator": "gen_alley_props",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_alley_props",
+ "assets": [
+  {
+   "name": "GreaseBinA",
+   "category": "Bins",
+   "collision": "Hull",
+   "size": [
+    6.0,
+    3.75,
+    5.25
+   ],
+   "bottomCenter": [
+    3.0,
+    0.0,
+    0.0
+   ],
+   "tris": 3551,
+   "parts": {
+    "GreaseBinA_LidL": {
+     "swatch": "alp_binlid",
+     "color": "464849",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.559999942779541,
+      -0.055105745792388916,
+      4.228987693786621
+     ],
+     "tris": 400,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GreaseBinA_LidR": {
+     "swatch": "alp_binlid",
+     "color": "464849",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.440000057220459,
+      -0.055105745792388916,
+      4.228987693786621
+     ],
+     "tris": 400,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GreaseBinA_alp_binblk": {
+     "swatch": "alp_binblk",
+     "color": "333537",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      0.07708561420440674,
+      2.625
+     ],
+     "tris": 1084,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GreaseBinA_alp_grease": {
+     "swatch": "alp_grease",
+     "color": "5C3F1D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      -0.013812243938446045,
+      3.1285862922668457
+     ],
+     "tris": 540,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GreaseBinA_alp_galv_dk": {
+     "swatch": "alp_galv_dk",
+     "color": "6B7073",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      -0.022725045680999756,
+      2.81593656539917
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GreaseBinA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      0.08853143453598022,
+      2.448317527770996
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GreaseBinA_alp_sign_y": {
+     "swatch": "alp_sign_y",
+     "color": "D2AE3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      -1.6105421781539917,
+      2.498798131942749
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GreaseBinA_alp_ink": {
+     "swatch": "alp_ink",
+     "color": "1C1C1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      -1.6496013402938843,
+      2.4819588661193848
+     ],
+     "tris": 803,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "GreaseBinA_alp_rust": {
+     "swatch": "alp_rust",
+     "color": "5F3D2B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.1500000953674316,
+      -1.5968714952468872,
+      1.3423458337783813
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Restaurant grease (rendering) bin 6 x 3.75 x 5.25: black steel tub on skids, fork pockets on both sides, GREASE ONLY plate, drain valve, grease runs down the front. Lids = GreaseBinA_LidL / _LidR (kept), hinged along X at the back (y +1.6, z 4.9 above the pivot); old grease shows underneath. Hull collision."
+  },
+  {
+   "name": "TrashCan32A",
+   "category": "Bins",
+   "collision": "Hull",
+   "size": [
+    2.8500003814697266,
+    2.8499996662139893,
+    4.499999523162842
+   ],
+   "bottomCenter": [
+    9.925000190734863,
+    0.0,
+    0.0
+   ],
+   "tris": 2452,
+   "parts": {
+    "TrashCan32A_Lid": {
+     "swatch": "alp_galv",
+     "color": "969C9F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.925000190734863,
+      0.0,
+      4.024811744689941
+     ],
+     "tris": 724,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.06
+    },
+    "TrashCan32A_alp_galv": {
+     "swatch": "alp_galv",
+     "color": "969C9F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.922908782958984,
+      -0.0028093457221984863,
+      1.9860777854919434
+     ],
+     "tris": 1072,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.06
+    },
+    "TrashCan32A_alp_galv_dk": {
+     "swatch": "alp_galv_dk",
+     "color": "6B7073",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.920166015625,
+      -0.0028093457221984863,
+      1.6508958339691162
+     ],
+     "tris": 548,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TrashCan32A_alp_rust": {
+     "swatch": "alp_rust",
+     "color": "5F3D2B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.942625999450684,
+      -0.03076222538948059,
+      0.3819844126701355
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Old 32-gallon galvanised trash can 2.85 across x 4.5 tall: fluted body with a dent on the front right, drop handles left and right, rust at the foot. Lid = TrashCan32A_Lid (kept; lift it straight off). The can is closed under the lid. Hull collision."
+  },
+  {
+   "name": "CondenserPadA",
+   "category": "Yard",
+   "collision": "Box",
+   "size": [
+    5.09999942779541,
+    5.099999904632568,
+    4.199999809265137
+   ],
+   "bottomCenter": [
+    16.399999141693115,
+    0.0,
+    0.0
+   ],
+   "tris": 3904,
+   "parts": {
+    "CondenserPadA_alp_pad": {
+     "swatch": "alp_pad",
+     "color": "9B978E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.399999618530273,
+      0.0,
+      0.20999999344348907
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondenserPadA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.399999618530273,
+      -0.28874629735946655,
+      0.8787463903427124
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondenserPadA_alp_acbody": {
+     "swatch": "alp_acbody",
+     "color": "B4B2A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.399999618530273,
+      -0.005000114440917969,
+      2.2850000858306885
+     ],
+     "tris": 1060,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondenserPadA_alp_accoil": {
+     "swatch": "alp_accoil",
+     "color": "26282A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.399999618530273,
+      0.0,
+      2.2599997520446777
+     ],
+     "tris": 156,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondenserPadA_alp_aclouv": {
+     "swatch": "alp_aclouv",
+     "color": "9C9B91",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.399999618530273,
+      0.0,
+      2.25
+     ],
+     "tris": 672,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondenserPadA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.137500762939453,
+      -0.9045130014419556,
+      2.440000057220459
+     ],
+     "tris": 276,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "CondenserPadA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.829999923706055,
+      -2.132499933242798,
+      3.0500001907348633
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CondenserPadA_alp_copper": {
+     "swatch": "alp_copper",
+     "color": "9A6040",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.817276000976562,
+      -2.2318105697631836,
+      0.9318105578422546
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.06
+    },
+    "CondenserPadA_alp_galv_dk": {
+     "swatch": "alp_galv_dk",
+     "color": "6B7073",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.50524139404297,
+      -0.42301517724990845,
+      2.0355236530303955
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondenserPadA_alp_galv": {
+     "swatch": "alp_galv",
+     "color": "969C9F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.399999618530273,
+      0.0,
+      4.090507984161377
+     ],
+     "tris": 1032,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.06
+    },
+    "CondenserPadA_alp_rust": {
+     "swatch": "alp_rust",
+     "color": "5F3D2B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.649999618530273,
+      -2.0850000381469727,
+      0.6710941791534424
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "AC condenser on a concrete pad, 5.1 square x 4.2 tall: louvres on four sides over a dark coil, service panel with refrigerant lines on the front right, fan under a wire guard on top. Box collision."
+  },
+  {
+   "name": "PalletStackA",
+   "category": "Clutter",
+   "collision": "Box",
+   "size": [
+    5.0,
+    6.0,
+    4.5
+   ],
+   "bottomCenter": [
+    23.950000762939453,
+    0.0,
+    0.0
+   ],
+   "tris": 1794,
+   "parts": {
+    "PalletStackA_alp_wood_c": {
+     "swatch": "alp_wood_c",
+     "color": "6E5D4A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.9503173828125,
+      0.0,
+      2.241339921951294
+     ],
+     "tris": 792,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PalletStackA_alp_wood_a": {
+     "swatch": "alp_wood_a",
+     "color": "A48C6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.935916900634766,
+      -0.008530139923095703,
+      2.56738018989563
+     ],
+     "tris": 560,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PalletStackA_alp_wood_b": {
+     "swatch": "alp_wood_b",
+     "color": "8C7860",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.950000762939453,
+      0.013693809509277344,
+      2.238741397857666
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PalletStackA_alp_galv_dk": {
+     "swatch": "alp_galv_dk",
+     "color": "6B7073",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.98368263244629,
+      0.141493558883667,
+      4.486246109008789
+     ],
+     "tris": 90,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Stack of six weathered 48 x 40 in wooden pallets, 5 x 6 x 4.5, each a little skewed; notched stringers along Y (fork openings on the front and back), a snapped board on the top one. Box collision."
+  },
+  {
+   "name": "BeerKegA",
+   "category": "Clutter",
+   "collision": "Hull",
+   "size": [
+    2.25,
+    2.25,
+    2.999999761581421
+   ],
+   "bottomCenter": [
+    30.075000762939453,
+    0.0,
+    0.0
+   ],
+   "tris": 2472,
+   "parts": {
+    "BeerKegA_alp_keg": {
+     "swatch": "alp_keg",
+     "color": "AEB3B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.075000762939453,
+      0.0,
+      1.4999998807907104
+     ],
+     "tris": 2080,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.14
+    },
+    "BeerKegA_alp_kegband": {
+     "swatch": "alp_kegband",
+     "color": "35597A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.075000762939453,
+      0.0,
+      1.4899818897247314
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BeerKegA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.075000762939453,
+      -1.4901161193847656e-08,
+      2.7923192977905273
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "BeerKegA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.075000762939453,
+      0.0,
+      2.8424088954925537
+     ],
+     "tris": 32,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Half-barrel stainless beer keg 2.25 across x 3 tall: rolling ribs, pierced top chime with hand holes left and right, faded blue band. Hull collision."
+  },
+  {
+   "name": "MilkCrateA",
+   "category": "Clutter",
+   "collision": "Box",
+   "size": [
+    1.649999976158142,
+    1.6499996185302734,
+    1.5
+   ],
+   "bottomCenter": [
+    0.824999988079071,
+    9.875,
+    0.0
+   ],
+   "tris": 696,
+   "parts": {
+    "MilkCrateA_alp_crate": {
+     "swatch": "alp_crate",
+     "color": "A8322B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.824999988079071,
+      9.875,
+      0.75
+     ],
+     "tris": 696,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Red plastic milk crate 1.65 square x 1.5: open lattice walls and floor, hand holes left and right, open top. Box collision."
+  },
+  {
+   "name": "TrashBagPileA",
+   "category": "Clutter",
+   "collision": "Hull",
+   "size": [
+    4.5,
+    3.0,
+    2.6999998092651367
+   ],
+   "bottomCenter": [
+    6.399999618530273,
+    9.875,
+    0.0
+   ],
+   "tris": 3248,
+   "parts": {
+    "TrashBagPileA_alp_bag": {
+     "swatch": "alp_bag",
+     "color": "222326",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.399999618530273,
+      10.079065322875977,
+      1.3499999046325684
+     ],
+     "tris": 2016,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TrashBagPileA_alp_tie": {
+     "swatch": "alp_tie",
+     "color": "B5402F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.296239852905273,
+      9.6337890625,
+      1.6417512893676758
+     ],
+     "tris": 560,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TrashBagPileA_alp_bag_b": {
+     "swatch": "alp_bag_b",
+     "color": "303237",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.491025447845459,
+      9.309427261352539,
+      0.7779259085655212
+     ],
+     "tris": 672,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Pile of four tied black trash bags 4.5 x 3 x 2.7: three on the ground, one on top, pleated necks with red drawstrings. Visual pile (one mesh per swatch). Hull collision."
+  },
+  {
+   "name": "UtilityPoleA",
+   "category": "Street",
+   "collision": "Default",
+   "size": [
+    3.6000003814697266,
+    1.7999992370605469,
+    18.0
+   ],
+   "bottomCenter": [
+    12.949999809265137,
+    9.875,
+    0.0
+   ],
+   "tris": 3070,
+   "parts": {
+    "UtilityPoleA_alp_pole_dk": {
+     "swatch": "alp_pole_dk",
+     "color": "49392C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.926855087280273,
+      9.907814025878906,
+      7.301121234893799
+     ],
+     "tris": 342,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "UtilityPoleA_alp_pole": {
+     "swatch": "alp_pole",
+     "color": "6E6152",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.945013046264648,
+      9.907820701599121,
+      9.750850677490234
+     ],
+     "tris": 284,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "UtilityPoleA_alp_galv": {
+     "swatch": "alp_galv",
+     "color": "969C9F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.676093101501465,
+      9.342050552368164,
+      4.63545036315918
+     ],
+     "tris": 124,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.06
+    },
+    "UtilityPoleA_alp_galv_dk": {
+     "swatch": "alp_galv_dk",
+     "color": "6B7073",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.945013046264648,
+      9.541086196899414,
+      8.825945854187012
+     ],
+     "tris": 428,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "UtilityPoleA_alp_ink": {
+     "swatch": "alp_ink",
+     "color": "1C1C1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.945013046264648,
+      9.130973815917969,
+      6.6011762619018555
+     ],
+     "tris": 92,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "UtilityPoleA_alp_insul": {
+     "swatch": "alp_insul",
+     "color": "6A3B2B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.945013046264648,
+      9.671894073486328,
+      15.0578031539917
+     ],
+     "tris": 1272,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "UtilityPoleA_alp_xfmr": {
+     "swatch": "alp_xfmr",
+     "color": "8B9396",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      14.181578636169434,
+      9.907965660095215,
+      12.570560455322266
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Utility pole 18 tall: weathered wood pole (1.76 across at the ground, 1.1 at the top) with a dark creosote butt, crossarm on the front with three insulators (tops ~17.2), transformer can on the right (+X), conduit up the front left, number tag. No wires: hang them from the insulators. Default collision."
+  },
+  {
+   "name": "ManholeCoverA",
+   "category": "Street",
+   "collision": "Hull",
+   "size": [
+    3.75,
+    3.75,
+    0.15000000596046448
+   ],
+   "bottomCenter": [
+    19.125,
+    9.875,
+    0.0
+   ],
+   "tris": 2422,
+   "parts": {
+    "ManholeCoverA_alp_iron": {
+     "swatch": "alp_iron",
+     "color": "4B4948",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.125,
+      9.875,
+      0.06750000268220901
+     ],
+     "tris": 864,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ManholeCoverA_alp_iron_dk": {
+     "swatch": "alp_iron_dk",
+     "color": "232222",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.125,
+      9.875,
+      0.06300000101327896
+     ],
+     "tris": 344,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ManholeCoverA_alp_iron_lt": {
+     "swatch": "alp_iron_lt",
+     "color": "6A6764",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.125,
+      9.875,
+      0.125
+     ],
+     "tris": 1214,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Cast-iron sewer cover in its ring frame, 3.75 across x 0.15 tall, flat on the ground: raised pads, two ribs, SEWER lettering (reads from -Y), two pick holes. Hull collision."
+  }
+ ],
+ "buildHash": "c6725d330d45"
+}
