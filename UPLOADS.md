@@ -94,3 +94,12 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | gen_alley_wall | 75580374397856 | buildHash 5c568ea1390e · 26 assets: brick/painted-block wall kit, doors, barred windows, ground, drain, downspouts, account 11674443222 |
 | gen_alley_props | 128564558628878 | buildHash c6725d330d45 · 9 assets: kegs, crates, pallets and other alley clutter, account 11674443222 |
 | gen_crime_scene | 125885370000161 | buildHash a72bb920d218 · 17 assets: police tape, barricades, evidence markers, chalk outlines, cruiser, forensics van, account 11674443222 |
+
+### Big Boy Coffee (2026-12-21, place owner's account, user 11674443222)
+
+| Family | Asset ID | Notes |
+|---|---|---|
+| kit_cafe | 105208915874783 | buildHash 0c0e483a5ad8 (rev 2) · 19 assets (ShellCafe): cafe walls, brick sides, storefront, windows (whole + smashed), front door, facade top, floors |
+| gen_cafe_counter | 130284071265420 | buildHash af5b2a3511ea · 28 assets (CafeCounter): counters, pastry case, back bar, espresso gear, menu boards, stations, banquette, retail shelf, signs, splinter pile |
+| gen_cafe_kitchen | 127290445585301 | buildHash c0a74450e2e8 · 11 assets (CafeKitchen): sinks, dishwasher, reach-in fridge/freezer, prep table, wire shelves, lockers, drying rack |
+| gen_cafe_extras | 116843074550377 | buildHash 49d6aba3f15a · 3 assets: window bar stubs L/R, pressed-tin ceiling |

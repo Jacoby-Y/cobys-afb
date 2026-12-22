@@ -1,0 +1,2704 @@
+{
+ "generator": "gen_cafe_counter",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_cafe_counter",
+ "assets": [
+  {
+   "name": "CafeCounterShort",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    5.699999809265137,
+    3.450000047683716,
+    4.199999809265137
+   ],
+   "bottomCenter": [
+    2.8499999046325684,
+    0.0,
+    0.0
+   ],
+   "tris": 416,
+   "parts": {
+    "CafeCounterShort_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      -0.05000007152557373,
+      2.1500000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterShort_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      -0.02499997615814209,
+      0.18000000715255737
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterShort_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      -1.4700000286102295,
+      2.049999952316284
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterShort_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      -1.4850000143051147,
+      2.06499981880188
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterShort_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      0.0,
+      4.074999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterShort_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      -1.5500000715255737,
+      3.299999713897705
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CafeCounterShort_birch": {
+     "swatch": "birch",
+     "color": "DDBF94",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      1.2999999523162842,
+      2.0
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CafeCounterLong",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    10.34999942779541,
+    3.450000047683716,
+    4.199999809265137
+   ],
+   "bottomCenter": [
+    13.374999523162842,
+    0.0,
+    0.0
+   ],
+   "tris": 524,
+   "parts": {
+    "CafeCounterLong_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.375,
+      -0.05000007152557373,
+      2.1500000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterLong_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.375,
+      -0.02499997615814209,
+      0.18000000715255737
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterLong_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.375,
+      -1.4700000286102295,
+      2.049999952316284
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterLong_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.375,
+      -1.4850000143051147,
+      2.06499981880188
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterLong_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.375,
+      0.0,
+      4.074999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeCounterLong_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.375,
+      -1.5500000715255737,
+      3.299999713897705
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CafeCounterLong_birch": {
+     "swatch": "birch",
+     "color": "DDBF94",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.375,
+      1.2999999523162842,
+      2.0
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CafePastryCase",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    7.200000762939453,
+    3.1500000953674316,
+    5.179999828338623
+   ],
+   "bottomCenter": [
+    24.649999618530273,
+    0.0,
+    0.0
+   ],
+   "tris": 3992,
+   "parts": {
+    "CafePastryCase_CleanSideL": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      21.149999618530273,
+      0.3500001132488251,
+      3.8600001335144043
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_CleanSideR": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      28.149999618530273,
+      0.3500001132488251,
+      3.8600001335144043
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_CleanFront": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      24.649999618530273,
+      -1.084999918937683,
+      3.9000000953674316
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.649999618530273,
+      0.05000007152557373,
+      2.739999771118164
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.649999618530273,
+      0.0,
+      0.1599999964237213
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.649999618530273,
+      -1.5199999809265137,
+      1.4249999523162842
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.649999618530273,
+      0.0,
+      3.174999952316284
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CafePastryCase_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.649999618530273,
+      -0.007934749126434326,
+      3.8600001335144043
+     ],
+     "tris": 152,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "CafePastryCase_caf_pastry": {
+     "swatch": "caf_pastry",
+     "color": "D29347",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.320369720458984,
+      -0.25828689336776733,
+      3.434190273284912
+     ],
+     "tris": 2720,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.625,
+      -0.37499991059303284,
+      2.869999885559082
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_caf_pastry_dk": {
+     "swatch": "caf_pastry_dk",
+     "color": "7E4A24",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.939998626708984,
+      0.01807570457458496,
+      3.68999981880188
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafePastryCase_caf_icing": {
+     "swatch": "caf_icing",
+     "color": "EFB9C0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.549999237060547,
+      0.37500011920928955,
+      4.464999675750732
+     ],
+     "tris": 80,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "glass is CleanGlass"
+  },
+  {
+   "name": "CafeBackBar11",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    11.099998474121094,
+    2.950000047683716,
+    4.150000095367432
+   ],
+   "bottomCenter": [
+    36.29999923706055,
+    0.0,
+    0.0
+   ],
+   "tris": 3088,
+   "parts": {
+    "CafeBackBar11_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.29999923706055,
+      0.10000002384185791,
+      1.8499999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeBackBar11_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.29999923706055,
+      0.1499999761581421,
+      0.18000000715255737
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeBackBar11_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.29999923706055,
+      0.02499997615814209,
+      3.4749999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CafeBackBar11_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.29999923706055,
+      -0.10999995470046997,
+      2.1949996948242188
+     ],
+     "tris": 1024,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeBackBar11_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.29999923706055,
+      -1.375,
+      2.424999713897705
+     ],
+     "tris": 960,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CafeBackBar11_tile": {
+     "swatch": "tile",
+     "color": "D8D9D4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      36.29999923706055,
+      1.375,
+      3.875
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeBackBar11_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.82664108276367,
+      0.9749999642372131,
+      3.7699999809265137
+     ],
+     "tris": 928,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CafeBackBar96",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    9.599998474121094,
+    2.9700000286102295,
+    4.150000095367432
+   ],
+   "bottomCenter": [
+    49.150001525878906,
+    0.0,
+    0.0
+   ],
+   "tris": 2204,
+   "parts": {
+    "CafeBackBar96_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.150001525878906,
+      0.11000001430511475,
+      1.8499999046325684
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeBackBar96_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.150001525878906,
+      0.15999996662139893,
+      0.18000000715255737
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeBackBar96_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.150001525878906,
+      0.034999966621398926,
+      2.0250000953674316
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CafeBackBar96_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.150001525878906,
+      -0.09999996423721313,
+      2.1949996948242188
+     ],
+     "tris": 860,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeBackBar96_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.150001525878906,
+      -1.3650000095367432,
+      2.4250001907348633
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CafeBackBar96_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.19000244140625,
+      -1.4049999713897705,
+      2.815000057220459
+     ],
+     "tris": 136,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "CafeBackBar96_tile": {
+     "swatch": "tile",
+     "color": "D8D9D4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      49.150001525878906,
+      1.3849999904632568,
+      3.875
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeBackBar96_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.976646423339844,
+      0.98499995470047,
+      3.7699999809265137
+     ],
+     "tris": 464,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "EspressoMachineA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    4.90000057220459,
+    2.5556015968322754,
+    2.3299999237060547
+   ],
+   "bottomCenter": [
+    2.450000286102295,
+    8.002800703048706,
+    0.0
+   ],
+   "tris": 3956,
+   "parts": {
+    "EspressoMachineA_caf_red": {
+     "swatch": "caf_red",
+     "color": "A6342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.450000286102295,
+      8.45560073852539,
+      1.25
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "EspressoMachineA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.450000286102295,
+      8.180601119995117,
+      1.0999999046325684
+     ],
+     "tris": 304,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "EspressoMachineA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.385000228881836,
+      7.405601501464844,
+      0.4399999976158142
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "EspressoMachineA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.450000286102295,
+      7.847800254821777,
+      0.6039183735847473
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "EspressoMachineA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.450000286102295,
+      8.161540031433105,
+      1.5850414037704468
+     ],
+     "tris": 1112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "EspressoMachineA_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.450000286102295,
+      7.4746012687683105,
+      0.8111224174499512
+     ],
+     "tris": 672,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "EspressoMachineA_porcelain": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.4300003051757812,
+      8.280218124389648,
+      1.8149999380111694
+     ],
+     "tris": 1248,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CoffeeGrinderA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    0.9399995803833008,
+    1.4000000953674316,
+    2.6600000858306885
+   ],
+   "bottomCenter": [
+    7.87000036239624,
+    8.002800703048706,
+    0.0
+   ],
+   "tris": 716,
+   "parts": {
+    "CoffeeGrinderA_CleanHopper": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      7.870000839233398,
+      8.202800750732422,
+      1.965000033378601
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CoffeeGrinderA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.870000839233398,
+      8.177801132202148,
+      0.675000011920929
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CoffeeGrinderA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.87000036239624,
+      7.502800941467285,
+      0.6127543449401855
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CoffeeGrinderA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.869999885559082,
+      8.202800750732422,
+      1.4300000667572021
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "CoffeeGrinderA_caf_bean": {
+     "swatch": "caf_bean",
+     "color": "4E2F1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.87000036239624,
+      8.202800750732422,
+      1.809999942779541
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CoffeeGrinderA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.87000036239624,
+      8.202800750732422,
+      2.5450000762939453
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "BatchBrewerA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    1.4465360641479492,
+    1.369999885559082,
+    2.200000047683716
+   ],
+   "bottomCenter": [
+    11.563269138336182,
+    8.002800464630127,
+    0.0
+   ],
+   "tris": 896,
+   "parts": {
+    "BatchBrewerA_CleanCarafe": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      11.500000953674316,
+      7.837800979614258,
+      0.6299999952316284
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BatchBrewerA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.500000953674316,
+      8.037800788879395,
+      1.100000023841858
+     ],
+     "tris": 196,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "BatchBrewerA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.563268661499023,
+      7.832034111022949,
+      1.131911039352417
+     ],
+     "tris": 276,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BatchBrewerA_caf_bean": {
+     "swatch": "caf_bean",
+     "color": "4E2F1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.500000953674316,
+      7.837800979614258,
+      0.4099999964237213
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BatchBrewerA_caf_red": {
+     "swatch": "caf_red",
+     "color": "A6342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.850000381469727,
+      7.3478007316589355,
+      1.850000023841858
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CoffeeUrnA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    1.1599998474121094,
+    1.4149999618530273,
+    2.094311475753784
+   ],
+   "bottomCenter": [
+    15.366536140441895,
+    8.002800464630127,
+    0.0
+   ],
+   "tris": 1340,
+   "parts": {
+    "CoffeeUrnA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.366536140441895,
+      8.130300521850586,
+      1.1143114566802979
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CoffeeUrnA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.366536140441895,
+      8.002799987792969,
+      0.55931156873703
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "CoffeeUrnA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.366536140441895,
+      7.957477569580078,
+      1.047155737876892
+     ],
+     "tris": 996,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "BarBlenderA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    0.9985218048095703,
+    0.7300004959106445,
+    1.7999999523162842
+   ],
+   "bottomCenter": [
+    18.945796012878418,
+    8.002800464630127,
+    0.0
+   ],
+   "tris": 596,
+   "parts": {
+    "BarBlenderA_CleanJar": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      18.79653549194336,
+      8.017800331115723,
+      1.0750000476837158
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BarBlenderA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.945796966552734,
+      8.017800331115723,
+      0.8999999761581421
+     ],
+     "tris": 460,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BarBlenderA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.79653549194336,
+      7.677800178527832,
+      0.2800000011920929
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "BarSinkA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    2.4000015258789062,
+    1.799999713897705,
+    1.4260444641113281
+   ],
+   "bottomCenter": [
+    23.145057678222656,
+    8.002800703048706,
+    0.0
+   ],
+   "tris": 472,
+   "parts": {
+    "BarSinkA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.145057678222656,
+      8.002800941467285,
+      0.03999999910593033
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "BarSinkA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.145057678222656,
+      7.927801132202148,
+      0.012500000186264515
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "BarSinkA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.370058059692383,
+      8.281620025634766,
+      0.7380222082138062
+     ],
+     "tris": 412,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "TabletPosA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    2.1499996185302734,
+    0.9499998092651367,
+    1.6292616128921509
+   ],
+   "bottomCenter": [
+    27.920058250427246,
+    8.002800464630127,
+    0.0
+   ],
+   "tris": 196,
+   "parts": {
+    "TabletPosA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.645057678222656,
+      8.127799987792969,
+      0.3565077781677246
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "TabletPosA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.920059204101562,
+      7.888341903686523,
+      0.8146308064460754
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TabletPosA_display": {
+     "swatch": "display",
+     "color": "6FC3E0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      27.93505859375,
+      7.921778678894043,
+      0.8474642038345337
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "TipJarA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    0.6799983978271484,
+    0.7400002479553223,
+    0.8199999928474426
+   ],
+   "bottomCenter": [
+    31.835057258605957,
+    8.002800703048706,
+    0.0
+   ],
+   "tris": 1088,
+   "parts": {
+    "TipJarA_CleanJar": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      31.83505630493164,
+      8.032800674438477,
+      0.4099999964237213
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TipJarA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.836132049560547,
+      7.963068962097168,
+      0.11500000208616257
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "TipJarA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.842510223388672,
+      8.050797462463379,
+      0.13499999046325684
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "TipJarA_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.745059967041016,
+      8.012800216674805,
+      0.33500000834465027
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TipJarA_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.835060119628906,
+      7.672800540924072,
+      0.4000000059604645
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "TipJarA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.83267593383789,
+      7.642800331115723,
+      0.3996220827102661
+     ],
+     "tris": 504,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "PickupTrayA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    2.5999984741210938,
+    1.5,
+    0.9300000071525574
+   ],
+   "bottomCenter": [
+    35.975059509277344,
+    8.002800941467285,
+    0.0
+   ],
+   "tris": 564,
+   "parts": {
+    "PickupTrayA_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.975059509277344,
+      8.002800941467285,
+      0.10999999940395355
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PickupTrayA_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.90005874633789,
+      8.052801132202148,
+      0.4750000238418579
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PickupTrayA_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.90005874633789,
+      8.052801132202148,
+      0.48500001430511475
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PickupTrayA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.90005874633789,
+      8.052801132202148,
+      0.8799999952316284
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CakeStandA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    1.2399978637695312,
+    1.2211613655090332,
+    1.5499999523162842
+   ],
+   "bottomCenter": [
+    40.395057678222656,
+    8.002800703048706,
+    0.0
+   ],
+   "tris": 688,
+   "parts": {
+    "CakeStandA_CleanDome": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      40.395057678222656,
+      8.002800941467285,
+      1.0299999713897705
+     ],
+     "tris": 288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CakeStandA_porcelain": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.395057678222656,
+      8.002800941467285,
+      0.3100000023841858
+     ],
+     "tris": 216,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    },
+    "CakeStandA_caf_pastry": {
+     "swatch": "caf_pastry",
+     "color": "D29347",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.395057678222656,
+      8.002800941467285,
+      0.7950000166893005
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CakeStandA_caf_icing": {
+     "swatch": "caf_icing",
+     "color": "EFB9C0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.395057678222656,
+      8.002800941467285,
+      1.0199999809265137
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CakeStandA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.395057678222656,
+      8.002800941467285,
+      1.4900000095367432
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "SugarJarA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    0.45999908447265625,
+    0.45999956130981445,
+    0.7200000286102295
+   ],
+   "bottomCenter": [
+    43.74505615234375,
+    8.002800703048706,
+    0.0
+   ],
+   "tris": 240,
+   "parts": {
+    "SugarJarA_CleanJar": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      43.74505615234375,
+      8.002800941467285,
+      0.25
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SugarJarA_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.74505615234375,
+      8.002800941467285,
+      0.2150000035762787
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SugarJarA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      43.74505615234375,
+      8.002800941467285,
+      0.6100000143051147
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CupStackA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    1.5699996948242188,
+    0.6255283355712891,
+    0.9800000190734863
+   ],
+   "bottomCenter": [
+    47.26005554199219,
+    8.002800941467285,
+    0.0
+   ],
+   "tris": 960,
+   "parts": {
+    "CupStackA_porcelain": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.26005554199219,
+      8.002800941467285,
+      0.49000000953674316
+     ],
+     "tris": 960,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.03
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "MenuBoardDrinks",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    10.199999809265137,
+    0.23999977111816406,
+    4.200000286102295
+   ],
+   "bottomCenter": [
+    5.099999904632568,
+    15.685601234436035,
+    0.0
+   ],
+   "tris": 7376,
+   "parts": {
+    "MenuBoardDrinks_caf_chalk": {
+     "swatch": "caf_chalk",
+     "color": "262B29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.099999904632568,
+      15.745601654052734,
+      2.0999999046325684
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MenuBoardDrinks_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.099999904632568,
+      15.685601234436035,
+      2.1000001430511475
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MenuBoardDrinks_caf_chalk_w": {
+     "swatch": "caf_chalk_w",
+     "color": "E9E6DC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      4.298690319061279,
+      15.677600860595703,
+      2.210848331451416
+     ],
+     "tris": 6312,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MenuBoardDrinks_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.277822494506836,
+      15.677600860595703,
+      1.6781291961669922
+     ],
+     "tris": 876,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "",
+   "pivot": "wall"
+  },
+  {
+   "name": "MenuBoardFood",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    9.0,
+    0.23999977111816406,
+    4.200000286102295
+   ],
+   "bottomCenter": [
+    17.200000762939453,
+    15.685601234436035,
+    0.0
+   ],
+   "tris": 7190,
+   "parts": {
+    "MenuBoardFood_caf_chalk": {
+     "swatch": "caf_chalk",
+     "color": "262B29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.200000762939453,
+      15.745601654052734,
+      2.0999999046325684
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MenuBoardFood_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      17.200000762939453,
+      15.685601234436035,
+      2.1000001430511475
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MenuBoardFood_caf_chalk_w": {
+     "swatch": "caf_chalk_w",
+     "color": "E9E6DC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.53988265991211,
+      15.677600860595703,
+      2.210848331451416
+     ],
+     "tris": 6130,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "MenuBoardFood_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.78265380859375,
+      15.677600860595703,
+      1.6781291961669922
+     ],
+     "tris": 872,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "",
+   "pivot": "wall"
+  },
+  {
+   "name": "CafeRestroomSign",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    1.5,
+    0.14999961853027344,
+    1.100000023841858
+   ],
+   "bottomCenter": [
+    24.950000762939453,
+    15.685601234436035,
+    0.0
+   ],
+   "tris": 1380,
+   "parts": {
+    "CafeRestroomSign_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.950000762939453,
+      15.710600852966309,
+      0.550000011920929
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeRestroomSign_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.94963836669922,
+      15.64060115814209,
+      0.5958276987075806
+     ],
+     "tris": 1336,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "",
+   "pivot": "wall"
+  },
+  {
+   "name": "CafeMilkStation",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    5.69999885559082,
+    2.809999465942383,
+    4.939999580383301
+   ],
+   "bottomCenter": [
+    31.04999828338623,
+    15.685601234436035,
+    0.0
+   ],
+   "tris": 2740,
+   "parts": {
+    "CafeMilkStation_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.049999237060547,
+      15.83060073852539,
+      2.3000001907348633
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeMilkStation_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.049999237060547,
+      15.845601081848145,
+      2.4699997901916504
+     ],
+     "tris": 1584,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeMilkStation_quartz": {
+     "swatch": "quartz",
+     "color": "ECE8E0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.049999237060547,
+      15.770601272583008,
+      3.4649999141693115
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.04
+    },
+    "CafeMilkStation_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.029998779296875,
+      14.530601501464844,
+      1.8250000476837158
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeMilkStation_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.6299991607666,
+      14.3916015625,
+      2.4000000953674316
+     ],
+     "tris": 360,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "CafeMilkStation_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      30.01999855041504,
+      16.070602416992188,
+      4.170000076293945
+     ],
+     "tris": 264,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CafeMilkStation_birch": {
+     "swatch": "birch",
+     "color": "DDBF94",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      31.053936004638672,
+      16.068466186523438,
+      4.119999885559082
+     ],
+     "tris": 180,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeMilkStation_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.94999694824219,
+      16.095600128173828,
+      3.865000009536743
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "CafeMilkStation_bed_w": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      32.94999694824219,
+      15.660600662231445,
+      3.9000000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CafeTrashCabinet",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    4.400001525878906,
+    2.719999313354492,
+    3.950000047683716
+   ],
+   "bottomCenter": [
+    38.599998474121094,
+    15.685601234436035,
+    0.0
+   ],
+   "tris": 2188,
+   "parts": {
+    "CafeTrashCabinet_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.599998474121094,
+      15.695602416992188,
+      1.850000023841858
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeTrashCabinet_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.599998474121094,
+      15.695600509643555,
+      3.825000047683716
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeTrashCabinet_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.599998474121094,
+      14.420600891113281,
+      1.350000023841858
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeTrashCabinet_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.599998474121094,
+      14.435601234436035,
+      3.075000047683716
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeTrashCabinet_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.599998474121094,
+      14.375600814819336,
+      3.2049999237060547
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CafeTrashCabinet_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.67256164550781,
+      14.345602035522461,
+      2.099432945251465
+     ],
+     "tris": 1836,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "BanquetteBenchA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    15.460000038146973,
+    2.6000003814697266,
+    4.550000190734863
+   ],
+   "bottomCenter": [
+    7.730000019073486,
+    23.39060115814209,
+    0.0
+   ],
+   "tris": 5004,
+   "parts": {
+    "BanquetteBenchA_CleanSeat0": {
+     "swatch": "leather",
+     "color": "5B3A29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.630000114440918,
+      23.140602111816406,
+      1.4249999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BanquetteBenchA_CleanSeat1": {
+     "swatch": "leather",
+     "color": "5B3A29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.730000019073486,
+      23.140602111816406,
+      1.4249999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BanquetteBenchA_CleanSeat2": {
+     "swatch": "leather",
+     "color": "5B3A29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.829999923706055,
+      23.140602111816406,
+      1.4249999523162842
+     ],
+     "tris": 432,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BanquetteBenchA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.730000019073486,
+      23.4906005859375,
+      2.1500000953674316
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BanquetteBenchA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.730000019073486,
+      24.315601348876953,
+      4.425000190734863
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BanquetteBenchA_leather": {
+     "swatch": "leather",
+     "color": "5B3A29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.7300004959106445,
+      24.04060173034668,
+      2.9749999046325684
+     ],
+     "tris": 3000,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "BanquetteBenchA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.7300004959106445,
+      23.83060073852539,
+      2.950000047683716
+     ],
+     "tris": 576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "RetailShelfA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    6.299999237060547,
+    1.7350006103515625,
+    6.400000095367432
+   ],
+   "bottomCenter": [
+    21.110000610351562,
+    23.390602111816406,
+    0.0
+   ],
+   "tris": 5364,
+   "parts": {
+    "RetailShelfA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.110000610351562,
+      23.433101654052734,
+      3.200000047683716
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RetailShelfA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.110000610351562,
+      24.19310188293457,
+      3.299999952316284
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RetailShelfA_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.110000610351562,
+      23.383102416992188,
+      2.6700000762939453
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RetailShelfA_caf_burlap": {
+     "swatch": "caf_burlap",
+     "color": "B59668",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.485000610351562,
+      23.28310203552246,
+      3.2899999618530273
+     ],
+     "tris": 324,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RetailShelfA_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.192642211914062,
+      22.975601196289062,
+      4.244338512420654
+     ],
+     "tris": 3112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RetailShelfA_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.060001373291016,
+      23.069326400756836,
+      4.194999694824219
+     ],
+     "tris": 1172,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RetailShelfA_caf_red": {
+     "swatch": "caf_red",
+     "color": "A6342C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.63500213623047,
+      23.28310203552246,
+      3.2899999618530273
+     ],
+     "tris": 324,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RetailShelfA_kraft": {
+     "swatch": "kraft",
+     "color": "A88355",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.110000610351562,
+      23.383102416992188,
+      0.9199999570846558
+     ],
+     "tris": 132,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "AFrameSignA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    1.7000007629394531,
+    1.4715080261230469,
+    3.169959545135498
+   ],
+   "bottomCenter": [
+    27.610000610351562,
+    23.390602111816406,
+    0.0
+   ],
+   "tris": 3880,
+   "parts": {
+    "AFrameSignA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.610000610351562,
+      23.390602111816406,
+      1.534959316253662
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AFrameSignA_caf_chalk": {
+     "swatch": "caf_chalk",
+     "color": "262B29",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.610000610351562,
+      22.97060203552246,
+      1.6249592304229736
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "AFrameSignA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.610000610351562,
+      23.390602111816406,
+      1.996969223022461
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "AFrameSignA_caf_chalk_w": {
+     "swatch": "caf_chalk_w",
+     "color": "E9E6DC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.617767333984375,
+      22.94989013671875,
+      1.7055022716522217
+     ],
+     "tris": 3724,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CafeDoormatA",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    4.80000114440918,
+    2.4000015258789062,
+    0.11999999731779099
+   ],
+   "bottomCenter": [
+    33.36000156402588,
+    23.390602111816406,
+    0.0
+   ],
+   "tris": 88,
+   "parts": {
+    "CafeDoormatA_CleanCoir": {
+     "swatch": "kraft",
+     "color": "A88355",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.36000061035156,
+      23.390602111816406,
+      0.08999999612569809
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeDoormatA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      33.36000061035156,
+      23.390602111816406,
+      0.03999999910593033
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CafeSwingDoor",
+   "category": "CafeCounter",
+   "collision": "Box",
+   "size": [
+    4.3000030517578125,
+    0.45999908447265625,
+    9.75
+   ],
+   "bottomCenter": [
+    40.40999984741211,
+    23.390602111816406,
+    0.0
+   ],
+   "tris": 1884,
+   "parts": {
+    "CafeSwingDoor_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.40999984741211,
+      23.390602111816406,
+      4.875
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeSwingDoor_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.40999984741211,
+      23.390602111816406,
+      4.124999523162842
+     ],
+     "tris": 368,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CafeSwingDoor_screen": {
+     "swatch": "screen",
+     "color": "101215",
+     "material": "Glass",
+     "transparency": 0,
+     "center": [
+      40.40999984741211,
+      23.390602111816406,
+      7.199999809265137
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CafeSwingDoor_caf_cream": {
+     "swatch": "caf_cream",
+     "color": "EFE6D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      40.418479919433594,
+      23.230602264404297,
+      8.699357032775879
+     ],
+     "tris": 1280,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "kitchen door with a porthole"
+  },
+  {
+   "name": "SplinterPileA",
+   "category": "Debris",
+   "collision": "Box",
+   "size": [
+    3.3088912963867188,
+    2.486543655395508,
+    0.2970820963382721
+   ],
+   "bottomCenter": [
+    46.714447021484375,
+    23.39060115814209,
+    0.0
+   ],
+   "tris": 224,
+   "parts": {
+    "SplinterPileA_caf_green": {
+     "swatch": "caf_green",
+     "color": "2F4A3C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      47.34332275390625,
+      23.595182418823242,
+      0.1242600530385971
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SplinterPileA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.79853057861328,
+      23.336688995361328,
+      0.15145675837993622
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SplinterPileA_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.441734313964844,
+      23.5117130279541,
+      0.12190257012844086
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "SplinterPileA_birch": {
+     "swatch": "birch",
+     "color": "DDBF94",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.10578155517578,
+      23.440017700195312,
+      0.13361793756484985
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "buildHash": "af5b2a3511ea"
+}

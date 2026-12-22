@@ -272,3 +272,22 @@ REFLECTANCE.update({"post_blue": 0.04, "terrazzo": 0.05})
 _unknown = sorted(set(REFLECTANCE) - set(PALETTE))
 if _unknown:
     raise KeyError(f"REFLECTANCE names unknown swatches: {', '.join(_unknown)}")
+
+# coffee shop (kit_cafe, gen_cafe_counter, gen_cafe_kitchen)
+PALETTE.update({
+    "caf_green": ("2F4A3C", 0.45, 0.0, "SmoothPlastic", 0),     # shopfront paint, sign band, counter fronts
+    "caf_cream": ("EFE6D2", 0.5, 0.0, "SmoothPlastic", 0),      # sign letters, mugs, trim
+    "caf_plaster": ("E9DEC6", 0.85, 0.0, "SmoothPlastic", 0),   # warm cafe walls
+    "caf_back": ("D5DBD6", 0.8, 0.0, "SmoothPlastic", 0),       # washable paint in the back rooms
+    "caf_brick": ("96513D", 0.85, 0.0, "SmoothPlastic", 0),
+    "caf_brick_lt": ("A9654C", 0.85, 0.0, "SmoothPlastic", 0),
+    "caf_chalk": ("262B29", 0.9, 0.0, "SmoothPlastic", 0),      # chalkboards
+    "caf_chalk_w": ("E9E6DC", 0.9, 0.0, "SmoothPlastic", 0),    # chalk lettering
+    "caf_bean": ("4E2F1C", 0.5, 0.0, "SmoothPlastic", 0),
+    "caf_burlap": ("B59668", 0.95, 0.0, "SmoothPlastic", 0),
+    "caf_pastry": ("D29347", 0.6, 0.0, "SmoothPlastic", 0),
+    "caf_pastry_dk": ("7E4A24", 0.6, 0.0, "SmoothPlastic", 0),
+    "caf_icing": ("EFB9C0", 0.5, 0.0, "SmoothPlastic", 0),
+    "caf_red": ("A6342C", 0.4, 0.1, "SmoothPlastic", 0),        # espresso machine panels
+    "caf_quarry": ("8C4A37", 0.6, 0.0, "SmoothPlastic", 0),
+})

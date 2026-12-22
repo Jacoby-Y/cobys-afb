@@ -1,0 +1,12 @@
+G|gen_cafe_extras|2|49d6aba3f15a|AssetLibrary|_LibImport_gen_cafe_extras
+S|teak|9C6B43|SmoothPlastic|0|0
+S|walnut|7A5235|SmoothPlastic|0|0
+S|caf_cream|EFE6D2|SmoothPlastic|0|0
+R|CafeBarStubL_walnut|0.7000|-0.0000|2.2000
+R|CafeCeilingTin_caf_cream|30.6000|0.0000|0.1500
+A|CafeBarStubL|CafeCounter|Box|bottom|-
+Q||teak,walnut
+A|CafeBarStubR|CafeCounter|Box|bottom|-
+Q||teak,walnut
+A|CafeCeilingTin|ShellCafe|Box|bottom|-
+Q||caf_cream
