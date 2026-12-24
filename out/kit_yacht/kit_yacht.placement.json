@@ -1,0 +1,578 @@
+[
+{
+"asset": "YachtHullPort",
+"pos": [
+8.0,
+-2.6,
+-17.2028
+],
+"yaw": 180
+},
+{
+"asset": "YachtHullStarboard",
+"pos": [
+8.0,
+-2.6,
+17.2028
+],
+"yaw": 180
+},
+{
+"asset": "YachtHullBow",
+"pos": [
+63.3697,
+-2.6,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtHullBottom",
+"pos": [
+21.0249,
+-4.0,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtTransom",
+"pos": [
+-26.67,
+-2.6,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtTransomStepsPort",
+"pos": [
+-28.14,
+4.5,
+-14.2
+],
+"yaw": 180
+},
+{
+"asset": "YachtTransomStepsStarboard",
+"pos": [
+-28.14,
+4.5,
+14.2
+],
+"yaw": 180
+},
+{
+"asset": "YachtDeckAft",
+"pos": [
+-15.5,
+9.0,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtDeckSidePort",
+"pos": [
+22.25,
+9.35,
+-14.35
+],
+"yaw": 180
+},
+{
+"asset": "YachtDeckSideStarboard",
+"pos": [
+22.25,
+9.35,
+14.35
+],
+"yaw": 180
+},
+{
+"asset": "YachtDeckFore",
+"pos": [
+62.8124,
+9.35,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleSalon",
+"pos": [
+12.5,
+9.35,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleWheelhouse",
+"pos": [
+40.535,
+9.0,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleEngine",
+"pos": [
+-15.7,
+-0.5,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleMaster",
+"pos": [
+6.0,
+-0.5,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleEnsuite",
+"pos": [
+10.5,
+-0.5,
+11.05
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleDayHead",
+"pos": [
+21.375,
+-0.5,
+-11.05
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleLobby",
+"pos": [
+32.0,
+-0.5,
+2.7
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleTwin",
+"pos": [
+37.125,
+-0.5,
+-11.05
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleBow",
+"pos": [
+59.9595,
+-0.5,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtSoleStorage",
+"pos": [
+32.25,
+-0.5,
+14.2
+],
+"yaw": 180
+},
+{
+"asset": "YachtSwimPlatform",
+"pos": [
+-34.5,
+-2.6,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtBulkheadEngine",
+"pos": [
+-4.57,
+0.0,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtWallMaster",
+"pos": [
+16.5,
+0.0,
+-5.95
+],
+"yaw": 180
+},
+{
+"asset": "YachtWallEnsuite",
+"pos": [
+10.5,
+0.0,
+10.87
+],
+"yaw": 180
+},
+{
+"asset": "YachtWallHeadTwin",
+"pos": [
+32.25,
+0.0,
+-10.72
+],
+"yaw": 180
+},
+{
+"asset": "YachtWallStair",
+"pos": [
+39.505,
+0.0,
+6.655
+],
+"yaw": 180
+},
+{
+"asset": "YachtWallLobbySide",
+"pos": [
+32.25,
+0.0,
+10.72
+],
+"yaw": 180
+},
+{
+"asset": "YachtBulkheadBow",
+"pos": [
+48.0,
+0.0,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtBulkheadChain",
+"pos": [
+68.125,
+0.0,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingEngine",
+"pos": [
+-15.5,
+8.9,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingMaster",
+"pos": [
+6.0,
+8.9,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingEnsuite",
+"pos": [
+10.5,
+8.9,
+11.575
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingDayHead",
+"pos": [
+21.375,
+8.9,
+-11.425
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingTwin",
+"pos": [
+37.125,
+8.9,
+-11.425
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingLobby",
+"pos": [
+32.25,
+8.9,
+2.925
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingBow",
+"pos": [
+60.3033,
+8.9,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtHousePort",
+"pos": [
+21.041,
+9.4,
+-10.92
+],
+"yaw": 180
+},
+{
+"asset": "YachtHouseStarboard",
+"pos": [
+21.041,
+9.4,
+10.92
+],
+"yaw": 180
+},
+{
+"asset": "YachtHouseFront",
+"pos": [
+48.9023,
+9.4,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtHouseAft",
+"pos": [
+-4.43,
+9.4,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtBulkheadGalley",
+"pos": [
+30.0,
+10.0,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingSalon",
+"pos": [
+12.75,
+18.4,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtCeilingWheelhouse",
+"pos": [
+39.42,
+18.4,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtDoorCabin",
+"pos": [
+13.65,
+0,
+-3.42
+],
+"yaw": 0
+},
+{
+"asset": "YachtDoorCabin",
+"pos": [
+50.85,
+0,
+-3.42
+],
+"yaw": 180
+},
+{
+"asset": "YachtDoorCabin",
+"pos": [
+39.62,
+0,
+-7.85
+],
+"yaw": 90
+},
+{
+"asset": "YachtDoorSlide",
+"pos": [
+7.35,
+0,
+4.56
+],
+"yaw": 0
+},
+{
+"asset": "YachtDoorSlide",
+"pos": [
+27.2,
+0,
+-4.24
+],
+"yaw": 0
+},
+{
+"asset": "YachtDoorSalon",
+"pos": [
+-3.76,
+10.0,
+-5.1
+],
+"yaw": 90
+},
+{
+"asset": "YachtDoorSalon",
+"pos": [
+-3.76,
+10.0,
+5.1
+],
+"yaw": -90
+},
+{
+"asset": "YachtDoorHelm",
+"pos": [
+33.0,
+10.0,
+-11.5
+],
+"yaw": 0
+},
+{
+"asset": "YachtFlyDeck",
+"pos": [
+21.73,
+18.86,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtRoofBrow",
+"pos": [
+42.37,
+18.62,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtFlyCoaming",
+"pos": [
+22.4,
+19.0,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtFlyRailAft",
+"pos": [
+-4.55,
+19.95,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtRailBow",
+"pos": [
+26.9061,
+12.1508,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtRailStairwell",
+"pos": [
+38.32,
+10.0,
+7.085
+],
+"yaw": 180
+},
+{
+"asset": "YachtStairsEngine",
+"pos": [
+-15.77,
+-0.12,
+-7.5
+],
+"yaw": 180
+},
+{
+"asset": "YachtStairsCabin",
+"pos": [
+38.38,
+-0.12,
+7.275
+],
+"yaw": 180
+},
+{
+"asset": "YachtStairsFly",
+"pos": [
+-12.475,
+9.88,
+6.75
+],
+"yaw": 180
+},
+{
+"asset": "YachtVanFloaty",
+"pos": [
+-58.625,
+-1.0121,
+-0.0
+],
+"yaw": 180
+},
+{
+"asset": "YachtTowStrap",
+"pos": [
+-42.2905,
+4.2389,
+6.35
+],
+"yaw": 180
+},
+{
+"asset": "YachtTowStrap",
+"pos": [
+-42.2905,
+4.2389,
+-6.35
+],
+"yaw": 180
+}
+]

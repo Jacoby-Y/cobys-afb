@@ -301,3 +301,23 @@ PALETTE.update({
     "sf_bean": ("7A3B2A", 0.8, 0.0, "SmoothPlastic", 0),
     "sf_oil": ("C9A02C", 0.3, 0.0, "SmoothPlastic", 0),
 })
+
+# ocean pack (kit_yacht, gen_yacht_*, kit_lighthouse, gen_lighthouse_props, kit_condo, gen_condo_props)
+PALETTE.update({
+    "sea_hull_w": ("F3F4F2", 0.3, 0.0, "SmoothPlastic", 0),     # gelcoat: hull, superstructure
+    "sea_navy": ("1F3A57", 0.35, 0.0, "SmoothPlastic", 0),      # boot stripe, canvas trim
+    "sea_bottom": ("7A2E2A", 0.6, 0.0, "SmoothPlastic", 0),     # antifoul below the waterline
+    "sea_teak_deck": ("B7895A", 0.6, 0.0, "SmoothPlastic", 0),  # laid teak planks
+    "sea_caulk": ("3A332D", 0.8, 0.0, "SmoothPlastic", 0),      # black deck seams
+    "sea_canvas": ("E9E3D2", 0.9, 0.0, "SmoothPlastic", 0),     # outdoor cushions
+    "sea_tint": ("5E7C8C", 0.05, 0.2, "Glass", 0.35),           # tinted marine / balcony glazing
+    "sea_float": ("5B646C", 0.8, 0.0, "SmoothPlastic", 0),      # floaty tubes and deck pads
+    "sea_white_tower": ("ECE7DB", 0.85, 0.0, "SmoothPlastic", 0),  # limewashed lighthouse masonry
+    "sea_red": ("A93A30", 0.6, 0.0, "SmoothPlastic", 0),        # lighthouse band, dome
+    "sea_stone": ("8B867C", 0.9, 0.0, "SmoothPlastic", 0),      # tower stone, stair treads
+    "sea_iron": ("2E3336", 0.55, 0.5, "SmoothPlastic", 0),      # cast iron stairs, gallery, drums
+    "sea_rock": ("5A5A57", 0.95, 0.0, "Slate", 0),              # outside rock only
+    "sea_sand": ("D8C7A4", 0.9, 0.0, "SmoothPlastic", 0),       # condo stucco / accents
+    "sea_aqua": ("6FA8A6", 0.7, 0.0, "SmoothPlastic", 0),       # condo coastal accent
+    "sea_lens": ("BFE3D8", 0.03, 0.1, "Glass", 0.45),           # fresnel prisms
+})

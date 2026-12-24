@@ -1,0 +1,3532 @@
+{
+ "generator": "kit_condo",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_kit_condo",
+ "assets": [
+  {
+   "name": "CondoWallFrontWest",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    33.529998779296875,
+    1.1399999856948853,
+    15.0
+   ],
+   "bottomCenter": [
+    16.764999389648438,
+    0.0,
+    0.0
+   ],
+   "tris": 1358,
+   "parts": {
+    "CondoWallFrontWest_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.779998779296875,
+      -0.18000000715255737,
+      7.5
+     ],
+     "tris": 60,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontWest_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.779998779296875,
+      -0.4750000238418579,
+      0.3149999976158142
+     ],
+     "tris": 100,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontWest_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.764999389648438,
+      0.06999999284744263,
+      7.5
+     ],
+     "tris": 58,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontWest_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.529998779296875,
+      -0.4449999928474426,
+      5.5
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontWest_tile_bath": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      27.529998779296875,
+      -0.5,
+      5.592499732971191
+     ],
+     "tris": 1130,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallFrontEast",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    42.529998779296875,
+    1.1399999856948853,
+    15.0
+   ],
+   "bottomCenter": [
+    57.29499816894531,
+    0.0,
+    0.0
+   ],
+   "tris": 1370,
+   "parts": {
+    "CondoWallFrontEast_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      41.279998779296875,
+      -0.18000000715255737,
+      7.5
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontEast_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      55.904998779296875,
+      -0.18000000715255737,
+      7.5
+     ],
+     "tris": 60,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontEast_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      71.90499877929688,
+      -0.18000000715255737,
+      7.5
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontEast_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      57.279998779296875,
+      -0.4750000238418579,
+      0.3149999976158142
+     ],
+     "tris": 160,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontEast_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      57.29499816894531,
+      0.06999999284744263,
+      7.5
+     ],
+     "tris": 82,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontEast_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      71.65499877929688,
+      -0.4449999928474426,
+      5.625
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontEast_tile_bath": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      68.65499877929688,
+      -0.5,
+      2.7174999713897705
+     ],
+     "tris": 320,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallFrontEast_sea_aqua": {
+     "swatch": "sea_aqua",
+     "color": "6FA8A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      74.52999877929688,
+      -0.5,
+      5.717499732971191
+     ],
+     "tris": 680,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallWestBed",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    19.0,
+    1.100000023841858,
+    15.0
+   ],
+   "bottomCenter": [
+    90.55999755859375,
+    0.0,
+    0.0
+   ],
+   "tris": 156,
+   "parts": {
+    "CondoWallWestBed_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      90.55999755859375,
+      -0.30000001192092896,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallWestBed_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      90.55999755859375,
+      0.19999998807907104,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallWestBed_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      90.55999755859375,
+      0.4950000047683716,
+      0.3149999976158142
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallWestKitchen",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    43.0,
+    1.100000023841858,
+    15.0
+   ],
+   "bottomCenter": [
+    124.05999755859375,
+    0.0,
+    0.0
+   ],
+   "tris": 786,
+   "parts": {
+    "CondoWallWestKitchen_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.05999755859375,
+      -0.30000001192092896,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallWestKitchen_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.05999755859375,
+      0.19999998807907104,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallWestKitchen_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      124.05999755859375,
+      0.4950000047683716,
+      0.3149999976158142
+     ],
+     "tris": 60,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallWestKitchen_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.00999450683594,
+      0.4649999737739563,
+      6.0
+     ],
+     "tris": 30,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallWestKitchen_sea_aqua": {
+     "swatch": "sea_aqua",
+     "color": "6FA8A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      110.00999450683594,
+      0.48499998450279236,
+      6.0
+     ],
+     "tris": 600,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallEastBath",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    19.0,
+    1.1399999856948853,
+    15.0
+   ],
+   "bottomCenter": [
+    157.55999755859375,
+    0.0,
+    0.0
+   ],
+   "tris": 1466,
+   "parts": {
+    "CondoWallEastBath_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      157.55999755859375,
+      -0.18000000715255737,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEastBath_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      166.80999755859375,
+      -0.4750000238418579,
+      0.3149999976158142
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEastBath_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      157.55999755859375,
+      0.3199999928474426,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEastBath_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      157.30999755859375,
+      -0.4449999928474426,
+      5.625
+     ],
+     "tris": 50,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEastBath_sea_aqua": {
+     "swatch": "sea_aqua",
+     "color": "6FA8A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      151.18499755859375,
+      -0.5,
+      5.717499732971191
+     ],
+     "tris": 690,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEastBath_tile_bath": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      160.44749450683594,
+      -0.5,
+      2.7174999713897705
+     ],
+     "tris": 610,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallEastPrimary",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    28.0,
+    1.100000023841858,
+    15.0
+   ],
+   "bottomCenter": [
+    183.55999755859375,
+    0.0,
+    0.0
+   ],
+   "tris": 546,
+   "parts": {
+    "CondoWallEastPrimary_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      183.55999755859375,
+      -0.19999998807907104,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEastPrimary_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      183.55999755859375,
+      -0.4950000047683716,
+      7.474999904632568
+     ],
+     "tris": 450,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEastPrimary_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      183.55999755859375,
+      0.30000001192092896,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallOcean",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    55.05999755859375,
+    1.100000023841858,
+    15.0
+   ],
+   "bottomCenter": [
+    227.58999633789062,
+    0.0,
+    0.0
+   ],
+   "tris": 268,
+   "parts": {
+    "CondoWallOcean_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      227.58999633789062,
+      -0.050000011920928955,
+      7.5
+     ],
+     "tris": 104,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallOcean_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      227.58999633789062,
+      0.19999998807907104,
+      7.5
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallOcean_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      227.58999633789062,
+      0.4950000047683716,
+      0.3149999976158142
+     ],
+     "tris": 80,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallPrimaryOcean",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    21.029998779296875,
+    1.0999999046325684,
+    15.0
+   ],
+   "bottomCenter": [
+    10.514999389648438,
+    6.305000066757202,
+    0.0
+   ],
+   "tris": 122,
+   "parts": {
+    "CondoWallPrimaryOcean_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.514999389648438,
+      6.255000114440918,
+      7.5
+     ],
+     "tris": 46,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallPrimaryOcean_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.5,
+      6.505000114440918,
+      7.5
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallPrimaryOcean_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.5,
+      6.800000190734863,
+      0.3149999976158142
+     ],
+     "tris": 40,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallGreatSide",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    42.5,
+    1.1999998092651367,
+    15.0
+   ],
+   "bottomCenter": [
+    44.779998779296875,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 232,
+   "parts": {
+    "CondoWallGreatSide_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.779998779296875,
+      6.304999828338623,
+      7.5
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallGreatSide_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      44.779998779296875,
+      6.304999828338623,
+      0.3149999976158142
+     ],
+     "tris": 100,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallGreatSide_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      58.529998779296875,
+      6.554999828338623,
+      7.5
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallCloset",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    18.5,
+    1.1999998092651367,
+    15.0
+   ],
+   "bottomCenter": [
+    77.77999877929688,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 64,
+   "parts": {
+    "CondoWallCloset_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      77.77999877929688,
+      6.304999828338623,
+      7.5
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallCloset_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      77.77999877929688,
+      6.304999828338623,
+      0.3149999976158142
+     ],
+     "tris": 40,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallKitchen",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    33.12000274658203,
+    1.1999998092651367,
+    15.0
+   ],
+   "bottomCenter": [
+    106.09000015258789,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 1086,
+   "parts": {
+    "CondoWallKitchen_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      106.04499816894531,
+      6.304999828338623,
+      7.5
+     ],
+     "tris": 34,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallKitchen_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      106.08999633789062,
+      6.304999828338623,
+      0.3149999976158142
+     ],
+     "tris": 70,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallKitchen_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      99.77999877929688,
+      6.554999828338623,
+      7.5
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallKitchen_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      97.52999877929688,
+      5.789999961853027,
+      6.0
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallKitchen_sea_aqua": {
+     "swatch": "sea_aqua",
+     "color": "6FA8A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      97.52999877929688,
+      5.7699995040893555,
+      6.0
+     ],
+     "tris": 960,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallBackEast",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    31.62000274658203,
+    1.239999771118164,
+    15.0
+   ],
+   "bottomCenter": [
+    140.96000289916992,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 914,
+   "parts": {
+    "CondoWallBackEast_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      141.0050048828125,
+      6.284999847412109,
+      7.5
+     ],
+     "tris": 106,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBackEast_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      140.9600067138672,
+      6.284999847412109,
+      0.3149999976158142
+     ],
+     "tris": 210,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBackEast_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      134.89500427246094,
+      6.534999847412109,
+      7.5
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBackEast_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      150.64500427246094,
+      6.534999847412109,
+      7.5
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBackEast_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      150.89500427246094,
+      6.799999713897705,
+      2.625
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBackEast_tile_bath": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      150.89500427246094,
+      6.854999542236328,
+      2.7174999713897705
+     ],
+     "tris": 470,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallBedroom2",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    18.5,
+    1.239999771118164,
+    15.0
+   ],
+   "bottomCenter": [
+    168.52000427246094,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 1124,
+   "parts": {
+    "CondoWallBedroom2_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      168.52000427246094,
+      6.284999847412109,
+      7.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBedroom2_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      168.52000427246094,
+      6.284999847412109,
+      0.3149999976158142
+     ],
+     "tris": 100,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBedroom2_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      174.64500427246094,
+      6.534999847412109,
+      7.5
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBedroom2_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      165.14500427246094,
+      6.799999713897705,
+      5.5
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBedroom2_tile_bath": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      165.14500427246094,
+      6.854999542236328,
+      5.592499732971191
+     ],
+     "tris": 920,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallBathHall",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    12.1199951171875,
+    1.239999771118164,
+    15.0
+   ],
+   "bottomCenter": [
+    186.3300018310547,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 542,
+   "parts": {
+    "CondoWallBathHall_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      186.28500366210938,
+      6.284999847412109,
+      7.5
+     ],
+     "tris": 46,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBathHall_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      186.3300018310547,
+      6.284999847412109,
+      0.3149999976158142
+     ],
+     "tris": 70,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBathHall_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      186.27000427246094,
+      6.534999847412109,
+      7.5
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBathHall_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      185.77000427246094,
+      6.799999713897705,
+      2.5
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBathHall_tile_bath": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      185.77000427246094,
+      6.854999542236328,
+      2.5924999713897705
+     ],
+     "tris": 370,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallBathEntry",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    11.75,
+    1.239999771118164,
+    15.0
+   ],
+   "bottomCenter": [
+    200.76499938964844,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 1134,
+   "parts": {
+    "CondoWallBathEntry_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      200.76499938964844,
+      6.074999809265137,
+      7.5
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBathEntry_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      200.76499938964844,
+      6.574999809265137,
+      7.5
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBathEntry_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      200.76499938964844,
+      6.869999885559082,
+      7.474999904632568
+     ],
+     "tris": 170,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBathEntry_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      200.76499938964844,
+      5.809999942779541,
+      5.5
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallBathEntry_tile_bath": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      200.76499938964844,
+      5.755000114440918,
+      5.592499732971191
+     ],
+     "tris": 920,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallEntryLaundry",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    18.5,
+    1.1999998092651367,
+    15.0
+   ],
+   "bottomCenter": [
+    218.38999938964844,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 152,
+   "parts": {
+    "CondoWallEntryLaundry_plaster": {
+     "swatch": "plaster",
+     "color": "F1ECE2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      218.38999938964844,
+      6.054999828338623,
+      7.5
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEntryLaundry_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      218.38999938964844,
+      6.304999828338623,
+      0.3149999976158142
+     ],
+     "tris": 80,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallEntryLaundry_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      218.38999938964844,
+      6.554999828338623,
+      7.5
+     ],
+     "tris": 36,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallLaundryGear",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    9.5,
+    1.1999998092651367,
+    15.0
+   ],
+   "bottomCenter": [
+    234.88999938964844,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 64,
+   "parts": {
+    "CondoWallLaundryGear_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      234.88999938964844,
+      6.304999828338623,
+      7.5
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallLaundryGear_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      234.88999938964844,
+      6.304999828338623,
+      0.3149999976158142
+     ],
+     "tris": 40,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoWallClosetEnsuite",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    18.500015258789062,
+    1.239999771118164,
+    15.0
+   ],
+   "bottomCenter": [
+    251.39000701904297,
+    6.304999828338623,
+    0.0
+   ],
+   "tris": 934,
+   "parts": {
+    "CondoWallClosetEnsuite_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      251.3900146484375,
+      6.034999847412109,
+      7.5
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallClosetEnsuite_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      251.3900146484375,
+      5.739999771118164,
+      0.3149999976158142
+     ],
+     "tris": 20,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallClosetEnsuite_condo_mist": {
+     "swatch": "condo_mist",
+     "color": "CBDAD6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      251.3900146484375,
+      6.534999847412109,
+      7.5
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallClosetEnsuite_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      251.3900146484375,
+      6.799999713897705,
+      2.625
+     ],
+     "tris": 10,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWallClosetEnsuite_tile_bath": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      251.3900146484375,
+      6.854999542236328,
+      2.7174999713897705
+     ],
+     "tris": 880,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "CondoDoorInteriorL",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    5.70001220703125,
+    1.4699997901916504,
+    10.619999885559082
+   ],
+   "bottomCenter": [
+    265.989990234375,
+    6.305000066757202,
+    0.0
+   ],
+   "tris": 1672,
+   "parts": {
+    "CondoDoorInteriorL_Leaf": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      265.989990234375,
+      6.020000457763672,
+      5.009999752044678
+     ],
+     "tris": 300,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoDoorInteriorL_LeafLever": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      267.677490234375,
+      6.020000457763672,
+      3.9000000953674316
+     ],
+     "tris": 484,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoDoorInteriorL_LeafHinges": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      263.7649841308594,
+      5.860000133514404,
+      4.949999809265137
+     ],
+     "tris": 360,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoDoorInteriorL_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      265.989990234375,
+      6.340000152587891,
+      5.309999942779541
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Clear 4.5 x 10. Leaf, LeafLever, LeafHinges turn about the pin at Blender x -2.25, y -0.46."
+  },
+  {
+   "name": "CondoDoorInteriorR",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    5.699999809265137,
+    1.470001220703125,
+    10.619999885559082
+   ],
+   "bottomCenter": [
+    2.8499999046325684,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 1672,
+   "parts": {
+    "CondoDoorInteriorR_Leaf": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      33.505001068115234,
+      5.009999752044678
+     ],
+     "tris": 300,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoDoorInteriorR_LeafLever": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.162500023841858,
+      33.505001068115234,
+      3.9000000953674316
+     ],
+     "tris": 484,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoDoorInteriorR_LeafHinges": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.074999809265137,
+      33.345001220703125,
+      4.949999809265137
+     ],
+     "tris": 360,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoDoorInteriorR_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.8499999046325684,
+      33.82500076293945,
+      5.309999942779541
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Clear 4.5 x 10. Leaf, LeafLever, LeafHinges turn about the pin at Blender x 2.25, y -0.46."
+  },
+  {
+   "name": "CondoFrontDoor",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    6.450000762939453,
+    1.4000015258789062,
+    10.619999885559082
+   ],
+   "bottomCenter": [
+    11.424999237060547,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 2192,
+   "parts": {
+    "CondoFrontDoor_Leaf": {
+     "swatch": "sea_aqua",
+     "color": "6FA8A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.424999237060547,
+      33.810001373291016,
+      5.014999866485596
+     ],
+     "tris": 528,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFrontDoor_LeafMetal": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.829999923706055,
+      33.599998474121094,
+      5.050000190734863
+     ],
+     "tris": 640,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "CondoFrontDoor_LeafHardware": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.26249885559082,
+      33.88999938964844,
+      5.0
+     ],
+     "tris": 572,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFrontDoor_CleanGlass": {
+     "swatch": "frosted",
+     "color": "E2ECF1",
+     "material": "Glass",
+     "transparency": 0.25,
+     "center": [
+      12.524999618530273,
+      33.80000305175781,
+      5.050000190734863
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFrontDoor_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.424999237060547,
+      33.790000915527344,
+      5.309999942779541
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFrontDoor_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.424999237060547,
+      33.790000915527344,
+      0.04500000178813934
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Clear 5.25 x 10, closed. Front = outside. Hinges at Blender x -2.62."
+  },
+  {
+   "name": "CondoWindow6",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    7.099998474121094,
+    1.6300010681152344,
+    7.59999942779541
+   ],
+   "bottomCenter": [
+    20.69999885559082,
+    33.78999900817871,
+    0.0
+   ],
+   "tris": 1228,
+   "parts": {
+    "CondoWindow6_CleanGlass1": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      19.264999389648438,
+      33.66999816894531,
+      3.799999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow6_CleanGlass2": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      22.134998321533203,
+      33.66999816894531,
+      3.799999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow6_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.69999885559082,
+      33.790000915527344,
+      3.799999713897705
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow6_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.69999885559082,
+      33.76380157470703,
+      3.799999713897705
+     ],
+     "tris": 632,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Fills a 6.0 x 6.7 hole; the sill level is 0.45 above the pivot."
+  },
+  {
+   "name": "CondoWindow5",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    6.349998474121094,
+    1.6300010681152344,
+    7.59999942779541
+   ],
+   "bottomCenter": [
+    29.924999237060547,
+    33.78999900817871,
+    0.0
+   ],
+   "tris": 1228,
+   "parts": {
+    "CondoWindow5_CleanGlass1": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      28.67749786376953,
+      33.66999816894531,
+      3.799999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow5_CleanGlass2": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      31.172500610351562,
+      33.66999816894531,
+      3.799999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow5_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.924999237060547,
+      33.790000915527344,
+      3.799999713897705
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow5_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      29.924999237060547,
+      33.76380157470703,
+      3.799999713897705
+     ],
+     "tris": 632,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Fills a 5.25 x 6.7 hole; the sill level is 0.45 above the pivot."
+  },
+  {
+   "name": "CondoWindow4",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    5.599998474121094,
+    1.6300010681152344,
+    7.59999942779541
+   ],
+   "bottomCenter": [
+    38.39999771118164,
+    33.78999900817871,
+    0.0
+   ],
+   "tris": 1228,
+   "parts": {
+    "CondoWindow4_CleanGlass1": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      37.339996337890625,
+      33.66999816894531,
+      3.799999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow4_CleanGlass2": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      39.459999084472656,
+      33.66999816894531,
+      3.799999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow4_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.39999771118164,
+      33.790000915527344,
+      3.799999713897705
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindow4_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.39999771118164,
+      33.76380157470703,
+      3.799999713897705
+     ],
+     "tris": 632,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Fills a 4.5 x 6.7 hole; the sill level is 0.45 above the pivot."
+  },
+  {
+   "name": "CondoWindowFrosted4",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    4.849998474121094,
+    1.6300010681152344,
+    7.59999942779541
+   ],
+   "bottomCenter": [
+    46.125,
+    33.78999900817871,
+    0.0
+   ],
+   "tris": 900,
+   "parts": {
+    "CondoWindowFrosted4_CleanGlass1": {
+     "swatch": "frosted",
+     "color": "E2ECF1",
+     "material": "Glass",
+     "transparency": 0.25,
+     "center": [
+      46.125,
+      33.66999816894531,
+      3.799999713897705
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindowFrosted4_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.125,
+      33.790000915527344,
+      3.799999713897705
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindowFrosted4_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.125,
+      33.76380157470703,
+      3.799999713897705
+     ],
+     "tris": 316,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Fills a 3.75 x 6.7 hole; the sill level is 0.45 above the pivot."
+  },
+  {
+   "name": "CondoWindowHigh4",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    4.849998474121094,
+    1.6300010681152344,
+    3.999999761581421
+   ],
+   "bottomCenter": [
+    53.474998474121094,
+    33.78999900817871,
+    0.0
+   ],
+   "tris": 900,
+   "parts": {
+    "CondoWindowHigh4_CleanGlass1": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      53.474998474121094,
+      33.66999816894531,
+      2.0
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindowHigh4_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      53.474998474121094,
+      33.790000915527344,
+      1.9999998807907104
+     ],
+     "tris": 572,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoWindowHigh4_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      53.474998474121094,
+      33.76380157470703,
+      2.0
+     ],
+     "tris": 316,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Fills a 3.75 x 3.0999999999999996 hole; the sill level is 0.45 above the pivot."
+  },
+  {
+   "name": "CondoGlassSlider16",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    15.990001678466797,
+    1.2894096374511719,
+    13.720001220703125
+   ],
+   "bottomCenter": [
+    66.39499855041504,
+    33.78999900817871,
+    0.0
+   ],
+   "tris": 1392,
+   "parts": {
+    "CondoGlassSlider16_CleanGlass1": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      61.41832733154297,
+      33.515296936035156,
+      6.805000305175781
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassSlider16_CleanGlass2": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      66.3949966430664,
+      33.91529083251953,
+      6.805000305175781
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassSlider16_CleanGlass3": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      71.37165832519531,
+      33.515296936035156,
+      6.805000305175781
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassSlider16_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.3949966430664,
+      33.715293884277344,
+      6.8600006103515625
+     ],
+     "tris": 968,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassSlider16_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      66.3949966430664,
+      33.95499801635742,
+      2.6500000953674316
+     ],
+     "tris": 388,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Fills a 15.75 x 13.6 hole. One CleanGlass per pane."
+  },
+  {
+   "name": "CondoGlassFixed17",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    16.740005493164062,
+    1.1399993896484375,
+    13.720001220703125
+   ],
+   "bottomCenter": [
+    85.26000213623047,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 1004,
+   "parts": {
+    "CondoGlassFixed17_CleanGlass1": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      79.93333435058594,
+      33.790000915527344,
+      6.769999980926514
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassFixed17_CleanGlass2": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      85.26000213623047,
+      33.790000915527344,
+      6.769999980926514
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassFixed17_CleanGlass3": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      90.586669921875,
+      33.790000915527344,
+      6.769999980926514
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassFixed17_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      85.26000213623047,
+      33.790000915527344,
+      6.8600006103515625
+     ],
+     "tris": 968,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Fills a 16.5 x 13.6 hole. One CleanGlass per pane."
+  },
+  {
+   "name": "CondoGlassCorner12",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    12.240005493164062,
+    1.1399993896484375,
+    13.720001220703125
+   ],
+   "bottomCenter": [
+    102.25,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 816,
+   "parts": {
+    "CondoGlassCorner12_CleanGlass1": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      99.3800048828125,
+      33.790000915527344,
+      6.769999980926514
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassCorner12_CleanGlass2": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      105.1199951171875,
+      33.790000915527344,
+      6.769999980926514
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassCorner12_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      102.25,
+      33.790000915527344,
+      6.8600006103515625
+     ],
+     "tris": 792,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Fills a 12.0 x 13.6 hole. One CleanGlass per pane."
+  },
+  {
+   "name": "CondoGlassPrimary18",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    18.240005493164062,
+    1.2894096374511719,
+    13.720001220703125
+   ],
+   "bottomCenter": [
+    119.98999786376953,
+    33.78999900817871,
+    0.0
+   ],
+   "tris": 1880,
+   "parts": {
+    "CondoGlassPrimary18_CleanGlass1": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      113.54750061035156,
+      33.515296936035156,
+      6.805000305175781
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassPrimary18_CleanGlass2": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      117.84249877929688,
+      33.91529083251953,
+      6.805000305175781
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassPrimary18_CleanGlass3": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      122.13749694824219,
+      33.515296936035156,
+      6.805000305175781
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassPrimary18_CleanGlass4": {
+     "swatch": "condo_glass",
+     "color": "D3E4E8",
+     "material": "SmoothPlastic",
+     "transparency": 0.78,
+     "center": [
+      126.4324951171875,
+      33.91529083251953,
+      6.805000305175781
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassPrimary18_sea_iron": {
+     "swatch": "sea_iron",
+     "color": "2E3336",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      119.98999786376953,
+      33.715293884277344,
+      6.8600006103515625
+     ],
+     "tris": 1144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoGlassPrimary18_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      119.98999786376953,
+      33.95499801635742,
+      2.6500000953674316
+     ],
+     "tris": 688,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Fills a 18.0 x 13.6 hole. One CleanGlass per pane."
+  },
+  {
+   "name": "CondoFloorGreat",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    54.0,
+    43.5,
+    1.0
+   ],
+   "bottomCenter": [
+    158.61000061035156,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 2532,
+   "parts": {
+    "CondoFloorGreat_CleanFloor": {
+     "swatch": "condo_trav",
+     "color": "CDBEA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      158.61000061035156,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 1790,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorGreat_CleanFloorB": {
+     "swatch": "condo_trav_b",
+     "color": "C3B296",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      158.61000061035156,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 730,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorGreat_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      158.61000061035156,
+      33.790000915527344,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorHall",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    12.0,
+    6.75,
+    1.0
+   ],
+   "bottomCenter": [
+    194.11000061035156,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 92,
+   "parts": {
+    "CondoFloorHall_CleanFloor": {
+     "swatch": "condo_trav_b",
+     "color": "C3B296",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      194.11000061035156,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 50,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorHall_CleanFloorB": {
+     "swatch": "condo_trav",
+     "color": "CDBEA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      195.61000061035156,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 30,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorHall_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      194.11000061035156,
+      33.790000915527344,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorEntry",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    10.5,
+    19.5,
+    1.0
+   ],
+   "bottomCenter": [
+    207.86000061035156,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 252,
+   "parts": {
+    "CondoFloorEntry_CleanFloor": {
+     "swatch": "condo_trav",
+     "color": "CDBEA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      207.86000061035156,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 150,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorEntry_CleanFloorB": {
+     "swatch": "condo_trav_b",
+     "color": "C3B296",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      207.86000061035156,
+      35.415000915527344,
+      0.9700000286102295
+     ],
+     "tris": 90,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorEntry_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      207.86000061035156,
+      33.790000915527344,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorBedroom2",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    21.0,
+    19.5,
+    1.0
+   ],
+   "bottomCenter": [
+    226.11000061035156,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 772,
+   "parts": {
+    "CondoFloorBedroom2_CleanFloor": {
+     "swatch": "condo_oak",
+     "color": "C9A97F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      226.11000061035156,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 510,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorBedroom2_CleanFloorB": {
+     "swatch": "condo_oak_b",
+     "color": "BC9A6E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      226.11000061035156,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 250,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorBedroom2_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      226.11000061035156,
+      33.790000915527344,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorPrimary",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    20.999984741210938,
+    28.5,
+    1.0
+   ],
+   "bottomCenter": [
+    249.60999298095703,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 1012,
+   "parts": {
+    "CondoFloorPrimary_CleanFloor": {
+     "swatch": "condo_oak",
+     "color": "C9A97F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      249.6099853515625,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 650,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorPrimary_CleanFloorB": {
+     "swatch": "condo_oak_b",
+     "color": "BC9A6E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      249.6099853515625,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 350,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorPrimary_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      249.6099853515625,
+      33.790000915527344,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorCloset",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    8.25,
+    19.5,
+    1.0
+   ],
+   "bottomCenter": [
+    266.7349853515625,
+    33.790000915527344,
+    0.0
+   ],
+   "tris": 292,
+   "parts": {
+    "CondoFloorCloset_CleanFloor": {
+     "swatch": "condo_oak",
+     "color": "C9A97F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      266.7349853515625,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorCloset_CleanFloorB": {
+     "swatch": "condo_oak_b",
+     "color": "BC9A6E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      266.7349853515625,
+      33.790000915527344,
+      0.9700000286102295
+     ],
+     "tris": 60,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorCloset_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      266.7349853515625,
+      33.790000915527344,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorBath2",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    12.0,
+    12.75,
+    1.0
+   ],
+   "bottomCenter": [
+    6.0,
+    82.29000091552734,
+    0.0
+   ],
+   "tris": 652,
+   "parts": {
+    "CondoFloorBath2_CleanFloor": {
+     "swatch": "tile_bath",
+     "color": "E3E7EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      82.29000091552734,
+      0.9700000286102295
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorBath2_CleanFloorB": {
+     "swatch": "sea_aqua",
+     "color": "6FA8A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      82.29000091552734,
+      0.9700000286102295
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorBath2_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      82.29000091552734,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorEnsuite",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    12.75,
+    19.5,
+    1.0
+   ],
+   "bottomCenter": [
+    20.875,
+    82.29000091552734,
+    0.0
+   ],
+   "tris": 592,
+   "parts": {
+    "CondoFloorEnsuite_CleanFloor": {
+     "swatch": "tile",
+     "color": "D8D9D4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.875,
+      82.29000091552734,
+      0.9700000286102295
+     ],
+     "tris": 580,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorEnsuite_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.875,
+      82.29000091552734,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorLaundry",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    10.5,
+    9.0,
+    1.0
+   ],
+   "bottomCenter": [
+    35.0,
+    82.29000091552734,
+    0.0
+   ],
+   "tris": 432,
+   "parts": {
+    "CondoFloorLaundry_CleanFloor": {
+     "swatch": "tile",
+     "color": "D8D9D4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.0,
+      82.29000091552734,
+      0.9700000286102295
+     ],
+     "tris": 420,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorLaundry_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      35.0,
+      82.29000091552734,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoFloorGear",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    10.5,
+    10.5,
+    1.0
+   ],
+   "bottomCenter": [
+    48.0,
+    82.29000091552734,
+    0.0
+   ],
+   "tris": 502,
+   "parts": {
+    "CondoFloorGear_CleanFloor": {
+     "swatch": "tile",
+     "color": "D8D9D4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.0,
+      82.29000091552734,
+      0.9700000286102295
+     ],
+     "tris": 490,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoFloorGear_grout": {
+     "swatch": "grout",
+     "color": "A9AAA6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.0,
+      82.29000091552734,
+      0.47999998927116394
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "1.0 thick: the top is the finish, put it at floor level."
+  },
+  {
+   "name": "CondoCeilingBack",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    75.0,
+    19.5,
+    2.4000000953674316
+   ],
+   "bottomCenter": [
+    93.25,
+    82.29000091552734,
+    0.0
+   ],
+   "tris": 36,
+   "parts": {
+    "CondoCeilingBack_ceiling": {
+     "swatch": "ceiling",
+     "color": "FAFAF7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      93.25,
+      82.29000091552734,
+      0.09000000357627869
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBack_condo_joist": {
+     "swatch": "condo_joist",
+     "color": "CBA673",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      93.25,
+      82.29000091552734,
+      1.190000057220459
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBack_shingle": {
+     "swatch": "shingle",
+     "color": "4B4E54",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      93.25,
+      82.29000091552734,
+      2.3000001907348633
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Drywall with the roof deck over it. Bottom at 15."
+  },
+  {
+   "name": "CondoCeilingPrimary",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    21.0,
+    28.5,
+    2.4000000953674316
+   ],
+   "bottomCenter": [
+    143.75,
+    82.29000091552734,
+    0.0
+   ],
+   "tris": 36,
+   "parts": {
+    "CondoCeilingPrimary_ceiling": {
+     "swatch": "ceiling",
+     "color": "FAFAF7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      143.75,
+      82.29000091552734,
+      0.09000000357627869
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingPrimary_condo_joist": {
+     "swatch": "condo_joist",
+     "color": "CBA673",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      143.75,
+      82.29000091552734,
+      1.190000057220459
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingPrimary_shingle": {
+     "swatch": "shingle",
+     "color": "4B4E54",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      143.75,
+      82.29000091552734,
+      2.3000001907348633
+     ],
+     "tris": 12,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Drywall with the roof deck over it. Bottom at 15."
+  },
+  {
+   "name": "CondoCeilingBroken",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    54.0,
+    43.5,
+    5.449999809265137
+   ],
+   "bottomCenter": [
+    183.75,
+    82.29000091552734,
+    0.0
+   ],
+   "tris": 6280,
+   "parts": {
+    "CondoCeilingBroken_ceiling": {
+     "swatch": "ceiling",
+     "color": "FAFAF7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      183.75,
+      82.29000091552734,
+      3.1399998664855957
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_condo_gyp": {
+     "swatch": "condo_gyp",
+     "color": "CFC6B6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      190.83612060546875,
+      84.11520385742188,
+      3.1475000381469727
+     ],
+     "tris": 640,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_condo_stain": {
+     "swatch": "condo_stain",
+     "color": "DCD0B4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      190.4848175048828,
+      84.21174621582031,
+      3.053999900817871
+     ],
+     "tris": 640,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_canvas_dk": {
+     "swatch": "canvas_dk",
+     "color": "8C7F65",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      190.77005004882812,
+      84.05425262451172,
+      2.7615065574645996
+     ],
+     "tris": 1292,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_condo_joist": {
+     "swatch": "condo_joist",
+     "color": "CBA673",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      183.75,
+      82.29000091552734,
+      4.114999771118164
+     ],
+     "tris": 1308,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_condo_osb": {
+     "swatch": "condo_osb",
+     "color": "A98352",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      183.75,
+      82.29000091552734,
+      5.125
+     ],
+     "tris": 272,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_shingle": {
+     "swatch": "shingle",
+     "color": "4B4E54",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      183.75,
+      82.29000091552734,
+      4.814435958862305
+     ],
+     "tris": 568,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_drywall": {
+     "swatch": "drywall",
+     "color": "E6E2DA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      190.36386108398438,
+      84.11970520019531,
+      1.8213791847229004
+     ],
+     "tris": 140,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_condo_insul": {
+     "swatch": "condo_insul",
+     "color": "D99AA5",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      190.4123992919922,
+      84.48847198486328,
+      2.4810707569122314
+     ],
+     "tris": 580,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_condo_kraft": {
+     "swatch": "condo_kraft",
+     "color": "B89468",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      190.40367126464844,
+      84.48847198486328,
+      2.8363184928894043
+     ],
+     "tris": 460,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoCeilingBroken_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      195.617431640625,
+      92.62047576904297,
+      0.25
+     ],
+     "tris": 44,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": "Great room ceiling and roof with the hole the van fell through. Bottom of the drywall at 15."
+  },
+  {
+   "name": "CondoDownlight",
+   "category": "ShellCondo",
+   "collision": "Box",
+   "size": [
+    1.040008544921875,
+    1.0399932861328125,
+    0.1599999964237213
+   ],
+   "bottomCenter": [
+    213.77000427246094,
+    82.29000091552734,
+    0.0
+   ],
+   "tris": 432,
+   "parts": {
+    "CondoDownlight_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      213.77000427246094,
+      82.29000091552734,
+      0.07999999821186066
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoDownlight_bulb": {
+     "swatch": "bulb",
+     "color": "FFF1D0",
+     "material": "Neon",
+     "transparency": 0,
+     "center": [
+      213.77000427246094,
+      82.29000091552734,
+      0.10499999672174454
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Recessed light. Its flange sits against the ceiling: top at 15.05.",
+   "light": {
+    "role": "Bulb",
+    "kind": "PointLight",
+    "brightness": 0.28,
+    "range": 16,
+    "color": "FFE9CC",
+    "shadows": false,
+    "part": "CondoDownlight_bulb"
+   }
+  },
+  {
+   "name": "CondoParapet",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    76.23999786376953,
+    64.239990234375,
+    3.820000648498535
+   ],
+   "bottomCenter": [
+    38.119998931884766,
+    142.13999938964844,
+    0.0
+   ],
+   "tris": 144,
+   "parts": {
+    "CondoParapet_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.1199951171875,
+      142.13999938964844,
+      1.799999713897705
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "CondoParapet_trim": {
+     "swatch": "trim",
+     "color": "F7F7F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      38.119998931884766,
+      142.13999938964844,
+      3.7000017166137695
+     ],
+     "tris": 72,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Roof parapet on top of the outside walls (15 to 18.8)."
+  },
+  {
+   "name": "CondoSlabEdge",
+   "category": "ShellCondo",
+   "collision": "PreciseConvexDecomposition",
+   "size": [
+    78.20000457763672,
+    66.19998931884766,
+    1.6800000667572021
+   ],
+   "bottomCenter": [
+    117.84000015258789,
+    142.13999557495117,
+    0.0
+   ],
+   "tris": 72,
+   "parts": {
+    "CondoSlabEdge_concrete": {
+     "swatch": "concrete",
+     "color": "B9B5AD",
+     "material": "Concrete",
+     "transparency": 0,
+     "center": [
+      117.83999633789062,
+      142.13999938964844,
+      0.8400000333786011
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Floor slab edge and ledge outside the walls."
+  }
+ ],
+ "buildHash": "1a19b3faa32a"
+}

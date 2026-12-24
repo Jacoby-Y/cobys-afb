@@ -108,3 +108,18 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 | gen_alley_fixes | 122354340795584 | buildHash a78d24d1abf0 · 4 assets: AlleyDownpipe42/60, AlleyWireSpan, MattressGrubbyA, 2026-12-24 |
 | gen_cinema_booth | 105442183385817 | buildHash 48d1f61bf2dc · 1 asset: ProjectorPlatformA, 2026-12-24, account 11674443222 |
 | gen_suburban_fill | 71686198379942 | buildHash 82023cb0d816 · new, Suburban House fill, 2026-12-24, account 11674443222 |
+
+### Ocean pack (2026-12-24, account 11674443222)
+
+| Family | Asset ID | Notes |
+|---|---|---|
+| kit_yacht | 109722060546976 | buildHash a3925046b3f8 · ShellYacht, 59 assets, rev 2 |
+| gen_yacht_fittings | 113451734837449 | buildHash 43024b63aab1 · YachtExterior, 26 assets, rev 2 |
+| gen_yacht_interior | 79088264498249 | buildHash ff9d499d3d52 · YachtInterior, 27 assets; collision-only rebuild after upload |
+| kit_lighthouse | 106183526962826 | buildHash 19ccfc46c88b · ShellLighthouse, 18 assets, rev 3; collision-only rebuild after upload |
+| gen_lighthouse_props | 100483494589393 | buildHash 2267af9ab1c7 · Lighthouse, 30 assets, rev 2 |
+| kit_condo | 135692779144132 | buildHash 1a19b3faa32a · ShellCondo, 46 assets, rev 2 |
+| gen_condo_props | 99543551830457 | buildHash 6aafacf031e4 · Condo, 32 assets, rev 2 |
+| gen_lighthouse_scenery | 100005381788281 | buildHash e0cc1d695cb2 · LighthouseScenery + Lighthouse, 37 assets |
+| gen_condo_scenery | 78415114533450 | buildHash 4c6fe582d3d8 · CondoScenery + Condo, 30 assets; offsets-only rebuild after upload |
+| gen_yacht_scenery | 70956438253446 | buildHash 22c0ec6e3574 · YachtScenery, 25 assets |

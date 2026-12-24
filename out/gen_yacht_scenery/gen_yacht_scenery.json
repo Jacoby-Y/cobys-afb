@@ -1,0 +1,2032 @@
+{
+ "generator": "gen_yacht_scenery",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_yacht_scenery",
+ "assets": [
+  {
+   "name": "YachtSwellTile",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    96.0,
+    96.0,
+    0.7470613121986389
+   ],
+   "bottomCenter": [
+    48.0,
+    0.0,
+    0.0
+   ],
+   "tris": 1152,
+   "parts": {
+    "YachtSwellTile_yacht_water": {
+     "swatch": "yacht_water",
+     "color": "286EA0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      48.0,
+      0.0,
+      0.37353065609931946
+     ],
+     "tris": 1152,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtFoamPatchA",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    10.929634094238281,
+    3.388291358947754,
+    0.07000000029802322
+   ],
+   "bottomCenter": [
+    103.96481704711914,
+    0.0,
+    0.0
+   ],
+   "tris": 224,
+   "parts": {
+    "YachtFoamPatchA_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.96481323242188,
+      0.0,
+      0.03500000014901161
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtFoamPatchB",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    9.87030029296875,
+    3.563220977783203,
+    0.07000000029802322
+   ],
+   "bottomCenter": [
+    116.86477661132812,
+    0.0,
+    0.0
+   ],
+   "tris": 224,
+   "parts": {
+    "YachtFoamPatchB_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      116.86477661132812,
+      0.0,
+      0.03500000014901161
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtFoamPatchC",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    10.918800354003906,
+    3.148541212081909,
+    0.07000000029802322
+   ],
+   "bottomCenter": [
+    129.75933456420898,
+    0.0,
+    0.0
+   ],
+   "tris": 224,
+   "parts": {
+    "YachtFoamPatchC_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      129.75933837890625,
+      0.0,
+      0.03500000014901161
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtHullFoam",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    125.79428100585938,
+    48.48400115966797,
+    0.11999999731779099
+   ],
+   "bottomCenter": [
+    200.61585998535156,
+    0.0,
+    0.0
+   ],
+   "tris": 1060,
+   "parts": {
+    "YachtHullFoam_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      200.61585998535156,
+      0.0,
+      0.05999999865889549
+     ],
+     "tris": 1060,
+     "collide": false,
+     "doubleSided": true,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtFloatyFoam",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    35.46905517578125,
+    20.33652114868164,
+    0.11999999731779099
+   ],
+   "bottomCenter": [
+    283.74755859375,
+    0.0,
+    0.0
+   ],
+   "tris": 340,
+   "parts": {
+    "YachtFloatyFoam_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      283.74755859375,
+      0.0,
+      0.05999999865889549
+     ],
+     "tris": 340,
+     "collide": false,
+     "doubleSided": true,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtWakeTrail",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    123.1549072265625,
+    49.558406829833984,
+    0.07000000029802322
+   ],
+   "bottomCenter": [
+    365.5595397949219,
+    0.0,
+    0.0
+   ],
+   "tris": 2624,
+   "parts": {
+    "YachtWakeTrail_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      365.5595397949219,
+      0.0,
+      0.03500000014901161
+     ],
+     "tris": 2624,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtBuoyRed",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    5.9000244140625,
+    5.810366153717041,
+    11.40000057220459
+   ],
+   "bottomCenter": [
+    432.5870056152344,
+    0.0,
+    0.0
+   ],
+   "tris": 864,
+   "parts": {
+    "YachtBuoyRed_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      432.5870056152344,
+      0.0,
+      5.0
+     ],
+     "tris": 600,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtBuoyRed_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      432.5870056152344,
+      0.0,
+      6.600000381469727
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtBuoyRed_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      432.5870056152344,
+      0.0,
+      10.449999809265137
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtBuoyGreen",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    5.9000244140625,
+    5.810366153717041,
+    11.40000057220459
+   ],
+   "bottomCenter": [
+    440.98699951171875,
+    0.0,
+    0.0
+   ],
+   "tris": 864,
+   "parts": {
+    "YachtBuoyGreen_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      440.98699951171875,
+      0.0,
+      5.0
+     ],
+     "tris": 600,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtBuoyGreen_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      440.98699951171875,
+      0.0,
+      6.600000381469727
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtBuoyGreen_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      440.98699951171875,
+      0.0,
+      10.449999809265137
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtBuoyMooring",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    3.1199951171875,
+    3.0726001262664795,
+    3.119189977645874
+   ],
+   "bottomCenter": [
+    447.99700927734375,
+    0.0,
+    0.0
+   ],
+   "tris": 904,
+   "parts": {
+    "YachtBuoyMooring_orange": {
+     "swatch": "orange",
+     "color": "E08A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      447.99700927734375,
+      0.0,
+      1.2999999523162842
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtBuoyMooring_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      447.99700927734375,
+      0.0,
+      1.3749998807907104
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtBuoyMooring_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      447.99700927734375,
+      3.725290298461914e-09,
+      2.7778334617614746
+     ],
+     "tris": 616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtIslandPalm",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    145.28729248046875,
+    100.811767578125,
+    29.534713745117188
+   ],
+   "bottomCenter": [
+    524.7006530761719,
+    0.0,
+    0.0
+   ],
+   "tris": 9100,
+   "parts": {
+    "YachtIslandPalm_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      525.398193359375,
+      1.6660194396972656,
+      4.8458709716796875
+     ],
+     "tris": 568,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_yacht_shallow": {
+     "swatch": "yacht_shallow",
+     "color": "3E9BAE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      524.70068359375,
+      1.2578239440917969,
+      3.955871343612671
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      524.511962890625,
+      1.7031288146972656,
+      4.170871257781982
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_yacht_hill": {
+     "swatch": "yacht_hill",
+     "color": "4F7350",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      521.2806396484375,
+      9.811558723449707,
+      9.965961456298828
+     ],
+     "tris": 640,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_leaf_dk": {
+     "swatch": "leaf_dk",
+     "color": "22522A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      521.388671875,
+      14.838035583496094,
+      9.11980152130127
+     ],
+     "tris": 640,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_leaf": {
+     "swatch": "leaf",
+     "color": "2F6E2C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      523.2432250976562,
+      -1.3545904159545898,
+      17.72918701171875
+     ],
+     "tris": 2512,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_bark": {
+     "swatch": "bark",
+     "color": "4A3326",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      523.5588989257812,
+      -1.319101333618164,
+      17.605043411254883
+     ],
+     "tris": 1548,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_leaf_lt": {
+     "swatch": "leaf_lt",
+     "color": "679A42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      522.1553955078125,
+      -2.427694320678711,
+      22.55211067199707
+     ],
+     "tris": 1404,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_sea_rock": {
+     "swatch": "sea_rock",
+     "color": "5A5A57",
+     "material": "Slate",
+     "transparency": 0,
+     "center": [
+      522.784423828125,
+      -2.772045135498047,
+      4.82272481918335
+     ],
+     "tris": 480,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_paint_cr": {
+     "swatch": "paint_cr",
+     "color": "E4D9C4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      531.5324096679688,
+      -12.255884170532227,
+      9.345870971679688
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      521.252197265625,
+      -32.40087127685547,
+      6.295870780944824
+     ],
+     "tris": 268,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_sea_navy": {
+     "swatch": "sea_navy",
+     "color": "1F3A57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      531.5324096679688,
+      -16.305883407592773,
+      9.445871353149414
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      531.5324096679688,
+      -12.255884170532227,
+      14.245871543884277
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandPalm_teak": {
+     "swatch": "teak",
+     "color": "9C6B43",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      512.0324096679688,
+      -39.630882263183594,
+      5.820871353149414
+     ],
+     "tris": 616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtIslandRocky",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    146.1112060546875,
+    120.281005859375,
+    49.982669830322266
+   ],
+   "bottomCenter": [
+    73.05560302734375,
+    115.54638862609863,
+    0.0
+   ],
+   "tris": 6404,
+   "parts": {
+    "YachtIslandRocky_yacht_shallow": {
+     "swatch": "yacht_shallow",
+     "color": "3E9BAE",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      73.05560302734375,
+      115.54638671875,
+      2.6100001335144043
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      72.12782287597656,
+      115.93490600585938,
+      2.825000047683716
+     ],
+     "tris": 140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_sea_rock": {
+     "swatch": "sea_rock",
+     "color": "5A5A57",
+     "material": "Slate",
+     "transparency": 0,
+     "center": [
+      68.4261474609375,
+      115.90252685546875,
+      22.40158462524414
+     ],
+     "tris": 2524,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_yacht_hill": {
+     "swatch": "yacht_hill",
+     "color": "4F7350",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      63.73646545410156,
+      119.1229248046875,
+      32.043235778808594
+     ],
+     "tris": 1280,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_sea_stone": {
+     "swatch": "sea_stone",
+     "color": "8B867C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      80.251953125,
+      122.06453704833984,
+      18.601043701171875
+     ],
+     "tris": 960,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_bark": {
+     "swatch": "bark",
+     "color": "4A3326",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.69462966918945,
+      123.66360473632812,
+      29.172780990600586
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_leaf": {
+     "swatch": "leaf",
+     "color": "2F6E2C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.5494270324707,
+      123.39982604980469,
+      43.46910858154297
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_leaf_dk": {
+     "swatch": "leaf_dk",
+     "color": "22522A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      63.086116790771484,
+      124.52459716796875,
+      35.77277755737305
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.3122329711914,
+      123.7155990600586,
+      30.0
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.3122329711914,
+      123.7155990600586,
+      36.79999923706055
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.3122329711914,
+      123.7155990600586,
+      40.5
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRocky_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      95.3122329711914,
+      123.7155990600586,
+      38.79999923706055
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtIslandRange",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    584.1451416015625,
+    152.48220825195312,
+    78.55562591552734
+   ],
+   "bottomCenter": [
+    292.07257080078125,
+    256.92799377441406,
+    0.0
+   ],
+   "tris": 1368,
+   "parts": {
+    "YachtIslandRange_yacht_hill_far": {
+     "swatch": "yacht_hill_far",
+     "color": "6C8894",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      304.1451416015625,
+      284.1592712402344,
+      39.27781295776367
+     ],
+     "tris": 402,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRange_yacht_hill": {
+     "swatch": "yacht_hill",
+     "color": "4F7350",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      264.1451110839844,
+      236.15927124023438,
+      22.548978805541992
+     ],
+     "tris": 402,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRange_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      280.6451110839844,
+      205.65927124023438,
+      9.0
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRange_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      280.6451110839844,
+      205.65927124023438,
+      15.899999618530273
+     ],
+     "tris": 60,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtIslandRange_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      250.41232299804688,
+      218.84820556640625,
+      3.5
+     ],
+     "tris": 284,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtRockStack",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    35.1744384765625,
+    25.006240844726562,
+    26.791059494018555
+   ],
+   "bottomCenter": [
+    604.2323608398438,
+    256.9280014038086,
+    0.0
+   ],
+   "tris": 1780,
+   "parts": {
+    "YachtRockStack_sea_rock": {
+     "swatch": "sea_rock",
+     "color": "5A5A57",
+     "material": "Slate",
+     "transparency": 0,
+     "center": [
+      604.269775390625,
+      256.9280090332031,
+      13.395529747009277
+     ],
+     "tris": 1600,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtRockStack_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      604.2323608398438,
+      256.14178466796875,
+      2.9749999046325684
+     ],
+     "tris": 180,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtSailboatFar",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    40.300048828125,
+    11.20001220703125,
+    55.599998474121094
+   ],
+   "bottomCenter": [
+    644.4695434570312,
+    256.927978515625,
+    0.0
+   ],
+   "tris": 584,
+   "parts": {
+    "YachtSailboatFar_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      644.4695434570312,
+      256.927978515625,
+      3.6500000953674316
+     ],
+     "tris": 236,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtSailboatFar_sea_navy": {
+     "swatch": "sea_navy",
+     "color": "1F3A57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      644.4695434570312,
+      256.927978515625,
+      3.200000047683716
+     ],
+     "tris": 172,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtSailboatFar_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      638.194580078125,
+      256.927978515625,
+      30.099998474121094
+     ],
+     "tris": 64,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "YachtSailboatFar_sea_canvas": {
+     "swatch": "sea_canvas",
+     "color": "E9E3D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      646.319580078125,
+      256.927978515625,
+      30.19999885559082
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtSailboatFar_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      644.7136840820312,
+      256.927978515625,
+      29.90316390991211
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "YachtSailboatFar_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      649.51953125,
+      256.927978515625,
+      53.349998474121094
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtSpeedboatFar",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    73.13583374023438,
+    21.89556884765625,
+    6.900000095367432
+   ],
+   "bottomCenter": [
+    36.56791687011719,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 1456,
+   "parts": {
+    "YachtSpeedboatFar_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      59.98583221435547,
+      357.4844055175781,
+      2.6999998092651367
+     ],
+     "tris": 236,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtSpeedboatFar_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      59.98583221435547,
+      357.4844055175781,
+      1.2364000082015991
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtSpeedboatFar_sea_navy": {
+     "swatch": "sea_navy",
+     "color": "1F3A57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      61.385833740234375,
+      357.4844055175781,
+      6.0
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtSpeedboatFar_sea_canvas": {
+     "swatch": "sea_canvas",
+     "color": "E9E3D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      54.23583221435547,
+      357.4844055175781,
+      5.799999713897705
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtSpeedboatFar_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      46.385833740234375,
+      357.4844055175781,
+      2.9000000953674316
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtSpeedboatFar_yacht_foam": {
+     "swatch": "yacht_foam",
+     "color": "E6F1F4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.049152374267578,
+      357.4690856933594,
+      1.6850000619888306
+     ],
+     "tris": 832,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtCargoShipFar",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    261.0,
+    38.5999755859375,
+    62.20000076293945
+   ],
+   "bottomCenter": [
+    206.13583374023438,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 3248,
+   "parts": {
+    "YachtCargoShipFar_sea_navy": {
+     "swatch": "sea_navy",
+     "color": "1F3A57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      206.13583374023438,
+      357.4690856933594,
+      11.582399368286133
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtCargoShipFar_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      206.13583374023438,
+      357.4690856933594,
+      31.100000381469727
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtCargoShipFar_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      201.5358428955078,
+      357.4690856933594,
+      35.20000076293945
+     ],
+     "tris": 648,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtCargoShipFar_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      103.13583374023438,
+      357.4690856933594,
+      47.95000076293945
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtCargoShipFar_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      211.38583374023438,
+      357.26910400390625,
+      31.700000762939453
+     ],
+     "tris": 440,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtCargoShipFar_sea_aqua": {
+     "swatch": "sea_aqua",
+     "color": "6FA8A6",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      200.38583374023438,
+      357.26910400390625,
+      31.700000762939453
+     ],
+     "tris": 484,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtCargoShipFar_c_blue": {
+     "swatch": "c_blue",
+     "color": "3E5F8A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      200.38583374023438,
+      357.26910400390625,
+      31.700000762939453
+     ],
+     "tris": 396,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtCargoShipFar_orange": {
+     "swatch": "orange",
+     "color": "E08A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      222.38583374023438,
+      357.26910400390625,
+      31.700000762939453
+     ],
+     "tris": 660,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtGullGlide",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    3.37445068359375,
+    6.20001220703125,
+    0.8279591798782349
+   ],
+   "bottomCenter": [
+    340.82305908203125,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 308,
+   "parts": {
+    "YachtGullGlide_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      340.65081787109375,
+      357.4690856933594,
+      0.34007224440574646
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullGlide_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      342.2906494140625,
+      357.4690856933594,
+      0.4135552644729614
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullGlide_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      341.28106689453125,
+      357.4690856933594,
+      0.6205660104751587
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullGlide_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      340.995849609375,
+      357.4690856933594,
+      0.6044092178344727
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtGullFlap",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    3.37445068359375,
+    5.20001220703125,
+    2.183159351348877
+   ],
+   "bottomCenter": [
+    346.697509765625,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 308,
+   "parts": {
+    "YachtGullFlap_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      346.5252685546875,
+      357.4690856933594,
+      0.34007224440574646
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullFlap_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      348.16510009765625,
+      357.4690856933594,
+      0.4135552644729614
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullFlap_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      347.155517578125,
+      357.4690856933594,
+      1.3312160968780518
+     ],
+     "tris": 72,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullFlap_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      346.86029052734375,
+      357.4690856933594,
+      1.0713592767715454
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtGullPerched",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    3.427825927734375,
+    0.88250732421875,
+    1.4299665689468384
+   ],
+   "bottomCenter": [
+    352.59861755371094,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 604,
+   "parts": {
+    "YachtGullPerched_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      352.45306396484375,
+      357.46875,
+      1.0667129755020142
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullPerched_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      354.0928955078125,
+      357.46875,
+      1.1401960849761963
+     ],
+     "tris": 28,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullPerched_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      352.32666015625,
+      357.46875,
+      1.1890602111816406
+     ],
+     "tris": 104,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtGullPerched_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      352.34228515625,
+      357.4690856933594,
+      1.1732909679412842
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "YachtGullPerched_orange": {
+     "swatch": "orange",
+     "color": "E08A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      352.8080749511719,
+      357.46875,
+      0.426653653383255
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtDolphin",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    9.79998779296875,
+    3.53997802734375,
+    4.349999904632568
+   ],
+   "bottomCenter": [
+    361.7125549316406,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 308,
+   "parts": {
+    "YachtDolphin_yacht_dolphin": {
+     "swatch": "yacht_dolphin",
+     "color": "68808F",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      361.7125549316406,
+      357.4690856933594,
+      2.174999952316284
+     ],
+     "tris": 308,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "YachtLifeRing",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    3.455078125,
+    0.62152099609375,
+    3.4551026821136475
+   ],
+   "bottomCenter": [
+    370.840087890625,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 2588,
+   "parts": {
+    "YachtLifeRing_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      370.840087890625,
+      357.4398498535156,
+      1.7275527715682983
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtLifeRing_sea_navy": {
+     "swatch": "sea_navy",
+     "color": "1F3A57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      370.840087890625,
+      357.4398498535156,
+      1.7275527715682983
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtLifeRing_orange": {
+     "swatch": "orange",
+     "color": "E08A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      370.840087890625,
+      357.4398498535156,
+      1.7275527715682983
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtLifeRing_sea_canvas": {
+     "swatch": "sea_canvas",
+     "color": "E9E3D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      370.840087890625,
+      357.38983154296875,
+      1.7275513410568237
+     ],
+     "tris": 1616,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtLifeRing_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      370.840087890625,
+      357.63482666015625,
+      2.977552652359009
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    }
+   },
+   "notes": "",
+   "pivot": "wall"
+  },
+  {
+   "name": "YachtPaintingSail",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    3.5999755859375,
+    0.20001220703125,
+    2.9000000953674316
+   ],
+   "bottomCenter": [
+    376.8676452636719,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 292,
+   "parts": {
+    "YachtPaintingSail_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      376.8676452636719,
+      357.4690856933594,
+      1.4500000476837158
+     ],
+     "tris": 188,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingSail_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      376.8676452636719,
+      357.47308349609375,
+      1.4500000476837158
+     ],
+     "tris": 52,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingSail_yacht_sea_sky": {
+     "swatch": "yacht_sea_sky",
+     "color": "A9CCE0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      376.8676452636719,
+      357.4591064453125,
+      1.4500000476837158
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingSail_yacht_water": {
+     "swatch": "yacht_water",
+     "color": "286EA0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      376.8676452636719,
+      357.43408203125,
+      0.8499999642372131
+     ],
+     "tris": 20,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingSail_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      377.39263916015625,
+      357.40911865234375,
+      1.8450000286102295
+     ],
+     "tris": 8,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingSail_yacht_hill": {
+     "swatch": "yacht_hill",
+     "color": "4F7350",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      378.3426513671875,
+      357.4140930175781,
+      1.5499999523162842
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "",
+   "pivot": "wall"
+  },
+  {
+   "name": "YachtPaintingChart",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    4.20001220703125,
+    0.20001220703125,
+    2.8000001907348633
+   ],
+   "bottomCenter": [
+    383.26763916015625,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 508,
+   "parts": {
+    "YachtPaintingChart_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      383.26763916015625,
+      357.4690856933594,
+      1.4000000953674316
+     ],
+     "tris": 176,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingChart_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      383.26763916015625,
+      357.52410888671875,
+      1.4000000953674316
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingChart_yacht_sea_sky": {
+     "swatch": "yacht_sea_sky",
+     "color": "A9CCE0",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      383.26763916015625,
+      357.4591064453125,
+      1.399999976158142
+     ],
+     "tris": 12,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingChart_sea_sand": {
+     "swatch": "sea_sand",
+     "color": "D8C7A4",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      383.32269287109375,
+      357.43408203125,
+      1.3366851806640625
+     ],
+     "tris": 144,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingChart_sea_red": {
+     "swatch": "sea_red",
+     "color": "A93A30",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      383.24261474609375,
+      357.424072265625,
+      1.2748525142669678
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtPaintingChart_sea_navy": {
+     "swatch": "sea_navy",
+     "color": "1F3A57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      384.61761474609375,
+      357.4190673828125,
+      2.0999999046325684
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "",
+   "pivot": "wall"
+  },
+  {
+   "name": "YachtFender",
+   "category": "YachtScenery",
+   "collision": "Box",
+   "size": [
+    1.16998291015625,
+    1.16998291015625,
+    4.199999809265137
+   ],
+   "bottomCenter": [
+    388.45263671875,
+    357.4690856933594,
+    0.0
+   ],
+   "tris": 1024,
+   "parts": {
+    "YachtFender_paint_w": {
+     "swatch": "paint_w",
+     "color": "F1EEE7",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      388.45263671875,
+      357.4690856933594,
+      1.2000000476837158
+     ],
+     "tris": 128,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtFender_sea_navy": {
+     "swatch": "sea_navy",
+     "color": "1F3A57",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      388.45263671875,
+      357.4690856933594,
+      1.388535737991333
+     ],
+     "tris": 872,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "YachtFender_sea_canvas": {
+     "swatch": "sea_canvas",
+     "color": "E9E3D2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      388.45263671875,
+      357.4690856933594,
+      3.3999998569488525
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "buildHash": "22c0ec6e3574"
+}
