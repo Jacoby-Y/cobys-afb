@@ -99,7 +99,12 @@ Mesh uploads of each family's `.glb`, on Coby's Roblox account (2026-12-14). Oth
 
 | Family | Asset ID | Notes |
 |---|---|---|
-| kit_cafe | 105208915874783 | buildHash 0c0e483a5ad8 (rev 2) · 19 assets (ShellCafe): cafe walls, brick sides, storefront, windows (whole + smashed), front door, facade top, floors |
+| kit_cafe | 105208915874783 | buildHash 0c0e483a5ad8 (rev 2) · 19 assets (ShellCafe): cafe walls, brick sides, storefront, windows (whole + smashed), front door, facade top, floors · rev 3 (2026-12-24): asset 130190965787072 (buildHash 8da3d7726675), van-shaped hole in CafeWindowSmashed15, only that asset reinstalled |
 | gen_cafe_counter | 130284071265420 | buildHash af5b2a3511ea · 28 assets (CafeCounter): counters, pastry case, back bar, espresso gear, menu boards, stations, banquette, retail shelf, signs, splinter pile |
 | gen_cafe_kitchen | 127290445585301 | buildHash c0a74450e2e8 · 11 assets (CafeKitchen): sinks, dishwasher, reach-in fridge/freezer, prep table, wire shelves, lockers, drying rack |
 | gen_cafe_extras | 116843074550377 | buildHash 49d6aba3f15a · 3 assets: window bar stubs L/R, pressed-tin ceiling |
+| gen_apt3f_bath | 128447852899781 | buildHash 87cb50394f77 · new, Apt 3F toilet paper holder, 2026-12-24, account 11674443222 |
+| gen_park_lawn | 88688269725064 | buildHash 113a4edcd611 · new, park lawn sheet, plaza rim, plant bed, 2026-12-24, account 11674443222 |
+| gen_alley_fixes | 122354340795584 | buildHash a78d24d1abf0 · 4 assets: AlleyDownpipe42/60, AlleyWireSpan, MattressGrubbyA, 2026-12-24 |
+| gen_cinema_booth | 105442183385817 | buildHash 48d1f61bf2dc · 1 asset: ProjectorPlatformA, 2026-12-24, account 11674443222 |
+| gen_suburban_fill | 71686198379942 | buildHash 82023cb0d816 · new, Suburban House fill, 2026-12-24, account 11674443222 |

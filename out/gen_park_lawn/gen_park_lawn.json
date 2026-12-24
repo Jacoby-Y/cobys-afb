@@ -1,0 +1,126 @@
+{
+ "generator": "gen_park_lawn",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_park_lawn",
+ "assets": [
+  {
+   "name": "ParkLawnSheet",
+   "category": "Landscape",
+   "collision": "Box",
+   "size": [
+    270.0,
+    210.0,
+    0.05000000074505806
+   ],
+   "bottomCenter": [
+    135.0,
+    0.0,
+    0.0
+   ],
+   "tris": 524,
+   "parts": {
+    "ParkLawnSheet_turf": {
+     "swatch": "turf",
+     "color": "5E8A3A",
+     "material": "Grass",
+     "transparency": 0,
+     "center": [
+      135.0,
+      0.0,
+      0.02500000037252903
+     ],
+     "tris": 524,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "The whole park lawn, 270 x 210 x 0.05, one mesh with the pond hole (no texture seams). Pivot at plan (90, 70) ft, y = 0.052: top 0.102, a hair over the (invisible) turf tiles. Visual only: no collision, no queries. RenderFidelity Precise."
+  },
+  {
+   "name": "ParkPlazaRim26",
+   "category": "Landscape",
+   "collision": "Hull",
+   "size": [
+    38.99993896484375,
+    38.99995040893555,
+    0.30000001192092896
+   ],
+   "bottomCenter": [
+    291.9999694824219,
+    0.0,
+    0.0
+   ],
+   "tris": 1824,
+   "parts": {
+    "ParkPlazaRim26_pkg_granite": {
+     "swatch": "pkg_granite",
+     "color": "8E8C87",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      291.9999694824219,
+      0.0,
+      0.15000000596046448
+     ],
+     "tris": 1824,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Granite rim for ParkPlazaRound26: 24 bent stones, r 18.4..19.5, top 0.3 (chamfered). Same pivot as the plaza (centre, y = 0); remove the plaza's own _pkg_granite part."
+  },
+  {
+   "name": "ParkPlantBed15x7",
+   "category": "Landscape",
+   "collision": "Hull",
+   "size": [
+    15.008697509765625,
+    7.52311897277832,
+    0.5149999856948853
+   ],
+   "bottomCenter": [
+    321.50428771972656,
+    0.0,
+    0.0
+   ],
+   "tris": 2698,
+   "parts": {
+    "ParkPlantBed15x7_pkg_granite": {
+     "swatch": "pkg_granite",
+     "color": "8E8C87",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      321.5042724609375,
+      0.0,
+      0.18119272589683533
+     ],
+     "tris": 1748,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ParkPlantBed15x7_mulch": {
+     "swatch": "mulch",
+     "color": "5A3B26",
+     "material": "Ground",
+     "transparency": 0,
+     "center": [
+      321.5041198730469,
+      -0.0027282238006591797,
+      0.2574999928474426
+     ],
+     "tris": 950,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Planting bed 15 x 7.5, rounded corners: granite edging stones 0.34 high round mulch that mounds from 0.2 at the stones to ~0.5 in the middle. Pivot bottom centre at lawn level; stand plants on the mulch, not on the lawn."
+  }
+ ],
+ "buildHash": "113a4edcd611"
+}

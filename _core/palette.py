@@ -291,3 +291,13 @@ PALETTE.update({
     "caf_red": ("A6342C", 0.4, 0.1, "SmoothPlastic", 0),        # espresso machine panels
     "caf_quarry": ("8C4A37", 0.6, 0.0, "SmoothPlastic", 0),
 })
+
+# Suburban House fill (gen_suburban_fill)
+PALETTE.update({
+    "sf_denim": ("3F5573", 0.9, 0.0, "SmoothPlastic", 0),
+    "sf_blush": ("C98F86", 0.9, 0.0, "SmoothPlastic", 0),
+    "sf_charcoal": ("3A3D42", 0.9, 0.0, "SmoothPlastic", 0),
+    "sf_pasta": ("DDB765", 0.8, 0.0, "SmoothPlastic", 0),
+    "sf_bean": ("7A3B2A", 0.8, 0.0, "SmoothPlastic", 0),
+    "sf_oil": ("C9A02C", 0.3, 0.0, "SmoothPlastic", 0),
+})

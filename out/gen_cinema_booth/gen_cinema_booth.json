@@ -1,0 +1,133 @@
+{
+ "generator": "gen_cinema_booth",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_cinema_booth",
+ "assets": [
+  {
+   "name": "ProjectorPlatformA",
+   "category": "CinemaProps",
+   "collision": "Box",
+   "size": [
+    6.0,
+    6.40000057220459,
+    12.800000190734863
+   ],
+   "bottomCenter": [
+    3.0,
+    0.0,
+    0.0
+   ],
+   "tris": 3956,
+   "parts": {
+    "ProjectorPlatformA_blk_metal": {
+     "swatch": "blk_metal",
+     "color": "2C2D31",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.000000238418579,
+      -1.1920928955078125e-07,
+      6.275000095367432
+     ],
+     "tris": 968,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.05
+    },
+    "ProjectorPlatformA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      1.1920928955078125e-07,
+      6.120853900909424
+     ],
+     "tris": 1780,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "ProjectorPlatformA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      0.0,
+      12.619999885559082
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ProjectorPlatformA_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0,
+      0.0,
+      6.3899993896484375
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ProjectorPlatformA_panel_dk": {
+     "swatch": "panel_dk",
+     "color": "2A2E33",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.649999976158142,
+      -0.5,
+      3.2699999809265137
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ProjectorPlatformA_rubber": {
+     "swatch": "rubber",
+     "color": "1A1A1C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.438021183013916,
+      0.5079600811004639,
+      6.854916572570801
+     ],
+     "tris": 640,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ProjectorPlatformA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.0999999046325684,
+      0.25999999046325684,
+      6.849999904632568
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    }
+   },
+   "notes": "Steel tower 12.8 tall for the projector (its pivot stands on the deck). Ladder on the front (-Y), 0.06 in front of the deck. Equipment and film cans are part of the model."
+  }
+ ],
+ "buildHash": "48d1f61bf2dc"
+}

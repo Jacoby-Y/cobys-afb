@@ -1,0 +1,1532 @@
+{
+ "generator": "gen_suburban_fill",
+ "libraryVersion": 2,
+ "libraryRoot": "AssetLibrary",
+ "importName": "_LibImport_gen_suburban_fill",
+ "assets": [
+  {
+   "name": "HangingClothesA",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.8788623809814453,
+    1.6360000371932983,
+    2.7669084072113037
+   ],
+   "bottomCenter": [
+    1.4394311904907227,
+    0.0,
+    0.0
+   ],
+   "tris": 3700,
+   "parts": {
+    "HangingClothesA_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.4564399719238281,
+      -0.0010849088430404663,
+      2.538423538208008
+     ],
+     "tris": 1776,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "HangingClothesA_sf_charcoal": {
+     "swatch": "sf_charcoal",
+     "color": "3A3D42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.18143999576568604,
+      0.0,
+      1.3100391626358032
+     ],
+     "tris": 316,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.1814400553703308,
+      0.0,
+      1.5699390172958374
+     ],
+     "tris": 92,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesA_fab_terra": {
+     "swatch": "fab_terra",
+     "color": "BF6A4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.6514400243759155,
+      0.0,
+      1.1858447790145874
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesA_bed_w": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.1114400625228882,
+      0.0,
+      1.5857644081115723
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesA_fab_blue": {
+     "swatch": "fab_blue",
+     "color": "66798C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.531440019607544,
+      0.0,
+      1.584977626800537
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesA_sf_denim": {
+     "swatch": "sf_denim",
+     "color": "3F5573",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.0514400005340576,
+      0.0,
+      1.1849695444107056
+     ],
+     "tris": 192,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesA_fab_mustard": {
+     "swatch": "fab_mustard",
+     "color": "C79B3B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.7314400672912598,
+      0.0,
+      1.6752680540084839
+     ],
+     "tris": 316,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Garments for one ClosetRailA rod; garment planes face along the rod (X). Rod centre is 0.1 below the top of the model."
+  },
+  {
+   "name": "HangingClothesB",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.9270992279052734,
+    1.6360000371932983,
+    2.066892147064209
+   ],
+   "bottomCenter": [
+    6.842411994934082,
+    0.0,
+    0.0
+   ],
+   "tris": 4036,
+   "parts": {
+    "HangingClothesB_chrome": {
+     "swatch": "chrome",
+     "color": "E4E8EC",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.820862770080566,
+      0.0,
+      1.829747200012207
+     ],
+     "tris": 2288,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.3
+    },
+    "HangingClothesB_sf_charcoal": {
+     "swatch": "sf_charcoal",
+     "color": "3A3D42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.498862266540527,
+      0.0,
+      0.9599226713180542
+     ],
+     "tris": 100,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesB_sf_denim": {
+     "swatch": "sf_denim",
+     "color": "3F5573",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.032412052154541,
+      0.0,
+      0.8499805927276611
+     ],
+     "tris": 416,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesB_fab_oat": {
+     "swatch": "fab_oat",
+     "color": "BFB29B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.238862037658691,
+      0.0,
+      0.9599226713180542
+     ],
+     "tris": 100,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesB_fab_green": {
+     "swatch": "fab_green",
+     "color": "6F8A6A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.798862457275391,
+      0.0,
+      0.8849613070487976
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesB_sf_blush": {
+     "swatch": "sf_blush",
+     "color": "C98F86",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.248862266540527,
+      0.0,
+      0.9749531745910645
+     ],
+     "tris": 316,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "HangingClothesB_bed_w": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      7.872986793518066,
+      0.0,
+      0.9974226355552673
+     ],
+     "tris": 408,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Garments for one ClosetRailA rod; garment planes face along the rod (X). Rod centre is 0.1 below the top of the model."
+  },
+  {
+   "name": "FoldedClothesA",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.677750587463379,
+    1.1695325374603271,
+    0.7600000500679016
+   ],
+   "bottomCenter": [
+    12.144835948944092,
+    0.0,
+    0.0
+   ],
+   "tris": 476,
+   "parts": {
+    "FoldedClothesA_fab_oat": {
+     "swatch": "fab_oat",
+     "color": "BFB29B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.409835815429688,
+      0.0,
+      0.10100000351667404
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesA_fab_blue": {
+     "swatch": "fab_blue",
+     "color": "66798C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.409835815429688,
+      0.0,
+      0.28700000047683716
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesA_sf_charcoal": {
+     "swatch": "sf_charcoal",
+     "color": "3A3D42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.409835815429688,
+      0.0,
+      0.4729999899864197
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesA_fab_terra": {
+     "swatch": "fab_terra",
+     "color": "BF6A4C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      11.409835815429688,
+      0.0,
+      0.659000039100647
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesA_fab_green": {
+     "swatch": "fab_green",
+     "color": "6F8A6A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.879836082458496,
+      0.0,
+      0.10100000351667404
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesA_bed_w": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.879836082458496,
+      0.0,
+      0.28700000047683716
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesA_fab_mustard": {
+     "swatch": "fab_mustard",
+     "color": "C79B3B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      12.879836082458496,
+      0.0,
+      0.4729999899864197
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Two stacks of folded knitwear for a closet shelf."
+  },
+  {
+   "name": "FoldedClothesB",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.6335601806640625,
+    1.1695325374603271,
+    0.8399999737739563
+   ],
+   "bottomCenter": [
+    17.300491333007812,
+    0.0,
+    0.0
+   ],
+   "tris": 476,
+   "parts": {
+    "FoldedClothesB_sf_denim": {
+     "swatch": "sf_denim",
+     "color": "3F5573",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.58758544921875,
+      0.0,
+      0.1940000057220459
+     ],
+     "tris": 136,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesB_sf_charcoal": {
+     "swatch": "sf_charcoal",
+     "color": "3A3D42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      16.58758544921875,
+      0.0,
+      0.4729999899864197
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesB_sf_blush": {
+     "swatch": "sf_blush",
+     "color": "C98F86",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.027585983276367,
+      0.0,
+      0.11100000143051147
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesB_fab_oat": {
+     "swatch": "fab_oat",
+     "color": "BFB29B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.027585983276367,
+      0.0,
+      0.31700000166893005
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesB_fab_grey": {
+     "swatch": "fab_grey",
+     "color": "7C8088",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.027585983276367,
+      0.0,
+      0.5230000019073486
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "FoldedClothesB_bed_w": {
+     "swatch": "bed_w",
+     "color": "F4F1EA",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.027587890625,
+      0.0,
+      0.7289999723434448
+     ],
+     "tris": 68,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Two stacks of folded knitwear for a closet shelf."
+  },
+  {
+   "name": "ClosetShoesA",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.4488754272460938,
+    1.58620285987854,
+    0.5434799790382385
+   ],
+   "bottomCenter": [
+    22.341707229614258,
+    0.0,
+    0.0
+   ],
+   "tris": 4056,
+   "parts": {
+    "ClosetShoesA_wf_sneaker": {
+     "swatch": "wf_sneaker",
+     "color": "3F4C69",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.68576431274414,
+      0.014024794101715088,
+      0.3140397369861603
+     ],
+     "tris": 1140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesA_wf_insole_grey": {
+     "swatch": "wf_insole_grey",
+     "color": "6A6763",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.648651123046875,
+      0.44350746273994446,
+      0.1555103361606598
+     ],
+     "tris": 184,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesA_wf_outsole": {
+     "swatch": "wf_outsole",
+     "color": "2B2E36",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.686784744262695,
+      -0.0006113648414611816,
+      0.05000000074505806
+     ],
+     "tris": 312,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesA_wf_sole_cream": {
+     "swatch": "wf_sole_cream",
+     "color": "E3DCC8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      21.686790466308594,
+      -0.0006066560745239258,
+      0.266930490732193
+     ],
+     "tris": 828,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesA_wf_flat_red": {
+     "swatch": "wf_flat_red",
+     "color": "8E3434",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.08812713623047,
+      -0.02982097864151001,
+      0.10921567678451538
+     ],
+     "tris": 832,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesA_fab_oat": {
+     "swatch": "fab_oat",
+     "color": "BFB29B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.086811065673828,
+      0.18780896067619324,
+      0.07311728596687317
+     ],
+     "tris": 184,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.088388442993164,
+      -0.02982330322265625,
+      0.10923745483160019
+     ],
+     "tris": 576,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Two pairs for one bay of ShoeRackA."
+  },
+  {
+   "name": "ClosetShoesB",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.527463912963867,
+    1.5664558410644531,
+    0.5434799790382385
+   ],
+   "bottomCenter": [
+    27.32987689971924,
+    0.0,
+    0.0
+   ],
+   "tris": 3128,
+   "parts": {
+    "ClosetShoesB_fab_grey": {
+     "swatch": "fab_grey",
+     "color": "7C8088",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.64495086669922,
+      -0.007017195224761963,
+      0.042500000447034836
+     ],
+     "tris": 312,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesB_sf_charcoal": {
+     "swatch": "sf_charcoal",
+     "color": "3A3D42",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      26.6414737701416,
+      -0.07377859205007553,
+      0.11337444186210632
+     ],
+     "tris": 352,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesB_c_cream": {
+     "swatch": "c_cream",
+     "color": "E6DCC2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.039169311523438,
+      0.014023303985595703,
+      0.3140397369861603
+     ],
+     "tris": 1140,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesB_wf_insole_grey": {
+     "swatch": "wf_insole_grey",
+     "color": "6A6763",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.03666114807129,
+      0.441855788230896,
+      0.1555103361606598
+     ],
+     "tris": 184,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesB_wf_outsole": {
+     "swatch": "wf_outsole",
+     "color": "2B2E36",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.038951873779297,
+      -0.0006432533264160156,
+      0.05000000074505806
+     ],
+     "tris": 312,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesB_wf_sole_cream": {
+     "swatch": "wf_sole_cream",
+     "color": "E3DCC8",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.03895378112793,
+      -0.0006448626518249512,
+      0.13027164340019226
+     ],
+     "tris": 604,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "ClosetShoesB_c_red": {
+     "swatch": "c_red",
+     "color": "B04A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      28.037979125976562,
+      0.04725414514541626,
+      0.4495445489883423
+     ],
+     "tris": 224,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Two pairs for one bay of ShoeRackA."
+  },
+  {
+   "name": "PegboardToolsA",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    6.399999618530273,
+    0.33412694931030273,
+    2.869999885559082
+   ],
+   "bottomCenter": [
+    3.1999998092651367,
+    6.091857194900513,
+    0.0
+   ],
+   "tris": 3962,
+   "parts": {
+    "PegboardToolsA_walnut": {
+     "swatch": "walnut",
+     "color": "7A5235",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.37999987602233887,
+      6.144793510437012,
+      1.1200000047683716
+     ],
+     "tris": 96,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardToolsA_c_blue": {
+     "swatch": "c_blue",
+     "color": "3E5F8A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      0.3799997568130493,
+      6.14479398727417,
+      0.6169999837875366
+     ],
+     "tris": 120,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardToolsA_steel_dk": {
+     "swatch": "steel_dk",
+     "color": "7E848B",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      2.614999771118164,
+      6.144793510437012,
+      1.0350000858306885
+     ],
+     "tris": 220,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.08
+    },
+    "PegboardToolsA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.07039475440979,
+      6.159793853759766,
+      1.0850000381469727
+     ],
+     "tris": 822,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PegboardToolsA_oak": {
+     "swatch": "oak",
+     "color": "C49A6C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      1.2599999904632568,
+      6.164793968200684,
+      2.379868507385254
+     ],
+     "tris": 384,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardToolsA_orange": {
+     "swatch": "orange",
+     "color": "E08A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.9200000762939453,
+      6.084794044494629,
+      2.0088770389556885
+     ],
+     "tris": 1640,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardToolsA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      3.994999885559082,
+      6.084794044494629,
+      1.440000057220459
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardToolsA_c_red": {
+     "swatch": "c_red",
+     "color": "B04A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      5.100000381469727,
+      6.164793968200684,
+      1.0886008739471436
+     ],
+     "tris": 272,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardToolsA_c_cream": {
+     "swatch": "c_cream",
+     "color": "E6DCC2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.099999904632568,
+      6.144793510437012,
+      2.569999933242798
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PegboardToolsA_cardboard": {
+     "swatch": "cardboard",
+     "color": "B58B5A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.099999904632568,
+      6.14479398727417,
+      2.569999933242798
+     ],
+     "tris": 160,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Hangs on the 6 hooks of PegboardA, modelled in PegboardA's own coordinates.",
+   "pivot": "wall"
+  },
+  {
+   "name": "PantryCansA",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.2119998931884766,
+    0.4713864326477051,
+    1.0379999876022339
+   ],
+   "bottomCenter": [
+    10.005999565124512,
+    6.091857194900513,
+    0.0
+   ],
+   "tris": 2912,
+   "parts": {
+    "PantryCansA_steel": {
+     "swatch": "steel",
+     "color": "C3C8CD",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.005999565124512,
+      6.091857433319092,
+      0.5189999938011169
+     ],
+     "tris": 2016,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.12
+    },
+    "PantryCansA_c_red": {
+     "swatch": "c_red",
+     "color": "B04A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.555999755859375,
+      6.074593544006348,
+      0.5190000534057617
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryCansA_c_cream": {
+     "swatch": "c_cream",
+     "color": "E6DCC2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.005999565124512,
+      6.091856956481934,
+      0.5090000033378601
+     ],
+     "tris": 448,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryCansA_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      9.560999870300293,
+      6.110123634338379,
+      0.5190000534057617
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryCansA_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.465999603271484,
+      6.109437942504883,
+      0.5190000534057617
+     ],
+     "tris": 112,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryCansA_c_blue": {
+     "swatch": "c_blue",
+     "color": "3E5F8A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      10.905999183654785,
+      6.126370906829834,
+      0.25999999046325684
+     ],
+     "tris": 56,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Tinned food, two high. Pantry shelf half (PantryShelfA)."
+  },
+  {
+   "name": "PantryBoxesA",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.3299808502197266,
+    0.46234655380249023,
+    1.1200000047683716
+   ],
+   "bottomCenter": [
+    14.776989936828613,
+    6.091857194900513,
+    0.0
+   ],
+   "tris": 432,
+   "parts": {
+    "PantryBoxesA_c_red": {
+     "swatch": "c_red",
+     "color": "B04A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.92572021484375,
+      6.085683822631836,
+      0.5600000023841858
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBoxesA_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      13.929872512817383,
+      5.966756343841553,
+      0.5699999332427979
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBoxesA_c_blue": {
+     "swatch": "c_blue",
+     "color": "3E5F8A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.053256034851074,
+      6.040481090545654,
+      0.5099999904632568
+     ],
+     "tris": 88,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBoxesA_c_cream": {
+     "swatch": "c_cream",
+     "color": "E6DCC2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.150657653808594,
+      6.10568380355835,
+      0.4749999940395355
+     ],
+     "tris": 208,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBoxesA_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.135719299316406,
+      6.085683822631836,
+      0.5400000214576721
+     ],
+     "tris": 44,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBoxesA_sf_pasta": {
+     "swatch": "sf_pasta",
+     "color": "DDB765",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      15.137273788452148,
+      5.996697425842285,
+      0.550000011920929
+     ],
+     "tris": 24,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Cereal and pasta boxes plus a flour bag. Pantry shelf half."
+  },
+  {
+   "name": "PantryJarsA",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.1499996185302734,
+    0.5477147102355957,
+    1.100000023841858
+   ],
+   "bottomCenter": [
+    19.516980171203613,
+    6.091857194900513,
+    0.0
+   ],
+   "tris": 1232,
+   "parts": {
+    "PantryJarsA_sf_pasta": {
+     "swatch": "sf_pasta",
+     "color": "DDB765",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      18.701980590820312,
+      6.071982383728027,
+      0.41999998688697815
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryJarsA_glass": {
+     "swatch": "glass",
+     "color": "CFE3EA",
+     "material": "Glass",
+     "transparency": 0.6,
+     "center": [
+      19.516979217529297,
+      6.091856956481934,
+      0.5130000114440918
+     ],
+     "tris": 560,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryJarsA_brass": {
+     "swatch": "brass",
+     "color": "B8954E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.51698112487793,
+      6.091856956481934,
+      0.9190000295639038
+     ],
+     "tris": 336,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0.15
+    },
+    "PantryJarsA_sf_bean": {
+     "swatch": "sf_bean",
+     "color": "7A3B2A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.261980056762695,
+      6.121982574462891,
+      0.32249999046325684
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryJarsA_c_cream": {
+     "swatch": "c_cream",
+     "color": "E6DCC2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      19.80198097229004,
+      6.051982879638672,
+      0.32249999046325684
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryJarsA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      20.34197998046875,
+      6.121982574462891,
+      0.3712499737739563
+     ],
+     "tris": 84,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Glass jars of pasta, beans, rice and coffee. Pantry shelf half."
+  },
+  {
+   "name": "PantryBottlesA",
+   "category": "Decor",
+   "collision": "Box",
+   "size": [
+    2.1620006561279297,
+    0.4519209861755371,
+    1.149999976158142
+   ],
+   "bottomCenter": [
+    24.172980308532715,
+    6.091857194900513,
+    0.0
+   ],
+   "tris": 1320,
+   "parts": {
+    "PantryBottlesA_sf_oil": {
+     "swatch": "sf_oil",
+     "color": "C9A02C",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.267980575561523,
+      6.077484130859375,
+      0.5149999856948853
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBottlesA_c_cream": {
+     "swatch": "c_cream",
+     "color": "E6DCC2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.17298126220703,
+      6.091856956481934,
+      0.4908750057220459
+     ],
+     "tris": 320,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBottlesA_c_green": {
+     "swatch": "c_green",
+     "color": "5B7A4D",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.93048095703125,
+      6.097484111785889,
+      1.0499999523162842
+     ],
+     "tris": 80,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBottlesA_sf_bean": {
+     "swatch": "sf_bean",
+     "color": "7A3B2A",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.68798065185547,
+      6.137484073638916,
+      0.4650000035762787
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBottlesA_black": {
+     "swatch": "black",
+     "color": "1E1F22",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      23.68798065185547,
+      6.137484550476074,
+      0.9749999046325684
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBottlesA_c_red": {
+     "swatch": "c_red",
+     "color": "B04A3E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.087980270385742,
+      6.037484169006348,
+      0.36500000953674316
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBottlesA_orange": {
+     "swatch": "orange",
+     "color": "E08A2E",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.567981719970703,
+      6.097484111785889,
+      0.49000000953674316
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBottlesA_wood_dk": {
+     "swatch": "wood_dk",
+     "color": "4B3527",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.06797981262207,
+      6.057484149932861,
+      0.38999998569488525
+     ],
+     "tris": 168,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "PantryBottlesA_c_yellow": {
+     "swatch": "c_yellow",
+     "color": "D9AE48",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      25.06797981262207,
+      6.057484149932861,
+      0.8249999284744263
+     ],
+     "tris": 40,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": "Oil, vinegar, ketchup, juice and syrup. Pantry shelf half."
+  },
+  {
+   "name": "RunnerPlain12x3p5",
+   "category": "Soft",
+   "collision": "Box",
+   "size": [
+    12.0,
+    3.5,
+    0.1899999976158142
+   ],
+   "bottomCenter": [
+    6.0,
+    13.115715026855469,
+    0.0
+   ],
+   "tris": 204,
+   "parts": {
+    "RunnerPlain12x3p5_CleanRug": {
+     "swatch": "rug_olive",
+     "color": "7D8C66",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      13.115715026855469,
+      0.07999999821186066
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RunnerPlain12x3p5_rug_bord": {
+     "swatch": "rug_bord",
+     "color": "EBE3D1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      13.115715026855469,
+      0.14499999582767487
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RunnerPlain12x3p5_rug_bord_dk": {
+     "swatch": "rug_bord_dk",
+     "color": "4A3B32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      6.0,
+      13.115715026855469,
+      0.15000000596046448
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  },
+  {
+   "name": "RunnerPlain20x3p2",
+   "category": "Soft",
+   "collision": "Box",
+   "size": [
+    20.0,
+    3.200000762939453,
+    0.1899999976158142
+   ],
+   "bottomCenter": [
+    24.5,
+    13.115715026855469,
+    0.0
+   ],
+   "tris": 216,
+   "parts": {
+    "RunnerPlain20x3p2_CleanRug": {
+     "swatch": "rug_rust",
+     "color": "A65A45",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.5,
+      13.115715026855469,
+      0.07999999821186066
+     ],
+     "tris": 108,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RunnerPlain20x3p2_rug_bord_dk": {
+     "swatch": "rug_bord_dk",
+     "color": "4A3B32",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.5,
+      13.115715026855469,
+      0.14499999582767487
+     ],
+     "tris": 48,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    },
+    "RunnerPlain20x3p2_rug_bord": {
+     "swatch": "rug_bord",
+     "color": "EBE3D1",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      24.5,
+      13.115715026855469,
+      0.15000000596046448
+     ],
+     "tris": 60,
+     "collide": true,
+     "doubleSided": false,
+     "reflectance": 0
+    }
+   },
+   "notes": ""
+  }
+ ],
+ "buildHash": "82023cb0d816"
+}

@@ -5,7 +5,7 @@ Brief
 - Seen from inside at eye height (walls, floors) and from the park across the street (storefront, facade).
   An old brick shopfront with dark green woodwork; warm plaster and walnut wainscot inside. Avatar ~5 tall.
 - Shell 45 wide x 60 deep, walls 1.0 thick, ceiling 18, facade to 32. Front door 4.5 x 10, windows 15 x 15 from a
-  2.3 sill. The smashed window leaves |x| < 5.6 clear up to 16.4 for the van.
+  2.3 sill. The smashed window leaves |x| < 5.2 clear up to 9.6 for the van.
 - Origins: walls stand on z = 0, centred on their line, length along X, the cafe / finished face -Y.
   Storefront pieces: x = 0 at the middle of the piece, -Y = street.
 - Budgets: walls <= 2,000, brick walls <= 9,000 (hand-laid bricks), floors <= 6,000.
@@ -203,39 +203,79 @@ with lib.asset("CafeWindow15", category="ShellCafe") as a:
     text(a, "Sub", "ROASTED HERE  \u00b7  EST. 1998", 0.55, (0, -0.042, 8.35), "caf_cream", depth=0.03)
 
 with lib.asset("CafeWindowSmashed15", category="ShellCafe", collision="PreciseConvexDecomposition") as a:
-    # what is left of the frame: the jambs, the head, two snapped stubs of the transom bar
-    for nm, lo, hi in (("L", (-7.5, -0.35, 2.42), (-7.1, 0.35, 17.3)), ("R", (7.1, -0.35, 2.42), (7.5, 0.35, 17.3)),
-                       ("T", (-7.1, -0.35, 16.9), (7.1, 0.35, 17.3))):
+    # the frame, transom and top lights held; the van only punched out what it needed to
+    # (it is 10 wide and 9.2 tall where it passes through, so the hole stays just outside that)
+    for nm, lo, hi in (("L", (-7.5, -0.35, 2.4), (-7.1, 0.35, 17.3)), ("R", (7.1, -0.35, 2.4), (7.5, 0.35, 17.3)),
+                       ("T", (-7.1, -0.35, 16.9), (7.1, 0.35, 17.3)),
+                       ("Transom", (-7.1, -0.32, 12.8), (7.1, 0.32, 13.15)),
+                       ("M1", (-2.45, -0.25, 13.15), (-2.25, 0.25, 16.9)), ("M2", (2.25, -0.25, 13.15), (2.45, 0.25, 16.9))):
         a.rbox(nm, lo, hi, "caf_green", bev=0.05)
-    prism(a, "StubL", [(-7.1, 12.8), (-5.9, 12.7), (-6.3, 13.0), (-5.7, 13.15), (-7.1, 13.15)], -0.32, 0.32, "caf_green")
-    prism(a, "StubR", [(7.1, 13.15), (5.8, 13.3), (6.3, 13.0), (5.9, 12.75), (7.1, 12.8)], -0.32, 0.32, "caf_green")
-    # bulkhead and sill broken out in the middle, ragged ends
     for s, tag in ((-1, "L"), (1, "R")):
-        bulkhead_panel(a, min(s * 7.5, s * 6.35), max(s * 7.5, s * 6.35), tag)
-        prism(a, f"Ragged{tag}", [(s * 6.35, 0), (s * 5.7, 0), (s * 6.15, 0.55), (s * 5.65, 0.9), (s * 6.2, 1.35),
-                                  (s * 5.9, 2.1), (s * 6.35, 2.1)], -0.4, 0.28, "caf_green")
-        prism(a, f"Sill{tag}", [(s * 7.5, 2.1), (s * 6.45, 2.1), (s * 6.0, 2.3), (s * 6.55, 2.42), (s * 7.5, 2.42)],
+        bulkhead_panel(a, min(s * 7.5, s * 5.85), max(s * 7.5, s * 5.85), tag)
+        prism(a, f"Ragged{tag}", [(s * 5.85, 0), (s * 5.25, 0), (s * 5.65, 0.55), (s * 5.2, 0.9), (s * 5.7, 1.35),
+                                  (s * 5.35, 2.1), (s * 5.85, 2.1)], -0.4, 0.28, "caf_green")
+        prism(a, f"Sill{tag}", [(s * 7.5, 2.1), (s * 5.55, 2.1), (s * 5.2, 2.3), (s * 5.75, 2.42), (s * 7.5, 2.42)],
               -0.8, 0.75, "limestone")
-    # jagged glass still held in the frame (never reaches |x| < 5.6), one mesh
+        prism(a, f"Rail{tag}", [(s * 7.1, 2.4), (s * 5.7, 2.4), (s * 5.45, 2.6), (s * 5.95, 2.75), (s * 7.1, 2.75)],
+              -0.35, 0.35, "caf_green")
+
+    # the lower pane: a ring of glass between a jagged, van-shaped hole and the frame
+    def teeth(pts):
+        out = []
+        for (x0, z0, ox0, oz0), (x1, z1, ox1, oz1) in zip(pts, pts[1:]):
+            out.append((x0, z0, ox0, oz0))
+            out.append(((x0 + x1) / 2, (z0 + z1) / 2, (ox0 + ox1) / 2, (oz0 + oz1) / 2))
+        out.append(pts[-1])
+        ring = []
+        for i, (x, z, ox, oz) in enumerate(out):
+            d = 0.05 if i % 2 == 0 else 0.3 + 0.55 * h01(i, 11)
+            if i in (0, len(out) - 1):
+                d = 0.3
+            dx, dz = ox - x, oz - z
+            n = math.hypot(dx, dz)
+            ring.append(((x + dx / n * d, z + dz / n * d), (ox, oz)))
+        return ring
+
+    left = [(-5.2, 2.75, -7.1, 2.75), (-5.25, 4.3, -7.1, 4.4), (-5.2, 6.0, -7.1, 6.3), (-5.25, 7.7, -7.1, 8.4),
+            (-5.15, 8.8, -7.1, 10.4), (-4.55, 9.45, -7.1, 12.8)]
+    top = [(-3.1, 9.6, -3.9, 12.8), (-1.5, 9.55, -1.9, 12.8), (0.1, 9.65, 0.1, 12.8), (1.7, 9.55, 2.1, 12.8),
+           (3.2, 9.6, 4.0, 12.8)]
+    right = [(-x, z, -ox, oz) for x, z, ox, oz in reversed(left)]
+    ring = teeth(left + top + right)
+
     def shards(bm):
-        tris = []
-        for side in (-1, 1):
-            x = side * 7.1
-            for i, (z0, z1, reach) in enumerate(((2.45, 4.6, 1.1), (4.6, 5.6, 0.45), (6.4, 9.3, 1.35), (10.1, 12.8, 0.7),
-                                                  (13.15, 14.6, 1.0), (15.2, 16.9, 0.55))):
-                tris.append([(x, z0), (x - side * reach, z0 + (z1 - z0) * (0.3 + 0.5 * h01(i, side, 5))), (x, z1)])
-        for i in range(7):
-            x0 = -6.6 + i * 2.0
-            tris.append([(x0, 16.9), (x0 + 0.5 + h01(i, 2), 16.9 - 0.25 - 0.45 * h01(i, 7)), (x0 + 1.4, 16.9)])
-        for tri in tris:
-            A = [bm.verts.new((x, -0.04, z)) for x, z in tri]
-            B = [bm.verts.new((x, 0.02, z)) for x, z in tri]
-            for i in range(3):
-                j = (i + 1) % 3
-                bm.faces.new((A[i], A[j], B[j], B[i]))
+        for (i0, o0), (i1, o1) in zip(ring, ring[1:]):
+            q = [i0, o0, o1, i1]
+            A = [bm.verts.new((x, -0.03, z)) for x, z in q]
+            B = [bm.verts.new((x, 0.03, z)) for x, z in q]
             bm.faces.new(A)
             bm.faces.new(list(reversed(B)))
-    mesh(a, "CleanShards", "glass", shards, keep=True, collide=False)
+            bm.faces.new((A[3], A[0], B[0], B[3]))  # the broken edge
+    mesh(a, "CleanShards", "glass", shards, keep=True)
+
+    def cracks(bm):
+        for k, i in enumerate(range(3, len(ring) - 2, 4)):
+            (x, z), (ox, oz) = ring[i]
+            dx, dz = ox - x, oz - z
+            n = math.hypot(dx, dz)
+            px, pz = -dz / n, dx / n
+            reach = 0.55 + 0.4 * h01(k, 12)
+            pts = [(x + dx * reach * t + px * j, z + dz * reach * t + pz * j)
+                   for t, j in ((0, 0), (0.35, 0.22 * (h01(k, 1) - 0.5)), (0.65, 0.3 * (h01(k, 2) - 0.5)), (1, 0.0))]
+            for s, ((x0, z0), (x1, z1)) in enumerate(zip(pts, pts[1:])):
+                m = math.hypot(x1 - x0, z1 - z0)
+                ux, uz = -(z1 - z0) / m, (x1 - x0) / m
+                w0, w1 = 0.035 - s * 0.01, 0.035 - (s + 1) * 0.01
+                q = [(x0 + ux * w0, z0 + uz * w0), (x0 - ux * w0, z0 - uz * w0),
+                     (x1 - ux * w1, z1 - uz * w1), (x1 + ux * w1, z1 + uz * w1)]
+                A = [bm.verts.new((qx, -0.05, qz)) for qx, qz in q]
+                B = [bm.verts.new((qx, 0.05, qz)) for qx, qz in q]
+                bm.faces.new(A)
+                bm.faces.new(list(reversed(B)))
+                for e in range(4):
+                    f = (e + 1) % 4
+                    bm.faces.new((A[f], A[e], B[e], B[f]))
+    mesh(a, "Cracks", "porcelain", cracks, keep=True, collide=False)
 
 
 # ------------------------------------------------------------------ facade above the shop (z 18..32)

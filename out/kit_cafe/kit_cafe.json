@@ -812,7 +812,7 @@
     12.934999942779541,
     0.0
    ],
-   "tris": 660,
+   "tris": 1084,
    "parts": {
     "CafeWindowSmashed15_CleanShards": {
      "swatch": "glass",
@@ -821,13 +821,28 @@
      "transparency": 0.6,
      "center": [
       79.30000305175781,
-      12.950000762939453,
-      9.675000190734863
+      12.960000038146973,
+      7.775000095367432
      ],
-     "tris": 152,
-     "collide": false,
+     "tris": 192,
+     "collide": true,
      "doubleSided": false,
      "reflectance": 0
+    },
+    "CafeWindowSmashed15_Cracks": {
+     "swatch": "porcelain",
+     "color": "F7F6F2",
+     "material": "SmoothPlastic",
+     "transparency": 0,
+     "center": [
+      79.24395751953125,
+      12.960000038146973,
+      8.709769248962402
+     ],
+     "tris": 252,
+     "collide": false,
+     "doubleSided": false,
+     "reflectance": 0.03
     },
     "CafeWindowSmashed15_caf_green": {
      "swatch": "caf_green",
@@ -839,7 +854,7 @@
       12.854999542236328,
       8.649999618530273
      ],
-     "tris": 388,
+     "tris": 520,
      "collide": true,
      "doubleSided": false,
      "reflectance": 0
@@ -1386,5 +1401,5 @@
    "notes": ""
   }
  ],
- "buildHash": "0c0e483a5ad8"
+ "buildHash": "8da3d7726675"
 }
